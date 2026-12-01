@@ -1,0 +1,17 @@
+{% if references and references.size > 0 %}
+<ul class="usa-list">
+  {% for reference in references %}
+  <li>
+    {% if reference.url %}
+      <a href="{{ reference.url | escape }}" target="_blank" rel="noopener noreferrer">{{ reference.citation | escape }}{% opens_in_new_tab %}</a>
+    {% else %}
+      {{ reference.citation | escape }}
+    {% endif %}
+    {% if reference.locator %} — {{ reference.locator | escape }}{% endif %}
+    {% if reference.source_kind %} ({{ reference.source_kind | replace: '_', ' ' | escape }}){% endif %}
+    {% if reference.document_version %}; version: {{ reference.document_version | escape }}{% endif %}
+    {% if reference.document_date %}; document date: {{ reference.document_date | escape }}{% endif %}
+  </li>
+  {% endfor %}
+</ul>
+{% endif %}
