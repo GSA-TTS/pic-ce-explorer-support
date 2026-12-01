@@ -1,0 +1,30 @@
+---
+# cloud.gov deployment. Push the folder that `npm run package` prints:
+#   cf push -f manifest.yml -p <that folder>
+# Change the name and route to your own. Set each agency's password outside this
+# file; an agency without one is not served:
+#   cf set-env ce-content-review REVIEW_PASSWORD_DOE '<at least 20 characters>'
+applications:
+  - name: ce-content-review
+    memory: 512M
+    disk_quota: 1G
+    instances: 1
+    buildpacks:
+      - python_buildpack
+      - nodejs_buildpack
+    command: node server.cjs
+    health-check-type: http
+    health-check-http-endpoint: /healthz
+    timeout: 180
+    routes:
+      - route: ce-content-review.app.cloud.gov
+    services:
+      - ce-review-db
+    env:
+      REVIEW_HOSTED: "true"
+      REVIEW_PUBLIC_ORIGIN: https://ce-content-review.app.cloud.gov
+      REVIEW_DB_SERVICE: ce-review-db
+      REVIEW_DB_CA_FILE: certs/rds-global-bundle.pem
+      REVIEW_SOURCE_ROOT: "."
+      REVIEW_PYTHON: /home/vcap/deps/0/python/bin/python
+      PYTHONUNBUFFERED: "1"

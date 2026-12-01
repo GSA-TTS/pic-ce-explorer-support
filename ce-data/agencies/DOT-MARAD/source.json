@@ -1,0 +1,1080 @@
+{
+  "adopted_categorical_exclusions": [],
+  "agency": {
+    "abbreviation": "DOT-MARAD",
+    "legal_reference": {
+      "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+      "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+    },
+    "name": "Maritime Administration"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "Maritime Administration categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "Administrative procurements (e.g., general supplies), contracts for personal services, personnel actions, project amendments which do not significantly alter the environmental impact of an action; and operating or maintenance subsidies, ship financing guarantees, deferred tax programs, etc., not resulting in a change in the effect on the environment.",
+        "citation": "DOT Order 5610.1D, Section 30 (Subpart C), paragraph e(1)",
+        "identity": {
+          "legacy_ids": [
+            "MARAD---1-1"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph e(1)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "d47eb1c3-58d5-574e-8179-57fa0180fce7",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Research studies and activities, including those at the Computer-Aided Operations Research Facility, which do not involve the direct construction of facilities.",
+        "citation": "DOT Order 5610.1D, Section 30 (Subpart C), paragraph e(2)",
+        "identity": {
+          "legacy_ids": [
+            "MARAD---1-2"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph e(2)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "cd55670e-5723-59a7-83bc-042559a956d2",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Internal orders and procedures not required to be published in the Federal Register promulgation of rules, regulations, directives, and amendments thereto which do not require a regulatory impact analysis under section 3 of or do not have a potential to cause a significant impact on the environment; routine enforcement of statutes, rules, and safety and environmental standards and requirements, e.g., enforcement of statutes and rules regarding transfer of certain U.S.-flag vessels to any person not a citizen of the United states (sections 9, 31 when operative, and 41, Shipping Act, 1916, as amended) and enforcement of requirements for admission to the United States Merchant Marine Academy (section 1303, Merchant Marine Act, 1936, as amended and 46 CFR Part 310, Subpart C); and hearings , meetings, and public affairs activities.",
+        "citation": "DOT Order 5610.1D, Section 30 (Subpart C), paragraph e(3)",
+        "identity": {
+          "legacy_ids": [
+            "MARAD---1-3"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph e(3)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "02a5638d-7f48-5886-8913-92074b153ff9",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Reconstruction, modification, modernization, replacement, repair, and maintenance (including emergency replacement, repair, or maintenance) of equipment, facilities, or structures which do not change substantially the existing character of the equipment/facility/structure.",
+        "citation": "DOT Order 5610.1D, Section 30 (Subpart C), paragraph e(4)",
+        "identity": {
+          "legacy_ids": [
+            "MARAD---1-4"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph e(4)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "07bcb23f-e93b-59c0-a414-b4ab718c2435",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Purchase, installation, or replacement of operating or maintenance equipment to be located within a Maritime Administration facility and with no significant physical impacts off the site.",
+        "citation": "DOT Order 5610.1D, Section 30 (Subpart C), paragraph e(5)",
+        "identity": {
+          "legacy_ids": [
+            "MARAD---1-5"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph e(5)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "38cd5f9e-8073-54b3-afaf-3b341ffd4166",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Acquisition of land in which the property will not be modified, its use will not be changed J and displacements will not occur.",
+        "citation": "DOT Order 5610.1D, Section 30 (Subpart C), paragraph e(6)",
+        "identity": {
+          "legacy_ids": [
+            "MARAD---1-6"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph e(6)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "2d194390-6e6b-5d49-b2df-b84d7b5e344d",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Project or program actions for which applicable environmental documentation has been prepared previously and environmental circumstances have not subsequently changed.",
+        "citation": "DOT Order 5610.1D, Section 30 (Subpart C), paragraph e(7)",
+        "identity": {
+          "legacy_ids": [
+            "MARAD---1-7"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph e(7)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "23ca54e2-dc04-5a3a-8d9e-99935b77ed6c",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Excessing and disposing of Maritime Administration personal or real property to the General Services Administration or otherwise; use of space in Maritime Administration-owned buildings or buildings which are constructed for or controlled by the General Services Administration; lease of existing buildings; lease of space for a term of one year or less; and renewal of existing leases that do not involve significant changes in use of property.",
+        "citation": "DOT Order 5610.1D, Section 30 (Subpart C), paragraph e(8)",
+        "identity": {
+          "legacy_ids": [
+            "MARAD---1-8"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph e(8)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "b66e5f50-90f9-5f17-a21f-9cbee29d9881",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Demolition and removal of buildings and other structures; water, sewage, electrical, gas, or other utility extensions of temporary duration; new gardening or landscaping, or the maintenance of existing landscape, filling of earth into previously excavated land with material compatible where the surface is restored and excavated material is protected against was and runoffs; grading on land with a slope of less than 10 percent; removal of obstructions on Maritime Administration property; and erosion control actions with no o ff-Maritime Administration property impact.",
+        "citation": "DOT Order 5610.1D, Section 30 (Subpart C), paragraph e(9)",
+        "identity": {
+          "legacy_ids": [
+            "MARAD---1-9"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph e(9)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "163fc1f6-85ea-552a-bb3d-f95419051fd1",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Construction on Maritime Administration installations of small (30,000 square feet or less) structures such as storage buildings, garages, small parking areas, foot or bicycle paths; installation of signs, fences, and security lighting; minor expansion of facilities which require no additional land; and where expansion is due to remodeling of space in current quarters or existing buildings.",
+        "citation": "DOT Order 5610.1D, Section 30 (Subpart C), paragraph e(10)",
+        "identity": {
+          "legacy_ids": [
+            "MARAD---1-10"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph e(10)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "ad209ef7-5e8e-56f2-b5ca-b331bd288e4e",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [],
+    "exclusion_details": [
+      {
+        "display_title": "(1)",
+        "header": "DOT Order 5610.1D, Section 30 (Subpart C), paragraph e(1)",
+        "source_exclusion_id": "d47eb1c3-58d5-574e-8179-57fa0180fce7",
+        "source_url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+      },
+      {
+        "display_title": "(2)",
+        "header": "DOT Order 5610.1D, Section 30 (Subpart C), paragraph e(2)",
+        "source_exclusion_id": "cd55670e-5723-59a7-83bc-042559a956d2",
+        "source_url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+      },
+      {
+        "display_title": "(3)",
+        "header": "DOT Order 5610.1D, Section 30 (Subpart C), paragraph e(3)",
+        "source_exclusion_id": "02a5638d-7f48-5886-8913-92074b153ff9",
+        "source_url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+      },
+      {
+        "display_title": "(4)",
+        "header": "DOT Order 5610.1D, Section 30 (Subpart C), paragraph e(4)",
+        "source_exclusion_id": "07bcb23f-e93b-59c0-a414-b4ab718c2435",
+        "source_url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+      },
+      {
+        "display_title": "(5)",
+        "header": "DOT Order 5610.1D, Section 30 (Subpart C), paragraph e(5)",
+        "source_exclusion_id": "38cd5f9e-8073-54b3-afaf-3b341ffd4166",
+        "source_url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+      },
+      {
+        "display_title": "(6)",
+        "header": "DOT Order 5610.1D, Section 30 (Subpart C), paragraph e(6)",
+        "source_exclusion_id": "2d194390-6e6b-5d49-b2df-b84d7b5e344d",
+        "source_url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+      },
+      {
+        "display_title": "(7)",
+        "header": "DOT Order 5610.1D, Section 30 (Subpart C), paragraph e(7)",
+        "source_exclusion_id": "23ca54e2-dc04-5a3a-8d9e-99935b77ed6c",
+        "source_url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+      },
+      {
+        "display_title": "(8)",
+        "header": "DOT Order 5610.1D, Section 30 (Subpart C), paragraph e(8)",
+        "source_exclusion_id": "b66e5f50-90f9-5f17-a21f-9cbee29d9881",
+        "source_url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+      },
+      {
+        "display_title": "(9)",
+        "header": "DOT Order 5610.1D, Section 30 (Subpart C), paragraph e(9)",
+        "source_exclusion_id": "163fc1f6-85ea-552a-bb3d-f95419051fd1",
+        "source_url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+      },
+      {
+        "display_title": "(10)",
+        "header": "DOT Order 5610.1D, Section 30 (Subpart C), paragraph e(10)",
+        "source_exclusion_id": "ad209ef7-5e8e-56f2-b5ca-b331bd288e4e",
+        "source_url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": [
+      {
+        "circumstance_text": "The proposed action is greater in scope or size than normally encompassed for actions in the category.",
+        "extraordinary_circumstance_id": "ec-dot-marad-1",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "d47eb1c3-58d5-574e-8179-57fa0180fce7"
+      },
+      {
+        "circumstance_text": "The proposed action is controversial or likely to create controversy on environmental grounds.",
+        "extraordinary_circumstance_id": "ec-dot-marad-2",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "d47eb1c3-58d5-574e-8179-57fa0180fce7"
+      },
+      {
+        "circumstance_text": "The proposed action increases in traffic congestion or traffic volumes on any mode of transportation.",
+        "extraordinary_circumstance_id": "ec-dot-marad-3",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "d47eb1c3-58d5-574e-8179-57fa0180fce7"
+      },
+      {
+        "circumstance_text": "The proposed action includes in-water work.",
+        "extraordinary_circumstance_id": "ec-dot-marad-4",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "d47eb1c3-58d5-574e-8179-57fa0180fce7"
+      },
+      {
+        "circumstance_text": "The proposed action is inconsistent with any applicable Federal, State, Tribal, or local law, requirement, or administrative determination relating to the protection of the environment.",
+        "extraordinary_circumstance_id": "ec-dot-marad-5",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "d47eb1c3-58d5-574e-8179-57fa0180fce7"
+      },
+      {
+        "circumstance_text": "The proposed action is greater in scope or size than normally encompassed for actions in the category.",
+        "extraordinary_circumstance_id": "ec-dot-marad-1",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "cd55670e-5723-59a7-83bc-042559a956d2"
+      },
+      {
+        "circumstance_text": "The proposed action is controversial or likely to create controversy on environmental grounds.",
+        "extraordinary_circumstance_id": "ec-dot-marad-2",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "cd55670e-5723-59a7-83bc-042559a956d2"
+      },
+      {
+        "circumstance_text": "The proposed action increases in traffic congestion or traffic volumes on any mode of transportation.",
+        "extraordinary_circumstance_id": "ec-dot-marad-3",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "cd55670e-5723-59a7-83bc-042559a956d2"
+      },
+      {
+        "circumstance_text": "The proposed action includes in-water work.",
+        "extraordinary_circumstance_id": "ec-dot-marad-4",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "cd55670e-5723-59a7-83bc-042559a956d2"
+      },
+      {
+        "circumstance_text": "The proposed action is inconsistent with any applicable Federal, State, Tribal, or local law, requirement, or administrative determination relating to the protection of the environment.",
+        "extraordinary_circumstance_id": "ec-dot-marad-5",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "cd55670e-5723-59a7-83bc-042559a956d2"
+      },
+      {
+        "circumstance_text": "The proposed action is greater in scope or size than normally encompassed for actions in the category.",
+        "extraordinary_circumstance_id": "ec-dot-marad-1",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "02a5638d-7f48-5886-8913-92074b153ff9"
+      },
+      {
+        "circumstance_text": "The proposed action is controversial or likely to create controversy on environmental grounds.",
+        "extraordinary_circumstance_id": "ec-dot-marad-2",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "02a5638d-7f48-5886-8913-92074b153ff9"
+      },
+      {
+        "circumstance_text": "The proposed action increases in traffic congestion or traffic volumes on any mode of transportation.",
+        "extraordinary_circumstance_id": "ec-dot-marad-3",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "02a5638d-7f48-5886-8913-92074b153ff9"
+      },
+      {
+        "circumstance_text": "The proposed action includes in-water work.",
+        "extraordinary_circumstance_id": "ec-dot-marad-4",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "02a5638d-7f48-5886-8913-92074b153ff9"
+      },
+      {
+        "circumstance_text": "The proposed action is inconsistent with any applicable Federal, State, Tribal, or local law, requirement, or administrative determination relating to the protection of the environment.",
+        "extraordinary_circumstance_id": "ec-dot-marad-5",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "02a5638d-7f48-5886-8913-92074b153ff9"
+      },
+      {
+        "circumstance_text": "The proposed action is greater in scope or size than normally encompassed for actions in the category.",
+        "extraordinary_circumstance_id": "ec-dot-marad-1",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "07bcb23f-e93b-59c0-a414-b4ab718c2435"
+      },
+      {
+        "circumstance_text": "The proposed action is controversial or likely to create controversy on environmental grounds.",
+        "extraordinary_circumstance_id": "ec-dot-marad-2",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "07bcb23f-e93b-59c0-a414-b4ab718c2435"
+      },
+      {
+        "circumstance_text": "The proposed action increases in traffic congestion or traffic volumes on any mode of transportation.",
+        "extraordinary_circumstance_id": "ec-dot-marad-3",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "07bcb23f-e93b-59c0-a414-b4ab718c2435"
+      },
+      {
+        "circumstance_text": "The proposed action includes in-water work.",
+        "extraordinary_circumstance_id": "ec-dot-marad-4",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "07bcb23f-e93b-59c0-a414-b4ab718c2435"
+      },
+      {
+        "circumstance_text": "The proposed action is inconsistent with any applicable Federal, State, Tribal, or local law, requirement, or administrative determination relating to the protection of the environment.",
+        "extraordinary_circumstance_id": "ec-dot-marad-5",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "07bcb23f-e93b-59c0-a414-b4ab718c2435"
+      },
+      {
+        "circumstance_text": "The proposed action is greater in scope or size than normally encompassed for actions in the category.",
+        "extraordinary_circumstance_id": "ec-dot-marad-1",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "38cd5f9e-8073-54b3-afaf-3b341ffd4166"
+      },
+      {
+        "circumstance_text": "The proposed action is controversial or likely to create controversy on environmental grounds.",
+        "extraordinary_circumstance_id": "ec-dot-marad-2",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "38cd5f9e-8073-54b3-afaf-3b341ffd4166"
+      },
+      {
+        "circumstance_text": "The proposed action increases in traffic congestion or traffic volumes on any mode of transportation.",
+        "extraordinary_circumstance_id": "ec-dot-marad-3",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "38cd5f9e-8073-54b3-afaf-3b341ffd4166"
+      },
+      {
+        "circumstance_text": "The proposed action includes in-water work.",
+        "extraordinary_circumstance_id": "ec-dot-marad-4",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "38cd5f9e-8073-54b3-afaf-3b341ffd4166"
+      },
+      {
+        "circumstance_text": "The proposed action is inconsistent with any applicable Federal, State, Tribal, or local law, requirement, or administrative determination relating to the protection of the environment.",
+        "extraordinary_circumstance_id": "ec-dot-marad-5",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "38cd5f9e-8073-54b3-afaf-3b341ffd4166"
+      },
+      {
+        "circumstance_text": "The proposed action is greater in scope or size than normally encompassed for actions in the category.",
+        "extraordinary_circumstance_id": "ec-dot-marad-1",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "2d194390-6e6b-5d49-b2df-b84d7b5e344d"
+      },
+      {
+        "circumstance_text": "The proposed action is controversial or likely to create controversy on environmental grounds.",
+        "extraordinary_circumstance_id": "ec-dot-marad-2",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "2d194390-6e6b-5d49-b2df-b84d7b5e344d"
+      },
+      {
+        "circumstance_text": "The proposed action increases in traffic congestion or traffic volumes on any mode of transportation.",
+        "extraordinary_circumstance_id": "ec-dot-marad-3",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "2d194390-6e6b-5d49-b2df-b84d7b5e344d"
+      },
+      {
+        "circumstance_text": "The proposed action includes in-water work.",
+        "extraordinary_circumstance_id": "ec-dot-marad-4",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "2d194390-6e6b-5d49-b2df-b84d7b5e344d"
+      },
+      {
+        "circumstance_text": "The proposed action is inconsistent with any applicable Federal, State, Tribal, or local law, requirement, or administrative determination relating to the protection of the environment.",
+        "extraordinary_circumstance_id": "ec-dot-marad-5",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "2d194390-6e6b-5d49-b2df-b84d7b5e344d"
+      },
+      {
+        "circumstance_text": "The proposed action is greater in scope or size than normally encompassed for actions in the category.",
+        "extraordinary_circumstance_id": "ec-dot-marad-1",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "23ca54e2-dc04-5a3a-8d9e-99935b77ed6c"
+      },
+      {
+        "circumstance_text": "The proposed action is controversial or likely to create controversy on environmental grounds.",
+        "extraordinary_circumstance_id": "ec-dot-marad-2",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "23ca54e2-dc04-5a3a-8d9e-99935b77ed6c"
+      },
+      {
+        "circumstance_text": "The proposed action increases in traffic congestion or traffic volumes on any mode of transportation.",
+        "extraordinary_circumstance_id": "ec-dot-marad-3",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "23ca54e2-dc04-5a3a-8d9e-99935b77ed6c"
+      },
+      {
+        "circumstance_text": "The proposed action includes in-water work.",
+        "extraordinary_circumstance_id": "ec-dot-marad-4",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "23ca54e2-dc04-5a3a-8d9e-99935b77ed6c"
+      },
+      {
+        "circumstance_text": "The proposed action is inconsistent with any applicable Federal, State, Tribal, or local law, requirement, or administrative determination relating to the protection of the environment.",
+        "extraordinary_circumstance_id": "ec-dot-marad-5",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "23ca54e2-dc04-5a3a-8d9e-99935b77ed6c"
+      },
+      {
+        "circumstance_text": "The proposed action is greater in scope or size than normally encompassed for actions in the category.",
+        "extraordinary_circumstance_id": "ec-dot-marad-1",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "b66e5f50-90f9-5f17-a21f-9cbee29d9881"
+      },
+      {
+        "circumstance_text": "The proposed action is controversial or likely to create controversy on environmental grounds.",
+        "extraordinary_circumstance_id": "ec-dot-marad-2",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "b66e5f50-90f9-5f17-a21f-9cbee29d9881"
+      },
+      {
+        "circumstance_text": "The proposed action increases in traffic congestion or traffic volumes on any mode of transportation.",
+        "extraordinary_circumstance_id": "ec-dot-marad-3",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "b66e5f50-90f9-5f17-a21f-9cbee29d9881"
+      },
+      {
+        "circumstance_text": "The proposed action includes in-water work.",
+        "extraordinary_circumstance_id": "ec-dot-marad-4",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "b66e5f50-90f9-5f17-a21f-9cbee29d9881"
+      },
+      {
+        "circumstance_text": "The proposed action is inconsistent with any applicable Federal, State, Tribal, or local law, requirement, or administrative determination relating to the protection of the environment.",
+        "extraordinary_circumstance_id": "ec-dot-marad-5",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "b66e5f50-90f9-5f17-a21f-9cbee29d9881"
+      },
+      {
+        "circumstance_text": "The proposed action is greater in scope or size than normally encompassed for actions in the category.",
+        "extraordinary_circumstance_id": "ec-dot-marad-1",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "163fc1f6-85ea-552a-bb3d-f95419051fd1"
+      },
+      {
+        "circumstance_text": "The proposed action is controversial or likely to create controversy on environmental grounds.",
+        "extraordinary_circumstance_id": "ec-dot-marad-2",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "163fc1f6-85ea-552a-bb3d-f95419051fd1"
+      },
+      {
+        "circumstance_text": "The proposed action increases in traffic congestion or traffic volumes on any mode of transportation.",
+        "extraordinary_circumstance_id": "ec-dot-marad-3",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "163fc1f6-85ea-552a-bb3d-f95419051fd1"
+      },
+      {
+        "circumstance_text": "The proposed action includes in-water work.",
+        "extraordinary_circumstance_id": "ec-dot-marad-4",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "163fc1f6-85ea-552a-bb3d-f95419051fd1"
+      },
+      {
+        "circumstance_text": "The proposed action is inconsistent with any applicable Federal, State, Tribal, or local law, requirement, or administrative determination relating to the protection of the environment.",
+        "extraordinary_circumstance_id": "ec-dot-marad-5",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "163fc1f6-85ea-552a-bb3d-f95419051fd1"
+      },
+      {
+        "circumstance_text": "The proposed action is greater in scope or size than normally encompassed for actions in the category.",
+        "extraordinary_circumstance_id": "ec-dot-marad-1",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "ad209ef7-5e8e-56f2-b5ca-b331bd288e4e"
+      },
+      {
+        "circumstance_text": "The proposed action is controversial or likely to create controversy on environmental grounds.",
+        "extraordinary_circumstance_id": "ec-dot-marad-2",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "ad209ef7-5e8e-56f2-b5ca-b331bd288e4e"
+      },
+      {
+        "circumstance_text": "The proposed action increases in traffic congestion or traffic volumes on any mode of transportation.",
+        "extraordinary_circumstance_id": "ec-dot-marad-3",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "ad209ef7-5e8e-56f2-b5ca-b331bd288e4e"
+      },
+      {
+        "circumstance_text": "The proposed action includes in-water work.",
+        "extraordinary_circumstance_id": "ec-dot-marad-4",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "ad209ef7-5e8e-56f2-b5ca-b331bd288e4e"
+      },
+      {
+        "circumstance_text": "The proposed action is inconsistent with any applicable Federal, State, Tribal, or local law, requirement, or administrative determination relating to the protection of the environment.",
+        "extraordinary_circumstance_id": "ec-dot-marad-5",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 30 (Subpart C), paragraph f(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "ad209ef7-5e8e-56f2-b5ca-b331bd288e4e"
+      }
+    ]
+  },
+  "published": {
+    "current_as_of": "2026-12-01",
+    "last_updated": "2025-07-01",
+    "version": "as of 2025-07-01"
+  },
+  "references": [
+    {
+      "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+      "document_date": "2025-07-01",
+      "role": "basis",
+      "source_kind": "implementing_procedures",
+      "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+    }
+  ],
+  "schema_version": "1.2"
+}

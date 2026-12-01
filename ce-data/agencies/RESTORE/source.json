@@ -1,0 +1,158 @@
+{
+  "adopted_categorical_exclusions": [],
+  "agency": {
+    "abbreviation": "RESTORE",
+    "legal_reference": {
+      "citation": "Gulf Coast Ecosystem Restoration Council, National Environmental Policy Act Implementing Procedures (May 6, 2026)",
+      "url": "https://www.restorethegulf.gov/~assets/nepa_final__procedures_508_20260506.pdf"
+    },
+    "name": "Gulf Coast Ecosystem Restoration Council"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "Gulf Coast Ecosystem Restoration Council categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "Funding for planning, engineering and design, research and other activities which do not involve or lead directly to ground-disturbing activities that may have significant effects individually or cumulatively, and do not commit the Council or its applicants to a particular course of action affecting the environment.",
+        "citation": "RESTORE Council NEPA Implementing Procedures (May 6, 2026), § 2.4(h)(1)(i)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "Gulf Coast Ecosystem Restoration Council, National Environmental Policy Act Implementing Procedures (May 6, 2026)",
+            "document_date": "2026-05-06",
+            "locator": "§ 2.4(h)(1)(i)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.restorethegulf.gov/~assets/nepa_final__procedures_508_20260506.pdf"
+          }
+        ],
+        "source_exclusion_id": "d704fcbe-002e-5177-a945-aec60ff863dd",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Any environmental restoration, conservation, or protection activity that falls within a categorical exclusion established by a federal agency Council member, provided that no extraordinary circumstances preclude the use of the categorical exclusion and the federal agency that established the categorical exclusion is involved in the Council action. A federal agency Council member is involved in the Council action when that federal agency advises the Council that use of the categorical exclusion would be appropriate for the specific action under consideration by the Council.",
+        "citation": "RESTORE Council NEPA Implementing Procedures (May 6, 2026), § 2.4(h)(2)(i)",
+        "identity": {
+          "legacy_ids": [
+            "RESTORE-1--4-11"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "Gulf Coast Ecosystem Restoration Council, National Environmental Policy Act Implementing Procedures (May 6, 2026)",
+            "document_date": "2026-05-06",
+            "locator": "§ 2.4(h)(2)(i)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.restorethegulf.gov/~assets/nepa_final__procedures_508_20260506.pdf"
+          }
+        ],
+        "source_exclusion_id": "639d271d-955a-5cef-91eb-c9c1b25df636",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [
+      {
+        "condition_id": "restore-condition-95e36dcdadf7",
+        "condition_text": "Use of this categorical exclusion will be documented following the procedures described in section (e)(5) above.",
+        "references": [
+          {
+            "citation": "Gulf Coast Ecosystem Restoration Council, National Environmental Policy Act Implementing Procedures (May 6, 2026)",
+            "document_date": "2026-05-06",
+            "locator": "§ 2.4(h)(1)(i), last sentence",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.restorethegulf.gov/~assets/nepa_final__procedures_508_20260506.pdf"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "d704fcbe-002e-5177-a945-aec60ff863dd"
+      },
+      {
+        "condition_id": "restore-condition-45feeb53cdd5",
+        "condition_text": "Use of this categorical exclusion will be documented following the procedures described in section (e)(5) above.",
+        "references": [
+          {
+            "citation": "Gulf Coast Ecosystem Restoration Council, National Environmental Policy Act Implementing Procedures (May 6, 2026)",
+            "document_date": "2026-05-06",
+            "locator": "§ 2.4(h)(2)(i), last sentence",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.restorethegulf.gov/~assets/nepa_final__procedures_508_20260506.pdf"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "639d271d-955a-5cef-91eb-c9c1b25df636"
+      }
+    ],
+    "exclusion_details": [
+      {
+        "display_title": "Council Activities for Planning, Research or Design Activities (Documentation Required)",
+        "header": "RESTORE Council NEPA Implementing Procedures (May 6, 2026), § 2.4(h)(1)(i)",
+        "source_exclusion_id": "d704fcbe-002e-5177-a945-aec60ff863dd",
+        "source_url": "https://www.restorethegulf.gov/~assets/nepa_final__procedures_508_20260506.pdf"
+      },
+      {
+        "display_title": "Council Funded Activities that Fall Under a CE of a Federal Council Member (Documentation Required)",
+        "header": "RESTORE Council NEPA Implementing Procedures (May 6, 2026), § 2.4(h)(2)(i)",
+        "source_exclusion_id": "639d271d-955a-5cef-91eb-c9c1b25df636",
+        "source_url": "https://www.restorethegulf.gov/~assets/nepa_final__procedures_508_20260506.pdf"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": [
+      {
+        "circumstance_text": "If the Council determines that a categorical exclusion covers a proposed Council action, the Council will evaluate the action for extraordinary circumstances that indicate a normally excluded agency action is likely to have a reasonably foreseeable significant adverse effect.",
+        "extraordinary_circumstance_id": "ec-restore-restore-e",
+        "references": [
+          {
+            "citation": "Gulf Coast Ecosystem Restoration Council, National Environmental Policy Act Implementing Procedures (May 6, 2026)",
+            "document_date": "2026-05-06",
+            "locator": "§ 2.4(e), introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.restorethegulf.gov/~assets/nepa_final__procedures_508_20260506.pdf"
+          }
+        ],
+        "source_exclusion_id": "d704fcbe-002e-5177-a945-aec60ff863dd"
+      },
+      {
+        "circumstance_text": "If the Council determines that a categorical exclusion covers a proposed Council action, the Council will evaluate the action for extraordinary circumstances that indicate a normally excluded agency action is likely to have a reasonably foreseeable significant adverse effect.",
+        "extraordinary_circumstance_id": "ec-restore-restore-e",
+        "references": [
+          {
+            "citation": "Gulf Coast Ecosystem Restoration Council, National Environmental Policy Act Implementing Procedures (May 6, 2026)",
+            "document_date": "2026-05-06",
+            "locator": "§ 2.4(e), introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.restorethegulf.gov/~assets/nepa_final__procedures_508_20260506.pdf"
+          }
+        ],
+        "source_exclusion_id": "639d271d-955a-5cef-91eb-c9c1b25df636"
+      }
+    ]
+  },
+  "published": {
+    "current_as_of": "2026-12-01",
+    "last_updated": "2026-05-06",
+    "version": "as of 2026-05-06"
+  },
+  "references": [
+    {
+      "citation": "Gulf Coast Ecosystem Restoration Council, National Environmental Policy Act Implementing Procedures (May 6, 2026)",
+      "document_date": "2026-05-06",
+      "role": "basis",
+      "source_kind": "implementing_procedures",
+      "url": "https://www.restorethegulf.gov/~assets/nepa_final__procedures_508_20260506.pdf"
+    }
+  ],
+  "schema_version": "1.2"
+}

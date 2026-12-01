@@ -1,0 +1,1339 @@
+{
+  "adopted_categorical_exclusions": [],
+  "agency": {
+    "abbreviation": "NRC",
+    "legal_reference": {
+      "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+      "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+    },
+    "name": "U.S. Nuclear Regulatory Commission"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "U.S. Nuclear Regulatory Commission categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "Actions that are administrative, procedural, or solely financial in nature, including, for example:\n(i) Issuance of or changes to procedures for filing and reviewing applications;\n(ii) Issuance of or changes to recordkeeping or reporting requirements;\n(iii) Issuance of or changes to surety, insurance, or indemnity requirements;\n(iv) Issuance of or changes to administrative procedures or requirements;\n(v) Actions on petitions for rulemaking, but not including rulemakings in response to a petition for rulemaking;\n(vi) Amendments to the regulations in this chapter that are corrective or of a minor or nonpolicy nature and do not substantially modify existing regulations;\n(vii) Issuance of or changes to guidance for the implementation of regulations in this chapter and other informational and procedural documents that do not impose any legal requirements;\n(viii) Changes to a person or organization's name, position, or title;\n(ix) Revisions that are editorial, corrective, or otherwise minor, including the updating of NRC-approved references, or changes to formatting of a document;\n(x) Changes to contact information;\n(xi) Personnel or managerial actions;\n(xii) Actions on or changes to requirements for decommissioning funding under parts 30, 40, 50, 70, or 72 of this chapter; or\n(xiii) Termination of licenses that were issued but for which no construction activities have begun or where all decommissioning activities have been completed and approved and license termination is a final administrative step.",
+        "citation": "10 CFR 51.22(a)(1)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(a)(1)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "84ff4a71-6aff-5cde-8664-0435ef66ccc4",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Issuance of or changes to education, training, experience, qualification, or other employment suitability requirements.",
+        "citation": "10 CFR 51.22(a)(2)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(a)(2)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "bfa5927d-bc72-5759-a9a9-2e92658c6321",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Amendments to parts 1, 2, 4, 5, 7, 8, 9, 10, 11, 12, 13, 15, 16, 19, 21, 25, 26, 55, 75, 95, 110, 140, 150, 160, 170, or 171 of this chapter.",
+        "citation": "10 CFR 51.22(a)(3)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(a)(3)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "9dd45eec-0326-50fd-9559-7baf89e3c587",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Procurement of general equipment and supplies, and procurement of technical assistance and personal services relating to the safe operation and protection of commercial reactors, other facilities, and materials subject to NRC licensing and regulation.",
+        "citation": "10 CFR 51.22(a)(4)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(a)(4)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "61bf4581-649e-5d54-86cc-6a3ef1e5c33f",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Entrance into or amendment, suspension, or termination of all or part of an agreement with a State under section 274 of the Atomic Energy Act of 1954, as amended, providing for assumption by the State and discontinuance by the Commission of certain regulatory authority of the Commission.",
+        "citation": "10 CFR 51.22(a)(5)",
+        "identity": {
+          "legacy_ids": [
+            "NRC---1-4"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(a)(5)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "9c3d03d6-2eff-5134-aaba-f69d9155faa2",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Approvals of direct or indirect transfers of any license issued by the NRC (any associated amendments of a license required to reflect the approval of a direct or indirect transfer of an NRC license are included in paragraph (a)(1) of this section).",
+        "citation": "10 CFR 51.22(a)(6)",
+        "identity": {
+          "legacy_ids": [
+            "NRC---1-21"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(a)(6)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "1e0e06db-6b85-555f-a96c-0ffcc5023e70",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "The import of nuclear facilities and materials under part 110 of this chapter, but not including the import of spent power reactor fuel.",
+        "citation": "10 CFR 51.22(a)(7)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(a)(7)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "69e5501d-b31a-5b55-9b61-a36f082dc01a",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Approvals of or changes to operators' licenses under part 55 of this chapter.",
+        "citation": "10 CFR 51.22(a)(8)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(a)(8)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "7d5c2862-6172-583f-9a76-d0f2a2829c22",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Approvals of package designs for packages to be used for the transportation of licensed materials.",
+        "citation": "10 CFR 51.22(a)(9)",
+        "identity": {
+          "legacy_ids": [
+            "NRC---1-13"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(a)(9)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "82630fa3-2c98-50bc-908e-7a627a0c9d5b",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Actions under parts 30, 31, 32, 33, 34, 35, 36, 39, 40, or 70 of this chapter authorizing the following:\n(i) Distribution of radioactive material and devices or products containing radioactive material to general licensees and to persons exempt from licensing;\n(ii) Distribution of radiopharmaceuticals, generators, reagent kits and/or sealed sources to persons licensed under 10 CFR 35.18;\n(iii) Nuclear pharmacies;\n(iv) Use of radioactive materials for medical and veterinary purposes;\n(v) Use of radioactive materials for research and development and for educational purposes;\n(vi) Industrial radiography;\n(vii) Irradiators;\n(viii) Use of sealed sources and use of gauging devices, analytical instruments and other devices containing sealed sources;\n(ix) Use of uranium as shielding material in containers or devices;\n(x) Possession of radioactive material incident to performing services such as installation, maintenance, leak tests and calibration;\n(xi) Use of sealed sources and/or radioactive tracers in well-logging procedures;\n(xii) Acceptance of packaged radioactive wastes from others for transfer to licensed land burial facilities provided the interim storage period for any package does not exceed 180 days and the total possession limit for all packages held in interim storage at the same time does not exceed 50 curies;\n(xiii) Manufacturing or processing of source, byproduct, or special nuclear materials for distribution to other licensees, except processing of source material for extraction of rare earth and other metals;\n(xiv) Nuclear laundries;\n(xv) Possession, manufacturing, processing, shipment, testing, or other use of depleted uranium military munitions; or\n(xvi) Any use of source, byproduct, or special nuclear material not listed above which involves quantities and forms of source, byproduct, or special nuclear material similar to those listed in paragraphs (a)(10)(i) through (xv) of this section.",
+        "citation": "10 CFR 51.22(a)(10)",
+        "identity": {
+          "legacy_ids": [
+            "NRC---1-14"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(a)(10)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "08711926-e004-5da0-9a22-91a8c726776b",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Standard design approvals under part 52 or 53 of this chapter.",
+        "citation": "10 CFR 51.22(a)(11)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(a)(11)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "8705eb7e-681e-58bd-bfd4-e82306e689b4",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Issuance of amendments to 10 CFR 72.214 for new, amended, revised, or renewed certificates of compliance for cask designs used for spent fuel storage.",
+        "citation": "10 CFR 51.22(a)(12)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(a)(12)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "80e7b59f-98b3-5c1f-874c-918ea0062efe",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Issuance, amendment, modification, or renewal of a certificate of compliance of gaseous diffusion enrichment plants under part 76 of this chapter.",
+        "citation": "10 CFR 51.22(a)(13)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(a)(13)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "8af9876d-b43a-54e3-9ee1-887e156566ce",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "The decommissioning of sites where licensed operations have been limited to the use of—\n(i) Small quantities of short-lived radioactive materials;\n(ii) Radioactive materials in sealed sources, provided there is no evidence of leakage of radioactive material from these sealed sources; or\n(iii) Radioactive materials in such a manner that a decommissioning plan is not required by 10 CFR 30.36(g)(1), 10 CFR 40.42(g)(1), or 10 CFR 70.38(g)(1), and the NRC has determined that the facility meets the radiological criteria for unrestricted use in 10 CFR 20.1402 without further remediation or analysis.",
+        "citation": "10 CFR 51.22(a)(14)",
+        "identity": {
+          "legacy_ids": [
+            "NRC---1-20"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(a)(14)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "94213b29-5450-50f2-b93a-18e5292e6fcf",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "The Commission finding for a combined license under 10 CFR 52.103(g) or 53.1452(g).",
+        "citation": "10 CFR 51.22(a)(15)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(a)(15)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "5c48f5d7-ca58-5800-8b7a-5f527a64e177",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Actions under 10 CFR 50.55a.",
+        "citation": "10 CFR 51.22(a)(16)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(a)(16)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "928a51c0-28c9-5ca9-b3fe-96340d1684c1",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Procurement of confirmatory research.",
+        "citation": "10 CFR 51.22(b)(1)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(b)(1)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "f38ce659-712f-50c3-9d1c-28b45c9a8728",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Review and approval of transportation routes under 10 CFR 73.37.",
+        "citation": "10 CFR 51.22(b)(2)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(b)(2)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "d2489359-9ffb-5268-9eb1-5b839f4064ac",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Grants to institutions of higher education in the United States, to fund scholarships, fellowships, and stipends for the study of science, engineering, or another field of study that the NRC determines is in a critical skill area related to its regulatory mission, to support faculty and curricular development in such fields, and to support other domestic educational, technical assistance, or training programs (including those of trade schools) in such fields.",
+        "citation": "10 CFR 51.22(c)(1)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(c)(1)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "ca34546b-2c01-50d0-8b64-e85f7c72d34c",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Changes to inspection or surveillance requirements.",
+        "citation": "10 CFR 51.22(d)(1)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(d)(1)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "f716c184-005d-5640-961f-9e3b85468e48",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Changes to equipment servicing or maintenance requirements.",
+        "citation": "10 CFR 51.22(d)(2)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(d)(2)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "c8936cd5-d01f-5bcb-a699-91a9dea5053b",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Changes to safeguard plans or materials control and accounting inventory requirements, including modifications to systems used for security and/or materials accountability.",
+        "citation": "10 CFR 51.22(d)(3)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(d)(3)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "6d64d12c-61b9-5535-9eb3-fa465705242d",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Changes to requirements for fire protection, emergency planning, physical security, cybersecurity, or quality assurance.",
+        "citation": "10 CFR 51.22(d)(4)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(d)(4)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "92075c58-39d9-5a44-be88-fa464b6e7605",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Changes to scheduling requirements.",
+        "citation": "10 CFR 51.22(d)(5)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(d)(5)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "b6812709-226f-5d0e-9aaf-f81998254e63",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Changes to extend implementation dates for activities previously found to not have a significant environmental impact.",
+        "citation": "10 CFR 51.22(d)(6)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(d)(6)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "03464f7c-ec1a-5e96-9073-890244492178",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Actions that result in a change in process operations or equipment under licenses for fuel cycle facilities or radioactive waste disposal sites, or under the materials licenses identified in § 51.60(b)(1).",
+        "citation": "10 CFR 51.22(d)(7)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(d)(7)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "4446477b-cd48-581a-9143-062d5a94ad90",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Authorizations under, or changes to requirements in 10 CFR part 50, 52, or 53 with respect to installation or use of a facility component.",
+        "citation": "10 CFR 51.22(d)(8)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(d)(8)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "fe2cb0e6-f01c-57f0-b30f-d1e8dc80daca",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [
+      {
+        "condition_id": "nrc-condition-e7b366db0299",
+        "condition_text": "provided that any ground disturbance is limited to previously disturbed areas",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(b), introductory text",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "f38ce659-712f-50c3-9d1c-28b45c9a8728"
+      },
+      {
+        "condition_id": "nrc-condition-e7b366db0299",
+        "condition_text": "provided that any ground disturbance is limited to previously disturbed areas",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(b), introductory text",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "d2489359-9ffb-5268-9eb1-5b839f4064ac"
+      },
+      {
+        "condition_id": "nrc-condition-8cdc82f2934a",
+        "condition_text": "except to the extent they include activities directly affecting the environment, such as the construction of facilities; a major disturbance brought about by blasting, drilling, excavating or other means; field work, except that which only involves noninvasive or non-harmful techniques such as taking water or soil samples or collecting non-protected species of flora and fauna; or the release of radioactive material",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(c), introductory text",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "ca34546b-2c01-50d0-8b64-e85f7c72d34c"
+      },
+      {
+        "condition_id": "nrc-condition-a9a8e57fb4a0",
+        "condition_text": "provided that any ground disturbance is limited to previously disturbed areas and there is no significant change in the types or significant increase in the amounts of any effluents that may be released offsite, no significant increase in individual or cumulative public or occupational radiation exposure, and no significant increase in the potential for or consequences from radiological accidents",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(d), introductory text",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "f716c184-005d-5640-961f-9e3b85468e48"
+      },
+      {
+        "condition_id": "nrc-condition-a9a8e57fb4a0",
+        "condition_text": "provided that any ground disturbance is limited to previously disturbed areas and there is no significant change in the types or significant increase in the amounts of any effluents that may be released offsite, no significant increase in individual or cumulative public or occupational radiation exposure, and no significant increase in the potential for or consequences from radiological accidents",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(d), introductory text",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "c8936cd5-d01f-5bcb-a699-91a9dea5053b"
+      },
+      {
+        "condition_id": "nrc-condition-a9a8e57fb4a0",
+        "condition_text": "provided that any ground disturbance is limited to previously disturbed areas and there is no significant change in the types or significant increase in the amounts of any effluents that may be released offsite, no significant increase in individual or cumulative public or occupational radiation exposure, and no significant increase in the potential for or consequences from radiological accidents",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(d), introductory text",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "6d64d12c-61b9-5535-9eb3-fa465705242d"
+      },
+      {
+        "condition_id": "nrc-condition-a9a8e57fb4a0",
+        "condition_text": "provided that any ground disturbance is limited to previously disturbed areas and there is no significant change in the types or significant increase in the amounts of any effluents that may be released offsite, no significant increase in individual or cumulative public or occupational radiation exposure, and no significant increase in the potential for or consequences from radiological accidents",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(d), introductory text",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "92075c58-39d9-5a44-be88-fa464b6e7605"
+      },
+      {
+        "condition_id": "nrc-condition-a9a8e57fb4a0",
+        "condition_text": "provided that any ground disturbance is limited to previously disturbed areas and there is no significant change in the types or significant increase in the amounts of any effluents that may be released offsite, no significant increase in individual or cumulative public or occupational radiation exposure, and no significant increase in the potential for or consequences from radiological accidents",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(d), introductory text",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "b6812709-226f-5d0e-9aaf-f81998254e63"
+      },
+      {
+        "condition_id": "nrc-condition-a9a8e57fb4a0",
+        "condition_text": "provided that any ground disturbance is limited to previously disturbed areas and there is no significant change in the types or significant increase in the amounts of any effluents that may be released offsite, no significant increase in individual or cumulative public or occupational radiation exposure, and no significant increase in the potential for or consequences from radiological accidents",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(d), introductory text",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "03464f7c-ec1a-5e96-9073-890244492178"
+      },
+      {
+        "condition_id": "nrc-condition-a9a8e57fb4a0",
+        "condition_text": "provided that any ground disturbance is limited to previously disturbed areas and there is no significant change in the types or significant increase in the amounts of any effluents that may be released offsite, no significant increase in individual or cumulative public or occupational radiation exposure, and no significant increase in the potential for or consequences from radiological accidents",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(d), introductory text",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "4446477b-cd48-581a-9143-062d5a94ad90"
+      },
+      {
+        "condition_id": "nrc-condition-a9a8e57fb4a0",
+        "condition_text": "provided that any ground disturbance is limited to previously disturbed areas and there is no significant change in the types or significant increase in the amounts of any effluents that may be released offsite, no significant increase in individual or cumulative public or occupational radiation exposure, and no significant increase in the potential for or consequences from radiological accidents",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22(d), introductory text",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "fe2cb0e6-f01c-57f0-b30f-d1e8dc80daca"
+      }
+    ],
+    "exclusion_details": [
+      {
+        "display_title": "(a)(1)",
+        "header": "10 CFR 51.22(a)(1)",
+        "source_exclusion_id": "84ff4a71-6aff-5cde-8664-0435ef66ccc4",
+        "source_url": "https://www.ecfr.gov/current/title-10/section-51.22#p-51.22(a)(1)"
+      },
+      {
+        "display_title": "(a)(2)",
+        "header": "10 CFR 51.22(a)(2)",
+        "source_exclusion_id": "bfa5927d-bc72-5759-a9a9-2e92658c6321",
+        "source_url": "https://www.ecfr.gov/current/title-10/section-51.22#p-51.22(a)(2)"
+      },
+      {
+        "display_title": "(a)(3)",
+        "header": "10 CFR 51.22(a)(3)",
+        "source_exclusion_id": "9dd45eec-0326-50fd-9559-7baf89e3c587",
+        "source_url": "https://www.ecfr.gov/current/title-10/section-51.22#p-51.22(a)(3)"
+      },
+      {
+        "display_title": "(a)(4)",
+        "header": "10 CFR 51.22(a)(4)",
+        "source_exclusion_id": "61bf4581-649e-5d54-86cc-6a3ef1e5c33f",
+        "source_url": "https://www.ecfr.gov/current/title-10/section-51.22#p-51.22(a)(4)"
+      },
+      {
+        "display_title": "(a)(5)",
+        "header": "10 CFR 51.22(a)(5)",
+        "source_exclusion_id": "9c3d03d6-2eff-5134-aaba-f69d9155faa2",
+        "source_url": "https://www.ecfr.gov/current/title-10/section-51.22#p-51.22(a)(5)"
+      },
+      {
+        "display_title": "(a)(6)",
+        "header": "10 CFR 51.22(a)(6)",
+        "source_exclusion_id": "1e0e06db-6b85-555f-a96c-0ffcc5023e70",
+        "source_url": "https://www.ecfr.gov/current/title-10/section-51.22#p-51.22(a)(6)"
+      },
+      {
+        "display_title": "(a)(7)",
+        "header": "10 CFR 51.22(a)(7)",
+        "source_exclusion_id": "69e5501d-b31a-5b55-9b61-a36f082dc01a",
+        "source_url": "https://www.ecfr.gov/current/title-10/section-51.22#p-51.22(a)(7)"
+      },
+      {
+        "display_title": "(a)(8)",
+        "header": "10 CFR 51.22(a)(8)",
+        "source_exclusion_id": "7d5c2862-6172-583f-9a76-d0f2a2829c22",
+        "source_url": "https://www.ecfr.gov/current/title-10/section-51.22#p-51.22(a)(8)"
+      },
+      {
+        "display_title": "(a)(9)",
+        "header": "10 CFR 51.22(a)(9)",
+        "source_exclusion_id": "82630fa3-2c98-50bc-908e-7a627a0c9d5b",
+        "source_url": "https://www.ecfr.gov/current/title-10/section-51.22#p-51.22(a)(9)"
+      },
+      {
+        "display_title": "(a)(10)",
+        "header": "10 CFR 51.22(a)(10)",
+        "source_exclusion_id": "08711926-e004-5da0-9a22-91a8c726776b",
+        "source_url": "https://www.ecfr.gov/current/title-10/section-51.22#p-51.22(a)(10)"
+      },
+      {
+        "display_title": "(a)(11)",
+        "header": "10 CFR 51.22(a)(11)",
+        "source_exclusion_id": "8705eb7e-681e-58bd-bfd4-e82306e689b4",
+        "source_url": "https://www.ecfr.gov/current/title-10/section-51.22#p-51.22(a)(11)"
+      },
+      {
+        "display_title": "(a)(12)",
+        "header": "10 CFR 51.22(a)(12)",
+        "source_exclusion_id": "80e7b59f-98b3-5c1f-874c-918ea0062efe",
+        "source_url": "https://www.ecfr.gov/current/title-10/section-51.22#p-51.22(a)(12)"
+      },
+      {
+        "display_title": "(a)(13)",
+        "header": "10 CFR 51.22(a)(13)",
+        "source_exclusion_id": "8af9876d-b43a-54e3-9ee1-887e156566ce",
+        "source_url": "https://www.ecfr.gov/current/title-10/section-51.22#p-51.22(a)(13)"
+      },
+      {
+        "display_title": "(a)(14)",
+        "header": "10 CFR 51.22(a)(14)",
+        "source_exclusion_id": "94213b29-5450-50f2-b93a-18e5292e6fcf",
+        "source_url": "https://www.ecfr.gov/current/title-10/section-51.22#p-51.22(a)(14)"
+      },
+      {
+        "display_title": "(a)(15)",
+        "header": "10 CFR 51.22(a)(15)",
+        "source_exclusion_id": "5c48f5d7-ca58-5800-8b7a-5f527a64e177",
+        "source_url": "https://www.ecfr.gov/current/title-10/section-51.22#p-51.22(a)(15)"
+      },
+      {
+        "display_title": "(a)(16)",
+        "header": "10 CFR 51.22(a)(16)",
+        "source_exclusion_id": "928a51c0-28c9-5ca9-b3fe-96340d1684c1",
+        "source_url": "https://www.ecfr.gov/current/title-10/section-51.22#p-51.22(a)(16)"
+      },
+      {
+        "display_title": "(b)(1)",
+        "header": "10 CFR 51.22(b)(1)",
+        "source_exclusion_id": "f38ce659-712f-50c3-9d1c-28b45c9a8728",
+        "source_url": "https://www.ecfr.gov/current/title-10/section-51.22#p-51.22(b)(1)"
+      },
+      {
+        "display_title": "(b)(2)",
+        "header": "10 CFR 51.22(b)(2)",
+        "source_exclusion_id": "d2489359-9ffb-5268-9eb1-5b839f4064ac",
+        "source_url": "https://www.ecfr.gov/current/title-10/section-51.22#p-51.22(b)(2)"
+      },
+      {
+        "display_title": "(c)(1)",
+        "header": "10 CFR 51.22(c)(1)",
+        "source_exclusion_id": "ca34546b-2c01-50d0-8b64-e85f7c72d34c",
+        "source_url": "https://www.ecfr.gov/current/title-10/section-51.22#p-51.22(c)(1)"
+      },
+      {
+        "display_title": "(d)(1)",
+        "header": "10 CFR 51.22(d)(1)",
+        "source_exclusion_id": "f716c184-005d-5640-961f-9e3b85468e48",
+        "source_url": "https://www.ecfr.gov/current/title-10/section-51.22#p-51.22(d)(1)"
+      },
+      {
+        "display_title": "(d)(2)",
+        "header": "10 CFR 51.22(d)(2)",
+        "source_exclusion_id": "c8936cd5-d01f-5bcb-a699-91a9dea5053b",
+        "source_url": "https://www.ecfr.gov/current/title-10/section-51.22#p-51.22(d)(2)"
+      },
+      {
+        "display_title": "(d)(3)",
+        "header": "10 CFR 51.22(d)(3)",
+        "source_exclusion_id": "6d64d12c-61b9-5535-9eb3-fa465705242d",
+        "source_url": "https://www.ecfr.gov/current/title-10/section-51.22#p-51.22(d)(3)"
+      },
+      {
+        "display_title": "(d)(4)",
+        "header": "10 CFR 51.22(d)(4)",
+        "source_exclusion_id": "92075c58-39d9-5a44-be88-fa464b6e7605",
+        "source_url": "https://www.ecfr.gov/current/title-10/section-51.22#p-51.22(d)(4)"
+      },
+      {
+        "display_title": "(d)(5)",
+        "header": "10 CFR 51.22(d)(5)",
+        "source_exclusion_id": "b6812709-226f-5d0e-9aaf-f81998254e63",
+        "source_url": "https://www.ecfr.gov/current/title-10/section-51.22#p-51.22(d)(5)"
+      },
+      {
+        "display_title": "(d)(6)",
+        "header": "10 CFR 51.22(d)(6)",
+        "source_exclusion_id": "03464f7c-ec1a-5e96-9073-890244492178",
+        "source_url": "https://www.ecfr.gov/current/title-10/section-51.22#p-51.22(d)(6)"
+      },
+      {
+        "display_title": "(d)(7)",
+        "header": "10 CFR 51.22(d)(7)",
+        "source_exclusion_id": "4446477b-cd48-581a-9143-062d5a94ad90",
+        "source_url": "https://www.ecfr.gov/current/title-10/section-51.22#p-51.22(d)(7)"
+      },
+      {
+        "display_title": "(d)(8)",
+        "header": "10 CFR 51.22(d)(8)",
+        "source_exclusion_id": "fe2cb0e6-f01c-57f0-b30f-d1e8dc80daca",
+        "source_url": "https://www.ecfr.gov/current/title-10/section-51.22#p-51.22(d)(8)"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": [
+      {
+        "circumstance_text": "Except in special circumstances, as determined by the Commission upon its own initiative or upon request of any interested person, an environmental assessment or an environmental impact statement is not required for any action within a category of actions included in the list of categorical exclusions set out in paragraphs (a) through (d) of this section.\nSpecial circumstances include the circumstance where the proposed action involves unresolved conflicts concerning alternative uses of available resources within the meaning of section 102(2)(H) of NEPA.",
+        "extraordinary_circumstance_id": "ec-nrc-nrc-special-circumstances",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "84ff4a71-6aff-5cde-8664-0435ef66ccc4"
+      },
+      {
+        "circumstance_text": "Except in special circumstances, as determined by the Commission upon its own initiative or upon request of any interested person, an environmental assessment or an environmental impact statement is not required for any action within a category of actions included in the list of categorical exclusions set out in paragraphs (a) through (d) of this section.\nSpecial circumstances include the circumstance where the proposed action involves unresolved conflicts concerning alternative uses of available resources within the meaning of section 102(2)(H) of NEPA.",
+        "extraordinary_circumstance_id": "ec-nrc-nrc-special-circumstances",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "bfa5927d-bc72-5759-a9a9-2e92658c6321"
+      },
+      {
+        "circumstance_text": "Except in special circumstances, as determined by the Commission upon its own initiative or upon request of any interested person, an environmental assessment or an environmental impact statement is not required for any action within a category of actions included in the list of categorical exclusions set out in paragraphs (a) through (d) of this section.\nSpecial circumstances include the circumstance where the proposed action involves unresolved conflicts concerning alternative uses of available resources within the meaning of section 102(2)(H) of NEPA.",
+        "extraordinary_circumstance_id": "ec-nrc-nrc-special-circumstances",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "9dd45eec-0326-50fd-9559-7baf89e3c587"
+      },
+      {
+        "circumstance_text": "Except in special circumstances, as determined by the Commission upon its own initiative or upon request of any interested person, an environmental assessment or an environmental impact statement is not required for any action within a category of actions included in the list of categorical exclusions set out in paragraphs (a) through (d) of this section.\nSpecial circumstances include the circumstance where the proposed action involves unresolved conflicts concerning alternative uses of available resources within the meaning of section 102(2)(H) of NEPA.",
+        "extraordinary_circumstance_id": "ec-nrc-nrc-special-circumstances",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "61bf4581-649e-5d54-86cc-6a3ef1e5c33f"
+      },
+      {
+        "circumstance_text": "Except in special circumstances, as determined by the Commission upon its own initiative or upon request of any interested person, an environmental assessment or an environmental impact statement is not required for any action within a category of actions included in the list of categorical exclusions set out in paragraphs (a) through (d) of this section.\nSpecial circumstances include the circumstance where the proposed action involves unresolved conflicts concerning alternative uses of available resources within the meaning of section 102(2)(H) of NEPA.",
+        "extraordinary_circumstance_id": "ec-nrc-nrc-special-circumstances",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "9c3d03d6-2eff-5134-aaba-f69d9155faa2"
+      },
+      {
+        "circumstance_text": "Except in special circumstances, as determined by the Commission upon its own initiative or upon request of any interested person, an environmental assessment or an environmental impact statement is not required for any action within a category of actions included in the list of categorical exclusions set out in paragraphs (a) through (d) of this section.\nSpecial circumstances include the circumstance where the proposed action involves unresolved conflicts concerning alternative uses of available resources within the meaning of section 102(2)(H) of NEPA.",
+        "extraordinary_circumstance_id": "ec-nrc-nrc-special-circumstances",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "1e0e06db-6b85-555f-a96c-0ffcc5023e70"
+      },
+      {
+        "circumstance_text": "Except in special circumstances, as determined by the Commission upon its own initiative or upon request of any interested person, an environmental assessment or an environmental impact statement is not required for any action within a category of actions included in the list of categorical exclusions set out in paragraphs (a) through (d) of this section.\nSpecial circumstances include the circumstance where the proposed action involves unresolved conflicts concerning alternative uses of available resources within the meaning of section 102(2)(H) of NEPA.",
+        "extraordinary_circumstance_id": "ec-nrc-nrc-special-circumstances",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "69e5501d-b31a-5b55-9b61-a36f082dc01a"
+      },
+      {
+        "circumstance_text": "Except in special circumstances, as determined by the Commission upon its own initiative or upon request of any interested person, an environmental assessment or an environmental impact statement is not required for any action within a category of actions included in the list of categorical exclusions set out in paragraphs (a) through (d) of this section.\nSpecial circumstances include the circumstance where the proposed action involves unresolved conflicts concerning alternative uses of available resources within the meaning of section 102(2)(H) of NEPA.",
+        "extraordinary_circumstance_id": "ec-nrc-nrc-special-circumstances",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "7d5c2862-6172-583f-9a76-d0f2a2829c22"
+      },
+      {
+        "circumstance_text": "Except in special circumstances, as determined by the Commission upon its own initiative or upon request of any interested person, an environmental assessment or an environmental impact statement is not required for any action within a category of actions included in the list of categorical exclusions set out in paragraphs (a) through (d) of this section.\nSpecial circumstances include the circumstance where the proposed action involves unresolved conflicts concerning alternative uses of available resources within the meaning of section 102(2)(H) of NEPA.",
+        "extraordinary_circumstance_id": "ec-nrc-nrc-special-circumstances",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "82630fa3-2c98-50bc-908e-7a627a0c9d5b"
+      },
+      {
+        "circumstance_text": "Except in special circumstances, as determined by the Commission upon its own initiative or upon request of any interested person, an environmental assessment or an environmental impact statement is not required for any action within a category of actions included in the list of categorical exclusions set out in paragraphs (a) through (d) of this section.\nSpecial circumstances include the circumstance where the proposed action involves unresolved conflicts concerning alternative uses of available resources within the meaning of section 102(2)(H) of NEPA.",
+        "extraordinary_circumstance_id": "ec-nrc-nrc-special-circumstances",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "08711926-e004-5da0-9a22-91a8c726776b"
+      },
+      {
+        "circumstance_text": "Except in special circumstances, as determined by the Commission upon its own initiative or upon request of any interested person, an environmental assessment or an environmental impact statement is not required for any action within a category of actions included in the list of categorical exclusions set out in paragraphs (a) through (d) of this section.\nSpecial circumstances include the circumstance where the proposed action involves unresolved conflicts concerning alternative uses of available resources within the meaning of section 102(2)(H) of NEPA.",
+        "extraordinary_circumstance_id": "ec-nrc-nrc-special-circumstances",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "8705eb7e-681e-58bd-bfd4-e82306e689b4"
+      },
+      {
+        "circumstance_text": "Except in special circumstances, as determined by the Commission upon its own initiative or upon request of any interested person, an environmental assessment or an environmental impact statement is not required for any action within a category of actions included in the list of categorical exclusions set out in paragraphs (a) through (d) of this section.\nSpecial circumstances include the circumstance where the proposed action involves unresolved conflicts concerning alternative uses of available resources within the meaning of section 102(2)(H) of NEPA.",
+        "extraordinary_circumstance_id": "ec-nrc-nrc-special-circumstances",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "80e7b59f-98b3-5c1f-874c-918ea0062efe"
+      },
+      {
+        "circumstance_text": "Except in special circumstances, as determined by the Commission upon its own initiative or upon request of any interested person, an environmental assessment or an environmental impact statement is not required for any action within a category of actions included in the list of categorical exclusions set out in paragraphs (a) through (d) of this section.\nSpecial circumstances include the circumstance where the proposed action involves unresolved conflicts concerning alternative uses of available resources within the meaning of section 102(2)(H) of NEPA.",
+        "extraordinary_circumstance_id": "ec-nrc-nrc-special-circumstances",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "8af9876d-b43a-54e3-9ee1-887e156566ce"
+      },
+      {
+        "circumstance_text": "Except in special circumstances, as determined by the Commission upon its own initiative or upon request of any interested person, an environmental assessment or an environmental impact statement is not required for any action within a category of actions included in the list of categorical exclusions set out in paragraphs (a) through (d) of this section.\nSpecial circumstances include the circumstance where the proposed action involves unresolved conflicts concerning alternative uses of available resources within the meaning of section 102(2)(H) of NEPA.",
+        "extraordinary_circumstance_id": "ec-nrc-nrc-special-circumstances",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "94213b29-5450-50f2-b93a-18e5292e6fcf"
+      },
+      {
+        "circumstance_text": "Except in special circumstances, as determined by the Commission upon its own initiative or upon request of any interested person, an environmental assessment or an environmental impact statement is not required for any action within a category of actions included in the list of categorical exclusions set out in paragraphs (a) through (d) of this section.\nSpecial circumstances include the circumstance where the proposed action involves unresolved conflicts concerning alternative uses of available resources within the meaning of section 102(2)(H) of NEPA.",
+        "extraordinary_circumstance_id": "ec-nrc-nrc-special-circumstances",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "5c48f5d7-ca58-5800-8b7a-5f527a64e177"
+      },
+      {
+        "circumstance_text": "Except in special circumstances, as determined by the Commission upon its own initiative or upon request of any interested person, an environmental assessment or an environmental impact statement is not required for any action within a category of actions included in the list of categorical exclusions set out in paragraphs (a) through (d) of this section.\nSpecial circumstances include the circumstance where the proposed action involves unresolved conflicts concerning alternative uses of available resources within the meaning of section 102(2)(H) of NEPA.",
+        "extraordinary_circumstance_id": "ec-nrc-nrc-special-circumstances",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "928a51c0-28c9-5ca9-b3fe-96340d1684c1"
+      },
+      {
+        "circumstance_text": "Except in special circumstances, as determined by the Commission upon its own initiative or upon request of any interested person, an environmental assessment or an environmental impact statement is not required for any action within a category of actions included in the list of categorical exclusions set out in paragraphs (a) through (d) of this section.\nSpecial circumstances include the circumstance where the proposed action involves unresolved conflicts concerning alternative uses of available resources within the meaning of section 102(2)(H) of NEPA.",
+        "extraordinary_circumstance_id": "ec-nrc-nrc-special-circumstances",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "f38ce659-712f-50c3-9d1c-28b45c9a8728"
+      },
+      {
+        "circumstance_text": "Except in special circumstances, as determined by the Commission upon its own initiative or upon request of any interested person, an environmental assessment or an environmental impact statement is not required for any action within a category of actions included in the list of categorical exclusions set out in paragraphs (a) through (d) of this section.\nSpecial circumstances include the circumstance where the proposed action involves unresolved conflicts concerning alternative uses of available resources within the meaning of section 102(2)(H) of NEPA.",
+        "extraordinary_circumstance_id": "ec-nrc-nrc-special-circumstances",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "d2489359-9ffb-5268-9eb1-5b839f4064ac"
+      },
+      {
+        "circumstance_text": "Except in special circumstances, as determined by the Commission upon its own initiative or upon request of any interested person, an environmental assessment or an environmental impact statement is not required for any action within a category of actions included in the list of categorical exclusions set out in paragraphs (a) through (d) of this section.\nSpecial circumstances include the circumstance where the proposed action involves unresolved conflicts concerning alternative uses of available resources within the meaning of section 102(2)(H) of NEPA.",
+        "extraordinary_circumstance_id": "ec-nrc-nrc-special-circumstances",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "ca34546b-2c01-50d0-8b64-e85f7c72d34c"
+      },
+      {
+        "circumstance_text": "Except in special circumstances, as determined by the Commission upon its own initiative or upon request of any interested person, an environmental assessment or an environmental impact statement is not required for any action within a category of actions included in the list of categorical exclusions set out in paragraphs (a) through (d) of this section.\nSpecial circumstances include the circumstance where the proposed action involves unresolved conflicts concerning alternative uses of available resources within the meaning of section 102(2)(H) of NEPA.",
+        "extraordinary_circumstance_id": "ec-nrc-nrc-special-circumstances",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "f716c184-005d-5640-961f-9e3b85468e48"
+      },
+      {
+        "circumstance_text": "Except in special circumstances, as determined by the Commission upon its own initiative or upon request of any interested person, an environmental assessment or an environmental impact statement is not required for any action within a category of actions included in the list of categorical exclusions set out in paragraphs (a) through (d) of this section.\nSpecial circumstances include the circumstance where the proposed action involves unresolved conflicts concerning alternative uses of available resources within the meaning of section 102(2)(H) of NEPA.",
+        "extraordinary_circumstance_id": "ec-nrc-nrc-special-circumstances",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "c8936cd5-d01f-5bcb-a699-91a9dea5053b"
+      },
+      {
+        "circumstance_text": "Except in special circumstances, as determined by the Commission upon its own initiative or upon request of any interested person, an environmental assessment or an environmental impact statement is not required for any action within a category of actions included in the list of categorical exclusions set out in paragraphs (a) through (d) of this section.\nSpecial circumstances include the circumstance where the proposed action involves unresolved conflicts concerning alternative uses of available resources within the meaning of section 102(2)(H) of NEPA.",
+        "extraordinary_circumstance_id": "ec-nrc-nrc-special-circumstances",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "6d64d12c-61b9-5535-9eb3-fa465705242d"
+      },
+      {
+        "circumstance_text": "Except in special circumstances, as determined by the Commission upon its own initiative or upon request of any interested person, an environmental assessment or an environmental impact statement is not required for any action within a category of actions included in the list of categorical exclusions set out in paragraphs (a) through (d) of this section.\nSpecial circumstances include the circumstance where the proposed action involves unresolved conflicts concerning alternative uses of available resources within the meaning of section 102(2)(H) of NEPA.",
+        "extraordinary_circumstance_id": "ec-nrc-nrc-special-circumstances",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "92075c58-39d9-5a44-be88-fa464b6e7605"
+      },
+      {
+        "circumstance_text": "Except in special circumstances, as determined by the Commission upon its own initiative or upon request of any interested person, an environmental assessment or an environmental impact statement is not required for any action within a category of actions included in the list of categorical exclusions set out in paragraphs (a) through (d) of this section.\nSpecial circumstances include the circumstance where the proposed action involves unresolved conflicts concerning alternative uses of available resources within the meaning of section 102(2)(H) of NEPA.",
+        "extraordinary_circumstance_id": "ec-nrc-nrc-special-circumstances",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "b6812709-226f-5d0e-9aaf-f81998254e63"
+      },
+      {
+        "circumstance_text": "Except in special circumstances, as determined by the Commission upon its own initiative or upon request of any interested person, an environmental assessment or an environmental impact statement is not required for any action within a category of actions included in the list of categorical exclusions set out in paragraphs (a) through (d) of this section.\nSpecial circumstances include the circumstance where the proposed action involves unresolved conflicts concerning alternative uses of available resources within the meaning of section 102(2)(H) of NEPA.",
+        "extraordinary_circumstance_id": "ec-nrc-nrc-special-circumstances",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "03464f7c-ec1a-5e96-9073-890244492178"
+      },
+      {
+        "circumstance_text": "Except in special circumstances, as determined by the Commission upon its own initiative or upon request of any interested person, an environmental assessment or an environmental impact statement is not required for any action within a category of actions included in the list of categorical exclusions set out in paragraphs (a) through (d) of this section.\nSpecial circumstances include the circumstance where the proposed action involves unresolved conflicts concerning alternative uses of available resources within the meaning of section 102(2)(H) of NEPA.",
+        "extraordinary_circumstance_id": "ec-nrc-nrc-special-circumstances",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "4446477b-cd48-581a-9143-062d5a94ad90"
+      },
+      {
+        "circumstance_text": "Except in special circumstances, as determined by the Commission upon its own initiative or upon request of any interested person, an environmental assessment or an environmental impact statement is not required for any action within a category of actions included in the list of categorical exclusions set out in paragraphs (a) through (d) of this section.\nSpecial circumstances include the circumstance where the proposed action involves unresolved conflicts concerning alternative uses of available resources within the meaning of section 102(2)(H) of NEPA.",
+        "extraordinary_circumstance_id": "ec-nrc-nrc-special-circumstances",
+        "references": [
+          {
+            "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+            "document_date": "2026-04-29",
+            "locator": "10 CFR 51.22, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+          }
+        ],
+        "source_exclusion_id": "fe2cb0e6-f01c-57f0-b30f-d1e8dc80daca"
+      }
+    ]
+  },
+  "published": {
+    "current_as_of": "2026-12-01",
+    "last_updated": "2026-04-29",
+    "version": "as of 2026-04-29"
+  },
+  "references": [
+    {
+      "citation": "10 CFR part 51 (Environmental Protection Regulations for Domestic Licensing and Related Regulatory Functions), § 51.22 as revised at 91 FR 15519 (Mar. 30, 2026)",
+      "document_date": "2026-04-29",
+      "role": "basis",
+      "source_kind": "regulation",
+      "url": "https://www.ecfr.gov/current/title-10/chapter-I/part-51"
+    }
+  ],
+  "schema_version": "1.2"
+}

@@ -1,0 +1,217 @@
+{
+  "adopted_categorical_exclusions": [
+    {
+      "adopted_from_agency": "U.S. Department of the Interior",
+      "adopted_from_agency_abbreviation": "DOI",
+      "adopted_from_citation": "43 CFR 46.210(i)",
+      "adopted_from_locator": "46.210(i)",
+      "adopted_from_source_exclusion_id": "e47d2ff4-56c3-5187-89e0-4e1cb1caaba2",
+      "adopted_text": "Policies, directives, regulations, and guidelines: that are of an administrative, financial, legal, technical, or procedural nature; or whose environmental effects are too broad, speculative, or conjectural to lend themselves to meaningful analysis and will later be subject to the NEPA process, either collectively or case-by-case.",
+      "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2026-09-18",
+      "adoption_notice_url": "https://www.federalregister.gov/documents/2026/09/18/2026-19206/adoption-of-categorical-exclusion-pursuant-to-the-national-environmental-policy-act",
+      "adoption_scope": "full",
+      "notes": "ACHP's stated use (91 FR 59151): The ACHP intends to use this CE to cover its promulgation of policies, directives, regulations, and guidelines as described in the CE. On extraordinary circumstances the notice says: The ACHP does not have an agency-specific list of extraordinary circumstances. To ensure the ACHP's application of the CE is consistent with how the DOI applies the CE, the ACHP will evaluate proposed actions for whether there are any extraordinary circumstances using the DOI's list of extraordinary circumstances at 43 CFR 46.215. The DOI's list of extraordinary circumstances include, in part, consideration of impacts on public health and safety; natural resources; unique geographic characteristics; historic or cultural resources; park, recreation, or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; wetlands; floodplains; national monuments; migratory birds; other ecologically significant or critical areas; unresolved conflicts concerning alternative uses of available resources; unique or unknown environmental risks; precedent for future decision-making; historic properties; listed species or critical habitat; access by Indian religious practitioners to, and for ceremonial use of, Indian sacred sites and the physical integrity of those sites; and contribution to the introduction, continued existence, or spread of invasive weeds or non-native invasive species. The responsible official will assess whether an extraordinary circumstance is present. If the responsible official cannot rely on the CE to support a decision to authorize or take a particular proposed action due to extraordinary circumstances, the responsible official will prepare an EA or EIS before doing so.",
+      "references": [
+        {
+          "citation": "91 FR 59151 (Adoption of Categorical Exclusion Pursuant to the National Environmental Policy Act)",
+          "document_date": "2026-09-18",
+          "role": "adoption",
+          "source_kind": "adoption_notice",
+          "url": "https://www.federalregister.gov/documents/2026/09/18/2026-19206/adoption-of-categorical-exclusion-pursuant-to-the-national-environmental-policy-act"
+        }
+      ],
+      "source_exclusion_id": "fbd0074f-bd9f-5e76-b9dd-3746b9ba2a12"
+    }
+  ],
+  "agency": {
+    "abbreviation": "ACHP",
+    "legal_reference": {
+      "citation": "91 FR 59151 (Adoption of Categorical Exclusion Pursuant to the National Environmental Policy Act)",
+      "url": "https://www.federalregister.gov/documents/2026/09/18/2026-19206/adoption-of-categorical-exclusion-pursuant-to-the-national-environmental-policy-act"
+    },
+    "name": "Advisory Council on Historic Preservation"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "Advisory Council on Historic Preservation categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": true,
+        "ce_core": "Policies, directives, regulations, and guidelines: that are of an administrative, financial, legal, technical, or procedural nature; or whose environmental effects are too broad, speculative, or conjectural to lend themselves to meaningful analysis and will later be subject to the NEPA process, either collectively or case-by-case.",
+        "citation": "ACHP adoption of DOI CE 46.210(i)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "91 FR 59151 (Adoption of Categorical Exclusion Pursuant to the National Environmental Policy Act)",
+            "document_date": "2026-09-18",
+            "role": "adoption",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2026/09/18/2026-19206/adoption-of-categorical-exclusion-pursuant-to-the-national-environmental-policy-act"
+          }
+        ],
+        "source_exclusion_id": "fbd0074f-bd9f-5e76-b9dd-3746b9ba2a12",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [],
+    "exclusion_details": [
+      {
+        "header": "ACHP adoption of DOI CE 46.210(i) — Adopted from U.S. Department of the Interior",
+        "intro_text": "ACHP's stated use (91 FR 59151): The ACHP intends to use this CE to cover its promulgation of policies, directives, regulations, and guidelines as described in the CE. On extraordinary circumstances the notice says: The ACHP does not have an agency-specific list of extraordinary circumstances. To ensure the ACHP's application of the CE is consistent with how the DOI applies the CE, the ACHP will evaluate proposed actions for whether there are any extraordinary circumstances using the DOI's list of extraordinary circumstances at 43 CFR 46.215. The DOI's list of extraordinary circumstances include, in part, consideration of impacts on public health and safety; natural resources; unique geographic characteristics; historic or cultural resources; park, recreation, or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; wetlands; floodplains; national monuments; migratory birds; other ecologically significant or critical areas; unresolved conflicts concerning alternative uses of available resources; unique or unknown environmental risks; precedent for future decision-making; historic properties; listed species or critical habitat; access by Indian religious practitioners to, and for ceremonial use of, Indian sacred sites and the physical integrity of those sites; and contribution to the introduction, continued existence, or spread of invasive weeds or non-native invasive species. The responsible official will assess whether an extraordinary circumstance is present. If the responsible official cannot rely on the CE to support a decision to authorize or take a particular proposed action due to extraordinary circumstances, the responsible official will prepare an EA or EIS before doing so.",
+        "section_header": "Adopted from other agencies: U.S. Department of the Interior",
+        "section_header_id": "header-adopted-from-other-agencies-u-s-department-of-the-interior",
+        "source_exclusion_id": "fbd0074f-bd9f-5e76-b9dd-3746b9ba2a12",
+        "source_url": "https://www.federalregister.gov/documents/2026/09/18/2026-19206/adoption-of-categorical-exclusion-pursuant-to-the-national-environmental-policy-act"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": [
+      {
+        "circumstance_text": "Have significant impacts on public health or safety.",
+        "extraordinary_circumstance_id": "ec-achp-doi-a",
+        "references": [
+          {
+            "citation": "43 CFR 46.215 (Department of the Interior, Categorical exclusions: Extraordinary circumstances), eCFR as of 2026-11-27",
+            "locator": "43 CFR 46.215(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "fbd0074f-bd9f-5e76-b9dd-3746b9ba2a12"
+      },
+      {
+        "circumstance_text": "Have significant impacts on such natural resources and unique geographic characteristics as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; wetlands; floodplains; national monuments; migratory birds; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-achp-doi-b",
+        "references": [
+          {
+            "citation": "43 CFR 46.215 (Department of the Interior, Categorical exclusions: Extraordinary circumstances), eCFR as of 2026-11-27",
+            "locator": "43 CFR 46.215(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "fbd0074f-bd9f-5e76-b9dd-3746b9ba2a12"
+      },
+      {
+        "circumstance_text": "Have highly uncertain and potentially significant environmental effects or involve unique or unknown environmental risks.",
+        "extraordinary_circumstance_id": "ec-achp-doi-c",
+        "references": [
+          {
+            "citation": "43 CFR 46.215 (Department of the Interior, Categorical exclusions: Extraordinary circumstances), eCFR as of 2026-11-27",
+            "locator": "43 CFR 46.215(c)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "fbd0074f-bd9f-5e76-b9dd-3746b9ba2a12"
+      },
+      {
+        "circumstance_text": "Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-achp-doi-d",
+        "references": [
+          {
+            "citation": "43 CFR 46.215 (Department of the Interior, Categorical exclusions: Extraordinary circumstances), eCFR as of 2026-11-27",
+            "locator": "43 CFR 46.215(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "fbd0074f-bd9f-5e76-b9dd-3746b9ba2a12"
+      },
+      {
+        "circumstance_text": "Have a direct relationship to other actions that implicate potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-achp-doi-e",
+        "references": [
+          {
+            "citation": "43 CFR 46.215 (Department of the Interior, Categorical exclusions: Extraordinary circumstances), eCFR as of 2026-11-27",
+            "locator": "43 CFR 46.215(e)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "fbd0074f-bd9f-5e76-b9dd-3746b9ba2a12"
+      },
+      {
+        "circumstance_text": "Have significant impacts on properties listed, or eligible for listing, on the National Register of Historic Places as determined by the bureau.",
+        "extraordinary_circumstance_id": "ec-achp-doi-f",
+        "references": [
+          {
+            "citation": "43 CFR 46.215 (Department of the Interior, Categorical exclusions: Extraordinary circumstances), eCFR as of 2026-11-27",
+            "locator": "43 CFR 46.215(f)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "fbd0074f-bd9f-5e76-b9dd-3746b9ba2a12"
+      },
+      {
+        "circumstance_text": "Have significant impacts on species listed, or proposed to be listed, on the List of Endangered or Threatened Species or have significant impacts on designated Critical Habitat for these species.",
+        "extraordinary_circumstance_id": "ec-achp-doi-g",
+        "references": [
+          {
+            "citation": "43 CFR 46.215 (Department of the Interior, Categorical exclusions: Extraordinary circumstances), eCFR as of 2026-11-27",
+            "locator": "43 CFR 46.215(g)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "fbd0074f-bd9f-5e76-b9dd-3746b9ba2a12"
+      },
+      {
+        "circumstance_text": "Significantly limit access to and ceremonial use of Indian sacred sites on Federal lands by Indian religious practitioners or significantly adversely affect the physical integrity of such sacred sites.",
+        "extraordinary_circumstance_id": "ec-achp-doi-h",
+        "references": [
+          {
+            "citation": "43 CFR 46.215 (Department of the Interior, Categorical exclusions: Extraordinary circumstances), eCFR as of 2026-11-27",
+            "locator": "43 CFR 46.215(h)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "fbd0074f-bd9f-5e76-b9dd-3746b9ba2a12"
+      },
+      {
+        "circumstance_text": "Contribute to potentially significant effects resulting from the introduction, continued existence, or spread of noxious weeds or non-native invasive species known to occur in the area or from other actions that promote the introduction, growth, or expansion of the range of such species (Federal Noxious Weed Control Act).",
+        "extraordinary_circumstance_id": "ec-achp-doi-i",
+        "references": [
+          {
+            "citation": "43 CFR 46.215 (Department of the Interior, Categorical exclusions: Extraordinary circumstances), eCFR as of 2026-11-27",
+            "locator": "43 CFR 46.215(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "fbd0074f-bd9f-5e76-b9dd-3746b9ba2a12"
+      }
+    ]
+  },
+  "published": {
+    "current_as_of": "2026-12-01",
+    "last_updated": "2026-09-18",
+    "version": "as of 2026-09-18"
+  },
+  "references": [
+    {
+      "citation": "91 FR 59151 (Adoption of Categorical Exclusion Pursuant to the National Environmental Policy Act)",
+      "document_date": "2026-09-18",
+      "role": "adoption",
+      "source_kind": "adoption_notice",
+      "url": "https://www.federalregister.gov/documents/2026/09/18/2026-19206/adoption-of-categorical-exclusion-pursuant-to-the-national-environmental-policy-act"
+    }
+  ],
+  "schema_version": "1.2"
+}

@@ -1,0 +1,41 @@
+# Authority / provenance microcopy (Epic #452, Increment G / FU-1 / CEH-6).
+#
+# The blanket "This CE Explorer tool is not an authoritative source" disclaimer
+# is being REPLACED with a conditional, provenance-based claim: agency-sourced
+# CEs are "Authoritative"; the legacy CEQ-compiled seed is "Non-authoritative"
+# until an agency publishes it in machine-readable form.
+#
+# This copy is intentionally kept in ONE editable place so counsel / the named
+# human can finalize the exact wording at CEH-6 sign-off WITHOUT a code change.
+# Code ships; public launch is gated on that sign-off — implemented != approved.
+
+# Short badge labels shown on cards + detail pages.
+badge:
+  authoritative: "Authoritative"
+  non_authoritative: "Non-authoritative"
+
+# Neutral provenance labels used everywhere while approval is pending.
+pending_badge:
+  authoritative: "Agency-published source"
+  non_authoritative: "Compiled reference"
+
+# Site-wide disclaimer, shown at the top of the home page and every CE page and
+# in each CE page's Disclaimer section. This REPLACES the old blanket
+# "not an authoritative source" text once CEH-6 wording is approved.
+disclaimer:
+  # Whether the conditional (provenance-based) claim is approved for public use.
+  # Until true, every badge, filter label and disclaimer uses
+  # pending wording. Presentation does not change registry authority/supersession.
+  # authorityPresentation.approved is derived from this value in config/ceAuthority.js
+  approved: false
+  # Shown when approved: true.
+  approved_text: >-
+    Only categorical exclusions drawn from an agency's own machine-readable,
+    published source are authoritative. Entries labeled "Non-authoritative" are
+    drawn from compiled reference datasets. Always review the relevant agency's NEPA procedures
+    before applying a categorical exclusion.
+  # Shown when approved: false (the current, legally-reviewed wording).
+  pending_text: >-
+    This CE Explorer tool is not an authoritative source and creates no rights or
+    obligations. Review the relevant agency's NEPA procedures before applying a
+    categorical exclusion.

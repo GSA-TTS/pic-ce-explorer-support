@@ -1,0 +1,2813 @@
+{
+  "adopted_categorical_exclusions": [],
+  "agency": {
+    "abbreviation": "HUD",
+    "legal_reference": {
+      "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+      "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+    },
+    "name": "U.S. Department of Housing and Urban Development"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "U.S. Department of Housing and Urban Development categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "Environmental and other studies, resource identification and the development of plans and strategies.",
+        "citation": "24 CFR 50.19(b)(1)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--1-1-1"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.19(b)(1)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "05198057-bf36-5a1a-8ada-cc0338f5b6da",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Information and financial advisory services.",
+        "citation": "24 CFR 50.19(b)(2)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--1-1-2"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.19(b)(2)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "ce6c78c2-24bc-5ef7-b285-bd1b0ed05bcb",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Administrative and management expenses.",
+        "citation": "24 CFR 50.19(b)(3)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--1-1-3"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.19(b)(3)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "6f59ef26-5782-5045-b7d6-336504054119",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Public services that will not have a physical impact or result in any physical changes, including but not limited to services concerned with employment, crime prevention, child care, health, drug abuse, education, counseling, energy conservation and welfare or recreational needs.",
+        "citation": "24 CFR 50.19(b)(4)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--1-1-4"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.19(b)(4)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "f11c0144-dada-53a0-ac0e-f6ea5454cc79",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Inspections and testing of properties for hazards or defects.",
+        "citation": "24 CFR 50.19(b)(5)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--1-1-5"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.19(b)(5)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "f3bcea47-20cd-58b1-8453-4bd6408cf928",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Purchase of insurance.",
+        "citation": "24 CFR 50.19(b)(6)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--1-1-6"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.19(b)(6)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "d7923fdc-bd50-52a5-a822-d13bb62a596f",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Purchase of tools.",
+        "citation": "24 CFR 50.19(b)(7)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--1-1-7"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.19(b)(7)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "13d8139d-d1fa-58f5-b584-e5708ba790a4",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Engineering or design costs.",
+        "citation": "24 CFR 50.19(b)(8)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--1-1-8"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.19(b)(8)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "d0bd4f3d-7c22-5186-ac7d-5c54993b94c4",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Technical assistance and training.",
+        "citation": "24 CFR 50.19(b)(9)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--1-1-9"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.19(b)(9)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "825b73b1-e087-5310-b248-693c7103153d",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Assistance for temporary or permanent improvements that do not alter environmental conditions and are limited to protection, repair or restoration activities necessary only to control or arrest the effects from disasters or imminent threats to public safety including those resulting from physical deterioration.",
+        "citation": "24 CFR 50.19(b)(10)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--1-1-10"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.19(b)(10)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "bc4bcbb7-3a94-5de5-a020-4a0b05697e40",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Tenant-based rental assistance.",
+        "citation": "24 CFR 50.19(b)(11)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--1-1-11"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.19(b)(11)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "a7e03851-9845-57ef-9216-1821e73392c4",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Supportive services including, but not limited to, health care, housing services, permanent housing placement, day care, nutritional services, short-term payments for rent/mortgage/utility costs, and assistance in gaining access to local, State, and Federal government benefits and services.",
+        "citation": "24 CFR 50.19(b)(12)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--1-1-12"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.19(b)(12)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "16ca764a-d743-56cd-a3e0-c4459f2cfe9a",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Operating costs including maintenance, security, operation, utilities, furnishings, equipment, supplies, staff training and recruitment and other incidental costs; however, in the case of equipment, compliance with § 50.4(b)(1) is required.",
+        "citation": "24 CFR 50.19(b)(13)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--1-1-13"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.19(b)(13)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "9c671fc1-d8b0-5258-8f96-2271d5622c5e",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Economic development activities, including but not limited to, equipment purchase, inventory financing, interest subsidy, operating expenses and similar costs not associated with construction or physical expansion of existing facilities; however, in the case of equipment purchase, compliance with § 50.4(b)(1) is required.",
+        "citation": "24 CFR 50.19(b)(14)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--1-1-14"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.19(b)(14)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "f8940f09-56a9-5db7-9bb8-51bdf7b6682b",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Activities to assist homebuyers to purchase existing dwelling units or dwelling units under construction, including closing costs and downpayment assistance, interest buydowns, and similar activities that result in the transfer of title.",
+        "citation": "24 CFR 50.19(b)(15)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--1-1-15"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.19(b)(15)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "8336d30f-f63b-57f0-bb95-0cbda6ff7b65",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Housing pre-development costs including legal, consulting, developer and other costs related to site options, project financing, administrative costs and fees for loan commitments, zoning approvals, and other related activities which do not have a physical impact.",
+        "citation": "24 CFR 50.19(b)(16)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--1-1-16"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.19(b)(16)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "7ca19ee3-be3d-595c-b962-9194a213617d",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "HUD's insurance of one-to-four family mortgages under the Direct Endorsement program, the insurance of one-to-four family mortgages under the Lender Insurance program, and HUD's guarantee of loans for one-to-four family dwellings under the Direct Guarantee procedure for the Indian Housing loan guarantee program, without any HUD review or approval before the completion of construction or rehabilitation and the loan closing; and HUD's acceptance for insurance of loans insured under Title I of the National Housing Act; however, compliance with § 50.4(b)(1) and (c)(1) and 24 CFR 51.303(a)(3) is required.",
+        "citation": "24 CFR 50.19(b)(17)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--1-1-17"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.19(b)(17)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "741bcf65-1cce-5468-9993-918a9d215ca5",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "HUD's endorsement of one-to-four family mortgage insurance for proposed construction under Improved Area processing; however, the Appraiser/Review Appraiser Checksheet (Form HUD-54891) must be completed.",
+        "citation": "24 CFR 50.19(b)(18)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--1-1-18"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.19(b)(18)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "fa6cb4cd-c8c5-52ae-850c-cabd215d163d",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Activities of the Government National Mortgage Association under Title III of the National Housing Act (12 U.S.C. 1716 et seq.).",
+        "citation": "24 CFR 50.19(b)(19)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--1-1-19"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.19(b)(19)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "c822659b-caa3-5277-ad50-cc6fa9261a13",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Activities under the Interstate Land Sales Full Disclosure Act (15 U.S.C. 1701 et seq.).",
+        "citation": "24 CFR 50.19(b)(20)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--1-1-20"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.19(b)(20)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "bc946486-edaa-5747-9709-f76d84b041ab",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Refinancing of HUD-insured mortgages that will not allow new construction or rehabilitation, nor result in any physical impacts or changes except for routine maintenance; however, compliance with § 50.4(b)(1) is required.",
+        "citation": "24 CFR 50.19(b)(21)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--1-1-21"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.19(b)(21)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "3f6468e7-9495-5147-be23-c054be1dabbc",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Approval of the sale of a HUD-held mortgage.",
+        "citation": "24 CFR 50.19(b)(22)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--1-1-22"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.19(b)(22)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "e78e3fe6-f920-5336-bc07-4bbef5235dba",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Approval of the foreclosure sale of a property with a HUD-held mortgage; however, appropriate restrictions will be imposed to protect historic properties.",
+        "citation": "24 CFR 50.19(b)(23)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--1-1-23"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.19(b)(23)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "71e616e4-4aa1-5b91-b2ec-263cad1b2a03",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "HUD guarantees under the Loan Guarantee Recovery Fund Program (24 CFR part 573) of loans that refinance existing loans and mortgages, where any new construction or rehabilitation financed by the existing loan or mortgage has been completed prior to the filing of an application under the program, and the refinancing will not allow further construction or rehabilitation, nor result in any physical impacts or changes except for routine maintenance; however, compliance with §§ 50.4 (b)(1) and (c)(1) and 51.303(a) is required.",
+        "citation": "24 CFR 50.19(b)(24)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--1-1-24"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.19(b)(24)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "9a66168b-9b55-564f-b9d0-89135e887353",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Approval of rules and notices proposed for publication in the Federal Register or other policy documents that do not:\n(i) Direct, provide for assistance or loan and mortgage insurance for, or otherwise govern or regulate, real property acquisition, disposition, leasing (other than tenant-based rental assistance), rehabilitation, alteration, demolition, or new construction; or\n(ii) Establish, revise, or provide for standards for construction or construction materials, manufactured housing, or occupancy.",
+        "citation": "24 CFR 50.19(c)(1)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--1-2-25"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.19(c)(1)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "303162ac-59f7-5b55-8e2f-180b8af7b2b0",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Approval of policy documents that amend an existing document where the existing document as a whole would not fall within an exclusion in this paragraph (c) but the amendment by itself would do so;",
+        "citation": "24 CFR 50.19(c)(2)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--1-2-26"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.19(c)(2)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "71bfbb4b-5627-5cb7-8c10-676ffd5d3059",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Approval of policy documents that set out fair housing or nondiscrimination standards or enforcement procedures or provide for assistance in promoting or enforcing fair housing or nondiscrimination;",
+        "citation": "24 CFR 50.19(c)(3)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--1-2-27"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.19(c)(3)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "9d468c00-1d79-5899-af45-9e9c1b9c4b38",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Approval of handbooks, notices and other documents that provide operating instructions and procedures in connection with activities under a Federal Register document that has previously been subject to a required environmental review.",
+        "citation": "24 CFR 50.19(c)(4)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--1-2-28"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.19(c)(4)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "aa591502-477b-5189-80a9-438f40b20d11",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Approval of a Notice of Funding Availability (NOFA) that provides funding under, and does not alter any environmental requirements of, a regulation or program guideline that was previously published in the Federal Register, provided that\n(i) The NOFA specifically refers to the environmental review provisions of the regulation or guideline; or\n(ii) The regulation or guideline contains no environmental review provisions because it concerns only activities listed in paragraph (b) of this section.",
+        "citation": "24 CFR 50.19(c)(5)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--1-2-29"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.19(c)(5)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "76d25144-97e2-5970-9c32-dc1dba572107",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Statutorily required and/or discretionary establishment and review of interest rates, loan limits, building cost limits, prototype costs, fair market rent schedules, HUD-determined prevailing wage rates, income limits and exclusions with regard to eligibility for or calculation of HUD housing assistance or rental assistance, and similar rate and cost determinations and related external administrative or fiscal requirements or procedures which do not constitute a development decision that affects the physical condition of specific project areas or building sites.",
+        "citation": "24 CFR 50.19(c)(6)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--1-2-30"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.19(c)(6)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "f2f4ff5f-d337-585c-867d-e1d027e3fc00",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Special projects directed to the removal of material and architectural barriers that restrict the mobility of and accessibility to elderly and persons with disabilities.",
+        "citation": "24 CFR 50.20(a)(1)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--2-3-31"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.20(a)(1)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "a49fc1c5-8798-5862-84d3-607d9af1f044",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Rehabilitation of buildings and improvements when the following conditions are met:\n(i) In the case of a building for residential use (with one to four units), the density is not increased beyond four units and the land use is not changed;\n(ii) In the case of multifamily residential buildings:\n(A) Unit density is not changed more than 20 percent;\n(B) The project does not involve changes in land use from residential to non-residential; and\n(C) The estimated cost of rehabilitation is less than 75 percent of the total estimated cost of replacement after rehabilitation.\n(iii) In the case of non-residential structures, including commercial, industrial, and public buildings:\n(A) The facilities and improvements are in place and will not be changed in size nor capacity by more than 20 percent; and\n(B) The activity does not involve a change in land use, such as from non-residential to residential, commercial to industrial, or from one industrial use to another.",
+        "citation": "24 CFR 50.20(a)(2)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--2-3-32"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.20(a)(2)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "a3cc04f8-b91c-51c0-9cd2-24d6aed4eed1",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "(i) An individual action on up to four dwelling units where there is a maximum of four units on any one site. The units can be four one-unit buildings or one four-unit building or any combination in between; or\n(ii) An individual action on a project of five or more housing units developed on scattered sites when the sites are more than 2,000 feet apart and there are not more than four housing units on any one site.\n(iii) Paragraphs (a)(3)(i) and (ii) of this section do not apply to rehabilitation of a building for residential use (with one to four units) (see paragraph (a)(2)(i) of this section).",
+        "citation": "24 CFR 50.20(a)(3)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--2-3-33"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.20(a)(3)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "c11966b2-0ade-5183-aa0e-d175bf805aff",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Acquisition (including leasing) or disposition of, or equity loans on an existing structure, or acquisition (including leasing) of vacant land provided that the structure or land acquired, financed, or disposed of will be retained for the same use.",
+        "citation": "24 CFR 50.20(a)(4)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--2-3-34"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.20(a)(4)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "adc177a3-2d00-5869-a8bc-c5c49bdee306",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Purchased or refinanced housing and medical facilities under section 223(f) of the National Housing Act (12 U.S.C. 1715n).",
+        "citation": "24 CFR 50.20(a)(5)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--2-3-35"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.20(a)(5)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "a266f7de-cc92-5f59-9baa-efdfaea732ca",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Mortgage prepayments or plans of action (including incentives) under 24 CFR part 248.",
+        "citation": "24 CFR 50.20(a)(6)",
+        "identity": {
+          "legacy_ids": [
+            "HUD--2-3-36"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "§ 50.20(a)(6)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "e7c9e485-9486-57d2-a4e7-f4ee86d68e5a",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [
+      {
+        "condition_id": "hud-condition-728e726086ba",
+        "condition_text": "The activities and related approvals of policy documents listed in paragraphs (b) and (c) of this section are not subject to the individual compliance requirements of the Federal laws and authorities cited in § 50.4, unless otherwise indicated below. These activities and approvals of policy documents are also categorically excluded from the EA required by NEPA except in extraordinary circumstances (§ 50.20(b)). HUD approval or implementation of these categories of activities and policy documents does not require environmental review, because they do not alter physical conditions in a manner or to an extent that would require review under NEPA or the other laws and authorities cited at § 50.4.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.19(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "05198057-bf36-5a1a-8ada-cc0338f5b6da"
+      },
+      {
+        "condition_id": "hud-condition-728e726086ba",
+        "condition_text": "The activities and related approvals of policy documents listed in paragraphs (b) and (c) of this section are not subject to the individual compliance requirements of the Federal laws and authorities cited in § 50.4, unless otherwise indicated below. These activities and approvals of policy documents are also categorically excluded from the EA required by NEPA except in extraordinary circumstances (§ 50.20(b)). HUD approval or implementation of these categories of activities and policy documents does not require environmental review, because they do not alter physical conditions in a manner or to an extent that would require review under NEPA or the other laws and authorities cited at § 50.4.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.19(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "ce6c78c2-24bc-5ef7-b285-bd1b0ed05bcb"
+      },
+      {
+        "condition_id": "hud-condition-728e726086ba",
+        "condition_text": "The activities and related approvals of policy documents listed in paragraphs (b) and (c) of this section are not subject to the individual compliance requirements of the Federal laws and authorities cited in § 50.4, unless otherwise indicated below. These activities and approvals of policy documents are also categorically excluded from the EA required by NEPA except in extraordinary circumstances (§ 50.20(b)). HUD approval or implementation of these categories of activities and policy documents does not require environmental review, because they do not alter physical conditions in a manner or to an extent that would require review under NEPA or the other laws and authorities cited at § 50.4.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.19(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "6f59ef26-5782-5045-b7d6-336504054119"
+      },
+      {
+        "condition_id": "hud-condition-728e726086ba",
+        "condition_text": "The activities and related approvals of policy documents listed in paragraphs (b) and (c) of this section are not subject to the individual compliance requirements of the Federal laws and authorities cited in § 50.4, unless otherwise indicated below. These activities and approvals of policy documents are also categorically excluded from the EA required by NEPA except in extraordinary circumstances (§ 50.20(b)). HUD approval or implementation of these categories of activities and policy documents does not require environmental review, because they do not alter physical conditions in a manner or to an extent that would require review under NEPA or the other laws and authorities cited at § 50.4.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.19(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "f11c0144-dada-53a0-ac0e-f6ea5454cc79"
+      },
+      {
+        "condition_id": "hud-condition-728e726086ba",
+        "condition_text": "The activities and related approvals of policy documents listed in paragraphs (b) and (c) of this section are not subject to the individual compliance requirements of the Federal laws and authorities cited in § 50.4, unless otherwise indicated below. These activities and approvals of policy documents are also categorically excluded from the EA required by NEPA except in extraordinary circumstances (§ 50.20(b)). HUD approval or implementation of these categories of activities and policy documents does not require environmental review, because they do not alter physical conditions in a manner or to an extent that would require review under NEPA or the other laws and authorities cited at § 50.4.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.19(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "f3bcea47-20cd-58b1-8453-4bd6408cf928"
+      },
+      {
+        "condition_id": "hud-condition-728e726086ba",
+        "condition_text": "The activities and related approvals of policy documents listed in paragraphs (b) and (c) of this section are not subject to the individual compliance requirements of the Federal laws and authorities cited in § 50.4, unless otherwise indicated below. These activities and approvals of policy documents are also categorically excluded from the EA required by NEPA except in extraordinary circumstances (§ 50.20(b)). HUD approval or implementation of these categories of activities and policy documents does not require environmental review, because they do not alter physical conditions in a manner or to an extent that would require review under NEPA or the other laws and authorities cited at § 50.4.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.19(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "d7923fdc-bd50-52a5-a822-d13bb62a596f"
+      },
+      {
+        "condition_id": "hud-condition-728e726086ba",
+        "condition_text": "The activities and related approvals of policy documents listed in paragraphs (b) and (c) of this section are not subject to the individual compliance requirements of the Federal laws and authorities cited in § 50.4, unless otherwise indicated below. These activities and approvals of policy documents are also categorically excluded from the EA required by NEPA except in extraordinary circumstances (§ 50.20(b)). HUD approval or implementation of these categories of activities and policy documents does not require environmental review, because they do not alter physical conditions in a manner or to an extent that would require review under NEPA or the other laws and authorities cited at § 50.4.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.19(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "13d8139d-d1fa-58f5-b584-e5708ba790a4"
+      },
+      {
+        "condition_id": "hud-condition-728e726086ba",
+        "condition_text": "The activities and related approvals of policy documents listed in paragraphs (b) and (c) of this section are not subject to the individual compliance requirements of the Federal laws and authorities cited in § 50.4, unless otherwise indicated below. These activities and approvals of policy documents are also categorically excluded from the EA required by NEPA except in extraordinary circumstances (§ 50.20(b)). HUD approval or implementation of these categories of activities and policy documents does not require environmental review, because they do not alter physical conditions in a manner or to an extent that would require review under NEPA or the other laws and authorities cited at § 50.4.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.19(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "d0bd4f3d-7c22-5186-ac7d-5c54993b94c4"
+      },
+      {
+        "condition_id": "hud-condition-728e726086ba",
+        "condition_text": "The activities and related approvals of policy documents listed in paragraphs (b) and (c) of this section are not subject to the individual compliance requirements of the Federal laws and authorities cited in § 50.4, unless otherwise indicated below. These activities and approvals of policy documents are also categorically excluded from the EA required by NEPA except in extraordinary circumstances (§ 50.20(b)). HUD approval or implementation of these categories of activities and policy documents does not require environmental review, because they do not alter physical conditions in a manner or to an extent that would require review under NEPA or the other laws and authorities cited at § 50.4.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.19(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "825b73b1-e087-5310-b248-693c7103153d"
+      },
+      {
+        "condition_id": "hud-condition-728e726086ba",
+        "condition_text": "The activities and related approvals of policy documents listed in paragraphs (b) and (c) of this section are not subject to the individual compliance requirements of the Federal laws and authorities cited in § 50.4, unless otherwise indicated below. These activities and approvals of policy documents are also categorically excluded from the EA required by NEPA except in extraordinary circumstances (§ 50.20(b)). HUD approval or implementation of these categories of activities and policy documents does not require environmental review, because they do not alter physical conditions in a manner or to an extent that would require review under NEPA or the other laws and authorities cited at § 50.4.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.19(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "bc4bcbb7-3a94-5de5-a020-4a0b05697e40"
+      },
+      {
+        "condition_id": "hud-condition-728e726086ba",
+        "condition_text": "The activities and related approvals of policy documents listed in paragraphs (b) and (c) of this section are not subject to the individual compliance requirements of the Federal laws and authorities cited in § 50.4, unless otherwise indicated below. These activities and approvals of policy documents are also categorically excluded from the EA required by NEPA except in extraordinary circumstances (§ 50.20(b)). HUD approval or implementation of these categories of activities and policy documents does not require environmental review, because they do not alter physical conditions in a manner or to an extent that would require review under NEPA or the other laws and authorities cited at § 50.4.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.19(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "a7e03851-9845-57ef-9216-1821e73392c4"
+      },
+      {
+        "condition_id": "hud-condition-728e726086ba",
+        "condition_text": "The activities and related approvals of policy documents listed in paragraphs (b) and (c) of this section are not subject to the individual compliance requirements of the Federal laws and authorities cited in § 50.4, unless otherwise indicated below. These activities and approvals of policy documents are also categorically excluded from the EA required by NEPA except in extraordinary circumstances (§ 50.20(b)). HUD approval or implementation of these categories of activities and policy documents does not require environmental review, because they do not alter physical conditions in a manner or to an extent that would require review under NEPA or the other laws and authorities cited at § 50.4.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.19(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "16ca764a-d743-56cd-a3e0-c4459f2cfe9a"
+      },
+      {
+        "condition_id": "hud-condition-728e726086ba",
+        "condition_text": "The activities and related approvals of policy documents listed in paragraphs (b) and (c) of this section are not subject to the individual compliance requirements of the Federal laws and authorities cited in § 50.4, unless otherwise indicated below. These activities and approvals of policy documents are also categorically excluded from the EA required by NEPA except in extraordinary circumstances (§ 50.20(b)). HUD approval or implementation of these categories of activities and policy documents does not require environmental review, because they do not alter physical conditions in a manner or to an extent that would require review under NEPA or the other laws and authorities cited at § 50.4.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.19(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "9c671fc1-d8b0-5258-8f96-2271d5622c5e"
+      },
+      {
+        "condition_id": "hud-condition-728e726086ba",
+        "condition_text": "The activities and related approvals of policy documents listed in paragraphs (b) and (c) of this section are not subject to the individual compliance requirements of the Federal laws and authorities cited in § 50.4, unless otherwise indicated below. These activities and approvals of policy documents are also categorically excluded from the EA required by NEPA except in extraordinary circumstances (§ 50.20(b)). HUD approval or implementation of these categories of activities and policy documents does not require environmental review, because they do not alter physical conditions in a manner or to an extent that would require review under NEPA or the other laws and authorities cited at § 50.4.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.19(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "f8940f09-56a9-5db7-9bb8-51bdf7b6682b"
+      },
+      {
+        "condition_id": "hud-condition-728e726086ba",
+        "condition_text": "The activities and related approvals of policy documents listed in paragraphs (b) and (c) of this section are not subject to the individual compliance requirements of the Federal laws and authorities cited in § 50.4, unless otherwise indicated below. These activities and approvals of policy documents are also categorically excluded from the EA required by NEPA except in extraordinary circumstances (§ 50.20(b)). HUD approval or implementation of these categories of activities and policy documents does not require environmental review, because they do not alter physical conditions in a manner or to an extent that would require review under NEPA or the other laws and authorities cited at § 50.4.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.19(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "8336d30f-f63b-57f0-bb95-0cbda6ff7b65"
+      },
+      {
+        "condition_id": "hud-condition-728e726086ba",
+        "condition_text": "The activities and related approvals of policy documents listed in paragraphs (b) and (c) of this section are not subject to the individual compliance requirements of the Federal laws and authorities cited in § 50.4, unless otherwise indicated below. These activities and approvals of policy documents are also categorically excluded from the EA required by NEPA except in extraordinary circumstances (§ 50.20(b)). HUD approval or implementation of these categories of activities and policy documents does not require environmental review, because they do not alter physical conditions in a manner or to an extent that would require review under NEPA or the other laws and authorities cited at § 50.4.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.19(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "7ca19ee3-be3d-595c-b962-9194a213617d"
+      },
+      {
+        "condition_id": "hud-condition-728e726086ba",
+        "condition_text": "The activities and related approvals of policy documents listed in paragraphs (b) and (c) of this section are not subject to the individual compliance requirements of the Federal laws and authorities cited in § 50.4, unless otherwise indicated below. These activities and approvals of policy documents are also categorically excluded from the EA required by NEPA except in extraordinary circumstances (§ 50.20(b)). HUD approval or implementation of these categories of activities and policy documents does not require environmental review, because they do not alter physical conditions in a manner or to an extent that would require review under NEPA or the other laws and authorities cited at § 50.4.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.19(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "741bcf65-1cce-5468-9993-918a9d215ca5"
+      },
+      {
+        "condition_id": "hud-condition-728e726086ba",
+        "condition_text": "The activities and related approvals of policy documents listed in paragraphs (b) and (c) of this section are not subject to the individual compliance requirements of the Federal laws and authorities cited in § 50.4, unless otherwise indicated below. These activities and approvals of policy documents are also categorically excluded from the EA required by NEPA except in extraordinary circumstances (§ 50.20(b)). HUD approval or implementation of these categories of activities and policy documents does not require environmental review, because they do not alter physical conditions in a manner or to an extent that would require review under NEPA or the other laws and authorities cited at § 50.4.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.19(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "fa6cb4cd-c8c5-52ae-850c-cabd215d163d"
+      },
+      {
+        "condition_id": "hud-condition-728e726086ba",
+        "condition_text": "The activities and related approvals of policy documents listed in paragraphs (b) and (c) of this section are not subject to the individual compliance requirements of the Federal laws and authorities cited in § 50.4, unless otherwise indicated below. These activities and approvals of policy documents are also categorically excluded from the EA required by NEPA except in extraordinary circumstances (§ 50.20(b)). HUD approval or implementation of these categories of activities and policy documents does not require environmental review, because they do not alter physical conditions in a manner or to an extent that would require review under NEPA or the other laws and authorities cited at § 50.4.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.19(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "c822659b-caa3-5277-ad50-cc6fa9261a13"
+      },
+      {
+        "condition_id": "hud-condition-728e726086ba",
+        "condition_text": "The activities and related approvals of policy documents listed in paragraphs (b) and (c) of this section are not subject to the individual compliance requirements of the Federal laws and authorities cited in § 50.4, unless otherwise indicated below. These activities and approvals of policy documents are also categorically excluded from the EA required by NEPA except in extraordinary circumstances (§ 50.20(b)). HUD approval or implementation of these categories of activities and policy documents does not require environmental review, because they do not alter physical conditions in a manner or to an extent that would require review under NEPA or the other laws and authorities cited at § 50.4.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.19(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "bc946486-edaa-5747-9709-f76d84b041ab"
+      },
+      {
+        "condition_id": "hud-condition-728e726086ba",
+        "condition_text": "The activities and related approvals of policy documents listed in paragraphs (b) and (c) of this section are not subject to the individual compliance requirements of the Federal laws and authorities cited in § 50.4, unless otherwise indicated below. These activities and approvals of policy documents are also categorically excluded from the EA required by NEPA except in extraordinary circumstances (§ 50.20(b)). HUD approval or implementation of these categories of activities and policy documents does not require environmental review, because they do not alter physical conditions in a manner or to an extent that would require review under NEPA or the other laws and authorities cited at § 50.4.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.19(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "3f6468e7-9495-5147-be23-c054be1dabbc"
+      },
+      {
+        "condition_id": "hud-condition-728e726086ba",
+        "condition_text": "The activities and related approvals of policy documents listed in paragraphs (b) and (c) of this section are not subject to the individual compliance requirements of the Federal laws and authorities cited in § 50.4, unless otherwise indicated below. These activities and approvals of policy documents are also categorically excluded from the EA required by NEPA except in extraordinary circumstances (§ 50.20(b)). HUD approval or implementation of these categories of activities and policy documents does not require environmental review, because they do not alter physical conditions in a manner or to an extent that would require review under NEPA or the other laws and authorities cited at § 50.4.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.19(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "e78e3fe6-f920-5336-bc07-4bbef5235dba"
+      },
+      {
+        "condition_id": "hud-condition-728e726086ba",
+        "condition_text": "The activities and related approvals of policy documents listed in paragraphs (b) and (c) of this section are not subject to the individual compliance requirements of the Federal laws and authorities cited in § 50.4, unless otherwise indicated below. These activities and approvals of policy documents are also categorically excluded from the EA required by NEPA except in extraordinary circumstances (§ 50.20(b)). HUD approval or implementation of these categories of activities and policy documents does not require environmental review, because they do not alter physical conditions in a manner or to an extent that would require review under NEPA or the other laws and authorities cited at § 50.4.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.19(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "71e616e4-4aa1-5b91-b2ec-263cad1b2a03"
+      },
+      {
+        "condition_id": "hud-condition-728e726086ba",
+        "condition_text": "The activities and related approvals of policy documents listed in paragraphs (b) and (c) of this section are not subject to the individual compliance requirements of the Federal laws and authorities cited in § 50.4, unless otherwise indicated below. These activities and approvals of policy documents are also categorically excluded from the EA required by NEPA except in extraordinary circumstances (§ 50.20(b)). HUD approval or implementation of these categories of activities and policy documents does not require environmental review, because they do not alter physical conditions in a manner or to an extent that would require review under NEPA or the other laws and authorities cited at § 50.4.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.19(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "9a66168b-9b55-564f-b9d0-89135e887353"
+      },
+      {
+        "condition_id": "hud-condition-728e726086ba",
+        "condition_text": "The activities and related approvals of policy documents listed in paragraphs (b) and (c) of this section are not subject to the individual compliance requirements of the Federal laws and authorities cited in § 50.4, unless otherwise indicated below. These activities and approvals of policy documents are also categorically excluded from the EA required by NEPA except in extraordinary circumstances (§ 50.20(b)). HUD approval or implementation of these categories of activities and policy documents does not require environmental review, because they do not alter physical conditions in a manner or to an extent that would require review under NEPA or the other laws and authorities cited at § 50.4.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.19(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "303162ac-59f7-5b55-8e2f-180b8af7b2b0"
+      },
+      {
+        "condition_id": "hud-condition-728e726086ba",
+        "condition_text": "The activities and related approvals of policy documents listed in paragraphs (b) and (c) of this section are not subject to the individual compliance requirements of the Federal laws and authorities cited in § 50.4, unless otherwise indicated below. These activities and approvals of policy documents are also categorically excluded from the EA required by NEPA except in extraordinary circumstances (§ 50.20(b)). HUD approval or implementation of these categories of activities and policy documents does not require environmental review, because they do not alter physical conditions in a manner or to an extent that would require review under NEPA or the other laws and authorities cited at § 50.4.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.19(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "71bfbb4b-5627-5cb7-8c10-676ffd5d3059"
+      },
+      {
+        "condition_id": "hud-condition-728e726086ba",
+        "condition_text": "The activities and related approvals of policy documents listed in paragraphs (b) and (c) of this section are not subject to the individual compliance requirements of the Federal laws and authorities cited in § 50.4, unless otherwise indicated below. These activities and approvals of policy documents are also categorically excluded from the EA required by NEPA except in extraordinary circumstances (§ 50.20(b)). HUD approval or implementation of these categories of activities and policy documents does not require environmental review, because they do not alter physical conditions in a manner or to an extent that would require review under NEPA or the other laws and authorities cited at § 50.4.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.19(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "9d468c00-1d79-5899-af45-9e9c1b9c4b38"
+      },
+      {
+        "condition_id": "hud-condition-728e726086ba",
+        "condition_text": "The activities and related approvals of policy documents listed in paragraphs (b) and (c) of this section are not subject to the individual compliance requirements of the Federal laws and authorities cited in § 50.4, unless otherwise indicated below. These activities and approvals of policy documents are also categorically excluded from the EA required by NEPA except in extraordinary circumstances (§ 50.20(b)). HUD approval or implementation of these categories of activities and policy documents does not require environmental review, because they do not alter physical conditions in a manner or to an extent that would require review under NEPA or the other laws and authorities cited at § 50.4.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.19(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "aa591502-477b-5189-80a9-438f40b20d11"
+      },
+      {
+        "condition_id": "hud-condition-728e726086ba",
+        "condition_text": "The activities and related approvals of policy documents listed in paragraphs (b) and (c) of this section are not subject to the individual compliance requirements of the Federal laws and authorities cited in § 50.4, unless otherwise indicated below. These activities and approvals of policy documents are also categorically excluded from the EA required by NEPA except in extraordinary circumstances (§ 50.20(b)). HUD approval or implementation of these categories of activities and policy documents does not require environmental review, because they do not alter physical conditions in a manner or to an extent that would require review under NEPA or the other laws and authorities cited at § 50.4.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.19(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "76d25144-97e2-5970-9c32-dc1dba572107"
+      },
+      {
+        "condition_id": "hud-condition-728e726086ba",
+        "condition_text": "The activities and related approvals of policy documents listed in paragraphs (b) and (c) of this section are not subject to the individual compliance requirements of the Federal laws and authorities cited in § 50.4, unless otherwise indicated below. These activities and approvals of policy documents are also categorically excluded from the EA required by NEPA except in extraordinary circumstances (§ 50.20(b)). HUD approval or implementation of these categories of activities and policy documents does not require environmental review, because they do not alter physical conditions in a manner or to an extent that would require review under NEPA or the other laws and authorities cited at § 50.4.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.19(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "f2f4ff5f-d337-585c-867d-e1d027e3fc00"
+      },
+      {
+        "condition_id": "hud-condition-3b3e913cfd6b",
+        "condition_text": "They are not excluded from individual compliance requirements of other environmental statutes, Executive orders, and HUD standards cited in § 50.4, where appropriate.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "a49fc1c5-8798-5862-84d3-607d9af1f044"
+      },
+      {
+        "condition_id": "hud-condition-3b3e913cfd6b",
+        "condition_text": "They are not excluded from individual compliance requirements of other environmental statutes, Executive orders, and HUD standards cited in § 50.4, where appropriate.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "a3cc04f8-b91c-51c0-9cd2-24d6aed4eed1"
+      },
+      {
+        "condition_id": "hud-condition-3b3e913cfd6b",
+        "condition_text": "They are not excluded from individual compliance requirements of other environmental statutes, Executive orders, and HUD standards cited in § 50.4, where appropriate.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "c11966b2-0ade-5183-aa0e-d175bf805aff"
+      },
+      {
+        "condition_id": "hud-condition-3b3e913cfd6b",
+        "condition_text": "They are not excluded from individual compliance requirements of other environmental statutes, Executive orders, and HUD standards cited in § 50.4, where appropriate.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "adc177a3-2d00-5869-a8bc-c5c49bdee306"
+      },
+      {
+        "condition_id": "hud-condition-3b3e913cfd6b",
+        "condition_text": "They are not excluded from individual compliance requirements of other environmental statutes, Executive orders, and HUD standards cited in § 50.4, where appropriate.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "a266f7de-cc92-5f59-9baa-efdfaea732ca"
+      },
+      {
+        "condition_id": "hud-condition-3b3e913cfd6b",
+        "condition_text": "They are not excluded from individual compliance requirements of other environmental statutes, Executive orders, and HUD standards cited in § 50.4, where appropriate.",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "e7c9e485-9486-57d2-a4e7-f4ee86d68e5a"
+      }
+    ],
+    "exclusion_details": [
+      {
+        "display_title": "50.19(b)(1)",
+        "header": "24 CFR 50.19(b)(1)",
+        "section_header": "§ 50.19 Categorical exclusions not subject to the Federal laws and authorities cited in § 50.4. (b) Activities.",
+        "section_header_id": "header-50-19-categorical-exclusions-not-subject-to-the-federal-laws-and-authorities-cited-in-50-4-b-activities",
+        "source_exclusion_id": "05198057-bf36-5a1a-8ada-cc0338f5b6da",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.19#p-50.19(b)(1)"
+      },
+      {
+        "display_title": "50.19(b)(2)",
+        "header": "24 CFR 50.19(b)(2)",
+        "section_header": "§ 50.19 Categorical exclusions not subject to the Federal laws and authorities cited in § 50.4. (b) Activities.",
+        "section_header_id": "header-50-19-categorical-exclusions-not-subject-to-the-federal-laws-and-authorities-cited-in-50-4-b-activities",
+        "source_exclusion_id": "ce6c78c2-24bc-5ef7-b285-bd1b0ed05bcb",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.19#p-50.19(b)(2)"
+      },
+      {
+        "display_title": "50.19(b)(3)",
+        "header": "24 CFR 50.19(b)(3)",
+        "section_header": "§ 50.19 Categorical exclusions not subject to the Federal laws and authorities cited in § 50.4. (b) Activities.",
+        "section_header_id": "header-50-19-categorical-exclusions-not-subject-to-the-federal-laws-and-authorities-cited-in-50-4-b-activities",
+        "source_exclusion_id": "6f59ef26-5782-5045-b7d6-336504054119",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.19#p-50.19(b)(3)"
+      },
+      {
+        "display_title": "50.19(b)(4)",
+        "header": "24 CFR 50.19(b)(4)",
+        "section_header": "§ 50.19 Categorical exclusions not subject to the Federal laws and authorities cited in § 50.4. (b) Activities.",
+        "section_header_id": "header-50-19-categorical-exclusions-not-subject-to-the-federal-laws-and-authorities-cited-in-50-4-b-activities",
+        "source_exclusion_id": "f11c0144-dada-53a0-ac0e-f6ea5454cc79",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.19#p-50.19(b)(4)"
+      },
+      {
+        "display_title": "50.19(b)(5)",
+        "header": "24 CFR 50.19(b)(5)",
+        "section_header": "§ 50.19 Categorical exclusions not subject to the Federal laws and authorities cited in § 50.4. (b) Activities.",
+        "section_header_id": "header-50-19-categorical-exclusions-not-subject-to-the-federal-laws-and-authorities-cited-in-50-4-b-activities",
+        "source_exclusion_id": "f3bcea47-20cd-58b1-8453-4bd6408cf928",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.19#p-50.19(b)(5)"
+      },
+      {
+        "display_title": "50.19(b)(6)",
+        "header": "24 CFR 50.19(b)(6)",
+        "section_header": "§ 50.19 Categorical exclusions not subject to the Federal laws and authorities cited in § 50.4. (b) Activities.",
+        "section_header_id": "header-50-19-categorical-exclusions-not-subject-to-the-federal-laws-and-authorities-cited-in-50-4-b-activities",
+        "source_exclusion_id": "d7923fdc-bd50-52a5-a822-d13bb62a596f",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.19#p-50.19(b)(6)"
+      },
+      {
+        "display_title": "50.19(b)(7)",
+        "header": "24 CFR 50.19(b)(7)",
+        "section_header": "§ 50.19 Categorical exclusions not subject to the Federal laws and authorities cited in § 50.4. (b) Activities.",
+        "section_header_id": "header-50-19-categorical-exclusions-not-subject-to-the-federal-laws-and-authorities-cited-in-50-4-b-activities",
+        "source_exclusion_id": "13d8139d-d1fa-58f5-b584-e5708ba790a4",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.19#p-50.19(b)(7)"
+      },
+      {
+        "display_title": "50.19(b)(8)",
+        "header": "24 CFR 50.19(b)(8)",
+        "section_header": "§ 50.19 Categorical exclusions not subject to the Federal laws and authorities cited in § 50.4. (b) Activities.",
+        "section_header_id": "header-50-19-categorical-exclusions-not-subject-to-the-federal-laws-and-authorities-cited-in-50-4-b-activities",
+        "source_exclusion_id": "d0bd4f3d-7c22-5186-ac7d-5c54993b94c4",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.19#p-50.19(b)(8)"
+      },
+      {
+        "display_title": "50.19(b)(9)",
+        "header": "24 CFR 50.19(b)(9)",
+        "section_header": "§ 50.19 Categorical exclusions not subject to the Federal laws and authorities cited in § 50.4. (b) Activities.",
+        "section_header_id": "header-50-19-categorical-exclusions-not-subject-to-the-federal-laws-and-authorities-cited-in-50-4-b-activities",
+        "source_exclusion_id": "825b73b1-e087-5310-b248-693c7103153d",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.19#p-50.19(b)(9)"
+      },
+      {
+        "display_title": "50.19(b)(10)",
+        "header": "24 CFR 50.19(b)(10)",
+        "section_header": "§ 50.19 Categorical exclusions not subject to the Federal laws and authorities cited in § 50.4. (b) Activities.",
+        "section_header_id": "header-50-19-categorical-exclusions-not-subject-to-the-federal-laws-and-authorities-cited-in-50-4-b-activities",
+        "source_exclusion_id": "bc4bcbb7-3a94-5de5-a020-4a0b05697e40",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.19#p-50.19(b)(10)"
+      },
+      {
+        "display_title": "50.19(b)(11)",
+        "header": "24 CFR 50.19(b)(11)",
+        "section_header": "§ 50.19 Categorical exclusions not subject to the Federal laws and authorities cited in § 50.4. (b) Activities.",
+        "section_header_id": "header-50-19-categorical-exclusions-not-subject-to-the-federal-laws-and-authorities-cited-in-50-4-b-activities",
+        "source_exclusion_id": "a7e03851-9845-57ef-9216-1821e73392c4",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.19#p-50.19(b)(11)"
+      },
+      {
+        "display_title": "50.19(b)(12)",
+        "header": "24 CFR 50.19(b)(12)",
+        "section_header": "§ 50.19 Categorical exclusions not subject to the Federal laws and authorities cited in § 50.4. (b) Activities.",
+        "section_header_id": "header-50-19-categorical-exclusions-not-subject-to-the-federal-laws-and-authorities-cited-in-50-4-b-activities",
+        "source_exclusion_id": "16ca764a-d743-56cd-a3e0-c4459f2cfe9a",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.19#p-50.19(b)(12)"
+      },
+      {
+        "display_title": "50.19(b)(13)",
+        "header": "24 CFR 50.19(b)(13)",
+        "section_header": "§ 50.19 Categorical exclusions not subject to the Federal laws and authorities cited in § 50.4. (b) Activities.",
+        "section_header_id": "header-50-19-categorical-exclusions-not-subject-to-the-federal-laws-and-authorities-cited-in-50-4-b-activities",
+        "source_exclusion_id": "9c671fc1-d8b0-5258-8f96-2271d5622c5e",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.19#p-50.19(b)(13)"
+      },
+      {
+        "display_title": "50.19(b)(14)",
+        "header": "24 CFR 50.19(b)(14)",
+        "section_header": "§ 50.19 Categorical exclusions not subject to the Federal laws and authorities cited in § 50.4. (b) Activities.",
+        "section_header_id": "header-50-19-categorical-exclusions-not-subject-to-the-federal-laws-and-authorities-cited-in-50-4-b-activities",
+        "source_exclusion_id": "f8940f09-56a9-5db7-9bb8-51bdf7b6682b",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.19#p-50.19(b)(14)"
+      },
+      {
+        "display_title": "50.19(b)(15)",
+        "header": "24 CFR 50.19(b)(15)",
+        "section_header": "§ 50.19 Categorical exclusions not subject to the Federal laws and authorities cited in § 50.4. (b) Activities.",
+        "section_header_id": "header-50-19-categorical-exclusions-not-subject-to-the-federal-laws-and-authorities-cited-in-50-4-b-activities",
+        "source_exclusion_id": "8336d30f-f63b-57f0-bb95-0cbda6ff7b65",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.19#p-50.19(b)(15)"
+      },
+      {
+        "display_title": "50.19(b)(16)",
+        "header": "24 CFR 50.19(b)(16)",
+        "section_header": "§ 50.19 Categorical exclusions not subject to the Federal laws and authorities cited in § 50.4. (b) Activities.",
+        "section_header_id": "header-50-19-categorical-exclusions-not-subject-to-the-federal-laws-and-authorities-cited-in-50-4-b-activities",
+        "source_exclusion_id": "7ca19ee3-be3d-595c-b962-9194a213617d",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.19#p-50.19(b)(16)"
+      },
+      {
+        "display_title": "50.19(b)(17)",
+        "header": "24 CFR 50.19(b)(17)",
+        "section_header": "§ 50.19 Categorical exclusions not subject to the Federal laws and authorities cited in § 50.4. (b) Activities.",
+        "section_header_id": "header-50-19-categorical-exclusions-not-subject-to-the-federal-laws-and-authorities-cited-in-50-4-b-activities",
+        "source_exclusion_id": "741bcf65-1cce-5468-9993-918a9d215ca5",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.19#p-50.19(b)(17)"
+      },
+      {
+        "display_title": "50.19(b)(18)",
+        "header": "24 CFR 50.19(b)(18)",
+        "section_header": "§ 50.19 Categorical exclusions not subject to the Federal laws and authorities cited in § 50.4. (b) Activities.",
+        "section_header_id": "header-50-19-categorical-exclusions-not-subject-to-the-federal-laws-and-authorities-cited-in-50-4-b-activities",
+        "source_exclusion_id": "fa6cb4cd-c8c5-52ae-850c-cabd215d163d",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.19#p-50.19(b)(18)"
+      },
+      {
+        "display_title": "50.19(b)(19)",
+        "header": "24 CFR 50.19(b)(19)",
+        "section_header": "§ 50.19 Categorical exclusions not subject to the Federal laws and authorities cited in § 50.4. (b) Activities.",
+        "section_header_id": "header-50-19-categorical-exclusions-not-subject-to-the-federal-laws-and-authorities-cited-in-50-4-b-activities",
+        "source_exclusion_id": "c822659b-caa3-5277-ad50-cc6fa9261a13",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.19#p-50.19(b)(19)"
+      },
+      {
+        "display_title": "50.19(b)(20)",
+        "header": "24 CFR 50.19(b)(20)",
+        "section_header": "§ 50.19 Categorical exclusions not subject to the Federal laws and authorities cited in § 50.4. (b) Activities.",
+        "section_header_id": "header-50-19-categorical-exclusions-not-subject-to-the-federal-laws-and-authorities-cited-in-50-4-b-activities",
+        "source_exclusion_id": "bc946486-edaa-5747-9709-f76d84b041ab",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.19#p-50.19(b)(20)"
+      },
+      {
+        "display_title": "50.19(b)(21)",
+        "header": "24 CFR 50.19(b)(21)",
+        "section_header": "§ 50.19 Categorical exclusions not subject to the Federal laws and authorities cited in § 50.4. (b) Activities.",
+        "section_header_id": "header-50-19-categorical-exclusions-not-subject-to-the-federal-laws-and-authorities-cited-in-50-4-b-activities",
+        "source_exclusion_id": "3f6468e7-9495-5147-be23-c054be1dabbc",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.19#p-50.19(b)(21)"
+      },
+      {
+        "display_title": "50.19(b)(22)",
+        "header": "24 CFR 50.19(b)(22)",
+        "section_header": "§ 50.19 Categorical exclusions not subject to the Federal laws and authorities cited in § 50.4. (b) Activities.",
+        "section_header_id": "header-50-19-categorical-exclusions-not-subject-to-the-federal-laws-and-authorities-cited-in-50-4-b-activities",
+        "source_exclusion_id": "e78e3fe6-f920-5336-bc07-4bbef5235dba",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.19#p-50.19(b)(22)"
+      },
+      {
+        "display_title": "50.19(b)(23)",
+        "header": "24 CFR 50.19(b)(23)",
+        "section_header": "§ 50.19 Categorical exclusions not subject to the Federal laws and authorities cited in § 50.4. (b) Activities.",
+        "section_header_id": "header-50-19-categorical-exclusions-not-subject-to-the-federal-laws-and-authorities-cited-in-50-4-b-activities",
+        "source_exclusion_id": "71e616e4-4aa1-5b91-b2ec-263cad1b2a03",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.19#p-50.19(b)(23)"
+      },
+      {
+        "display_title": "50.19(b)(24)",
+        "header": "24 CFR 50.19(b)(24)",
+        "section_header": "§ 50.19 Categorical exclusions not subject to the Federal laws and authorities cited in § 50.4. (b) Activities.",
+        "section_header_id": "header-50-19-categorical-exclusions-not-subject-to-the-federal-laws-and-authorities-cited-in-50-4-b-activities",
+        "source_exclusion_id": "9a66168b-9b55-564f-b9d0-89135e887353",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.19#p-50.19(b)(24)"
+      },
+      {
+        "display_title": "50.19(c)(1)",
+        "header": "24 CFR 50.19(c)(1)",
+        "section_header": "§ 50.19 Categorical exclusions not subject to the Federal laws and authorities cited in § 50.4. (c) Approval of policy documents.",
+        "section_header_id": "header-50-19-categorical-exclusions-not-subject-to-the-federal-laws-and-authorities-cited-in-50-4-c-approval-of-policy-documents",
+        "source_exclusion_id": "303162ac-59f7-5b55-8e2f-180b8af7b2b0",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.19#p-50.19(c)(1)"
+      },
+      {
+        "display_title": "50.19(c)(2)",
+        "header": "24 CFR 50.19(c)(2)",
+        "section_header": "§ 50.19 Categorical exclusions not subject to the Federal laws and authorities cited in § 50.4. (c) Approval of policy documents.",
+        "section_header_id": "header-50-19-categorical-exclusions-not-subject-to-the-federal-laws-and-authorities-cited-in-50-4-c-approval-of-policy-documents",
+        "source_exclusion_id": "71bfbb4b-5627-5cb7-8c10-676ffd5d3059",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.19#p-50.19(c)(2)"
+      },
+      {
+        "display_title": "50.19(c)(3)",
+        "header": "24 CFR 50.19(c)(3)",
+        "section_header": "§ 50.19 Categorical exclusions not subject to the Federal laws and authorities cited in § 50.4. (c) Approval of policy documents.",
+        "section_header_id": "header-50-19-categorical-exclusions-not-subject-to-the-federal-laws-and-authorities-cited-in-50-4-c-approval-of-policy-documents",
+        "source_exclusion_id": "9d468c00-1d79-5899-af45-9e9c1b9c4b38",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.19#p-50.19(c)(3)"
+      },
+      {
+        "display_title": "50.19(c)(4)",
+        "header": "24 CFR 50.19(c)(4)",
+        "section_header": "§ 50.19 Categorical exclusions not subject to the Federal laws and authorities cited in § 50.4. (c) Approval of policy documents.",
+        "section_header_id": "header-50-19-categorical-exclusions-not-subject-to-the-federal-laws-and-authorities-cited-in-50-4-c-approval-of-policy-documents",
+        "source_exclusion_id": "aa591502-477b-5189-80a9-438f40b20d11",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.19#p-50.19(c)(4)"
+      },
+      {
+        "display_title": "50.19(c)(5)",
+        "header": "24 CFR 50.19(c)(5)",
+        "section_header": "§ 50.19 Categorical exclusions not subject to the Federal laws and authorities cited in § 50.4. (c) Approval of policy documents.",
+        "section_header_id": "header-50-19-categorical-exclusions-not-subject-to-the-federal-laws-and-authorities-cited-in-50-4-c-approval-of-policy-documents",
+        "source_exclusion_id": "76d25144-97e2-5970-9c32-dc1dba572107",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.19#p-50.19(c)(5)"
+      },
+      {
+        "display_title": "50.19(c)(6)",
+        "header": "24 CFR 50.19(c)(6)",
+        "section_header": "§ 50.19 Categorical exclusions not subject to the Federal laws and authorities cited in § 50.4. (c) Approval of policy documents.",
+        "section_header_id": "header-50-19-categorical-exclusions-not-subject-to-the-federal-laws-and-authorities-cited-in-50-4-c-approval-of-policy-documents",
+        "source_exclusion_id": "f2f4ff5f-d337-585c-867d-e1d027e3fc00",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.19#p-50.19(c)(6)"
+      },
+      {
+        "display_title": "50.20(a)(1)",
+        "header": "24 CFR 50.20(a)(1)",
+        "section_header": "§ 50.20 Categorical exclusions subject to the Federal laws and authorities cited in § 50.4.",
+        "section_header_id": "header-50-20-categorical-exclusions-subject-to-the-federal-laws-and-authorities-cited-in-50-4",
+        "source_exclusion_id": "a49fc1c5-8798-5862-84d3-607d9af1f044",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.20#p-50.20(a)(1)"
+      },
+      {
+        "display_title": "50.20(a)(2)",
+        "header": "24 CFR 50.20(a)(2)",
+        "section_header": "§ 50.20 Categorical exclusions subject to the Federal laws and authorities cited in § 50.4.",
+        "section_header_id": "header-50-20-categorical-exclusions-subject-to-the-federal-laws-and-authorities-cited-in-50-4",
+        "source_exclusion_id": "a3cc04f8-b91c-51c0-9cd2-24d6aed4eed1",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.20#p-50.20(a)(2)"
+      },
+      {
+        "display_title": "50.20(a)(3)",
+        "header": "24 CFR 50.20(a)(3)",
+        "section_header": "§ 50.20 Categorical exclusions subject to the Federal laws and authorities cited in § 50.4.",
+        "section_header_id": "header-50-20-categorical-exclusions-subject-to-the-federal-laws-and-authorities-cited-in-50-4",
+        "source_exclusion_id": "c11966b2-0ade-5183-aa0e-d175bf805aff",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.20#p-50.20(a)(3)"
+      },
+      {
+        "display_title": "50.20(a)(4)",
+        "header": "24 CFR 50.20(a)(4)",
+        "section_header": "§ 50.20 Categorical exclusions subject to the Federal laws and authorities cited in § 50.4.",
+        "section_header_id": "header-50-20-categorical-exclusions-subject-to-the-federal-laws-and-authorities-cited-in-50-4",
+        "source_exclusion_id": "adc177a3-2d00-5869-a8bc-c5c49bdee306",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.20#p-50.20(a)(4)"
+      },
+      {
+        "display_title": "50.20(a)(5)",
+        "header": "24 CFR 50.20(a)(5)",
+        "section_header": "§ 50.20 Categorical exclusions subject to the Federal laws and authorities cited in § 50.4.",
+        "section_header_id": "header-50-20-categorical-exclusions-subject-to-the-federal-laws-and-authorities-cited-in-50-4",
+        "source_exclusion_id": "a266f7de-cc92-5f59-9baa-efdfaea732ca",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.20#p-50.20(a)(5)"
+      },
+      {
+        "display_title": "50.20(a)(6)",
+        "header": "24 CFR 50.20(a)(6)",
+        "section_header": "§ 50.20 Categorical exclusions subject to the Federal laws and authorities cited in § 50.4.",
+        "section_header_id": "header-50-20-categorical-exclusions-subject-to-the-federal-laws-and-authorities-cited-in-50-4",
+        "source_exclusion_id": "e7c9e485-9486-57d2-a4e7-f4ee86d68e5a",
+        "source_url": "https://www.ecfr.gov/current/title-24/section-50.20#p-50.20(a)(6)"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": [
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "05198057-bf36-5a1a-8ada-cc0338f5b6da"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "05198057-bf36-5a1a-8ada-cc0338f5b6da"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "ce6c78c2-24bc-5ef7-b285-bd1b0ed05bcb"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "ce6c78c2-24bc-5ef7-b285-bd1b0ed05bcb"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "6f59ef26-5782-5045-b7d6-336504054119"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "6f59ef26-5782-5045-b7d6-336504054119"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "f11c0144-dada-53a0-ac0e-f6ea5454cc79"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "f11c0144-dada-53a0-ac0e-f6ea5454cc79"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "f3bcea47-20cd-58b1-8453-4bd6408cf928"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "f3bcea47-20cd-58b1-8453-4bd6408cf928"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "d7923fdc-bd50-52a5-a822-d13bb62a596f"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "d7923fdc-bd50-52a5-a822-d13bb62a596f"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "13d8139d-d1fa-58f5-b584-e5708ba790a4"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "13d8139d-d1fa-58f5-b584-e5708ba790a4"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "d0bd4f3d-7c22-5186-ac7d-5c54993b94c4"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "d0bd4f3d-7c22-5186-ac7d-5c54993b94c4"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "825b73b1-e087-5310-b248-693c7103153d"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "825b73b1-e087-5310-b248-693c7103153d"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "bc4bcbb7-3a94-5de5-a020-4a0b05697e40"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "bc4bcbb7-3a94-5de5-a020-4a0b05697e40"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "a7e03851-9845-57ef-9216-1821e73392c4"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "a7e03851-9845-57ef-9216-1821e73392c4"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "16ca764a-d743-56cd-a3e0-c4459f2cfe9a"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "16ca764a-d743-56cd-a3e0-c4459f2cfe9a"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "9c671fc1-d8b0-5258-8f96-2271d5622c5e"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "9c671fc1-d8b0-5258-8f96-2271d5622c5e"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "f8940f09-56a9-5db7-9bb8-51bdf7b6682b"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "f8940f09-56a9-5db7-9bb8-51bdf7b6682b"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "8336d30f-f63b-57f0-bb95-0cbda6ff7b65"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "8336d30f-f63b-57f0-bb95-0cbda6ff7b65"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "7ca19ee3-be3d-595c-b962-9194a213617d"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "7ca19ee3-be3d-595c-b962-9194a213617d"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "741bcf65-1cce-5468-9993-918a9d215ca5"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "741bcf65-1cce-5468-9993-918a9d215ca5"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "fa6cb4cd-c8c5-52ae-850c-cabd215d163d"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "fa6cb4cd-c8c5-52ae-850c-cabd215d163d"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "c822659b-caa3-5277-ad50-cc6fa9261a13"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "c822659b-caa3-5277-ad50-cc6fa9261a13"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "bc946486-edaa-5747-9709-f76d84b041ab"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "bc946486-edaa-5747-9709-f76d84b041ab"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "3f6468e7-9495-5147-be23-c054be1dabbc"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "3f6468e7-9495-5147-be23-c054be1dabbc"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "e78e3fe6-f920-5336-bc07-4bbef5235dba"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "e78e3fe6-f920-5336-bc07-4bbef5235dba"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "71e616e4-4aa1-5b91-b2ec-263cad1b2a03"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "71e616e4-4aa1-5b91-b2ec-263cad1b2a03"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "9a66168b-9b55-564f-b9d0-89135e887353"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "9a66168b-9b55-564f-b9d0-89135e887353"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "303162ac-59f7-5b55-8e2f-180b8af7b2b0"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "303162ac-59f7-5b55-8e2f-180b8af7b2b0"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "71bfbb4b-5627-5cb7-8c10-676ffd5d3059"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "71bfbb4b-5627-5cb7-8c10-676ffd5d3059"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "9d468c00-1d79-5899-af45-9e9c1b9c4b38"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "9d468c00-1d79-5899-af45-9e9c1b9c4b38"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "aa591502-477b-5189-80a9-438f40b20d11"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "aa591502-477b-5189-80a9-438f40b20d11"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "76d25144-97e2-5970-9c32-dc1dba572107"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "76d25144-97e2-5970-9c32-dc1dba572107"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "f2f4ff5f-d337-585c-867d-e1d027e3fc00"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "f2f4ff5f-d337-585c-867d-e1d027e3fc00"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "a49fc1c5-8798-5862-84d3-607d9af1f044"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "a49fc1c5-8798-5862-84d3-607d9af1f044"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "a3cc04f8-b91c-51c0-9cd2-24d6aed4eed1"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "a3cc04f8-b91c-51c0-9cd2-24d6aed4eed1"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "c11966b2-0ade-5183-aa0e-d175bf805aff"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "c11966b2-0ade-5183-aa0e-d175bf805aff"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "adc177a3-2d00-5869-a8bc-c5c49bdee306"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "adc177a3-2d00-5869-a8bc-c5c49bdee306"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "a266f7de-cc92-5f59-9baa-efdfaea732ca"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "a266f7de-cc92-5f59-9baa-efdfaea732ca"
+      },
+      {
+        "circumstance_text": "Where the responsible official determines that any proposed action identified below may have an environmental effect because of extraordinary circumstances (40 CFR 1508.4), the requirements for further review under NEPA shall apply (see paragraph (b) of this section).",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-a",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "e7c9e485-9486-57d2-a4e7-f4ee86d68e5a"
+      },
+      {
+        "circumstance_text": "For categorical exclusions having the potential for significant impact because of extraordinary circumstances, HUD must prepare an EA in accordance with subpart E. If it is evident without preparing an EA that an EIS is required pursuant to § 50.42, HUD should proceed directly to the preparation of an EIS in accordance with subpart F.",
+        "extraordinary_circumstance_id": "ec-hud-hud-part50-50-20-b",
+        "references": [
+          {
+            "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+            "document_date": "2026-11-12",
+            "locator": "24 CFR 50.20(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+          }
+        ],
+        "source_exclusion_id": "e7c9e485-9486-57d2-a4e7-f4ee86d68e5a"
+      }
+    ]
+  },
+  "published": {
+    "current_as_of": "2026-12-01",
+    "last_updated": "2024-04-23",
+    "version": "as of 2024-04-23"
+  },
+  "references": [
+    {
+      "citation": "24 CFR part 50, Protection and Enhancement of Environmental Quality (eCFR as of 2026-11-12)",
+      "document_date": "2026-11-12",
+      "role": "basis",
+      "source_kind": "regulation",
+      "url": "https://www.ecfr.gov/current/title-24/subtitle-A/part-50"
+    }
+  ],
+  "schema_version": "1.2"
+}

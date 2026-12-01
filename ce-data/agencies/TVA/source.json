@@ -1,0 +1,3179 @@
+{
+  "adopted_categorical_exclusions": [
+    {
+      "adopted_from_agency": "U.S. Department of Energy",
+      "adopted_from_agency_abbreviation": "DOE",
+      "adopted_from_citation": "DOE NEPA Implementing Procedures (June 30, 2025), appendix B, B4.14; 10 CFR part 1021, subpart D, appendix B, B4.14",
+      "adopted_from_locator": "B4.14",
+      "adopted_from_source_exclusion_id": "08147749-e7f9-5dcc-88e7-2ac1fe5d0596",
+      "adopted_text": "Construction, operation, upgrade, or decommissioning of an electrochemical-battery or flywheel energy storage system within a previously disturbed or developed area or within a small (as discussed at section 5.4(b)(2)) area contiguous to a previously disturbed or developed area. Covered actions would be in accordance with applicable requirements (such as land use and zoning requirements) in the proposed project area and the integral elements listed at the start of this appendix and would incorporate appropriate safety standards (including the current National Fire Protection Association 855, Standard for the Installation of Stationary Energy Storage Systems), design and construction standards, control technologies, and best management practices.",
+      "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-10-20",
+      "adoption_notice_url": "https://www.federalregister.gov/documents/2026/01/14/2026-00564/notice-of-adoption-of-categorical-exclusions-under-section-109-of-the-national-environmental-policy",
+      "adoption_scope": "full",
+      "notes": "The notice says TVA will also review and apply DOE's integral elements (appendix B of DOE's procedures) and DOE's definitions of \"previously disturbed or developed,\" \"small,\" and \"small-scale\" when using this CE, and will document the review in a CE checklist. Adopted October 20, 2025; notice published January 14, 2026.",
+      "references": [
+        {
+          "citation": "91 FR 1597 (Jan. 14, 2026), Notice of Adoption of Categorical Exclusions Under Section 109 of the National Environmental Policy Act",
+          "document_date": "2026-01-14",
+          "role": "adoption",
+          "source_kind": "adoption_notice",
+          "url": "https://www.federalregister.gov/documents/2026/01/14/2026-00564/notice-of-adoption-of-categorical-exclusions-under-section-109-of-the-national-environmental-policy"
+        }
+      ],
+      "source_exclusion_id": "4b43a8d3-4958-5af1-a189-b51215c85dff"
+    },
+    {
+      "adopted_from_agency": "U.S. Department of Energy",
+      "adopted_from_agency_abbreviation": "DOE",
+      "adopted_from_citation": "DOE NEPA Implementing Procedures (June 30, 2025), appendix B, B5.5; 10 CFR part 1021, subpart D, appendix B, B5.5",
+      "adopted_from_locator": "B5.5",
+      "adopted_from_source_exclusion_id": "e6e539d8-64ef-50e3-ac05-5ed3b24c2513",
+      "adopted_text": "Construction and subsequent operation of short (generally less than 20 miles in length) pipeline segments conveying materials (such as air, brine, carbon dioxide, geothermal system fluids, hydrogen gas, natural gas, nitrogen gas, oil, produced water, steam, and water) between existing source facilities and existing receiving facilities (such as facilities for use, reuse, transportation, storage, and refining), provided that the pipeline segments are within previously disturbed or developed rights-of-way.",
+      "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-10-20",
+      "adoption_notice_url": "https://www.federalregister.gov/documents/2026/01/14/2026-00564/notice-of-adoption-of-categorical-exclusions-under-section-109-of-the-national-environmental-policy",
+      "adoption_scope": "full",
+      "notes": "The notice says TVA will also review and apply DOE's integral elements (appendix B of DOE's procedures) and DOE's definitions of \"previously disturbed or developed,\" \"small,\" and \"small-scale\" when using this CE, and will document the review in a CE checklist. Adopted October 20, 2025; notice published January 14, 2026.",
+      "references": [
+        {
+          "citation": "91 FR 1597 (Jan. 14, 2026), Notice of Adoption of Categorical Exclusions Under Section 109 of the National Environmental Policy Act",
+          "document_date": "2026-01-14",
+          "role": "adoption",
+          "source_kind": "adoption_notice",
+          "url": "https://www.federalregister.gov/documents/2026/01/14/2026-00564/notice-of-adoption-of-categorical-exclusions-under-section-109-of-the-national-environmental-policy"
+        }
+      ],
+      "source_exclusion_id": "f4d92c76-5d19-5363-9975-edca0a8d02ea"
+    },
+    {
+      "adopted_from_agency": "U.S. Department of Energy",
+      "adopted_from_agency_abbreviation": "DOE",
+      "adopted_from_citation": "DOE NEPA Implementing Procedures (June 30, 2025), appendix B, B6.9; 10 CFR part 1021, subpart D, appendix B, B6.9",
+      "adopted_from_locator": "B6.9",
+      "adopted_from_source_exclusion_id": "f2d53784-3871-5ce8-a5ca-cd4ab3b51ddc",
+      "adopted_text": "Small-scale temporary measures to reduce migration of contaminated groundwater, including the siting, construction, operation, and decommissioning of necessary facilities. These measures include, but are not limited to, pumping, treating, storing, and reinjecting water, by mobile units or facilities that are built and then removed at the end of the action.",
+      "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-10-20",
+      "adoption_notice_url": "https://www.federalregister.gov/documents/2026/01/14/2026-00564/notice-of-adoption-of-categorical-exclusions-under-section-109-of-the-national-environmental-policy",
+      "adoption_scope": "full",
+      "notes": "The notice says TVA will also review and apply DOE's integral elements (appendix B of DOE's procedures) and DOE's definitions of \"previously disturbed or developed,\" \"small,\" and \"small-scale\" when using this CE, and will document the review in a CE checklist. Adopted October 20, 2025; notice published January 14, 2026.",
+      "references": [
+        {
+          "citation": "91 FR 1597 (Jan. 14, 2026), Notice of Adoption of Categorical Exclusions Under Section 109 of the National Environmental Policy Act",
+          "document_date": "2026-01-14",
+          "role": "adoption",
+          "source_kind": "adoption_notice",
+          "url": "https://www.federalregister.gov/documents/2026/01/14/2026-00564/notice-of-adoption-of-categorical-exclusions-under-section-109-of-the-national-environmental-policy"
+        }
+      ],
+      "source_exclusion_id": "060581fc-b91c-5dc4-bc24-6e695c251571"
+    }
+  ],
+  "agency": {
+    "abbreviation": "TVA",
+    "legal_reference": {
+      "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+      "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+    },
+    "name": "Tennessee Valley Authority"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "Tennessee Valley Authority categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "Educational or informational activities undertaken by TVA alone or in conjunction with other agencies, public and private entities, or the general public.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 1",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-1"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 1",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "7a371f2a-66fd-537d-9359-9a7b1be8e931",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Technical and planning assistance provided to State, local and private organizations and entities.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 2",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-2"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 2",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "c3570281-6e83-59de-8227-c5960cb80630",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Personnel actions.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 3",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-3"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 3",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "0228be8a-ee33-5235-ae9b-d416cf0cca57",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Procurement actions.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 4",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-4"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 4",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "4b5eb68b-a838-5bbe-9dda-d974f6eb3cbd",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Accounting, auditing, financial reports and disbursement of funds.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 5",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-5"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 5",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "f59f7a90-ace9-5bd7-affa-ea6c86a17a01",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Contracts or agreements for the sale, purchase, or interchange of electricity.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 6",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-6"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 6",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "6fe60ca0-bdef-5f26-817d-406f5b860d61",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Administrative actions consisting solely of paperwork.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 7",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-7"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 7",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "69d33887-caaf-5841-9b4c-9c1efa79934f",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Communication, transportation, computer service and office services.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 8",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-8"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 8",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "49097d8f-0fff-5890-a8c7-acac3d381ed7",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Property protection activities that do not physically alter facilities or grounds, law enforcement and other legal activities.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 9",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-9"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 9",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "d6a2835b-ddf2-5bf9-993f-ce358c866ea0",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Emergency preparedness actions not involving the modification of existing facilities or grounds.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 10",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-10"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 10",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "0e9fd304-0315-50a4-b09b-ce7f2eadf7c1",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Minor actions to address threats to public health and safety, including, but not limited to, temporary prohibition of existing uses of TVA land or property, short-term closures of sites, and selective removal of trees that pose a hazard.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 11",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-11"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 11",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "f6aaf422-8f77-51d3-8285-1b62e3c058be",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Site characterization, data collection, inventory preparation, planning, monitoring, and other similar activities that have little to no physical impact.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 12",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-12"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 12",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "864c8154-7e17-5b55-aeda-6f1fe4a631d5",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Engineering and environmental studies that involve minor physical impacts, including but not limited to, geotechnical borings, dye-testing, installation of monitoring stations and groundwater test wells, and minor actions to facilitate access to a site.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 13",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-13"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 13",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "f9e60baf-a8e0-55da-9d8d-1e8209e469be",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Conducting or funding minor research, development and demonstration projects and programs.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 14",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-14"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 14",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "26b5bb52-ffc3-5a04-a9f1-c72662304cb7",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Construction of new transmission line infrastructure, including electric transmission lines generally no more than 10 miles in length and that require no more than 125 acres of new developed rights-of-way and no more than 1 mile of new access road construction outside the right-of-way; and/or construction of electric power substations or interconnection facilities, including switching stations, phase or voltage conversions, and support facilities that generally require the physical disturbance of no more than 10 acres.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 16",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-15"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 16",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "296cee8e-510b-59ca-8e51-f244efabde6f",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Routine modification, repair, and maintenance of, and minor upgrade of and addition to, existing transmission infrastructure, including the addition, retirement, and/or replacement of breakers, transformers, bushings, and relays; transmission line uprate, modification, reconductoring, and clearance resolution; and limited pole replacement. This exclusion also applies to improvements of existing access roads and construction of new access roads outside of the right-of-way that are generally no more than 1 mile in length.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 17",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-16"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 17",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "47b0ab27-a62b-5e86-a3aa-b3b804444cb1",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Construction, modification and operation of communication facilities and/or equipment, including power line carriers, insulated overhead ground wires/fiber optic cables, devices for electricity transmission control and monitoring, VHF radios, and microwaves and support towers.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 18",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-17"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 18",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "a231a712-c37f-5b37-b953-48f15f15a227",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Removal of conductors and structures, and/or the cessation of right-of-way vegetation management, when existing transmissions lines are retired; or the rebuilding of transmission lines within or contiguous to existing rights-of-way involving generally no more than 25 miles in length and no more than 125 acres of expansion of the existing right-of-way.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 19",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-18"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 19",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "2e8dcfdb-6b7b-5602-b71f-adf3a39a4665",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Purchase, conveyance, exchange, lease, license, and/or disposal of existing substations, substation equipment, switchyards, and/or transmission lines and rights-of-way and associated equipment between TVA and other utilities and/or customers.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 20",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-19"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 20",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "bc210c00-0759-58b5-b650-8bfb6e845b2d",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Purchase or lease and subsequent operation of existing combustion turbine or combined-cycle plants for which there is existing adequate transmission and interconnection to the TVA transmission system and whose planned operation by TVA is within the normal operating levels of the purchased or leased facility.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 21",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-20"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 21",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "e24cd86e-0e0d-5f59-bce6-45b423734a54",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Development of dispersed recreation sites (generally not to exceed 10 acres in size) to support activities such as hunting, fishing, primitive camping, wildlife observation, hiking, and mountain biking. Actions include, but are not limited to, installation of guardrails, gates and signage, hardening and stabilization of sites, trail construction, and access improvements/controls.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 22",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-21"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 22",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "83f610b3-aba2-5216-afc3-302d8cb269de",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Development of public use areas that generally result in the physical disturbance of no more than 10 acres, including, but not limited to, construction of parking areas, campgrounds, stream access points, and day use areas.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 23",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-22"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 23",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "8c761ff6-4a3a-5f23-b58d-f5cd22c11e35",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Minor actions conducted by non-TVA entities on TVA property to be authorized under contract, license, permit, or covenant agreements, including those for utility crossings, agricultural uses, recreational uses, rental of structures, and sales of miscellaneous structures and materials from TVA land.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 24",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-23"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 24",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "b4b4f1a6-bfae-5b83-819b-4a9baf912443",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Transfer, lease, or disposal (sale, abandonment or exchange) of (a) minor tracts of land, mineral rights, and landrights, and (b) minor rights in ownership of permanent structures.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 25",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-24"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 25",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "601a09aa-6fed-579a-984b-a700d15ce850",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Approvals under Section 26a of the TVA Act of minor structures, boat docks and ramps, and shoreline facilities.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 26",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-25"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 26",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "bc80e32a-15b7-56ce-b429-f260476f25ca",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Installation of minor shoreline structures or facilities, boat docks and ramps, and actions to stabilize shoreline (generally up to 1/2 mile in length) by TVA.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 27",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-26"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 27",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "8aae64f6-70f3-5dd7-8299-834c861f80ca",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Minor modifications to land use allocations outside of a normal land planning cycle to: rectify administrative errors; incorporate new information that is consistent with a previously approved decision included in the land use plan; or implement TVA's shoreline or land management policies affecting no more than 10 acres.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 28",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-27"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 28",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "597a66e1-ab43-56b1-afec-edc23bdf79fa",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Actions to restore and enhance wetlands, riparian, and aquatic ecosystems that generally involve physical disturbance of no more than 10 acres, including, but not limited to, construction of small water control structures; revegetation actions using native materials; construction of small berms, dikes, and fish attractors; removal of debris and sediment following natural or human-caused disturbance events; installation of silt fences; construction of limited access routes for purposes of routine maintenance and management; and reintroduction or supplementation of native, formerly native, or established species into suitable habitat within their historic or established range.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 29",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-28"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 29",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "dc101c51-c302-5ce9-838c-99ab76bf3fef",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Actions to maintain, restore, or enhance terrestrial ecosystems that generally involve physical disturbance of no more than 125 acres, including, but not limited to, establishment and maintenance of non-invasive vegetation; bush hogging; prescribed fires; installation of nesting and roosting structures, fencing, and cave gates; and reintroduction or supplementation of native, formerly native, or established species into suitable habitat within their historic or established range.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 30",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-29"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 30",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "5980ef0a-272e-5d29-80ca-67d01f35a89b",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "The following forest management activities:\na. Actions to manipulate species composition and age class, including, but not limited to, harvesting or thinning of live trees and other timber stand improvement actions (e.g., prescribed burns, non-commercial removal, chemical control), generally covering up to 125 acres and requiring no more than 1 mile of temporary or seasonal permanent road construction;\nb. Actions to salvage dead and/or dying trees including, but not limited to, harvesting of trees to control insects or disease or address storm damage (including removal of affected trees and adjacent live, unaffected trees as determined necessary to control the spread of insects or disease), generally covering up to 250 acres and requiring no more than 1 mile of temporary or seasonal permanent road construction; and\nc. Actions to regenerate forest stands, including, but not limited to, planting of native tree species upon site preparation, generally covering up to 125 acres and requiring no more than 1 mile of temporary or seasonal permanent road construction.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 31",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-30"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 31",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "3080fd3c-f4bf-5fe6-a292-2bb306908581",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Actions to manage invasive plants including, but not limited to, chemical applications, mechanical removal, and manual treatments that generally do not physically disturb more than 125 acres of land.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 32",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-31"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 32",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "b20f9242-ce0d-5e7a-a51d-c14d400dc847",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Actions to protect cultural resources including, but not limited to, fencing, gating, signing, and bank stabilization (generally up to 1/2 mile in length when along stream banks or reservoir shoreline).",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 33",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-32"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 33",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "50d0d4c1-dc13-5e6b-a6ea-4b7278c861d1",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Reburial of human remains and funerary objects under the Native American Graves Protection and Repatriation Act that are inadvertently discovered or intentionally excavated on TVA land.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 34",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-33"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 34",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "92dfd367-9d3c-548c-8574-9805f1cc07d7",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Installation or modification (but not expansion) of low-volume groundwater withdrawal wells (provided that there would be no drawdown other than in the immediate vicinity of the pumping well and that there is no potential for long-term decline of the water table or degradation of the aquifer), or plugging of groundwater or other wells at the end of their operating life. Site characterization must verify a low potential for seismicity, subsidence, and contamination of freshwater aquifers.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 35",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-34"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 35",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "d8d766ce-6f3a-5f22-8ce8-04c8559bfd75",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Routine operation, repair or in-kind replacement, and maintenance actions for existing buildings, infrastructure systems, facility grounds, public use areas, recreation sites, and operating equipment at or within the immediate vicinity of TVA's generation and other facilities. Covered actions are those that are required to maintain and preserve assets in their current location and in a condition suitable for use for its designated purpose. Such actions will not result in a change in the design capacity, function, or operation. (Routine actions that include replacement or changes to major components of buildings, facilities, infrastructure systems, or facility grounds, and actions requiring new permits or changes to an existing permit(s) are addressed in CE 37). Such actions may include, but are not limited to, the following:\na. Regular servicing of in-plant and on-site equipment (including during routine outages) such as gear boxes, generators, turbines and bearings, duct work, conveyers, and air preheaters; fuel supply systems; unloading and handling equipment for fuel; handling equipment for ash, gypsum or other by-products or waste; hydropower, navigation and flood control equipment; water quality and air emissions control or reduction equipment; and other operating system or ancillary components that do not increase emissions or discharges beyond current permitted levels;\nb. Regular servicing of power equipment and structures within existing transmission substations and switching stations;\nc. Routine testing and calibration of facility components, subsystems, or portable equipment (such as control valves, in-core monitoring devices, transformers, capacitors, monitoring wells, weather stations, and flumes);\nd. Routine cleaning and decontamination, including to surfaces of equipment, rooms, and building systems (including HVAC, septic systems, and tanks);\ne. Repair or replacement of plumbing, electrical equipment, small HVAC systems, sewerage, pipes, and telephone and other communication service;\nf. Repair or replacement of doors, windows, walls, ceilings, roofs, floors and lighting fixtures in structures less than 50 years old;\ng. Painting and paint removal at structures less than 50 years old, including actions taken to contain, remove, or dispose of lead-based paint when in accordance with applicable requirements;\nh. Recycling and/or removal of materials, debris, and solid waste from facilities, in accordance with applicable requirements;\ni. Groundskeeping actions, including mowing and landscaping, snow and ice removal, application of fertilizer, erosion control and soil stabilization measures (such as reseeding and revegetation), removal of dead or undesirable vegetation with a diameter of less than 3 inches (at breast height), and leaf and litter collection and removal;\nj. Repair or replacement of gates and fences;\nk. Maintenance of hazard buoys;\nl. Maintenance of groundwater wells, discharge structures, pipes and diffusers;\nm. Maintenance and repair of process, wastewater, and stormwater ponds and associated piping, pumping, and treatment systems;\nn. Maintenance and repair of subimpoundments and associated piping and water control structures;\no. Debris removal and maintenance of intake structures and constructed intake channels including sediment removal to return them to the originally-constructed configuration; and\np. Clean up of minor spills as part of routine operations.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 36",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-35"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 36",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "65753e89-2058-5c3c-ad58-6bf4620ed28c",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Modifications, upgrades, uprates, and other actions that alter existing buildings, infrastructure systems, facility grounds, and plant equipment, or their function, performance, and operation. Such actions, which generally will not physically disturb more than 10 acres, include but are not limited to, the following:\na. Replacement or changes to major components of existing buildings, facilities, infrastructure systems, facility grounds, and equipment that are like-kind in nature;\nb. Modifications, improvements, or operational changes to in-plant and on-site equipment that do not substantially alter emissions or discharges beyond current permitted limits. Examples of equipment include, but are not limited to: gear boxes, generators, turbines and bearings, duct work, conveyers, superheaters, economizers, air preheaters, unloading and handling equipment for fuel; handling equipment for ash, gypsum or other by-products or waste; hydropower, navigation and flood control equipment; air and water quality control equipment; control, storage, and treatment systems (e.g. automation, alarms, fire suppression, ash ponds, gypsum storage, and ammonia storage and handling systems); and other operating system or ancillary components;\nc. Installation of new sidewalks, fencing, and parking areas at an existing facility;\nd. Installation or upgrades of large HVAC systems;\ne. Modifications to water intake and outflow structures provided that intake velocities and volumes and water effluent quality and volumes are consistent with existing permit limits;\nf. Repair or replacement of doors, windows, walls, ceilings, roofs, floors and lighting fixtures in structures greater than 50 years old; and\ng. Painting and paint removal at structures greater than 50 years old, including actions taken to contain, remove and dispose of lead-based paint when in accordance with applicable requirements.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 37",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-36"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 37",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "ebbf4cf8-9c4a-511a-b516-3427aaf8da72",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Siting, construction, and use of buildings and associated infrastructure (e.g., utility lines serving the building), physically disturbing generally no more than 10 acres of land not previously disturbed by human activity or 25 acres of land so disturbed.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 38",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-37"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 38",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "dcccf226-4c89-5722-9425-33b8d2ba3a53",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Siting and temporary placement and operation of trailers, prefabricated and modular buildings, or tanks on previously disturbed sites at an existing TVA facility.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 39",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-38"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 39",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "9f39902e-0c1f-5bad-bcb1-cf8ffb007104",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Demolition and disposal of structures, buildings, equipment and associated infrastructure and subsequent site reclamation, subject to applicable review for historical value, on sites generally less than 10 acres in size.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 40",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-39"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 40",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "6840c209-4e60-5791-8153-d2afae08b442",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Actions to maintain roads, trails, and parking areas (including resurfacing, cleaning, asphalt repairs, and placing gravel) that do not involve new ground disturbance (i.e., no grading).",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 41",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-40"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 41",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "16f8516c-b1da-56d5-9340-ec853423f555",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Improvements to existing roads, trails, and parking areas, including, but not limited to, scraping and regrading; regrading of embankments; installation or replacement of culverts; and other such minor expansions.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 42",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-41"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 42",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "1ca89462-599a-5c7a-b8de-1e1cbecbe53d",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Actions to enhance and control access to TVA property including, but not limited to, construction of new access roads and parking areas (generally no greater than 1 mile in length and physically disturbing no more than 10 acres of land not previously disturbed by human activity or 25 acres of land so disturbed) and installation of control measures such as gates, fences, or post and cable.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 43",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-42"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 43",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "a45f5bbf-4805-562c-b6a7-c968e2af0412",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Small-scale, non-emergency cleanup of solid waste or hazardous waste (other than high-level radioactive waste and spent nuclear fuel) to reduce risk to human health or the environment. Actions include collection and treatment (such as incineration, encapsulation, physical or chemical separation, and compaction), recovery, storage, or disposal of wastes at existing facilities currently handling the type of waste involved in the action.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 44",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-43"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 44",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "1d048a6d-ebe9-5bb1-b588-2032fe826235",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Installation, modification, and operation of the following types of renewable or waste-heat recovery energy projects which increase generating capacity at an existing TVA facility, generally comprising of physical disturbance to no more than 10 acres of land not previously disturbed by human activity or 25 acres of land so disturbed:\na. Combined heat and power or cogeneration systems at existing buildings or sites; and\nb. Solar photovoltaic systems mounted on the ground, an existing building or other structure (such as a rooftop, parking lot or facility and mounted to signage lighting, gates or fences).",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 45",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-44"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 45",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "ebf3b1d2-caba-596f-8a53-494889596395",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Transactions (contracts or agreements) for purchase of electricity from new methane gas electric generating systems using commercially available technology and installed within an area previously developed or disturbed by human activity.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 46",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-45"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 46",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "c07f7342-2e5b-5d6e-99d9-1818d81c4b08",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Modifications to the TVA rate structure (i.e., rate change) that result in no predicted increase in overall TVA-system electricity consumption.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 47",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-46"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 47",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "9493bc6b-a896-5da8-b4f3-6ca0a54d8c4c",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Financial and technical assistance for programs conducted by non-TVA entities to promote energy efficiency or water conservation, including, but not limited to, assistance for installation or replacement of energy efficient appliances, insulation, HVAC systems, plumbing fixtures, and water heating systems.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 48",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-47"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 48",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "0a8a1bab-7c07-594d-823b-55529b59b022",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Financial assistance including, but not limited to, approving and administering grants, loans and rebates for the renovation or minor upgrading of existing facilities, established or developing industrial parks, or existing infrastructure; the extension of infrastructure; geotechnical boring; and construction of commercial and light industrial buildings. Generally, such assistance supports actions that physically disturb no more than 10 acres of land not previously disturbed by human activity or no more than 25 acres of land so disturbed.",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 49",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-48"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 49",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "607a858a-16bb-5ae0-b502-1e9342c94399",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Financial assistance for the following actions: approving and administering grants, loans and rebates for continued operations or purchase of existing facilities and infrastructure for uses substantially the same as the current use; purchasing, installing, and replacing equipment or machinery at existing facilities; and completing engineering designs, architectural drawings, surveys, and site assessments (except when tree clearing, geotechnical boring, or other land disturbance would occur).",
+        "citation": "18 CFR part 1318, subpart C, appendix A, 50",
+        "identity": {
+          "legacy_ids": [
+            "TVA---1-49"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "Appendix A to subpart C, 50",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "edcac2a1-b205-5fda-ad13-618991871d2c",
+        "status": "active"
+      },
+      {
+        "adopted": true,
+        "ce_core": "Construction, operation, upgrade, or decommissioning of an electrochemical-battery or flywheel energy storage system within a previously disturbed or developed area or within a small (as discussed at section 5.4(b)(2)) area contiguous to a previously disturbed or developed area. Covered actions would be in accordance with applicable requirements (such as land use and zoning requirements) in the proposed project area and the integral elements listed at the start of this appendix and would incorporate appropriate safety standards (including the current National Fire Protection Association 855, Standard for the Installation of Stationary Energy Storage Systems), design and construction standards, control technologies, and best management practices.",
+        "citation": "TVA adoption of DOE CE B4.14",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "91 FR 1597 (Jan. 14, 2026), Notice of Adoption of Categorical Exclusions Under Section 109 of the National Environmental Policy Act",
+            "document_date": "2026-01-14",
+            "role": "adoption",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2026/01/14/2026-00564/notice-of-adoption-of-categorical-exclusions-under-section-109-of-the-national-environmental-policy"
+          }
+        ],
+        "source_exclusion_id": "4b43a8d3-4958-5af1-a189-b51215c85dff",
+        "status": "active"
+      },
+      {
+        "adopted": true,
+        "ce_core": "Construction and subsequent operation of short (generally less than 20 miles in length) pipeline segments conveying materials (such as air, brine, carbon dioxide, geothermal system fluids, hydrogen gas, natural gas, nitrogen gas, oil, produced water, steam, and water) between existing source facilities and existing receiving facilities (such as facilities for use, reuse, transportation, storage, and refining), provided that the pipeline segments are within previously disturbed or developed rights-of-way.",
+        "citation": "TVA adoption of DOE CE B5.5",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "91 FR 1597 (Jan. 14, 2026), Notice of Adoption of Categorical Exclusions Under Section 109 of the National Environmental Policy Act",
+            "document_date": "2026-01-14",
+            "role": "adoption",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2026/01/14/2026-00564/notice-of-adoption-of-categorical-exclusions-under-section-109-of-the-national-environmental-policy"
+          }
+        ],
+        "source_exclusion_id": "f4d92c76-5d19-5363-9975-edca0a8d02ea",
+        "status": "active"
+      },
+      {
+        "adopted": true,
+        "ce_core": "Small-scale temporary measures to reduce migration of contaminated groundwater, including the siting, construction, operation, and decommissioning of necessary facilities. These measures include, but are not limited to, pumping, treating, storing, and reinjecting water, by mobile units or facilities that are built and then removed at the end of the action.",
+        "citation": "TVA adoption of DOE CE B6.9",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "91 FR 1597 (Jan. 14, 2026), Notice of Adoption of Categorical Exclusions Under Section 109 of the National Environmental Policy Act",
+            "document_date": "2026-01-14",
+            "role": "adoption",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2026/01/14/2026-00564/notice-of-adoption-of-categorical-exclusions-under-section-109-of-the-national-environmental-policy"
+          }
+        ],
+        "source_exclusion_id": "060581fc-b91c-5dc4-bc24-6e695c251571",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [],
+    "exclusion_details": [
+      {
+        "display_title": "1",
+        "header": "18 CFR part 1318, subpart C, appendix A, 1",
+        "source_exclusion_id": "7a371f2a-66fd-537d-9359-9a7b1be8e931",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "2",
+        "header": "18 CFR part 1318, subpart C, appendix A, 2",
+        "source_exclusion_id": "c3570281-6e83-59de-8227-c5960cb80630",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "3",
+        "header": "18 CFR part 1318, subpart C, appendix A, 3",
+        "source_exclusion_id": "0228be8a-ee33-5235-ae9b-d416cf0cca57",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "4",
+        "header": "18 CFR part 1318, subpart C, appendix A, 4",
+        "source_exclusion_id": "4b5eb68b-a838-5bbe-9dda-d974f6eb3cbd",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "5",
+        "header": "18 CFR part 1318, subpart C, appendix A, 5",
+        "source_exclusion_id": "f59f7a90-ace9-5bd7-affa-ea6c86a17a01",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "6",
+        "header": "18 CFR part 1318, subpart C, appendix A, 6",
+        "source_exclusion_id": "6fe60ca0-bdef-5f26-817d-406f5b860d61",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "7",
+        "header": "18 CFR part 1318, subpart C, appendix A, 7",
+        "source_exclusion_id": "69d33887-caaf-5841-9b4c-9c1efa79934f",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "8",
+        "header": "18 CFR part 1318, subpart C, appendix A, 8",
+        "source_exclusion_id": "49097d8f-0fff-5890-a8c7-acac3d381ed7",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "9",
+        "header": "18 CFR part 1318, subpart C, appendix A, 9",
+        "source_exclusion_id": "d6a2835b-ddf2-5bf9-993f-ce358c866ea0",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "10",
+        "header": "18 CFR part 1318, subpart C, appendix A, 10",
+        "source_exclusion_id": "0e9fd304-0315-50a4-b09b-ce7f2eadf7c1",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "11",
+        "header": "18 CFR part 1318, subpart C, appendix A, 11",
+        "source_exclusion_id": "f6aaf422-8f77-51d3-8285-1b62e3c058be",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "12",
+        "header": "18 CFR part 1318, subpart C, appendix A, 12",
+        "source_exclusion_id": "864c8154-7e17-5b55-aeda-6f1fe4a631d5",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "13",
+        "header": "18 CFR part 1318, subpart C, appendix A, 13",
+        "source_exclusion_id": "f9e60baf-a8e0-55da-9d8d-1e8209e469be",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "14",
+        "header": "18 CFR part 1318, subpart C, appendix A, 14",
+        "source_exclusion_id": "26b5bb52-ffc3-5a04-a9f1-c72662304cb7",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "16",
+        "header": "18 CFR part 1318, subpart C, appendix A, 16",
+        "source_exclusion_id": "296cee8e-510b-59ca-8e51-f244efabde6f",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "17",
+        "header": "18 CFR part 1318, subpart C, appendix A, 17",
+        "source_exclusion_id": "47b0ab27-a62b-5e86-a3aa-b3b804444cb1",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "18",
+        "header": "18 CFR part 1318, subpart C, appendix A, 18",
+        "source_exclusion_id": "a231a712-c37f-5b37-b953-48f15f15a227",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "19",
+        "header": "18 CFR part 1318, subpart C, appendix A, 19",
+        "source_exclusion_id": "2e8dcfdb-6b7b-5602-b71f-adf3a39a4665",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "20",
+        "header": "18 CFR part 1318, subpart C, appendix A, 20",
+        "source_exclusion_id": "bc210c00-0759-58b5-b650-8bfb6e845b2d",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "21",
+        "header": "18 CFR part 1318, subpart C, appendix A, 21",
+        "source_exclusion_id": "e24cd86e-0e0d-5f59-bce6-45b423734a54",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "22",
+        "header": "18 CFR part 1318, subpart C, appendix A, 22",
+        "source_exclusion_id": "83f610b3-aba2-5216-afc3-302d8cb269de",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "23",
+        "header": "18 CFR part 1318, subpart C, appendix A, 23",
+        "source_exclusion_id": "8c761ff6-4a3a-5f23-b58d-f5cd22c11e35",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "24",
+        "header": "18 CFR part 1318, subpart C, appendix A, 24",
+        "source_exclusion_id": "b4b4f1a6-bfae-5b83-819b-4a9baf912443",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "25",
+        "header": "18 CFR part 1318, subpart C, appendix A, 25",
+        "source_exclusion_id": "601a09aa-6fed-579a-984b-a700d15ce850",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "26",
+        "header": "18 CFR part 1318, subpart C, appendix A, 26",
+        "source_exclusion_id": "bc80e32a-15b7-56ce-b429-f260476f25ca",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "27",
+        "header": "18 CFR part 1318, subpart C, appendix A, 27",
+        "source_exclusion_id": "8aae64f6-70f3-5dd7-8299-834c861f80ca",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "28",
+        "header": "18 CFR part 1318, subpart C, appendix A, 28",
+        "source_exclusion_id": "597a66e1-ab43-56b1-afec-edc23bdf79fa",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "29",
+        "header": "18 CFR part 1318, subpart C, appendix A, 29",
+        "source_exclusion_id": "dc101c51-c302-5ce9-838c-99ab76bf3fef",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "30",
+        "header": "18 CFR part 1318, subpart C, appendix A, 30",
+        "source_exclusion_id": "5980ef0a-272e-5d29-80ca-67d01f35a89b",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "31",
+        "header": "18 CFR part 1318, subpart C, appendix A, 31",
+        "source_exclusion_id": "3080fd3c-f4bf-5fe6-a292-2bb306908581",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "32",
+        "header": "18 CFR part 1318, subpart C, appendix A, 32",
+        "source_exclusion_id": "b20f9242-ce0d-5e7a-a51d-c14d400dc847",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "33",
+        "header": "18 CFR part 1318, subpart C, appendix A, 33",
+        "source_exclusion_id": "50d0d4c1-dc13-5e6b-a6ea-4b7278c861d1",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "34",
+        "header": "18 CFR part 1318, subpart C, appendix A, 34",
+        "source_exclusion_id": "92dfd367-9d3c-548c-8574-9805f1cc07d7",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "35",
+        "header": "18 CFR part 1318, subpart C, appendix A, 35",
+        "source_exclusion_id": "d8d766ce-6f3a-5f22-8ce8-04c8559bfd75",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "36",
+        "header": "18 CFR part 1318, subpart C, appendix A, 36",
+        "source_exclusion_id": "65753e89-2058-5c3c-ad58-6bf4620ed28c",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "37",
+        "header": "18 CFR part 1318, subpart C, appendix A, 37",
+        "source_exclusion_id": "ebbf4cf8-9c4a-511a-b516-3427aaf8da72",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "38",
+        "header": "18 CFR part 1318, subpart C, appendix A, 38",
+        "source_exclusion_id": "dcccf226-4c89-5722-9425-33b8d2ba3a53",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "39",
+        "header": "18 CFR part 1318, subpart C, appendix A, 39",
+        "source_exclusion_id": "9f39902e-0c1f-5bad-bcb1-cf8ffb007104",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "40",
+        "header": "18 CFR part 1318, subpart C, appendix A, 40",
+        "source_exclusion_id": "6840c209-4e60-5791-8153-d2afae08b442",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "41",
+        "header": "18 CFR part 1318, subpart C, appendix A, 41",
+        "source_exclusion_id": "16f8516c-b1da-56d5-9340-ec853423f555",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "42",
+        "header": "18 CFR part 1318, subpart C, appendix A, 42",
+        "source_exclusion_id": "1ca89462-599a-5c7a-b8de-1e1cbecbe53d",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "43",
+        "header": "18 CFR part 1318, subpart C, appendix A, 43",
+        "source_exclusion_id": "a45f5bbf-4805-562c-b6a7-c968e2af0412",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "44",
+        "header": "18 CFR part 1318, subpart C, appendix A, 44",
+        "source_exclusion_id": "1d048a6d-ebe9-5bb1-b588-2032fe826235",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "45",
+        "header": "18 CFR part 1318, subpart C, appendix A, 45",
+        "source_exclusion_id": "ebf3b1d2-caba-596f-8a53-494889596395",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "46",
+        "header": "18 CFR part 1318, subpart C, appendix A, 46",
+        "source_exclusion_id": "c07f7342-2e5b-5d6e-99d9-1818d81c4b08",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "47",
+        "header": "18 CFR part 1318, subpart C, appendix A, 47",
+        "source_exclusion_id": "9493bc6b-a896-5da8-b4f3-6ca0a54d8c4c",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "48",
+        "header": "18 CFR part 1318, subpart C, appendix A, 48",
+        "source_exclusion_id": "0a8a1bab-7c07-594d-823b-55529b59b022",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "49",
+        "header": "18 CFR part 1318, subpart C, appendix A, 49",
+        "source_exclusion_id": "607a858a-16bb-5ae0-b502-1e9342c94399",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "display_title": "50",
+        "header": "18 CFR part 1318, subpart C, appendix A, 50",
+        "source_exclusion_id": "edcac2a1-b205-5fda-ad13-618991871d2c",
+        "source_url": "https://www.ecfr.gov/current/title-18/part-1318/appendix-Appendix%20A%20to%20Subpart%20C%20of%20Part%201318"
+      },
+      {
+        "header": "TVA adoption of DOE CE B4.14 — Adopted from U.S. Department of Energy",
+        "intro_text": "The notice says TVA will also review and apply DOE's integral elements (appendix B of DOE's procedures) and DOE's definitions of \"previously disturbed or developed,\" \"small,\" and \"small-scale\" when using this CE, and will document the review in a CE checklist. Adopted October 20, 2025; notice published January 14, 2026.",
+        "section_header": "Adopted from other agencies: U.S. Department of Energy",
+        "section_header_id": "header-adopted-from-other-agencies-u-s-department-of-energy",
+        "source_exclusion_id": "4b43a8d3-4958-5af1-a189-b51215c85dff",
+        "source_url": "https://www.federalregister.gov/documents/2026/01/14/2026-00564/notice-of-adoption-of-categorical-exclusions-under-section-109-of-the-national-environmental-policy"
+      },
+      {
+        "header": "TVA adoption of DOE CE B5.5 — Adopted from U.S. Department of Energy",
+        "intro_text": "The notice says TVA will also review and apply DOE's integral elements (appendix B of DOE's procedures) and DOE's definitions of \"previously disturbed or developed,\" \"small,\" and \"small-scale\" when using this CE, and will document the review in a CE checklist. Adopted October 20, 2025; notice published January 14, 2026.",
+        "section_header": "Adopted from other agencies: U.S. Department of Energy",
+        "section_header_id": "header-adopted-from-other-agencies-u-s-department-of-energy",
+        "source_exclusion_id": "f4d92c76-5d19-5363-9975-edca0a8d02ea",
+        "source_url": "https://www.federalregister.gov/documents/2026/01/14/2026-00564/notice-of-adoption-of-categorical-exclusions-under-section-109-of-the-national-environmental-policy"
+      },
+      {
+        "header": "TVA adoption of DOE CE B6.9 — Adopted from U.S. Department of Energy",
+        "intro_text": "The notice says TVA will also review and apply DOE's integral elements (appendix B of DOE's procedures) and DOE's definitions of \"previously disturbed or developed,\" \"small,\" and \"small-scale\" when using this CE, and will document the review in a CE checklist. Adopted October 20, 2025; notice published January 14, 2026.",
+        "section_header": "Adopted from other agencies: U.S. Department of Energy",
+        "section_header_id": "header-adopted-from-other-agencies-u-s-department-of-energy",
+        "source_exclusion_id": "060581fc-b91c-5dc4-bc24-6e695c251571",
+        "source_url": "https://www.federalregister.gov/documents/2026/01/14/2026-00564/notice-of-adoption-of-categorical-exclusions-under-section-109-of-the-national-environmental-policy"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": [
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "7a371f2a-66fd-537d-9359-9a7b1be8e931"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "7a371f2a-66fd-537d-9359-9a7b1be8e931"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "c3570281-6e83-59de-8227-c5960cb80630"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "c3570281-6e83-59de-8227-c5960cb80630"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "0228be8a-ee33-5235-ae9b-d416cf0cca57"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "0228be8a-ee33-5235-ae9b-d416cf0cca57"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "4b5eb68b-a838-5bbe-9dda-d974f6eb3cbd"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "4b5eb68b-a838-5bbe-9dda-d974f6eb3cbd"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "f59f7a90-ace9-5bd7-affa-ea6c86a17a01"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "f59f7a90-ace9-5bd7-affa-ea6c86a17a01"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "6fe60ca0-bdef-5f26-817d-406f5b860d61"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "6fe60ca0-bdef-5f26-817d-406f5b860d61"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "69d33887-caaf-5841-9b4c-9c1efa79934f"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "69d33887-caaf-5841-9b4c-9c1efa79934f"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "49097d8f-0fff-5890-a8c7-acac3d381ed7"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "49097d8f-0fff-5890-a8c7-acac3d381ed7"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "d6a2835b-ddf2-5bf9-993f-ce358c866ea0"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "d6a2835b-ddf2-5bf9-993f-ce358c866ea0"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "0e9fd304-0315-50a4-b09b-ce7f2eadf7c1"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "0e9fd304-0315-50a4-b09b-ce7f2eadf7c1"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "f6aaf422-8f77-51d3-8285-1b62e3c058be"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "f6aaf422-8f77-51d3-8285-1b62e3c058be"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "864c8154-7e17-5b55-aeda-6f1fe4a631d5"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "864c8154-7e17-5b55-aeda-6f1fe4a631d5"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "f9e60baf-a8e0-55da-9d8d-1e8209e469be"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "f9e60baf-a8e0-55da-9d8d-1e8209e469be"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "26b5bb52-ffc3-5a04-a9f1-c72662304cb7"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "26b5bb52-ffc3-5a04-a9f1-c72662304cb7"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "296cee8e-510b-59ca-8e51-f244efabde6f"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "296cee8e-510b-59ca-8e51-f244efabde6f"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "47b0ab27-a62b-5e86-a3aa-b3b804444cb1"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "47b0ab27-a62b-5e86-a3aa-b3b804444cb1"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "a231a712-c37f-5b37-b953-48f15f15a227"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "a231a712-c37f-5b37-b953-48f15f15a227"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "2e8dcfdb-6b7b-5602-b71f-adf3a39a4665"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "2e8dcfdb-6b7b-5602-b71f-adf3a39a4665"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "bc210c00-0759-58b5-b650-8bfb6e845b2d"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "bc210c00-0759-58b5-b650-8bfb6e845b2d"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "e24cd86e-0e0d-5f59-bce6-45b423734a54"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "e24cd86e-0e0d-5f59-bce6-45b423734a54"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "83f610b3-aba2-5216-afc3-302d8cb269de"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "83f610b3-aba2-5216-afc3-302d8cb269de"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "8c761ff6-4a3a-5f23-b58d-f5cd22c11e35"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "8c761ff6-4a3a-5f23-b58d-f5cd22c11e35"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "b4b4f1a6-bfae-5b83-819b-4a9baf912443"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "b4b4f1a6-bfae-5b83-819b-4a9baf912443"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "601a09aa-6fed-579a-984b-a700d15ce850"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "601a09aa-6fed-579a-984b-a700d15ce850"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "bc80e32a-15b7-56ce-b429-f260476f25ca"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "bc80e32a-15b7-56ce-b429-f260476f25ca"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "8aae64f6-70f3-5dd7-8299-834c861f80ca"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "8aae64f6-70f3-5dd7-8299-834c861f80ca"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "597a66e1-ab43-56b1-afec-edc23bdf79fa"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "597a66e1-ab43-56b1-afec-edc23bdf79fa"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "dc101c51-c302-5ce9-838c-99ab76bf3fef"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "dc101c51-c302-5ce9-838c-99ab76bf3fef"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "5980ef0a-272e-5d29-80ca-67d01f35a89b"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "5980ef0a-272e-5d29-80ca-67d01f35a89b"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "3080fd3c-f4bf-5fe6-a292-2bb306908581"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "3080fd3c-f4bf-5fe6-a292-2bb306908581"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "b20f9242-ce0d-5e7a-a51d-c14d400dc847"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "b20f9242-ce0d-5e7a-a51d-c14d400dc847"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "50d0d4c1-dc13-5e6b-a6ea-4b7278c861d1"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "50d0d4c1-dc13-5e6b-a6ea-4b7278c861d1"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "92dfd367-9d3c-548c-8574-9805f1cc07d7"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "92dfd367-9d3c-548c-8574-9805f1cc07d7"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "d8d766ce-6f3a-5f22-8ce8-04c8559bfd75"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "d8d766ce-6f3a-5f22-8ce8-04c8559bfd75"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "65753e89-2058-5c3c-ad58-6bf4620ed28c"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "65753e89-2058-5c3c-ad58-6bf4620ed28c"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "ebbf4cf8-9c4a-511a-b516-3427aaf8da72"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "ebbf4cf8-9c4a-511a-b516-3427aaf8da72"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "dcccf226-4c89-5722-9425-33b8d2ba3a53"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "dcccf226-4c89-5722-9425-33b8d2ba3a53"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "9f39902e-0c1f-5bad-bcb1-cf8ffb007104"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "9f39902e-0c1f-5bad-bcb1-cf8ffb007104"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "6840c209-4e60-5791-8153-d2afae08b442"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "6840c209-4e60-5791-8153-d2afae08b442"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "16f8516c-b1da-56d5-9340-ec853423f555"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "16f8516c-b1da-56d5-9340-ec853423f555"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "1ca89462-599a-5c7a-b8de-1e1cbecbe53d"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "1ca89462-599a-5c7a-b8de-1e1cbecbe53d"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "a45f5bbf-4805-562c-b6a7-c968e2af0412"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "a45f5bbf-4805-562c-b6a7-c968e2af0412"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "1d048a6d-ebe9-5bb1-b588-2032fe826235"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "1d048a6d-ebe9-5bb1-b588-2032fe826235"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "ebf3b1d2-caba-596f-8a53-494889596395"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "ebf3b1d2-caba-596f-8a53-494889596395"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "c07f7342-2e5b-5d6e-99d9-1818d81c4b08"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "c07f7342-2e5b-5d6e-99d9-1818d81c4b08"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "9493bc6b-a896-5da8-b4f3-6ca0a54d8c4c"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "9493bc6b-a896-5da8-b4f3-6ca0a54d8c4c"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "0a8a1bab-7c07-594d-823b-55529b59b022"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "0a8a1bab-7c07-594d-823b-55529b59b022"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "607a858a-16bb-5ae0-b502-1e9342c94399"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "607a858a-16bb-5ae0-b502-1e9342c94399"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "edcac2a1-b205-5fda-ad13-618991871d2c"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "edcac2a1-b205-5fda-ad13-618991871d2c"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "4b43a8d3-4958-5af1-a189-b51215c85dff"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "4b43a8d3-4958-5af1-a189-b51215c85dff"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "f4d92c76-5d19-5363-9975-edca0a8d02ea"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "f4d92c76-5d19-5363-9975-edca0a8d02ea"
+      },
+      {
+        "circumstance_text": "The proposed action has the potential to significantly impact environmental resources, including the following resources:\n(i) Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species;\n(ii) Wetlands or floodplains;\n(iii) Cultural or historical resources;\n(iv) Areas having special designation or recognition such as wild and scenic rivers, sacred sites, parklands, or wilderness areas; and\n(v) Important farmland, as defined in 7 CFR part 657; and",
+        "extraordinary_circumstance_id": "ec-tva-tva-b1",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "060581fc-b91c-5dc4-bc24-6e695c251571"
+      },
+      {
+        "circumstance_text": "There is substantial scientific controversy regarding the significance of the environmental impacts of the proposed action.",
+        "extraordinary_circumstance_id": "ec-tva-tva-b2",
+        "references": [
+          {
+            "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+            "document_date": "2026-01-21",
+            "locator": "18 CFR 1318.201(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+          }
+        ],
+        "source_exclusion_id": "060581fc-b91c-5dc4-bc24-6e695c251571"
+      }
+    ]
+  },
+  "published": {
+    "current_as_of": "2026-12-01",
+    "last_updated": "2026-01-21",
+    "version": "as of 2026-01-21"
+  },
+  "references": [
+    {
+      "citation": "18 CFR part 1318 (Implementation of the National Environmental Policy Act of 1969), as amended at 91 FR 2470 (Jan. 21, 2026)",
+      "document_date": "2026-01-21",
+      "role": "basis",
+      "source_kind": "regulation",
+      "url": "https://www.ecfr.gov/current/title-18/chapter-XIII/part-1318"
+    },
+    {
+      "citation": "91 FR 1597 (Jan. 14, 2026), Notice of Adoption of Categorical Exclusions Under Section 109 of the National Environmental Policy Act",
+      "document_date": "2026-01-14",
+      "role": "adoption",
+      "source_kind": "adoption_notice",
+      "url": "https://www.federalregister.gov/documents/2026/01/14/2026-00564/notice-of-adoption-of-categorical-exclusions-under-section-109-of-the-national-environmental-policy"
+    }
+  ],
+  "schema_version": "1.2"
+}

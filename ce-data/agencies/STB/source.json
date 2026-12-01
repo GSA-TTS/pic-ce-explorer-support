@@ -1,0 +1,517 @@
+{
+  "adopted_categorical_exclusions": [],
+  "agency": {
+    "abbreviation": "STB",
+    "legal_reference": {
+      "citation": "49 CFR part 1105 (Surface Transportation Board, Procedures for Implementation of Environmental Laws), 56 FR 36105, July 31, 1991, as amended; eCFR as of 2026-11-27",
+      "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-X/subchapter-B/part-1105"
+    },
+    "name": "Surface Transportation Board"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "Surface Transportation Board categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "Any action that does not result in significant changes in carrier operations (i.e., changes that do not exceed the thresholds established in section 1105.7(e) (4) or (5)), including (but not limited to) all of the following actions that meet this criterion:\n(i) An acquisition, lease, or operation under 49 U.S.C. 10901, 10902, or 10907, or consolidation, merger, or acquisition of control under 49 U.S.C. 11323 and 14303 that does not come within subsection (b)(4) of this section.\n(ii) Transactions involving corporate changes (such as a change in the ownership or the operator, or the issuance of securities or reorganization) including grants of authority to hold position as an officer or director;\n(iii) Declaratory orders, interpretation or clarification of operating authority, substitution of an applicant, name changes, and waiver of lease and interchange regulations;\n(iv) Pooling authorizations, approval of rate bureau agreements, and approval of shipper antitrust immunity;\n(v) Determinations of the fact of competition;",
+        "citation": "49 CFR 1105.6(c)(1)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "49 CFR part 1105 (Surface Transportation Board, Procedures for Implementation of Environmental Laws), 56 FR 36105, July 31, 1991, as amended; eCFR as of 2026-11-27",
+            "document_date": "2016-02-23",
+            "locator": "49 CFR 1105.6(c)(1)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-X/subchapter-B/part-1105"
+          }
+        ],
+        "source_exclusion_id": "eb23b998-842e-514e-8b6b-072393f2afce",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Rate, fare, and tariff actions;",
+        "citation": "49 CFR 1105.6(c)(2)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "49 CFR part 1105 (Surface Transportation Board, Procedures for Implementation of Environmental Laws), 56 FR 36105, July 31, 1991, as amended; eCFR as of 2026-11-27",
+            "document_date": "2016-02-23",
+            "locator": "49 CFR 1105.6(c)(2)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-X/subchapter-B/part-1105"
+          }
+        ],
+        "source_exclusion_id": "aa132ef7-484c-5391-a4f9-1add9ec0815b",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Common use of rail terminals and trackage rights;",
+        "citation": "49 CFR 1105.6(c)(3)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "49 CFR part 1105 (Surface Transportation Board, Procedures for Implementation of Environmental Laws), 56 FR 36105, July 31, 1991, as amended; eCFR as of 2026-11-27",
+            "document_date": "2016-02-23",
+            "locator": "49 CFR 1105.6(c)(3)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-X/subchapter-B/part-1105"
+          }
+        ],
+        "source_exclusion_id": "822d79d6-434c-5a1e-97ec-bb1ea97e4345",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Discontinuance of rail freight service under a modified certificate issued pursuant to 49 CFR 1150.21;",
+        "citation": "49 CFR 1105.6(c)(4)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "49 CFR part 1105 (Surface Transportation Board, Procedures for Implementation of Environmental Laws), 56 FR 36105, July 31, 1991, as amended; eCFR as of 2026-11-27",
+            "document_date": "2016-02-23",
+            "locator": "49 CFR 1105.6(c)(4)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-X/subchapter-B/part-1105"
+          }
+        ],
+        "source_exclusion_id": "d8fa1ad2-12de-567a-a34a-8f66642f94ac",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Discontinuance of trackage rights where the affected line will continue to be operated; and",
+        "citation": "49 CFR 1105.6(c)(5)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "49 CFR part 1105 (Surface Transportation Board, Procedures for Implementation of Environmental Laws), 56 FR 36105, July 31, 1991, as amended; eCFR as of 2026-11-27",
+            "document_date": "2016-02-23",
+            "locator": "49 CFR 1105.6(c)(5)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-X/subchapter-B/part-1105"
+          }
+        ],
+        "source_exclusion_id": "a15bd31d-6ce8-5c5e-ad02-19a68989be42",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "A rulemaking, policy statement, or legislative proposal that has no potential for significant environmental impacts.",
+        "citation": "49 CFR 1105.6(c)(6)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "49 CFR part 1105 (Surface Transportation Board, Procedures for Implementation of Environmental Laws), 56 FR 36105, July 31, 1991, as amended; eCFR as of 2026-11-27",
+            "document_date": "2016-02-23",
+            "locator": "49 CFR 1105.6(c)(6)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-X/subchapter-B/part-1105"
+          }
+        ],
+        "source_exclusion_id": "f497af0b-3249-5c88-a0c2-fa22d71e1b02",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [
+      {
+        "condition_id": "stb-condition-24a50e53e6cd",
+        "condition_text": "(c) No environmental documentation will normally be prepared (although a Historic Report may be required under section 1105.8) for the following actions:",
+        "references": [
+          {
+            "citation": "49 CFR part 1105 (Surface Transportation Board, Procedures for Implementation of Environmental Laws), 56 FR 36105, July 31, 1991, as amended; eCFR as of 2026-11-27",
+            "document_date": "2016-02-23",
+            "locator": "49 CFR 1105.6(c), introductory text",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-X/subchapter-B/part-1105"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "eb23b998-842e-514e-8b6b-072393f2afce"
+      },
+      {
+        "condition_id": "stb-condition-76986cda156c",
+        "condition_text": "(iv) If the proposed action will cause diversions from rail to motor carriage of more than:\n(A) 1,000 rail carloads a year; or\n(B) An average of 50 rail carloads per mile per year for any part of the affected line, quantify the resulting net change in energy consumption and show the data and methodology used to arrive at the figure given. To minimize the production of repetitive data, the information on overall energy efficiency in § 1105.7(e)(4)(iii) need not be supplied if the more detailed information in § 1105.7(e)(4)(iv) is required.",
+        "references": [
+          {
+            "citation": "49 CFR part 1105 (Surface Transportation Board, Procedures for Implementation of Environmental Laws), 56 FR 36105, July 31, 1991, as amended; eCFR as of 2026-11-27",
+            "document_date": "2016-02-23",
+            "locator": "49 CFR 1105.7(e)(4)(iv)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-X/subchapter-B/part-1105"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "eb23b998-842e-514e-8b6b-072393f2afce"
+      },
+      {
+        "condition_id": "stb-condition-cf111cd5c440",
+        "condition_text": "(5) Air. (i) If the proposed action will result in either:\n(A) An increase in rail traffic of at least 100 percent (measured in gross ton miles annually) or an increase of at least eight trains a day on any segment of rail line affected by the proposal, or\n(B) An increase in rail yard activity of at least 100 percent (measured by carload activity), or\n(C) An average increase in truck traffic of more than 10 percent of the average daily traffic or 50 vehicles a day on any affected road segment, quantify the anticipated effect on air emissions. For a proposal under 49 U.S.C. 10901 (or 10502) to construct a new line or reinstitute service over a previously abandoned line, only the eight train a day provision in subsection (5)(i)(A) will apply.\n(ii) If the proposed action affects a class I or nonattainment area under the Clean Air Act, and will result in either:\n(A) An increase in rail traffic of at least 50 percent (measured in gross ton miles annually) or an increase of at least three trains a day on any segment of rail line,\n(B) An increase in rail yard activity of at least 20 percent (measured by carload activity), or\n(C) An average increase in truck traffic of more than 10 percent of the average daily traffic or 50 vehicles a day on a given road segment, then state whether any expected increased emissions are within the parameters established by the State Implementation Plan. However, for a rail construction under 49 U.S.C. 10901 (or 49 U.S.C. 10502), or a case involving the reinstitution of service over a previously abandoned line, only the three train a day threshold in this item shall apply.",
+        "references": [
+          {
+            "citation": "49 CFR part 1105 (Surface Transportation Board, Procedures for Implementation of Environmental Laws), 56 FR 36105, July 31, 1991, as amended; eCFR as of 2026-11-27",
+            "document_date": "2016-02-23",
+            "locator": "49 CFR 1105.7(e)(5)(i)-(ii)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-X/subchapter-B/part-1105"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "eb23b998-842e-514e-8b6b-072393f2afce"
+      },
+      {
+        "condition_id": "stb-condition-65784564cd04",
+        "condition_text": "The classifications in this section apply without regard to whether the action is proposed by application, petition, notice of exemption, or any other means that initiates a formal Board proceeding.",
+        "references": [
+          {
+            "citation": "49 CFR part 1105 (Surface Transportation Board, Procedures for Implementation of Environmental Laws), 56 FR 36105, July 31, 1991, as amended; eCFR as of 2026-11-27",
+            "document_date": "2016-02-23",
+            "locator": "49 CFR 1105.6(e)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-X/subchapter-B/part-1105"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "eb23b998-842e-514e-8b6b-072393f2afce"
+      },
+      {
+        "condition_id": "stb-condition-24a50e53e6cd",
+        "condition_text": "(c) No environmental documentation will normally be prepared (although a Historic Report may be required under section 1105.8) for the following actions:",
+        "references": [
+          {
+            "citation": "49 CFR part 1105 (Surface Transportation Board, Procedures for Implementation of Environmental Laws), 56 FR 36105, July 31, 1991, as amended; eCFR as of 2026-11-27",
+            "document_date": "2016-02-23",
+            "locator": "49 CFR 1105.6(c), introductory text",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-X/subchapter-B/part-1105"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "aa132ef7-484c-5391-a4f9-1add9ec0815b"
+      },
+      {
+        "condition_id": "stb-condition-65784564cd04",
+        "condition_text": "The classifications in this section apply without regard to whether the action is proposed by application, petition, notice of exemption, or any other means that initiates a formal Board proceeding.",
+        "references": [
+          {
+            "citation": "49 CFR part 1105 (Surface Transportation Board, Procedures for Implementation of Environmental Laws), 56 FR 36105, July 31, 1991, as amended; eCFR as of 2026-11-27",
+            "document_date": "2016-02-23",
+            "locator": "49 CFR 1105.6(e)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-X/subchapter-B/part-1105"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "aa132ef7-484c-5391-a4f9-1add9ec0815b"
+      },
+      {
+        "condition_id": "stb-condition-24a50e53e6cd",
+        "condition_text": "(c) No environmental documentation will normally be prepared (although a Historic Report may be required under section 1105.8) for the following actions:",
+        "references": [
+          {
+            "citation": "49 CFR part 1105 (Surface Transportation Board, Procedures for Implementation of Environmental Laws), 56 FR 36105, July 31, 1991, as amended; eCFR as of 2026-11-27",
+            "document_date": "2016-02-23",
+            "locator": "49 CFR 1105.6(c), introductory text",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-X/subchapter-B/part-1105"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "822d79d6-434c-5a1e-97ec-bb1ea97e4345"
+      },
+      {
+        "condition_id": "stb-condition-65784564cd04",
+        "condition_text": "The classifications in this section apply without regard to whether the action is proposed by application, petition, notice of exemption, or any other means that initiates a formal Board proceeding.",
+        "references": [
+          {
+            "citation": "49 CFR part 1105 (Surface Transportation Board, Procedures for Implementation of Environmental Laws), 56 FR 36105, July 31, 1991, as amended; eCFR as of 2026-11-27",
+            "document_date": "2016-02-23",
+            "locator": "49 CFR 1105.6(e)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-X/subchapter-B/part-1105"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "822d79d6-434c-5a1e-97ec-bb1ea97e4345"
+      },
+      {
+        "condition_id": "stb-condition-24a50e53e6cd",
+        "condition_text": "(c) No environmental documentation will normally be prepared (although a Historic Report may be required under section 1105.8) for the following actions:",
+        "references": [
+          {
+            "citation": "49 CFR part 1105 (Surface Transportation Board, Procedures for Implementation of Environmental Laws), 56 FR 36105, July 31, 1991, as amended; eCFR as of 2026-11-27",
+            "document_date": "2016-02-23",
+            "locator": "49 CFR 1105.6(c), introductory text",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-X/subchapter-B/part-1105"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "d8fa1ad2-12de-567a-a34a-8f66642f94ac"
+      },
+      {
+        "condition_id": "stb-condition-65784564cd04",
+        "condition_text": "The classifications in this section apply without regard to whether the action is proposed by application, petition, notice of exemption, or any other means that initiates a formal Board proceeding.",
+        "references": [
+          {
+            "citation": "49 CFR part 1105 (Surface Transportation Board, Procedures for Implementation of Environmental Laws), 56 FR 36105, July 31, 1991, as amended; eCFR as of 2026-11-27",
+            "document_date": "2016-02-23",
+            "locator": "49 CFR 1105.6(e)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-X/subchapter-B/part-1105"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "d8fa1ad2-12de-567a-a34a-8f66642f94ac"
+      },
+      {
+        "condition_id": "stb-condition-24a50e53e6cd",
+        "condition_text": "(c) No environmental documentation will normally be prepared (although a Historic Report may be required under section 1105.8) for the following actions:",
+        "references": [
+          {
+            "citation": "49 CFR part 1105 (Surface Transportation Board, Procedures for Implementation of Environmental Laws), 56 FR 36105, July 31, 1991, as amended; eCFR as of 2026-11-27",
+            "document_date": "2016-02-23",
+            "locator": "49 CFR 1105.6(c), introductory text",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-X/subchapter-B/part-1105"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "a15bd31d-6ce8-5c5e-ad02-19a68989be42"
+      },
+      {
+        "condition_id": "stb-condition-65784564cd04",
+        "condition_text": "The classifications in this section apply without regard to whether the action is proposed by application, petition, notice of exemption, or any other means that initiates a formal Board proceeding.",
+        "references": [
+          {
+            "citation": "49 CFR part 1105 (Surface Transportation Board, Procedures for Implementation of Environmental Laws), 56 FR 36105, July 31, 1991, as amended; eCFR as of 2026-11-27",
+            "document_date": "2016-02-23",
+            "locator": "49 CFR 1105.6(e)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-X/subchapter-B/part-1105"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "a15bd31d-6ce8-5c5e-ad02-19a68989be42"
+      },
+      {
+        "condition_id": "stb-condition-24a50e53e6cd",
+        "condition_text": "(c) No environmental documentation will normally be prepared (although a Historic Report may be required under section 1105.8) for the following actions:",
+        "references": [
+          {
+            "citation": "49 CFR part 1105 (Surface Transportation Board, Procedures for Implementation of Environmental Laws), 56 FR 36105, July 31, 1991, as amended; eCFR as of 2026-11-27",
+            "document_date": "2016-02-23",
+            "locator": "49 CFR 1105.6(c), introductory text",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-X/subchapter-B/part-1105"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "f497af0b-3249-5c88-a0c2-fa22d71e1b02"
+      },
+      {
+        "condition_id": "stb-condition-65784564cd04",
+        "condition_text": "The classifications in this section apply without regard to whether the action is proposed by application, petition, notice of exemption, or any other means that initiates a formal Board proceeding.",
+        "references": [
+          {
+            "citation": "49 CFR part 1105 (Surface Transportation Board, Procedures for Implementation of Environmental Laws), 56 FR 36105, July 31, 1991, as amended; eCFR as of 2026-11-27",
+            "document_date": "2016-02-23",
+            "locator": "49 CFR 1105.6(e)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-X/subchapter-B/part-1105"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "f497af0b-3249-5c88-a0c2-fa22d71e1b02"
+      }
+    ],
+    "exclusion_details": [
+      {
+        "display_title": "(c)(1)",
+        "header": "49 CFR 1105.6(c)(1)",
+        "intro_text": "The regulation classifies this as an action for which “no environmental documentation will normally be prepared”; it does not use the words “categorical exclusion”.",
+        "source_exclusion_id": "eb23b998-842e-514e-8b6b-072393f2afce",
+        "source_url": "https://www.ecfr.gov/current/title-49/section-1105.6"
+      },
+      {
+        "display_title": "(c)(2)",
+        "header": "49 CFR 1105.6(c)(2)",
+        "intro_text": "The regulation classifies this as an action for which “no environmental documentation will normally be prepared”; it does not use the words “categorical exclusion”.",
+        "source_exclusion_id": "aa132ef7-484c-5391-a4f9-1add9ec0815b",
+        "source_url": "https://www.ecfr.gov/current/title-49/section-1105.6"
+      },
+      {
+        "display_title": "(c)(3)",
+        "header": "49 CFR 1105.6(c)(3)",
+        "intro_text": "The regulation classifies this as an action for which “no environmental documentation will normally be prepared”; it does not use the words “categorical exclusion”.",
+        "source_exclusion_id": "822d79d6-434c-5a1e-97ec-bb1ea97e4345",
+        "source_url": "https://www.ecfr.gov/current/title-49/section-1105.6"
+      },
+      {
+        "display_title": "(c)(4)",
+        "header": "49 CFR 1105.6(c)(4)",
+        "intro_text": "The regulation classifies this as an action for which “no environmental documentation will normally be prepared”; it does not use the words “categorical exclusion”.",
+        "source_exclusion_id": "d8fa1ad2-12de-567a-a34a-8f66642f94ac",
+        "source_url": "https://www.ecfr.gov/current/title-49/section-1105.6"
+      },
+      {
+        "display_title": "(c)(5)",
+        "header": "49 CFR 1105.6(c)(5)",
+        "intro_text": "The regulation classifies this as an action for which “no environmental documentation will normally be prepared”; it does not use the words “categorical exclusion”.",
+        "source_exclusion_id": "a15bd31d-6ce8-5c5e-ad02-19a68989be42",
+        "source_url": "https://www.ecfr.gov/current/title-49/section-1105.6"
+      },
+      {
+        "display_title": "(c)(6)",
+        "header": "49 CFR 1105.6(c)(6)",
+        "intro_text": "The regulation classifies this as an action for which “no environmental documentation will normally be prepared”; it does not use the words “categorical exclusion”.",
+        "source_exclusion_id": "f497af0b-3249-5c88-a0c2-fa22d71e1b02",
+        "source_url": "https://www.ecfr.gov/current/title-49/section-1105.6"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": [
+      {
+        "circumstance_text": "The Board may reclassify or modify these requirements for individual proceedings. For actions that generally require no environmental documentation, the Board may decide that a particular action has the potential for significant environmental impacts and that, therefore, the applicant should provide an environmental report and either an EA or an EIS will be prepared. For actions generally requiring an EA, the Board may prepare a full EIS where the probability of significant impacts from the particular proposal is high enough to warrant an EIS. Alternatively, in a rail construction, an applicant can seek to demonstrate (with supporting information addressing the pertinent aspects of § 1105.7(e)) that an EA, rather than an EIS, will be sufficient because the particular proposal is not likely to have a significant environmental impact. Any request for reclassification must be in writing and, in a rail construction, should be presented with the prefiling notice required by § 1105.10(a)(1) (or a request to waive that prefiling notice period).",
+        "extraordinary_circumstance_id": "ec-stb-stb-d",
+        "references": [
+          {
+            "citation": "49 CFR part 1105 (Surface Transportation Board, Procedures for Implementation of Environmental Laws), 56 FR 36105, July 31, 1991, as amended; eCFR as of 2026-11-27",
+            "document_date": "2016-02-23",
+            "locator": "49 CFR 1105.6(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-X/subchapter-B/part-1105"
+          }
+        ],
+        "source_exclusion_id": "eb23b998-842e-514e-8b6b-072393f2afce"
+      },
+      {
+        "circumstance_text": "The Board may reclassify or modify these requirements for individual proceedings. For actions that generally require no environmental documentation, the Board may decide that a particular action has the potential for significant environmental impacts and that, therefore, the applicant should provide an environmental report and either an EA or an EIS will be prepared. For actions generally requiring an EA, the Board may prepare a full EIS where the probability of significant impacts from the particular proposal is high enough to warrant an EIS. Alternatively, in a rail construction, an applicant can seek to demonstrate (with supporting information addressing the pertinent aspects of § 1105.7(e)) that an EA, rather than an EIS, will be sufficient because the particular proposal is not likely to have a significant environmental impact. Any request for reclassification must be in writing and, in a rail construction, should be presented with the prefiling notice required by § 1105.10(a)(1) (or a request to waive that prefiling notice period).",
+        "extraordinary_circumstance_id": "ec-stb-stb-d",
+        "references": [
+          {
+            "citation": "49 CFR part 1105 (Surface Transportation Board, Procedures for Implementation of Environmental Laws), 56 FR 36105, July 31, 1991, as amended; eCFR as of 2026-11-27",
+            "document_date": "2016-02-23",
+            "locator": "49 CFR 1105.6(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-X/subchapter-B/part-1105"
+          }
+        ],
+        "source_exclusion_id": "aa132ef7-484c-5391-a4f9-1add9ec0815b"
+      },
+      {
+        "circumstance_text": "The Board may reclassify or modify these requirements for individual proceedings. For actions that generally require no environmental documentation, the Board may decide that a particular action has the potential for significant environmental impacts and that, therefore, the applicant should provide an environmental report and either an EA or an EIS will be prepared. For actions generally requiring an EA, the Board may prepare a full EIS where the probability of significant impacts from the particular proposal is high enough to warrant an EIS. Alternatively, in a rail construction, an applicant can seek to demonstrate (with supporting information addressing the pertinent aspects of § 1105.7(e)) that an EA, rather than an EIS, will be sufficient because the particular proposal is not likely to have a significant environmental impact. Any request for reclassification must be in writing and, in a rail construction, should be presented with the prefiling notice required by § 1105.10(a)(1) (or a request to waive that prefiling notice period).",
+        "extraordinary_circumstance_id": "ec-stb-stb-d",
+        "references": [
+          {
+            "citation": "49 CFR part 1105 (Surface Transportation Board, Procedures for Implementation of Environmental Laws), 56 FR 36105, July 31, 1991, as amended; eCFR as of 2026-11-27",
+            "document_date": "2016-02-23",
+            "locator": "49 CFR 1105.6(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-X/subchapter-B/part-1105"
+          }
+        ],
+        "source_exclusion_id": "822d79d6-434c-5a1e-97ec-bb1ea97e4345"
+      },
+      {
+        "circumstance_text": "The Board may reclassify or modify these requirements for individual proceedings. For actions that generally require no environmental documentation, the Board may decide that a particular action has the potential for significant environmental impacts and that, therefore, the applicant should provide an environmental report and either an EA or an EIS will be prepared. For actions generally requiring an EA, the Board may prepare a full EIS where the probability of significant impacts from the particular proposal is high enough to warrant an EIS. Alternatively, in a rail construction, an applicant can seek to demonstrate (with supporting information addressing the pertinent aspects of § 1105.7(e)) that an EA, rather than an EIS, will be sufficient because the particular proposal is not likely to have a significant environmental impact. Any request for reclassification must be in writing and, in a rail construction, should be presented with the prefiling notice required by § 1105.10(a)(1) (or a request to waive that prefiling notice period).",
+        "extraordinary_circumstance_id": "ec-stb-stb-d",
+        "references": [
+          {
+            "citation": "49 CFR part 1105 (Surface Transportation Board, Procedures for Implementation of Environmental Laws), 56 FR 36105, July 31, 1991, as amended; eCFR as of 2026-11-27",
+            "document_date": "2016-02-23",
+            "locator": "49 CFR 1105.6(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-X/subchapter-B/part-1105"
+          }
+        ],
+        "source_exclusion_id": "d8fa1ad2-12de-567a-a34a-8f66642f94ac"
+      },
+      {
+        "circumstance_text": "The Board may reclassify or modify these requirements for individual proceedings. For actions that generally require no environmental documentation, the Board may decide that a particular action has the potential for significant environmental impacts and that, therefore, the applicant should provide an environmental report and either an EA or an EIS will be prepared. For actions generally requiring an EA, the Board may prepare a full EIS where the probability of significant impacts from the particular proposal is high enough to warrant an EIS. Alternatively, in a rail construction, an applicant can seek to demonstrate (with supporting information addressing the pertinent aspects of § 1105.7(e)) that an EA, rather than an EIS, will be sufficient because the particular proposal is not likely to have a significant environmental impact. Any request for reclassification must be in writing and, in a rail construction, should be presented with the prefiling notice required by § 1105.10(a)(1) (or a request to waive that prefiling notice period).",
+        "extraordinary_circumstance_id": "ec-stb-stb-d",
+        "references": [
+          {
+            "citation": "49 CFR part 1105 (Surface Transportation Board, Procedures for Implementation of Environmental Laws), 56 FR 36105, July 31, 1991, as amended; eCFR as of 2026-11-27",
+            "document_date": "2016-02-23",
+            "locator": "49 CFR 1105.6(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-X/subchapter-B/part-1105"
+          }
+        ],
+        "source_exclusion_id": "a15bd31d-6ce8-5c5e-ad02-19a68989be42"
+      },
+      {
+        "circumstance_text": "The Board may reclassify or modify these requirements for individual proceedings. For actions that generally require no environmental documentation, the Board may decide that a particular action has the potential for significant environmental impacts and that, therefore, the applicant should provide an environmental report and either an EA or an EIS will be prepared. For actions generally requiring an EA, the Board may prepare a full EIS where the probability of significant impacts from the particular proposal is high enough to warrant an EIS. Alternatively, in a rail construction, an applicant can seek to demonstrate (with supporting information addressing the pertinent aspects of § 1105.7(e)) that an EA, rather than an EIS, will be sufficient because the particular proposal is not likely to have a significant environmental impact. Any request for reclassification must be in writing and, in a rail construction, should be presented with the prefiling notice required by § 1105.10(a)(1) (or a request to waive that prefiling notice period).",
+        "extraordinary_circumstance_id": "ec-stb-stb-d",
+        "references": [
+          {
+            "citation": "49 CFR part 1105 (Surface Transportation Board, Procedures for Implementation of Environmental Laws), 56 FR 36105, July 31, 1991, as amended; eCFR as of 2026-11-27",
+            "document_date": "2016-02-23",
+            "locator": "49 CFR 1105.6(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-X/subchapter-B/part-1105"
+          }
+        ],
+        "source_exclusion_id": "f497af0b-3249-5c88-a0c2-fa22d71e1b02"
+      }
+    ]
+  },
+  "published": {
+    "current_as_of": "2026-12-01",
+    "last_updated": "2016-02-23",
+    "version": "as of 2016-02-23"
+  },
+  "references": [
+    {
+      "citation": "49 CFR part 1105 (Surface Transportation Board, Procedures for Implementation of Environmental Laws), 56 FR 36105, July 31, 1991, as amended; eCFR as of 2026-11-27",
+      "document_date": "2016-02-23",
+      "role": "basis",
+      "source_kind": "regulation",
+      "url": "https://www.ecfr.gov/current/title-49/subtitle-B/chapter-X/subchapter-B/part-1105"
+    }
+  ],
+  "schema_version": "1.2"
+}
