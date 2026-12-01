@@ -1,0 +1,270 @@
+{
+  "adopted_categorical_exclusions": [],
+  "agency": {
+    "abbreviation": "DOS",
+    "legal_reference": {
+      "citation": "22 CFR part 161, Regulations for Implementation of the National Environmental Policy Act (NEPA)",
+      "url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-Q/part-161"
+    },
+    "name": "U.S. Department of State"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "U.S. Department of State categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "Routine conduct of Departmental and overseas political and economic functions, including reporting on political and economic developments, trends and activities, communicating to host governments United States Government views, maintaining contact with foreign officials and individuals, and facilitating trade opportunities abroad and U.S. business expansion in foreign markets",
+        "citation": "22 CFR 161.7(b)(1)",
+        "identity": {
+          "legacy_ids": [
+            "DOS---1-1"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "22 CFR part 161, Regulations for Implementation of the National Environmental Policy Act (NEPA)",
+            "document_date": "2026-11-27",
+            "locator": "22 CFR 161.7(b)(1)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-Q/part-161"
+          }
+        ],
+        "source_exclusion_id": "a4cb064d-51c9-555b-8e61-26e9a3cbcf38",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Provision of consular services—visas, passports and citizenship, and special consular services, such as issuing or reviewing passports and visas, taking legal depositions, notarizing absentee ballots and other documents and delivering retirement checks, social security payments and veterans benefits",
+        "citation": "22 CFR 161.7(b)(2)",
+        "identity": {
+          "legacy_ids": [
+            "DOS---1-2"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "22 CFR part 161, Regulations for Implementation of the National Environmental Policy Act (NEPA)",
+            "document_date": "2026-11-27",
+            "locator": "22 CFR 161.7(b)(2)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-Q/part-161"
+          }
+        ],
+        "source_exclusion_id": "b4757968-ac5c-55a2-b6cc-d2d828ebbaff",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Conduct of routine administrative functions, such as budget and finance, personnel and general services. This includes routine administrative procurements (e.g., general supplies, negotiating leases for office space or staff housing, ordering supplies and arranging for customs clearances); financial transactions, including salaries, expenses and grants; routine management, formulation and allocation of the Department's budget at all levels (this does not exempt the preparation of environmental documents for proposals included in the Department's budget when required); and personnel actions (e.g., promotions, hirings, and counseling American and host country employees who work for the Department of State)",
+        "citation": "22 CFR 161.7(b)(3)",
+        "identity": {
+          "legacy_ids": [
+            "DOS---1-3"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "22 CFR part 161, Regulations for Implementation of the National Environmental Policy Act (NEPA)",
+            "document_date": "2026-11-27",
+            "locator": "22 CFR 161.7(b)(3)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-Q/part-161"
+          }
+        ],
+        "source_exclusion_id": "82567536-1c05-508a-a097-8acff87bd1fb",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Preparing for and participating in conferences, workshops or meetings for information exchange, data collection or research or study activities",
+        "citation": "22 CFR 161.7(b)(4)",
+        "identity": {
+          "legacy_ids": [
+            "DOS---1-4"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "22 CFR part 161, Regulations for Implementation of the National Environmental Policy Act (NEPA)",
+            "document_date": "2026-11-27",
+            "locator": "22 CFR 161.7(b)(4)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-Q/part-161"
+          }
+        ],
+        "source_exclusion_id": "7fbab3f7-af2f-51f2-b5a0-fc47ecc07eb8",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Document and information exchanges.",
+        "citation": "22 CFR 161.7(b)(5)",
+        "identity": {
+          "legacy_ids": [
+            "DOS---1-5"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "22 CFR part 161, Regulations for Implementation of the National Environmental Policy Act (NEPA)",
+            "document_date": "2026-11-27",
+            "locator": "22 CFR 161.7(b)(5)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-Q/part-161"
+          }
+        ],
+        "source_exclusion_id": "25887873-23e6-5a53-b324-8001d4c6eb50",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [],
+    "exclusion_details": [
+      {
+        "display_title": "(b)(1)",
+        "header": "22 CFR 161.7(b)(1)",
+        "section_header": "Actions categorically excluded from the requirement to prepare environmental impact statements",
+        "section_header_id": "header-actions-categorically-excluded-from-the-requirement-to-prepare-environmental-impact-statements",
+        "source_exclusion_id": "a4cb064d-51c9-555b-8e61-26e9a3cbcf38",
+        "source_url": "https://www.ecfr.gov/current/title-22/section-161.7"
+      },
+      {
+        "display_title": "(b)(2)",
+        "header": "22 CFR 161.7(b)(2)",
+        "section_header": "Actions categorically excluded from the requirement to prepare environmental impact statements",
+        "section_header_id": "header-actions-categorically-excluded-from-the-requirement-to-prepare-environmental-impact-statements",
+        "source_exclusion_id": "b4757968-ac5c-55a2-b6cc-d2d828ebbaff",
+        "source_url": "https://www.ecfr.gov/current/title-22/section-161.7"
+      },
+      {
+        "display_title": "(b)(3)",
+        "header": "22 CFR 161.7(b)(3)",
+        "section_header": "Actions categorically excluded from the requirement to prepare environmental impact statements",
+        "section_header_id": "header-actions-categorically-excluded-from-the-requirement-to-prepare-environmental-impact-statements",
+        "source_exclusion_id": "82567536-1c05-508a-a097-8acff87bd1fb",
+        "source_url": "https://www.ecfr.gov/current/title-22/section-161.7"
+      },
+      {
+        "display_title": "(b)(4)",
+        "header": "22 CFR 161.7(b)(4)",
+        "section_header": "Actions categorically excluded from the requirement to prepare environmental impact statements",
+        "section_header_id": "header-actions-categorically-excluded-from-the-requirement-to-prepare-environmental-impact-statements",
+        "source_exclusion_id": "7fbab3f7-af2f-51f2-b5a0-fc47ecc07eb8",
+        "source_url": "https://www.ecfr.gov/current/title-22/section-161.7"
+      },
+      {
+        "display_title": "(b)(5)",
+        "header": "22 CFR 161.7(b)(5)",
+        "section_header": "Actions categorically excluded from the requirement to prepare environmental impact statements",
+        "section_header_id": "header-actions-categorically-excluded-from-the-requirement-to-prepare-environmental-impact-statements",
+        "source_exclusion_id": "25887873-23e6-5a53-b324-8001d4c6eb50",
+        "source_url": "https://www.ecfr.gov/current/title-22/section-161.7"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": [
+      {
+        "circumstance_text": "Even though an action may be categorically excluded from the need for an environmental impact statement, if information developed during the planning for the actions indicates the possibility that the particular action in question may nonetheless cause significant environmental effects, an environmental assessment shall be prepared to evaluate those effects.",
+        "extraordinary_circumstance_id": "ec-dos-dos-161-7-b",
+        "references": [
+          {
+            "citation": "22 CFR part 161, Regulations for Implementation of the National Environmental Policy Act (NEPA)",
+            "document_date": "2026-11-27",
+            "locator": "22 CFR 161.7(b), concluding paragraph",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-Q/part-161"
+          }
+        ],
+        "source_exclusion_id": "a4cb064d-51c9-555b-8e61-26e9a3cbcf38"
+      },
+      {
+        "circumstance_text": "Even though an action may be categorically excluded from the need for an environmental impact statement, if information developed during the planning for the actions indicates the possibility that the particular action in question may nonetheless cause significant environmental effects, an environmental assessment shall be prepared to evaluate those effects.",
+        "extraordinary_circumstance_id": "ec-dos-dos-161-7-b",
+        "references": [
+          {
+            "citation": "22 CFR part 161, Regulations for Implementation of the National Environmental Policy Act (NEPA)",
+            "document_date": "2026-11-27",
+            "locator": "22 CFR 161.7(b), concluding paragraph",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-Q/part-161"
+          }
+        ],
+        "source_exclusion_id": "b4757968-ac5c-55a2-b6cc-d2d828ebbaff"
+      },
+      {
+        "circumstance_text": "Even though an action may be categorically excluded from the need for an environmental impact statement, if information developed during the planning for the actions indicates the possibility that the particular action in question may nonetheless cause significant environmental effects, an environmental assessment shall be prepared to evaluate those effects.",
+        "extraordinary_circumstance_id": "ec-dos-dos-161-7-b",
+        "references": [
+          {
+            "citation": "22 CFR part 161, Regulations for Implementation of the National Environmental Policy Act (NEPA)",
+            "document_date": "2026-11-27",
+            "locator": "22 CFR 161.7(b), concluding paragraph",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-Q/part-161"
+          }
+        ],
+        "source_exclusion_id": "82567536-1c05-508a-a097-8acff87bd1fb"
+      },
+      {
+        "circumstance_text": "Even though an action may be categorically excluded from the need for an environmental impact statement, if information developed during the planning for the actions indicates the possibility that the particular action in question may nonetheless cause significant environmental effects, an environmental assessment shall be prepared to evaluate those effects.",
+        "extraordinary_circumstance_id": "ec-dos-dos-161-7-b",
+        "references": [
+          {
+            "citation": "22 CFR part 161, Regulations for Implementation of the National Environmental Policy Act (NEPA)",
+            "document_date": "2026-11-27",
+            "locator": "22 CFR 161.7(b), concluding paragraph",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-Q/part-161"
+          }
+        ],
+        "source_exclusion_id": "7fbab3f7-af2f-51f2-b5a0-fc47ecc07eb8"
+      },
+      {
+        "circumstance_text": "Even though an action may be categorically excluded from the need for an environmental impact statement, if information developed during the planning for the actions indicates the possibility that the particular action in question may nonetheless cause significant environmental effects, an environmental assessment shall be prepared to evaluate those effects.",
+        "extraordinary_circumstance_id": "ec-dos-dos-161-7-b",
+        "references": [
+          {
+            "citation": "22 CFR part 161, Regulations for Implementation of the National Environmental Policy Act (NEPA)",
+            "document_date": "2026-11-27",
+            "locator": "22 CFR 161.7(b), concluding paragraph",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-Q/part-161"
+          }
+        ],
+        "source_exclusion_id": "25887873-23e6-5a53-b324-8001d4c6eb50"
+      }
+    ]
+  },
+  "published": {
+    "current_as_of": "2026-12-01",
+    "last_updated": "1980-09-10",
+    "version": "as of 1980-09-10"
+  },
+  "references": [
+    {
+      "citation": "22 CFR part 161, Regulations for Implementation of the National Environmental Policy Act (NEPA)",
+      "document_date": "2026-11-27",
+      "role": "basis",
+      "source_kind": "regulation",
+      "url": "https://www.ecfr.gov/current/title-22/chapter-I/subchapter-Q/part-161"
+    }
+  ],
+  "schema_version": "1.2"
+}

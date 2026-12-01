@@ -1,0 +1,2520 @@
+{
+  "adopted_categorical_exclusions": [],
+  "agency": {
+    "abbreviation": "DOD-USACE",
+    "legal_reference": {
+      "citation": "33 CFR part 333, Procedures for Implementing NEPA for the Regulatory Program (eCFR, current through 2026-11-19)",
+      "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-333"
+    },
+    "name": "U.S. Army Corps of Engineers"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "U.S. Army Corps of Engineers categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "Activities at completed Corps projects which carry out the authorized project purposes. Examples include routine operation and maintenance actions, general administration, equipment purchases, custodial actions, erosion control, painting, repair, rehabilitation, replacement of existing structures and facilities such as buildings, roads, levees, groins and utilities, and installation of new buildings utilities, or roadways in developed areas.",
+        "citation": "33 CFR 230.9(b)",
+        "identity": {
+          "legacy_ids": [
+            "USACE---1-1"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "33 CFR part 230, Procedures for Implementing NEPA (eCFR, current through 2026-11-19)",
+            "document_date": "2025-07-03",
+            "locator": "230.9(b)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230"
+          }
+        ],
+        "source_exclusion_id": "f4083aee-3cd0-5f93-86e2-3af64a18c5d7",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Minor maintenance dredging using existing disposal sites.",
+        "citation": "33 CFR 230.9(c)",
+        "identity": {
+          "legacy_ids": [
+            "USACE---2-21"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "33 CFR part 230, Procedures for Implementing NEPA (eCFR, current through 2026-11-19)",
+            "document_date": "2025-07-03",
+            "locator": "230.9(c)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230"
+          }
+        ],
+        "source_exclusion_id": "12474122-bbcd-581c-b4de-2da7d9b67fd4",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Planning and technical studies which do not contain recommendations for authorization or funding for construction, but may recommend further study. This does not exclude consideration of environmental matters in the studies.",
+        "citation": "33 CFR 230.9(d)",
+        "identity": {
+          "legacy_ids": [
+            "USACE---1-3"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "33 CFR part 230, Procedures for Implementing NEPA (eCFR, current through 2026-11-19)",
+            "document_date": "2025-07-03",
+            "locator": "230.9(d)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230"
+          }
+        ],
+        "source_exclusion_id": "b32cc276-5497-5300-80b9-40ce9ee48362",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "All Operations and Maintenance grants, general plans, agreements, etc., necessary to carry out land use, development and other measures proposed in project authorization documents, project design memoranda, master plans, or reflected in the project NEPA documents.",
+        "citation": "33 CFR 230.9(e)",
+        "identity": {
+          "legacy_ids": [
+            "USACE---1-4"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "33 CFR part 230, Procedures for Implementing NEPA (eCFR, current through 2026-11-19)",
+            "document_date": "2025-07-03",
+            "locator": "230.9(e)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230"
+          }
+        ],
+        "source_exclusion_id": "2ffc32d5-b113-5123-b028-1e776204dfe4",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Real estate grants for use of excess or surplus real property.",
+        "citation": "33 CFR 230.9(f)",
+        "identity": {
+          "legacy_ids": [
+            "USACE---1-5"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "33 CFR part 230, Procedures for Implementing NEPA (eCFR, current through 2026-11-19)",
+            "document_date": "2025-07-03",
+            "locator": "230.9(f)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230"
+          }
+        ],
+        "source_exclusion_id": "665234b4-2e58-5de3-a0f3-eb6bb0fcb690",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Real estate grants for Government-owned housing.",
+        "citation": "33 CFR 230.9(g)",
+        "identity": {
+          "legacy_ids": [
+            "USACE---1-6"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "33 CFR part 230, Procedures for Implementing NEPA (eCFR, current through 2026-11-19)",
+            "document_date": "2025-07-03",
+            "locator": "230.9(g)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230"
+          }
+        ],
+        "source_exclusion_id": "e1b1225b-e6ec-5140-a387-5eff5e4334b9",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Exchanges of excess real property and interests therein for property required for project purposes.",
+        "citation": "33 CFR 230.9(h)",
+        "identity": {
+          "legacy_ids": [
+            "USACE---1-7"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "33 CFR part 230, Procedures for Implementing NEPA (eCFR, current through 2026-11-19)",
+            "document_date": "2025-07-03",
+            "locator": "230.9(h)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230"
+          }
+        ],
+        "source_exclusion_id": "69f2c3dc-98d3-5f0b-b7a2-be065964bc01",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Real estate grants for rights-of-way which involve only minor disturbances to earth, air, or water:\n(1) Minor access roads, streets and boat ramps.\n(2) Minor utility distribution and collection lines, including irrigation.\n(3) Removal of sand, gravel, rock, and other material from existing borrow areas.\n(4) Oil and gas seismic and gravity meter survey for exploration purposes.",
+        "citation": "33 CFR 230.9(i)",
+        "identity": {
+          "legacy_ids": [
+            "USACE---1-8"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "33 CFR part 230, Procedures for Implementing NEPA (eCFR, current through 2026-11-19)",
+            "document_date": "2025-07-03",
+            "locator": "230.9(i)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230"
+          }
+        ],
+        "source_exclusion_id": "2c71217c-103a-5026-95b2-603037b681be",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Real estate grants of consent to use Government-owned easement areas.",
+        "citation": "33 CFR 230.9(j)",
+        "identity": {
+          "legacy_ids": [
+            "USACE---1-9"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "33 CFR part 230, Procedures for Implementing NEPA (eCFR, current through 2026-11-19)",
+            "document_date": "2025-07-03",
+            "locator": "230.9(j)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230"
+          }
+        ],
+        "source_exclusion_id": "e2249758-0fc2-5fbf-a976-401c9383c885",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Real estate grants for archeological and historical investigations compatible with the Corps Historic Preservation Act responsibilities.",
+        "citation": "33 CFR 230.9(k)",
+        "identity": {
+          "legacy_ids": [
+            "USACE---1-10"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "33 CFR part 230, Procedures for Implementing NEPA (eCFR, current through 2026-11-19)",
+            "document_date": "2025-07-03",
+            "locator": "230.9(k)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230"
+          }
+        ],
+        "source_exclusion_id": "3b2f5289-76b0-5233-8c69-5e1fb41e01b0",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Renewal and minor amendments of existing real estate grants evidencing authority to use Government-owned real property.",
+        "citation": "33 CFR 230.9(l)",
+        "identity": {
+          "legacy_ids": [
+            "USACE---1-11"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "33 CFR part 230, Procedures for Implementing NEPA (eCFR, current through 2026-11-19)",
+            "document_date": "2025-07-03",
+            "locator": "230.9(l)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230"
+          }
+        ],
+        "source_exclusion_id": "1157ad5e-66d4-5444-be94-a21f13c3ce30",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Reporting excess real property to the General Services Administration for disposal.",
+        "citation": "33 CFR 230.9(m)",
+        "identity": {
+          "legacy_ids": [
+            "USACE---1-12"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "33 CFR part 230, Procedures for Implementing NEPA (eCFR, current through 2026-11-19)",
+            "document_date": "2025-07-03",
+            "locator": "230.9(m)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230"
+          }
+        ],
+        "source_exclusion_id": "32266d19-c66a-57b4-9a20-17bf2cc460c3",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Boundary line agreements and disposal of lands or release of deed restrictions to cure encroachments.",
+        "citation": "33 CFR 230.9(n)",
+        "identity": {
+          "legacy_ids": [
+            "USACE---1-13"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "33 CFR part 230, Procedures for Implementing NEPA (eCFR, current through 2026-11-19)",
+            "document_date": "2025-07-03",
+            "locator": "230.9(n)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230"
+          }
+        ],
+        "source_exclusion_id": "9f22b5f2-1fce-5b75-bc15-9da0656253bb",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Disposal of excess easement interest to the underlying fee owner.",
+        "citation": "33 CFR 230.9(o)",
+        "identity": {
+          "legacy_ids": [
+            "USACE---1-14"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "33 CFR part 230, Procedures for Implementing NEPA (eCFR, current through 2026-11-19)",
+            "document_date": "2025-07-03",
+            "locator": "230.9(o)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230"
+          }
+        ],
+        "source_exclusion_id": "5e3f7861-561e-50a9-a928-195ae11ae95b",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Disposal of existing buildings and improvements for off-site removal.",
+        "citation": "33 CFR 230.9(p)",
+        "identity": {
+          "legacy_ids": [
+            "USACE---1-15"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "33 CFR part 230, Procedures for Implementing NEPA (eCFR, current through 2026-11-19)",
+            "document_date": "2025-07-03",
+            "locator": "230.9(p)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230"
+          }
+        ],
+        "source_exclusion_id": "b672f998-53e0-537f-8064-35cccb4982c7",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Sale of existing cottage site areas.",
+        "citation": "33 CFR 230.9(q)",
+        "identity": {
+          "legacy_ids": [
+            "USACE---1-16"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "33 CFR part 230, Procedures for Implementing NEPA (eCFR, current through 2026-11-19)",
+            "document_date": "2025-07-03",
+            "locator": "230.9(q)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230"
+          }
+        ],
+        "source_exclusion_id": "e5f2a777-0dca-5a97-bdaa-86131c6b796e",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Return of public domain lands to the Department of the Interior.",
+        "citation": "33 CFR 230.9(r)",
+        "identity": {
+          "legacy_ids": [
+            "USACE---1-17"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "33 CFR part 230, Procedures for Implementing NEPA (eCFR, current through 2026-11-19)",
+            "document_date": "2025-07-03",
+            "locator": "230.9(r)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230"
+          }
+        ],
+        "source_exclusion_id": "9a366e83-2341-5eb1-9917-d2df968bca70",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Transfer and grants of lands to other Federal agencies.",
+        "citation": "33 CFR 230.9(s)",
+        "identity": {
+          "legacy_ids": [
+            "USACE---1-18"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "33 CFR part 230, Procedures for Implementing NEPA (eCFR, current through 2026-11-19)",
+            "document_date": "2025-07-03",
+            "locator": "230.9(s)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230"
+          }
+        ],
+        "source_exclusion_id": "591c91d2-5244-5f24-b16f-ad1f9164e024",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Fixed or floating small private piers, small docks, boat hoists and boathouses.",
+        "citation": "33 CFR 333.14(g)(1)(i)",
+        "identity": {
+          "legacy_ids": [
+            "USACE---2-19"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "33 CFR part 333, Procedures for Implementing NEPA for the Regulatory Program (eCFR, current through 2026-11-19)",
+            "document_date": "2025-07-03",
+            "locator": "333.14(g)(1)(i)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-333"
+          }
+        ],
+        "source_exclusion_id": "f057cfc8-b82a-536d-a9fb-4e68f5b84cfa",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Minor utility distribution and collection lines including irrigation;",
+        "citation": "33 CFR 333.14(g)(1)(ii)",
+        "identity": {
+          "legacy_ids": [
+            "USACE---2-20"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "33 CFR part 333, Procedures for Implementing NEPA for the Regulatory Program (eCFR, current through 2026-11-19)",
+            "document_date": "2025-07-03",
+            "locator": "333.14(g)(1)(ii)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-333"
+          }
+        ],
+        "source_exclusion_id": "f5fd6799-967a-56a6-9b0e-0a29c37d73c5",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Minor maintenance dredging using existing disposal sites;",
+        "citation": "33 CFR 333.14(g)(1)(iii)",
+        "identity": {
+          "legacy_ids": [
+            "USACE---1-2"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "33 CFR part 333, Procedures for Implementing NEPA for the Regulatory Program (eCFR, current through 2026-11-19)",
+            "document_date": "2025-07-03",
+            "locator": "333.14(g)(1)(iii)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-333"
+          }
+        ],
+        "source_exclusion_id": "e7a02451-782f-5489-a4e7-6775155b7f98",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Boat launching ramps;",
+        "citation": "33 CFR 333.14(g)(1)(iv)",
+        "identity": {
+          "legacy_ids": [
+            "USACE---2-22"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "33 CFR part 333, Procedures for Implementing NEPA for the Regulatory Program (eCFR, current through 2026-11-19)",
+            "document_date": "2025-07-03",
+            "locator": "333.14(g)(1)(iv)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-333"
+          }
+        ],
+        "source_exclusion_id": "8f8f58a5-94ea-518a-a00e-7da6955f8b86",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "All applications which qualify as letters of permission (as described at 33 CFR 325.5(b)(2)).",
+        "citation": "33 CFR 333.14(g)(1)(v)",
+        "identity": {
+          "legacy_ids": [
+            "USACE---2-23"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "33 CFR part 333, Procedures for Implementing NEPA for the Regulatory Program (eCFR, current through 2026-11-19)",
+            "document_date": "2025-07-03",
+            "locator": "333.14(g)(1)(v)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-333"
+          }
+        ],
+        "source_exclusion_id": "9dfc185b-a621-583b-aed6-ff7091eaf003",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "For the repair, reconstruction, or rehabilitation of a water resources project that is in operation or under construction when damaged by an event or incident that results in a declaration by the President of a major disaster or emergency pursuant to the Robert T. Stafford Disaster Relief and Emergency Assistance Act (42 U.S.C. 5121 et seq.), the Secretary shall treat such repair, reconstruction, or rehabilitation activity as a class of action categorically excluded from the requirements relating to environmental assessments or environmental impact statements under section 1508.4 of title 40, Code of Federal Regulations (or successor regulations), if the repair or reconstruction activity is—\n(1) in the same location with the same capacity, dimensions, and design as the original water resources project as before the declaration described in this section; and\n(2) commenced within a 2-year period beginning on the date of a declaration described in this section.",
+        "citation": "33 U.S.C. 2349",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "Water Resources Reform and Development Act of 2014, § 1005(b) (Pub. L. 113-121)",
+            "document_date": "2014-06-10",
+            "locator": "33 U.S.C. 2349",
+            "role": "basis",
+            "source_kind": "statute",
+            "url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title33-section2349&num=0&edition=prelim"
+          }
+        ],
+        "source_exclusion_id": "8ec94a2b-e306-5fbc-b417-7a354d0a749a",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [
+      {
+        "condition_id": "dod-condition-b1ed4faf57e6",
+        "condition_text": "For permit applications for Clean Water Act, Section 404, River and Harbors Act of 1899, Section 10, and Marine Protection, Research, and Sanctuaries Act of 1972, section 103:",
+        "references": [
+          {
+            "citation": "33 CFR part 333, Procedures for Implementing NEPA for the Regulatory Program (eCFR, current through 2026-11-19)",
+            "document_date": "2025-07-03",
+            "locator": "333.14(g)(1)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-333"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "f057cfc8-b82a-536d-a9fb-4e68f5b84cfa"
+      },
+      {
+        "condition_id": "dod-condition-b1ed4faf57e6",
+        "condition_text": "For permit applications for Clean Water Act, Section 404, River and Harbors Act of 1899, Section 10, and Marine Protection, Research, and Sanctuaries Act of 1972, section 103:",
+        "references": [
+          {
+            "citation": "33 CFR part 333, Procedures for Implementing NEPA for the Regulatory Program (eCFR, current through 2026-11-19)",
+            "document_date": "2025-07-03",
+            "locator": "333.14(g)(1)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-333"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "f5fd6799-967a-56a6-9b0e-0a29c37d73c5"
+      },
+      {
+        "condition_id": "dod-condition-b1ed4faf57e6",
+        "condition_text": "For permit applications for Clean Water Act, Section 404, River and Harbors Act of 1899, Section 10, and Marine Protection, Research, and Sanctuaries Act of 1972, section 103:",
+        "references": [
+          {
+            "citation": "33 CFR part 333, Procedures for Implementing NEPA for the Regulatory Program (eCFR, current through 2026-11-19)",
+            "document_date": "2025-07-03",
+            "locator": "333.14(g)(1)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-333"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "e7a02451-782f-5489-a4e7-6775155b7f98"
+      },
+      {
+        "condition_id": "dod-condition-b1ed4faf57e6",
+        "condition_text": "For permit applications for Clean Water Act, Section 404, River and Harbors Act of 1899, Section 10, and Marine Protection, Research, and Sanctuaries Act of 1972, section 103:",
+        "references": [
+          {
+            "citation": "33 CFR part 333, Procedures for Implementing NEPA for the Regulatory Program (eCFR, current through 2026-11-19)",
+            "document_date": "2025-07-03",
+            "locator": "333.14(g)(1)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-333"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "8f8f58a5-94ea-518a-a00e-7da6955f8b86"
+      },
+      {
+        "condition_id": "dod-condition-b1ed4faf57e6",
+        "condition_text": "For permit applications for Clean Water Act, Section 404, River and Harbors Act of 1899, Section 10, and Marine Protection, Research, and Sanctuaries Act of 1972, section 103:",
+        "references": [
+          {
+            "citation": "33 CFR part 333, Procedures for Implementing NEPA for the Regulatory Program (eCFR, current through 2026-11-19)",
+            "document_date": "2025-07-03",
+            "locator": "333.14(g)(1)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-333"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "9dfc185b-a621-583b-aed6-ff7091eaf003"
+      }
+    ],
+    "exclusion_details": [
+      {
+        "display_title": "(b)",
+        "header": "33 CFR 230.9(b)",
+        "intro_text": "Also listed as DoW A262-1 in Appendix A of the DoW NEPA Implementing Procedures, section VIII (Civil Works Program of the U.S. Army Corps of Engineers), which makes it available to every DoW component.",
+        "section_header": "Civil Works Program",
+        "section_header_id": "header-civil-works-program",
+        "source_exclusion_id": "f4083aee-3cd0-5f93-86e2-3af64a18c5d7",
+        "source_url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230/section-230.9"
+      },
+      {
+        "display_title": "(c)",
+        "header": "33 CFR 230.9(c)",
+        "intro_text": "Also listed as DoW A263-2 in Appendix A of the DoW NEPA Implementing Procedures, section VIII (Civil Works Program of the U.S. Army Corps of Engineers), which makes it available to every DoW component.",
+        "section_header": "Civil Works Program",
+        "section_header_id": "header-civil-works-program",
+        "source_exclusion_id": "12474122-bbcd-581c-b4de-2da7d9b67fd4",
+        "source_url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230/section-230.9"
+      },
+      {
+        "display_title": "(d)",
+        "header": "33 CFR 230.9(d)",
+        "intro_text": "Also listed as DoW A264-3 in Appendix A of the DoW NEPA Implementing Procedures, section VIII (Civil Works Program of the U.S. Army Corps of Engineers), which makes it available to every DoW component.",
+        "section_header": "Civil Works Program",
+        "section_header_id": "header-civil-works-program",
+        "source_exclusion_id": "b32cc276-5497-5300-80b9-40ce9ee48362",
+        "source_url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230/section-230.9"
+      },
+      {
+        "display_title": "(e)",
+        "header": "33 CFR 230.9(e)",
+        "intro_text": "Also listed as DoW A265-4 in Appendix A of the DoW NEPA Implementing Procedures, section VIII (Civil Works Program of the U.S. Army Corps of Engineers), which makes it available to every DoW component.",
+        "section_header": "Civil Works Program",
+        "section_header_id": "header-civil-works-program",
+        "source_exclusion_id": "2ffc32d5-b113-5123-b028-1e776204dfe4",
+        "source_url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230/section-230.9"
+      },
+      {
+        "display_title": "(f)",
+        "header": "33 CFR 230.9(f)",
+        "intro_text": "Also listed as DoW A266-5 in Appendix A of the DoW NEPA Implementing Procedures, section VIII (Civil Works Program of the U.S. Army Corps of Engineers), which makes it available to every DoW component.",
+        "section_header": "Civil Works Program",
+        "section_header_id": "header-civil-works-program",
+        "source_exclusion_id": "665234b4-2e58-5de3-a0f3-eb6bb0fcb690",
+        "source_url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230/section-230.9"
+      },
+      {
+        "display_title": "(g)",
+        "header": "33 CFR 230.9(g)",
+        "intro_text": "Also listed as DoW A267-6 in Appendix A of the DoW NEPA Implementing Procedures, section VIII (Civil Works Program of the U.S. Army Corps of Engineers), which makes it available to every DoW component.",
+        "section_header": "Civil Works Program",
+        "section_header_id": "header-civil-works-program",
+        "source_exclusion_id": "e1b1225b-e6ec-5140-a387-5eff5e4334b9",
+        "source_url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230/section-230.9"
+      },
+      {
+        "display_title": "(h)",
+        "header": "33 CFR 230.9(h)",
+        "intro_text": "Also listed as DoW A268-7 in Appendix A of the DoW NEPA Implementing Procedures, section VIII (Civil Works Program of the U.S. Army Corps of Engineers), which makes it available to every DoW component.",
+        "section_header": "Civil Works Program",
+        "section_header_id": "header-civil-works-program",
+        "source_exclusion_id": "69f2c3dc-98d3-5f0b-b7a2-be065964bc01",
+        "source_url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230/section-230.9"
+      },
+      {
+        "display_title": "(i)",
+        "header": "33 CFR 230.9(i)",
+        "intro_text": "Also listed as DoW A269-8 in Appendix A of the DoW NEPA Implementing Procedures, section VIII (Civil Works Program of the U.S. Army Corps of Engineers), which makes it available to every DoW component.",
+        "section_header": "Civil Works Program",
+        "section_header_id": "header-civil-works-program",
+        "source_exclusion_id": "2c71217c-103a-5026-95b2-603037b681be",
+        "source_url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230/section-230.9"
+      },
+      {
+        "display_title": "(j)",
+        "header": "33 CFR 230.9(j)",
+        "intro_text": "Also listed as DoW A270-9 in Appendix A of the DoW NEPA Implementing Procedures, section VIII (Civil Works Program of the U.S. Army Corps of Engineers), which makes it available to every DoW component.",
+        "section_header": "Civil Works Program",
+        "section_header_id": "header-civil-works-program",
+        "source_exclusion_id": "e2249758-0fc2-5fbf-a976-401c9383c885",
+        "source_url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230/section-230.9"
+      },
+      {
+        "display_title": "(k)",
+        "header": "33 CFR 230.9(k)",
+        "intro_text": "Also listed as DoW A271-10 in Appendix A of the DoW NEPA Implementing Procedures, section VIII (Civil Works Program of the U.S. Army Corps of Engineers), which makes it available to every DoW component.",
+        "section_header": "Civil Works Program",
+        "section_header_id": "header-civil-works-program",
+        "source_exclusion_id": "3b2f5289-76b0-5233-8c69-5e1fb41e01b0",
+        "source_url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230/section-230.9"
+      },
+      {
+        "display_title": "(l)",
+        "header": "33 CFR 230.9(l)",
+        "intro_text": "Also listed as DoW A272-11 in Appendix A of the DoW NEPA Implementing Procedures, section VIII (Civil Works Program of the U.S. Army Corps of Engineers), which makes it available to every DoW component.",
+        "section_header": "Civil Works Program",
+        "section_header_id": "header-civil-works-program",
+        "source_exclusion_id": "1157ad5e-66d4-5444-be94-a21f13c3ce30",
+        "source_url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230/section-230.9"
+      },
+      {
+        "display_title": "(m)",
+        "header": "33 CFR 230.9(m)",
+        "intro_text": "Also listed as DoW A273-12 in Appendix A of the DoW NEPA Implementing Procedures, section VIII (Civil Works Program of the U.S. Army Corps of Engineers), which makes it available to every DoW component.",
+        "section_header": "Civil Works Program",
+        "section_header_id": "header-civil-works-program",
+        "source_exclusion_id": "32266d19-c66a-57b4-9a20-17bf2cc460c3",
+        "source_url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230/section-230.9"
+      },
+      {
+        "display_title": "(n)",
+        "header": "33 CFR 230.9(n)",
+        "intro_text": "Also listed as DoW A274-13 in Appendix A of the DoW NEPA Implementing Procedures, section VIII (Civil Works Program of the U.S. Army Corps of Engineers), which makes it available to every DoW component.",
+        "section_header": "Civil Works Program",
+        "section_header_id": "header-civil-works-program",
+        "source_exclusion_id": "9f22b5f2-1fce-5b75-bc15-9da0656253bb",
+        "source_url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230/section-230.9"
+      },
+      {
+        "display_title": "(o)",
+        "header": "33 CFR 230.9(o)",
+        "intro_text": "Also listed as DoW A275-14 in Appendix A of the DoW NEPA Implementing Procedures, section VIII (Civil Works Program of the U.S. Army Corps of Engineers), which makes it available to every DoW component.",
+        "section_header": "Civil Works Program",
+        "section_header_id": "header-civil-works-program",
+        "source_exclusion_id": "5e3f7861-561e-50a9-a928-195ae11ae95b",
+        "source_url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230/section-230.9"
+      },
+      {
+        "display_title": "(p)",
+        "header": "33 CFR 230.9(p)",
+        "intro_text": "Also listed as DoW A276-15 in Appendix A of the DoW NEPA Implementing Procedures, section VIII (Civil Works Program of the U.S. Army Corps of Engineers), which makes it available to every DoW component.",
+        "section_header": "Civil Works Program",
+        "section_header_id": "header-civil-works-program",
+        "source_exclusion_id": "b672f998-53e0-537f-8064-35cccb4982c7",
+        "source_url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230/section-230.9"
+      },
+      {
+        "display_title": "(q)",
+        "header": "33 CFR 230.9(q)",
+        "intro_text": "Also listed as DoW A277-16 in Appendix A of the DoW NEPA Implementing Procedures, section VIII (Civil Works Program of the U.S. Army Corps of Engineers), which makes it available to every DoW component.",
+        "section_header": "Civil Works Program",
+        "section_header_id": "header-civil-works-program",
+        "source_exclusion_id": "e5f2a777-0dca-5a97-bdaa-86131c6b796e",
+        "source_url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230/section-230.9"
+      },
+      {
+        "display_title": "(r)",
+        "header": "33 CFR 230.9(r)",
+        "intro_text": "Also listed as DoW A278-17 in Appendix A of the DoW NEPA Implementing Procedures, section VIII (Civil Works Program of the U.S. Army Corps of Engineers), which makes it available to every DoW component.",
+        "section_header": "Civil Works Program",
+        "section_header_id": "header-civil-works-program",
+        "source_exclusion_id": "9a366e83-2341-5eb1-9917-d2df968bca70",
+        "source_url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230/section-230.9"
+      },
+      {
+        "display_title": "(s)",
+        "header": "33 CFR 230.9(s)",
+        "intro_text": "Also listed as DoW A279-18 in Appendix A of the DoW NEPA Implementing Procedures, section VIII (Civil Works Program of the U.S. Army Corps of Engineers), which makes it available to every DoW component.",
+        "section_header": "Civil Works Program",
+        "section_header_id": "header-civil-works-program",
+        "source_exclusion_id": "591c91d2-5244-5f24-b16f-ad1f9164e024",
+        "source_url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230/section-230.9"
+      },
+      {
+        "display_title": "(g)(1)(i)",
+        "header": "33 CFR 333.14(g)(1)(i)",
+        "intro_text": "Also listed as DoW A257-1 in Appendix A of the DoW NEPA Implementing Procedures, section VII (United States Army Corps of Engineers). 33 CFR 333.14(e) requires the District Engineer to evaluate extraordinary circumstances but part 333 does not list any, so no extraordinary-circumstance list is attached.",
+        "section_header": "Regulatory Program",
+        "section_header_id": "header-regulatory-program",
+        "source_exclusion_id": "f057cfc8-b82a-536d-a9fb-4e68f5b84cfa",
+        "source_url": "https://www.ecfr.gov/current/title-33/chapter-II/part-333/subpart-B/section-333.14"
+      },
+      {
+        "display_title": "(g)(1)(ii)",
+        "header": "33 CFR 333.14(g)(1)(ii)",
+        "intro_text": "Also listed as DoW A258-2 in Appendix A of the DoW NEPA Implementing Procedures, section VII (United States Army Corps of Engineers). 33 CFR 333.14(e) requires the District Engineer to evaluate extraordinary circumstances but part 333 does not list any, so no extraordinary-circumstance list is attached.",
+        "section_header": "Regulatory Program",
+        "section_header_id": "header-regulatory-program",
+        "source_exclusion_id": "f5fd6799-967a-56a6-9b0e-0a29c37d73c5",
+        "source_url": "https://www.ecfr.gov/current/title-33/chapter-II/part-333/subpart-B/section-333.14"
+      },
+      {
+        "display_title": "(g)(1)(iii)",
+        "header": "33 CFR 333.14(g)(1)(iii)",
+        "intro_text": "Also listed as DoW A259-3 in Appendix A of the DoW NEPA Implementing Procedures, section VII (United States Army Corps of Engineers). 33 CFR 333.14(e) requires the District Engineer to evaluate extraordinary circumstances but part 333 does not list any, so no extraordinary-circumstance list is attached.",
+        "section_header": "Regulatory Program",
+        "section_header_id": "header-regulatory-program",
+        "source_exclusion_id": "e7a02451-782f-5489-a4e7-6775155b7f98",
+        "source_url": "https://www.ecfr.gov/current/title-33/chapter-II/part-333/subpart-B/section-333.14"
+      },
+      {
+        "display_title": "(g)(1)(iv)",
+        "header": "33 CFR 333.14(g)(1)(iv)",
+        "intro_text": "Also listed as DoW A260-4 in Appendix A of the DoW NEPA Implementing Procedures, section VII (United States Army Corps of Engineers). 33 CFR 333.14(e) requires the District Engineer to evaluate extraordinary circumstances but part 333 does not list any, so no extraordinary-circumstance list is attached.",
+        "section_header": "Regulatory Program",
+        "section_header_id": "header-regulatory-program",
+        "source_exclusion_id": "8f8f58a5-94ea-518a-a00e-7da6955f8b86",
+        "source_url": "https://www.ecfr.gov/current/title-33/chapter-II/part-333/subpart-B/section-333.14"
+      },
+      {
+        "display_title": "(g)(1)(v)",
+        "header": "33 CFR 333.14(g)(1)(v)",
+        "intro_text": "Also listed as DoW A261-5 in Appendix A of the DoW NEPA Implementing Procedures, section VII (United States Army Corps of Engineers). 33 CFR 333.14(e) requires the District Engineer to evaluate extraordinary circumstances but part 333 does not list any, so no extraordinary-circumstance list is attached.",
+        "section_header": "Regulatory Program",
+        "section_header_id": "header-regulatory-program",
+        "source_exclusion_id": "9dfc185b-a621-583b-aed6-ff7091eaf003",
+        "source_url": "https://www.ecfr.gov/current/title-33/chapter-II/part-333/subpart-B/section-333.14"
+      },
+      {
+        "display_title": "Categorical exclusions in emergencies",
+        "header": "33 U.S.C. 2349",
+        "intro_text": "Established by Congress: Water Resources Reform and Development Act of 2014, § 1005(b) (Pub. L. 113-121). \"Secretary\" means the Secretary of the Army (Pub. L. 113-121, § 2). The statute does not mention extraordinary circumstances. CRS report R48595, table A-2, lists this CE for Defense. It is not listed in the DoW NEPA Implementing Procedures or in 33 CFR 230.9 or 333.14.",
+        "section_header": "Established by statute",
+        "section_header_id": "header-established-by-statute",
+        "source_exclusion_id": "8ec94a2b-e306-5fbc-b417-7a354d0a749a",
+        "source_url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title33-section2349&num=0&edition=prelim"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": [
+      {
+        "circumstance_text": "Potential for substantial adverse effect on public health, safety or the environment;",
+        "extraordinary_circumstance_id": "ec-dod-dow-i",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "f4083aee-3cd0-5f93-86e2-3af64a18c5d7"
+      },
+      {
+        "circumstance_text": "Potential to violate applicable Federal, State, Tribal, or local environmental laws;",
+        "extraordinary_circumstance_id": "ec-dod-dow-ii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(ii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "f4083aee-3cd0-5f93-86e2-3af64a18c5d7"
+      },
+      {
+        "circumstance_text": "Greater scope or size of project than usual for the category of action proposed;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "f4083aee-3cd0-5f93-86e2-3af64a18c5d7"
+      },
+      {
+        "circumstance_text": "Project poses uncertain, unknown, or unique risks to public health, safety, or the environment that are unlike those posed by typical actions in the excluded category;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iv",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iv)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "f4083aee-3cd0-5f93-86e2-3af64a18c5d7"
+      },
+      {
+        "circumstance_text": "Project will result in an uncontrolled or unpermitted release of hazardous substances or require a conformity determination under standards in 40 CFR part 93, subpart B (the Clean Air Act General Conformity Rule);",
+        "extraordinary_circumstance_id": "ec-dod-dow-v",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(v)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "f4083aee-3cd0-5f93-86e2-3af64a18c5d7"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on the following sensitive resources, unless the potential impact has been resolved through another environmental process (e.g., CZMA, NHPA, CWA, etc.):\na. endangered or threatened species listed under the Endangered Species Act, or designated critical habitat for these species; and/or\nb. areas of particular environmental concern or sensitivity such as coral reefs, federally designated wilderness areas, wildlife refuges, marine sanctuaries and monuments, wetlands, sole source aquifers, or parklands; and/or\nc. Have an adverse effect on archaeological resources or historic properties listed or determined to be eligible for listing in the National Register of Historic Places.",
+        "extraordinary_circumstance_id": "ec-dod-dow-vi",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(vi)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "f4083aee-3cd0-5f93-86e2-3af64a18c5d7"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on public health, safety or the environment;",
+        "extraordinary_circumstance_id": "ec-dod-dow-i",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "12474122-bbcd-581c-b4de-2da7d9b67fd4"
+      },
+      {
+        "circumstance_text": "Potential to violate applicable Federal, State, Tribal, or local environmental laws;",
+        "extraordinary_circumstance_id": "ec-dod-dow-ii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(ii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "12474122-bbcd-581c-b4de-2da7d9b67fd4"
+      },
+      {
+        "circumstance_text": "Greater scope or size of project than usual for the category of action proposed;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "12474122-bbcd-581c-b4de-2da7d9b67fd4"
+      },
+      {
+        "circumstance_text": "Project poses uncertain, unknown, or unique risks to public health, safety, or the environment that are unlike those posed by typical actions in the excluded category;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iv",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iv)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "12474122-bbcd-581c-b4de-2da7d9b67fd4"
+      },
+      {
+        "circumstance_text": "Project will result in an uncontrolled or unpermitted release of hazardous substances or require a conformity determination under standards in 40 CFR part 93, subpart B (the Clean Air Act General Conformity Rule);",
+        "extraordinary_circumstance_id": "ec-dod-dow-v",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(v)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "12474122-bbcd-581c-b4de-2da7d9b67fd4"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on the following sensitive resources, unless the potential impact has been resolved through another environmental process (e.g., CZMA, NHPA, CWA, etc.):\na. endangered or threatened species listed under the Endangered Species Act, or designated critical habitat for these species; and/or\nb. areas of particular environmental concern or sensitivity such as coral reefs, federally designated wilderness areas, wildlife refuges, marine sanctuaries and monuments, wetlands, sole source aquifers, or parklands; and/or\nc. Have an adverse effect on archaeological resources or historic properties listed or determined to be eligible for listing in the National Register of Historic Places.",
+        "extraordinary_circumstance_id": "ec-dod-dow-vi",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(vi)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "12474122-bbcd-581c-b4de-2da7d9b67fd4"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on public health, safety or the environment;",
+        "extraordinary_circumstance_id": "ec-dod-dow-i",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "b32cc276-5497-5300-80b9-40ce9ee48362"
+      },
+      {
+        "circumstance_text": "Potential to violate applicable Federal, State, Tribal, or local environmental laws;",
+        "extraordinary_circumstance_id": "ec-dod-dow-ii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(ii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "b32cc276-5497-5300-80b9-40ce9ee48362"
+      },
+      {
+        "circumstance_text": "Greater scope or size of project than usual for the category of action proposed;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "b32cc276-5497-5300-80b9-40ce9ee48362"
+      },
+      {
+        "circumstance_text": "Project poses uncertain, unknown, or unique risks to public health, safety, or the environment that are unlike those posed by typical actions in the excluded category;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iv",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iv)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "b32cc276-5497-5300-80b9-40ce9ee48362"
+      },
+      {
+        "circumstance_text": "Project will result in an uncontrolled or unpermitted release of hazardous substances or require a conformity determination under standards in 40 CFR part 93, subpart B (the Clean Air Act General Conformity Rule);",
+        "extraordinary_circumstance_id": "ec-dod-dow-v",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(v)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "b32cc276-5497-5300-80b9-40ce9ee48362"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on the following sensitive resources, unless the potential impact has been resolved through another environmental process (e.g., CZMA, NHPA, CWA, etc.):\na. endangered or threatened species listed under the Endangered Species Act, or designated critical habitat for these species; and/or\nb. areas of particular environmental concern or sensitivity such as coral reefs, federally designated wilderness areas, wildlife refuges, marine sanctuaries and monuments, wetlands, sole source aquifers, or parklands; and/or\nc. Have an adverse effect on archaeological resources or historic properties listed or determined to be eligible for listing in the National Register of Historic Places.",
+        "extraordinary_circumstance_id": "ec-dod-dow-vi",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(vi)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "b32cc276-5497-5300-80b9-40ce9ee48362"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on public health, safety or the environment;",
+        "extraordinary_circumstance_id": "ec-dod-dow-i",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "2ffc32d5-b113-5123-b028-1e776204dfe4"
+      },
+      {
+        "circumstance_text": "Potential to violate applicable Federal, State, Tribal, or local environmental laws;",
+        "extraordinary_circumstance_id": "ec-dod-dow-ii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(ii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "2ffc32d5-b113-5123-b028-1e776204dfe4"
+      },
+      {
+        "circumstance_text": "Greater scope or size of project than usual for the category of action proposed;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "2ffc32d5-b113-5123-b028-1e776204dfe4"
+      },
+      {
+        "circumstance_text": "Project poses uncertain, unknown, or unique risks to public health, safety, or the environment that are unlike those posed by typical actions in the excluded category;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iv",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iv)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "2ffc32d5-b113-5123-b028-1e776204dfe4"
+      },
+      {
+        "circumstance_text": "Project will result in an uncontrolled or unpermitted release of hazardous substances or require a conformity determination under standards in 40 CFR part 93, subpart B (the Clean Air Act General Conformity Rule);",
+        "extraordinary_circumstance_id": "ec-dod-dow-v",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(v)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "2ffc32d5-b113-5123-b028-1e776204dfe4"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on the following sensitive resources, unless the potential impact has been resolved through another environmental process (e.g., CZMA, NHPA, CWA, etc.):\na. endangered or threatened species listed under the Endangered Species Act, or designated critical habitat for these species; and/or\nb. areas of particular environmental concern or sensitivity such as coral reefs, federally designated wilderness areas, wildlife refuges, marine sanctuaries and monuments, wetlands, sole source aquifers, or parklands; and/or\nc. Have an adverse effect on archaeological resources or historic properties listed or determined to be eligible for listing in the National Register of Historic Places.",
+        "extraordinary_circumstance_id": "ec-dod-dow-vi",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(vi)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "2ffc32d5-b113-5123-b028-1e776204dfe4"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on public health, safety or the environment;",
+        "extraordinary_circumstance_id": "ec-dod-dow-i",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "665234b4-2e58-5de3-a0f3-eb6bb0fcb690"
+      },
+      {
+        "circumstance_text": "Potential to violate applicable Federal, State, Tribal, or local environmental laws;",
+        "extraordinary_circumstance_id": "ec-dod-dow-ii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(ii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "665234b4-2e58-5de3-a0f3-eb6bb0fcb690"
+      },
+      {
+        "circumstance_text": "Greater scope or size of project than usual for the category of action proposed;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "665234b4-2e58-5de3-a0f3-eb6bb0fcb690"
+      },
+      {
+        "circumstance_text": "Project poses uncertain, unknown, or unique risks to public health, safety, or the environment that are unlike those posed by typical actions in the excluded category;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iv",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iv)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "665234b4-2e58-5de3-a0f3-eb6bb0fcb690"
+      },
+      {
+        "circumstance_text": "Project will result in an uncontrolled or unpermitted release of hazardous substances or require a conformity determination under standards in 40 CFR part 93, subpart B (the Clean Air Act General Conformity Rule);",
+        "extraordinary_circumstance_id": "ec-dod-dow-v",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(v)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "665234b4-2e58-5de3-a0f3-eb6bb0fcb690"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on the following sensitive resources, unless the potential impact has been resolved through another environmental process (e.g., CZMA, NHPA, CWA, etc.):\na. endangered or threatened species listed under the Endangered Species Act, or designated critical habitat for these species; and/or\nb. areas of particular environmental concern or sensitivity such as coral reefs, federally designated wilderness areas, wildlife refuges, marine sanctuaries and monuments, wetlands, sole source aquifers, or parklands; and/or\nc. Have an adverse effect on archaeological resources or historic properties listed or determined to be eligible for listing in the National Register of Historic Places.",
+        "extraordinary_circumstance_id": "ec-dod-dow-vi",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(vi)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "665234b4-2e58-5de3-a0f3-eb6bb0fcb690"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on public health, safety or the environment;",
+        "extraordinary_circumstance_id": "ec-dod-dow-i",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "e1b1225b-e6ec-5140-a387-5eff5e4334b9"
+      },
+      {
+        "circumstance_text": "Potential to violate applicable Federal, State, Tribal, or local environmental laws;",
+        "extraordinary_circumstance_id": "ec-dod-dow-ii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(ii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "e1b1225b-e6ec-5140-a387-5eff5e4334b9"
+      },
+      {
+        "circumstance_text": "Greater scope or size of project than usual for the category of action proposed;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "e1b1225b-e6ec-5140-a387-5eff5e4334b9"
+      },
+      {
+        "circumstance_text": "Project poses uncertain, unknown, or unique risks to public health, safety, or the environment that are unlike those posed by typical actions in the excluded category;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iv",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iv)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "e1b1225b-e6ec-5140-a387-5eff5e4334b9"
+      },
+      {
+        "circumstance_text": "Project will result in an uncontrolled or unpermitted release of hazardous substances or require a conformity determination under standards in 40 CFR part 93, subpart B (the Clean Air Act General Conformity Rule);",
+        "extraordinary_circumstance_id": "ec-dod-dow-v",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(v)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "e1b1225b-e6ec-5140-a387-5eff5e4334b9"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on the following sensitive resources, unless the potential impact has been resolved through another environmental process (e.g., CZMA, NHPA, CWA, etc.):\na. endangered or threatened species listed under the Endangered Species Act, or designated critical habitat for these species; and/or\nb. areas of particular environmental concern or sensitivity such as coral reefs, federally designated wilderness areas, wildlife refuges, marine sanctuaries and monuments, wetlands, sole source aquifers, or parklands; and/or\nc. Have an adverse effect on archaeological resources or historic properties listed or determined to be eligible for listing in the National Register of Historic Places.",
+        "extraordinary_circumstance_id": "ec-dod-dow-vi",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(vi)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "e1b1225b-e6ec-5140-a387-5eff5e4334b9"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on public health, safety or the environment;",
+        "extraordinary_circumstance_id": "ec-dod-dow-i",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "69f2c3dc-98d3-5f0b-b7a2-be065964bc01"
+      },
+      {
+        "circumstance_text": "Potential to violate applicable Federal, State, Tribal, or local environmental laws;",
+        "extraordinary_circumstance_id": "ec-dod-dow-ii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(ii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "69f2c3dc-98d3-5f0b-b7a2-be065964bc01"
+      },
+      {
+        "circumstance_text": "Greater scope or size of project than usual for the category of action proposed;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "69f2c3dc-98d3-5f0b-b7a2-be065964bc01"
+      },
+      {
+        "circumstance_text": "Project poses uncertain, unknown, or unique risks to public health, safety, or the environment that are unlike those posed by typical actions in the excluded category;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iv",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iv)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "69f2c3dc-98d3-5f0b-b7a2-be065964bc01"
+      },
+      {
+        "circumstance_text": "Project will result in an uncontrolled or unpermitted release of hazardous substances or require a conformity determination under standards in 40 CFR part 93, subpart B (the Clean Air Act General Conformity Rule);",
+        "extraordinary_circumstance_id": "ec-dod-dow-v",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(v)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "69f2c3dc-98d3-5f0b-b7a2-be065964bc01"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on the following sensitive resources, unless the potential impact has been resolved through another environmental process (e.g., CZMA, NHPA, CWA, etc.):\na. endangered or threatened species listed under the Endangered Species Act, or designated critical habitat for these species; and/or\nb. areas of particular environmental concern or sensitivity such as coral reefs, federally designated wilderness areas, wildlife refuges, marine sanctuaries and monuments, wetlands, sole source aquifers, or parklands; and/or\nc. Have an adverse effect on archaeological resources or historic properties listed or determined to be eligible for listing in the National Register of Historic Places.",
+        "extraordinary_circumstance_id": "ec-dod-dow-vi",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(vi)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "69f2c3dc-98d3-5f0b-b7a2-be065964bc01"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on public health, safety or the environment;",
+        "extraordinary_circumstance_id": "ec-dod-dow-i",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "2c71217c-103a-5026-95b2-603037b681be"
+      },
+      {
+        "circumstance_text": "Potential to violate applicable Federal, State, Tribal, or local environmental laws;",
+        "extraordinary_circumstance_id": "ec-dod-dow-ii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(ii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "2c71217c-103a-5026-95b2-603037b681be"
+      },
+      {
+        "circumstance_text": "Greater scope or size of project than usual for the category of action proposed;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "2c71217c-103a-5026-95b2-603037b681be"
+      },
+      {
+        "circumstance_text": "Project poses uncertain, unknown, or unique risks to public health, safety, or the environment that are unlike those posed by typical actions in the excluded category;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iv",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iv)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "2c71217c-103a-5026-95b2-603037b681be"
+      },
+      {
+        "circumstance_text": "Project will result in an uncontrolled or unpermitted release of hazardous substances or require a conformity determination under standards in 40 CFR part 93, subpart B (the Clean Air Act General Conformity Rule);",
+        "extraordinary_circumstance_id": "ec-dod-dow-v",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(v)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "2c71217c-103a-5026-95b2-603037b681be"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on the following sensitive resources, unless the potential impact has been resolved through another environmental process (e.g., CZMA, NHPA, CWA, etc.):\na. endangered or threatened species listed under the Endangered Species Act, or designated critical habitat for these species; and/or\nb. areas of particular environmental concern or sensitivity such as coral reefs, federally designated wilderness areas, wildlife refuges, marine sanctuaries and monuments, wetlands, sole source aquifers, or parklands; and/or\nc. Have an adverse effect on archaeological resources or historic properties listed or determined to be eligible for listing in the National Register of Historic Places.",
+        "extraordinary_circumstance_id": "ec-dod-dow-vi",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(vi)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "2c71217c-103a-5026-95b2-603037b681be"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on public health, safety or the environment;",
+        "extraordinary_circumstance_id": "ec-dod-dow-i",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "e2249758-0fc2-5fbf-a976-401c9383c885"
+      },
+      {
+        "circumstance_text": "Potential to violate applicable Federal, State, Tribal, or local environmental laws;",
+        "extraordinary_circumstance_id": "ec-dod-dow-ii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(ii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "e2249758-0fc2-5fbf-a976-401c9383c885"
+      },
+      {
+        "circumstance_text": "Greater scope or size of project than usual for the category of action proposed;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "e2249758-0fc2-5fbf-a976-401c9383c885"
+      },
+      {
+        "circumstance_text": "Project poses uncertain, unknown, or unique risks to public health, safety, or the environment that are unlike those posed by typical actions in the excluded category;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iv",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iv)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "e2249758-0fc2-5fbf-a976-401c9383c885"
+      },
+      {
+        "circumstance_text": "Project will result in an uncontrolled or unpermitted release of hazardous substances or require a conformity determination under standards in 40 CFR part 93, subpart B (the Clean Air Act General Conformity Rule);",
+        "extraordinary_circumstance_id": "ec-dod-dow-v",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(v)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "e2249758-0fc2-5fbf-a976-401c9383c885"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on the following sensitive resources, unless the potential impact has been resolved through another environmental process (e.g., CZMA, NHPA, CWA, etc.):\na. endangered or threatened species listed under the Endangered Species Act, or designated critical habitat for these species; and/or\nb. areas of particular environmental concern or sensitivity such as coral reefs, federally designated wilderness areas, wildlife refuges, marine sanctuaries and monuments, wetlands, sole source aquifers, or parklands; and/or\nc. Have an adverse effect on archaeological resources or historic properties listed or determined to be eligible for listing in the National Register of Historic Places.",
+        "extraordinary_circumstance_id": "ec-dod-dow-vi",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(vi)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "e2249758-0fc2-5fbf-a976-401c9383c885"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on public health, safety or the environment;",
+        "extraordinary_circumstance_id": "ec-dod-dow-i",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "3b2f5289-76b0-5233-8c69-5e1fb41e01b0"
+      },
+      {
+        "circumstance_text": "Potential to violate applicable Federal, State, Tribal, or local environmental laws;",
+        "extraordinary_circumstance_id": "ec-dod-dow-ii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(ii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "3b2f5289-76b0-5233-8c69-5e1fb41e01b0"
+      },
+      {
+        "circumstance_text": "Greater scope or size of project than usual for the category of action proposed;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "3b2f5289-76b0-5233-8c69-5e1fb41e01b0"
+      },
+      {
+        "circumstance_text": "Project poses uncertain, unknown, or unique risks to public health, safety, or the environment that are unlike those posed by typical actions in the excluded category;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iv",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iv)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "3b2f5289-76b0-5233-8c69-5e1fb41e01b0"
+      },
+      {
+        "circumstance_text": "Project will result in an uncontrolled or unpermitted release of hazardous substances or require a conformity determination under standards in 40 CFR part 93, subpart B (the Clean Air Act General Conformity Rule);",
+        "extraordinary_circumstance_id": "ec-dod-dow-v",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(v)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "3b2f5289-76b0-5233-8c69-5e1fb41e01b0"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on the following sensitive resources, unless the potential impact has been resolved through another environmental process (e.g., CZMA, NHPA, CWA, etc.):\na. endangered or threatened species listed under the Endangered Species Act, or designated critical habitat for these species; and/or\nb. areas of particular environmental concern or sensitivity such as coral reefs, federally designated wilderness areas, wildlife refuges, marine sanctuaries and monuments, wetlands, sole source aquifers, or parklands; and/or\nc. Have an adverse effect on archaeological resources or historic properties listed or determined to be eligible for listing in the National Register of Historic Places.",
+        "extraordinary_circumstance_id": "ec-dod-dow-vi",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(vi)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "3b2f5289-76b0-5233-8c69-5e1fb41e01b0"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on public health, safety or the environment;",
+        "extraordinary_circumstance_id": "ec-dod-dow-i",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "1157ad5e-66d4-5444-be94-a21f13c3ce30"
+      },
+      {
+        "circumstance_text": "Potential to violate applicable Federal, State, Tribal, or local environmental laws;",
+        "extraordinary_circumstance_id": "ec-dod-dow-ii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(ii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "1157ad5e-66d4-5444-be94-a21f13c3ce30"
+      },
+      {
+        "circumstance_text": "Greater scope or size of project than usual for the category of action proposed;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "1157ad5e-66d4-5444-be94-a21f13c3ce30"
+      },
+      {
+        "circumstance_text": "Project poses uncertain, unknown, or unique risks to public health, safety, or the environment that are unlike those posed by typical actions in the excluded category;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iv",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iv)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "1157ad5e-66d4-5444-be94-a21f13c3ce30"
+      },
+      {
+        "circumstance_text": "Project will result in an uncontrolled or unpermitted release of hazardous substances or require a conformity determination under standards in 40 CFR part 93, subpart B (the Clean Air Act General Conformity Rule);",
+        "extraordinary_circumstance_id": "ec-dod-dow-v",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(v)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "1157ad5e-66d4-5444-be94-a21f13c3ce30"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on the following sensitive resources, unless the potential impact has been resolved through another environmental process (e.g., CZMA, NHPA, CWA, etc.):\na. endangered or threatened species listed under the Endangered Species Act, or designated critical habitat for these species; and/or\nb. areas of particular environmental concern or sensitivity such as coral reefs, federally designated wilderness areas, wildlife refuges, marine sanctuaries and monuments, wetlands, sole source aquifers, or parklands; and/or\nc. Have an adverse effect on archaeological resources or historic properties listed or determined to be eligible for listing in the National Register of Historic Places.",
+        "extraordinary_circumstance_id": "ec-dod-dow-vi",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(vi)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "1157ad5e-66d4-5444-be94-a21f13c3ce30"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on public health, safety or the environment;",
+        "extraordinary_circumstance_id": "ec-dod-dow-i",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "32266d19-c66a-57b4-9a20-17bf2cc460c3"
+      },
+      {
+        "circumstance_text": "Potential to violate applicable Federal, State, Tribal, or local environmental laws;",
+        "extraordinary_circumstance_id": "ec-dod-dow-ii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(ii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "32266d19-c66a-57b4-9a20-17bf2cc460c3"
+      },
+      {
+        "circumstance_text": "Greater scope or size of project than usual for the category of action proposed;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "32266d19-c66a-57b4-9a20-17bf2cc460c3"
+      },
+      {
+        "circumstance_text": "Project poses uncertain, unknown, or unique risks to public health, safety, or the environment that are unlike those posed by typical actions in the excluded category;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iv",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iv)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "32266d19-c66a-57b4-9a20-17bf2cc460c3"
+      },
+      {
+        "circumstance_text": "Project will result in an uncontrolled or unpermitted release of hazardous substances or require a conformity determination under standards in 40 CFR part 93, subpart B (the Clean Air Act General Conformity Rule);",
+        "extraordinary_circumstance_id": "ec-dod-dow-v",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(v)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "32266d19-c66a-57b4-9a20-17bf2cc460c3"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on the following sensitive resources, unless the potential impact has been resolved through another environmental process (e.g., CZMA, NHPA, CWA, etc.):\na. endangered or threatened species listed under the Endangered Species Act, or designated critical habitat for these species; and/or\nb. areas of particular environmental concern or sensitivity such as coral reefs, federally designated wilderness areas, wildlife refuges, marine sanctuaries and monuments, wetlands, sole source aquifers, or parklands; and/or\nc. Have an adverse effect on archaeological resources or historic properties listed or determined to be eligible for listing in the National Register of Historic Places.",
+        "extraordinary_circumstance_id": "ec-dod-dow-vi",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(vi)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "32266d19-c66a-57b4-9a20-17bf2cc460c3"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on public health, safety or the environment;",
+        "extraordinary_circumstance_id": "ec-dod-dow-i",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "9f22b5f2-1fce-5b75-bc15-9da0656253bb"
+      },
+      {
+        "circumstance_text": "Potential to violate applicable Federal, State, Tribal, or local environmental laws;",
+        "extraordinary_circumstance_id": "ec-dod-dow-ii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(ii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "9f22b5f2-1fce-5b75-bc15-9da0656253bb"
+      },
+      {
+        "circumstance_text": "Greater scope or size of project than usual for the category of action proposed;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "9f22b5f2-1fce-5b75-bc15-9da0656253bb"
+      },
+      {
+        "circumstance_text": "Project poses uncertain, unknown, or unique risks to public health, safety, or the environment that are unlike those posed by typical actions in the excluded category;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iv",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iv)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "9f22b5f2-1fce-5b75-bc15-9da0656253bb"
+      },
+      {
+        "circumstance_text": "Project will result in an uncontrolled or unpermitted release of hazardous substances or require a conformity determination under standards in 40 CFR part 93, subpart B (the Clean Air Act General Conformity Rule);",
+        "extraordinary_circumstance_id": "ec-dod-dow-v",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(v)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "9f22b5f2-1fce-5b75-bc15-9da0656253bb"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on the following sensitive resources, unless the potential impact has been resolved through another environmental process (e.g., CZMA, NHPA, CWA, etc.):\na. endangered or threatened species listed under the Endangered Species Act, or designated critical habitat for these species; and/or\nb. areas of particular environmental concern or sensitivity such as coral reefs, federally designated wilderness areas, wildlife refuges, marine sanctuaries and monuments, wetlands, sole source aquifers, or parklands; and/or\nc. Have an adverse effect on archaeological resources or historic properties listed or determined to be eligible for listing in the National Register of Historic Places.",
+        "extraordinary_circumstance_id": "ec-dod-dow-vi",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(vi)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "9f22b5f2-1fce-5b75-bc15-9da0656253bb"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on public health, safety or the environment;",
+        "extraordinary_circumstance_id": "ec-dod-dow-i",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "5e3f7861-561e-50a9-a928-195ae11ae95b"
+      },
+      {
+        "circumstance_text": "Potential to violate applicable Federal, State, Tribal, or local environmental laws;",
+        "extraordinary_circumstance_id": "ec-dod-dow-ii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(ii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "5e3f7861-561e-50a9-a928-195ae11ae95b"
+      },
+      {
+        "circumstance_text": "Greater scope or size of project than usual for the category of action proposed;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "5e3f7861-561e-50a9-a928-195ae11ae95b"
+      },
+      {
+        "circumstance_text": "Project poses uncertain, unknown, or unique risks to public health, safety, or the environment that are unlike those posed by typical actions in the excluded category;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iv",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iv)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "5e3f7861-561e-50a9-a928-195ae11ae95b"
+      },
+      {
+        "circumstance_text": "Project will result in an uncontrolled or unpermitted release of hazardous substances or require a conformity determination under standards in 40 CFR part 93, subpart B (the Clean Air Act General Conformity Rule);",
+        "extraordinary_circumstance_id": "ec-dod-dow-v",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(v)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "5e3f7861-561e-50a9-a928-195ae11ae95b"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on the following sensitive resources, unless the potential impact has been resolved through another environmental process (e.g., CZMA, NHPA, CWA, etc.):\na. endangered or threatened species listed under the Endangered Species Act, or designated critical habitat for these species; and/or\nb. areas of particular environmental concern or sensitivity such as coral reefs, federally designated wilderness areas, wildlife refuges, marine sanctuaries and monuments, wetlands, sole source aquifers, or parklands; and/or\nc. Have an adverse effect on archaeological resources or historic properties listed or determined to be eligible for listing in the National Register of Historic Places.",
+        "extraordinary_circumstance_id": "ec-dod-dow-vi",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(vi)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "5e3f7861-561e-50a9-a928-195ae11ae95b"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on public health, safety or the environment;",
+        "extraordinary_circumstance_id": "ec-dod-dow-i",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "b672f998-53e0-537f-8064-35cccb4982c7"
+      },
+      {
+        "circumstance_text": "Potential to violate applicable Federal, State, Tribal, or local environmental laws;",
+        "extraordinary_circumstance_id": "ec-dod-dow-ii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(ii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "b672f998-53e0-537f-8064-35cccb4982c7"
+      },
+      {
+        "circumstance_text": "Greater scope or size of project than usual for the category of action proposed;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "b672f998-53e0-537f-8064-35cccb4982c7"
+      },
+      {
+        "circumstance_text": "Project poses uncertain, unknown, or unique risks to public health, safety, or the environment that are unlike those posed by typical actions in the excluded category;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iv",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iv)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "b672f998-53e0-537f-8064-35cccb4982c7"
+      },
+      {
+        "circumstance_text": "Project will result in an uncontrolled or unpermitted release of hazardous substances or require a conformity determination under standards in 40 CFR part 93, subpart B (the Clean Air Act General Conformity Rule);",
+        "extraordinary_circumstance_id": "ec-dod-dow-v",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(v)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "b672f998-53e0-537f-8064-35cccb4982c7"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on the following sensitive resources, unless the potential impact has been resolved through another environmental process (e.g., CZMA, NHPA, CWA, etc.):\na. endangered or threatened species listed under the Endangered Species Act, or designated critical habitat for these species; and/or\nb. areas of particular environmental concern or sensitivity such as coral reefs, federally designated wilderness areas, wildlife refuges, marine sanctuaries and monuments, wetlands, sole source aquifers, or parklands; and/or\nc. Have an adverse effect on archaeological resources or historic properties listed or determined to be eligible for listing in the National Register of Historic Places.",
+        "extraordinary_circumstance_id": "ec-dod-dow-vi",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(vi)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "b672f998-53e0-537f-8064-35cccb4982c7"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on public health, safety or the environment;",
+        "extraordinary_circumstance_id": "ec-dod-dow-i",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "e5f2a777-0dca-5a97-bdaa-86131c6b796e"
+      },
+      {
+        "circumstance_text": "Potential to violate applicable Federal, State, Tribal, or local environmental laws;",
+        "extraordinary_circumstance_id": "ec-dod-dow-ii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(ii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "e5f2a777-0dca-5a97-bdaa-86131c6b796e"
+      },
+      {
+        "circumstance_text": "Greater scope or size of project than usual for the category of action proposed;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "e5f2a777-0dca-5a97-bdaa-86131c6b796e"
+      },
+      {
+        "circumstance_text": "Project poses uncertain, unknown, or unique risks to public health, safety, or the environment that are unlike those posed by typical actions in the excluded category;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iv",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iv)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "e5f2a777-0dca-5a97-bdaa-86131c6b796e"
+      },
+      {
+        "circumstance_text": "Project will result in an uncontrolled or unpermitted release of hazardous substances or require a conformity determination under standards in 40 CFR part 93, subpart B (the Clean Air Act General Conformity Rule);",
+        "extraordinary_circumstance_id": "ec-dod-dow-v",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(v)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "e5f2a777-0dca-5a97-bdaa-86131c6b796e"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on the following sensitive resources, unless the potential impact has been resolved through another environmental process (e.g., CZMA, NHPA, CWA, etc.):\na. endangered or threatened species listed under the Endangered Species Act, or designated critical habitat for these species; and/or\nb. areas of particular environmental concern or sensitivity such as coral reefs, federally designated wilderness areas, wildlife refuges, marine sanctuaries and monuments, wetlands, sole source aquifers, or parklands; and/or\nc. Have an adverse effect on archaeological resources or historic properties listed or determined to be eligible for listing in the National Register of Historic Places.",
+        "extraordinary_circumstance_id": "ec-dod-dow-vi",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(vi)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "e5f2a777-0dca-5a97-bdaa-86131c6b796e"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on public health, safety or the environment;",
+        "extraordinary_circumstance_id": "ec-dod-dow-i",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "9a366e83-2341-5eb1-9917-d2df968bca70"
+      },
+      {
+        "circumstance_text": "Potential to violate applicable Federal, State, Tribal, or local environmental laws;",
+        "extraordinary_circumstance_id": "ec-dod-dow-ii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(ii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "9a366e83-2341-5eb1-9917-d2df968bca70"
+      },
+      {
+        "circumstance_text": "Greater scope or size of project than usual for the category of action proposed;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "9a366e83-2341-5eb1-9917-d2df968bca70"
+      },
+      {
+        "circumstance_text": "Project poses uncertain, unknown, or unique risks to public health, safety, or the environment that are unlike those posed by typical actions in the excluded category;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iv",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iv)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "9a366e83-2341-5eb1-9917-d2df968bca70"
+      },
+      {
+        "circumstance_text": "Project will result in an uncontrolled or unpermitted release of hazardous substances or require a conformity determination under standards in 40 CFR part 93, subpart B (the Clean Air Act General Conformity Rule);",
+        "extraordinary_circumstance_id": "ec-dod-dow-v",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(v)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "9a366e83-2341-5eb1-9917-d2df968bca70"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on the following sensitive resources, unless the potential impact has been resolved through another environmental process (e.g., CZMA, NHPA, CWA, etc.):\na. endangered or threatened species listed under the Endangered Species Act, or designated critical habitat for these species; and/or\nb. areas of particular environmental concern or sensitivity such as coral reefs, federally designated wilderness areas, wildlife refuges, marine sanctuaries and monuments, wetlands, sole source aquifers, or parklands; and/or\nc. Have an adverse effect on archaeological resources or historic properties listed or determined to be eligible for listing in the National Register of Historic Places.",
+        "extraordinary_circumstance_id": "ec-dod-dow-vi",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(vi)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "9a366e83-2341-5eb1-9917-d2df968bca70"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on public health, safety or the environment;",
+        "extraordinary_circumstance_id": "ec-dod-dow-i",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "591c91d2-5244-5f24-b16f-ad1f9164e024"
+      },
+      {
+        "circumstance_text": "Potential to violate applicable Federal, State, Tribal, or local environmental laws;",
+        "extraordinary_circumstance_id": "ec-dod-dow-ii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(ii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "591c91d2-5244-5f24-b16f-ad1f9164e024"
+      },
+      {
+        "circumstance_text": "Greater scope or size of project than usual for the category of action proposed;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iii",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "591c91d2-5244-5f24-b16f-ad1f9164e024"
+      },
+      {
+        "circumstance_text": "Project poses uncertain, unknown, or unique risks to public health, safety, or the environment that are unlike those posed by typical actions in the excluded category;",
+        "extraordinary_circumstance_id": "ec-dod-dow-iv",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(iv)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "591c91d2-5244-5f24-b16f-ad1f9164e024"
+      },
+      {
+        "circumstance_text": "Project will result in an uncontrolled or unpermitted release of hazardous substances or require a conformity determination under standards in 40 CFR part 93, subpart B (the Clean Air Act General Conformity Rule);",
+        "extraordinary_circumstance_id": "ec-dod-dow-v",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(v)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "591c91d2-5244-5f24-b16f-ad1f9164e024"
+      },
+      {
+        "circumstance_text": "Potential for substantial adverse effect on the following sensitive resources, unless the potential impact has been resolved through another environmental process (e.g., CZMA, NHPA, CWA, etc.):\na. endangered or threatened species listed under the Endangered Species Act, or designated critical habitat for these species; and/or\nb. areas of particular environmental concern or sensitivity such as coral reefs, federally designated wilderness areas, wildlife refuges, marine sanctuaries and monuments, wetlands, sole source aquifers, or parklands; and/or\nc. Have an adverse effect on archaeological resources or historic properties listed or determined to be eligible for listing in the National Register of Historic Places.",
+        "extraordinary_circumstance_id": "ec-dod-dow-vi",
+        "references": [
+          {
+            "citation": "Department of War National Environmental Policy Act Implementing Procedures, Version 1.3 (last updated September 3, 2026; Appendix A updated October 20, 2026; Appendix B updated October 8, 2026)",
+            "document_date": "2026-10-20",
+            "locator": "Part 1.4(d)(1)(vi)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.denix.osd.mil/nepa/denix-files/sites/55/2026/10/DOW-NEPA-Procedures_Version-1.3-1.pdf"
+          }
+        ],
+        "source_exclusion_id": "591c91d2-5244-5f24-b16f-ad1f9164e024"
+      }
+    ]
+  },
+  "published": {
+    "current_as_of": "2026-12-01",
+    "last_updated": "2025-07-03",
+    "version": "as of 2025-07-03"
+  },
+  "references": [
+    {
+      "citation": "33 CFR part 230, Procedures for Implementing NEPA (eCFR, current through 2026-11-19)",
+      "document_date": "2025-07-03",
+      "role": "basis",
+      "source_kind": "regulation",
+      "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-230"
+    },
+    {
+      "citation": "33 CFR part 333, Procedures for Implementing NEPA for the Regulatory Program (eCFR, current through 2026-11-19)",
+      "document_date": "2025-07-03",
+      "role": "basis",
+      "source_kind": "regulation",
+      "url": "https://www.ecfr.gov/current/title-33/chapter-II/part-333"
+    },
+    {
+      "citation": "Water Resources Reform and Development Act of 2014, § 1005(b) (Pub. L. 113-121)",
+      "document_date": "2014-06-10",
+      "role": "basis",
+      "source_kind": "statute",
+      "url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title33-section2349&num=0&edition=prelim"
+    }
+  ],
+  "schema_version": "1.2"
+}

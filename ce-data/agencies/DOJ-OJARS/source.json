@@ -1,0 +1,132 @@
+{
+  "adopted_categorical_exclusions": [],
+  "agency": {
+    "abbreviation": "DOJ-OJARS",
+    "legal_reference": {
+      "citation": "28 CFR part 61, Procedures for Implementing the National Environmental Policy Act, with appendices A-F",
+      "url": "https://www.ecfr.gov/current/title-28/chapter-I/part-61"
+    },
+    "name": "Office of Justice Programs (in 28 CFR part 61: Office of Justice Assistance, Research, and Statistics)"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "Office of Justice Programs (in 28 CFR part 61: Office of Justice Assistance, Research, and Statistics) categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "The bulk of the funded efforts; training programs, court improvement projects, research, and gathering statistical data.",
+        "citation": "28 CFR part 61, appendix D, section 4(b)(1)",
+        "identity": {
+          "legacy_ids": [
+            "OJARS---1-1"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "28 CFR part 61, Procedures for Implementing the National Environmental Policy Act, with appendices A-F",
+            "document_date": "2026-11-27",
+            "locator": "Appendix D, section 4(b)(1)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-28/chapter-I/part-61"
+          }
+        ],
+        "source_exclusion_id": "4502d7c7-43bf-5632-a796-4474557bf859",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Minor renovation projects or remodeling.",
+        "citation": "28 CFR part 61, appendix D, section 4(b)(2)",
+        "identity": {
+          "legacy_ids": [
+            "OJARS---1-2"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "28 CFR part 61, Procedures for Implementing the National Environmental Policy Act, with appendices A-F",
+            "document_date": "2026-11-27",
+            "locator": "Appendix D, section 4(b)(2)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-28/chapter-I/part-61"
+          }
+        ],
+        "source_exclusion_id": "5377eb4b-3a7a-5c60-ac68-1c5e14a84d1c",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [],
+    "exclusion_details": [
+      {
+        "display_title": "4(b)(1)",
+        "header": "28 CFR part 61, appendix D, section 4(b)(1)",
+        "section_header": "Actions which normally do not require either an environmental impact statement or an environmental assessment.",
+        "section_header_id": "header-actions-which-normally-do-not-require-either-an-environmental-impact-statement-or-an-environmental-assessment",
+        "source_exclusion_id": "4502d7c7-43bf-5632-a796-4474557bf859",
+        "source_url": "https://www.ecfr.gov/current/title-28/chapter-I/part-61/appendix-Appendix%20D%20to%20Part%2061"
+      },
+      {
+        "display_title": "4(b)(2)",
+        "header": "28 CFR part 61, appendix D, section 4(b)(2)",
+        "section_header": "Actions which normally do not require either an environmental impact statement or an environmental assessment.",
+        "section_header_id": "header-actions-which-normally-do-not-require-either-an-environmental-impact-statement-or-an-environmental-assessment",
+        "source_exclusion_id": "5377eb4b-3a7a-5c60-ac68-1c5e14a84d1c",
+        "source_url": "https://www.ecfr.gov/current/title-28/chapter-I/part-61/appendix-Appendix%20D%20to%20Part%2061"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": [
+      {
+        "circumstance_text": "(b) The Department of Justice shall independently determine whether an EIS or an environmental assessment is required where:\n(2) For actions which are covered, the presence of extraordinary circumstances indicates that some other level of environmental review may be appropriate.",
+        "extraordinary_circumstance_id": "ec-doj-doj-part61-61-5-b-2",
+        "references": [
+          {
+            "citation": "28 CFR part 61, Procedures for Implementing the National Environmental Policy Act, with appendices A-F",
+            "document_date": "2026-11-27",
+            "locator": "28 CFR 61.5(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-28/chapter-I/part-61"
+          }
+        ],
+        "source_exclusion_id": "4502d7c7-43bf-5632-a796-4474557bf859"
+      },
+      {
+        "circumstance_text": "(b) The Department of Justice shall independently determine whether an EIS or an environmental assessment is required where:\n(2) For actions which are covered, the presence of extraordinary circumstances indicates that some other level of environmental review may be appropriate.",
+        "extraordinary_circumstance_id": "ec-doj-doj-part61-61-5-b-2",
+        "references": [
+          {
+            "citation": "28 CFR part 61, Procedures for Implementing the National Environmental Policy Act, with appendices A-F",
+            "document_date": "2026-11-27",
+            "locator": "28 CFR 61.5(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-28/chapter-I/part-61"
+          }
+        ],
+        "source_exclusion_id": "5377eb4b-3a7a-5c60-ac68-1c5e14a84d1c"
+      }
+    ]
+  },
+  "published": {
+    "current_as_of": "2026-12-01",
+    "last_updated": "1981-01-26",
+    "version": "as of 1981-01-26"
+  },
+  "references": [
+    {
+      "citation": "28 CFR part 61, Procedures for Implementing the National Environmental Policy Act, with appendices A-F",
+      "document_date": "2026-11-27",
+      "role": "basis",
+      "source_kind": "regulation",
+      "url": "https://www.ecfr.gov/current/title-28/chapter-I/part-61"
+    }
+  ],
+  "schema_version": "1.2"
+}

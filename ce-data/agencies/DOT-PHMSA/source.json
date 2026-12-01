@@ -1,0 +1,858 @@
+{
+  "adopted_categorical_exclusions": [
+    {
+      "adopted_from_agency": "U.S. Department of Energy",
+      "adopted_from_agency_abbreviation": "DOE",
+      "adopted_from_citation": "10 CFR part 1021, subpart D, appendix B, B5.4 (as cited in the notice)",
+      "adopted_from_locator": "B5.4",
+      "adopted_from_source_exclusion_id": "fc52a2f2-f29a-54c1-a0f1-c5a6a3e0ad81",
+      "adopted_text": "Repair, replacement, upgrading, rebuilding, or minor relocation of pipelines within existing rights-of-way, provided that the actions are in accordance with applicable requirements (such as Army Corps of Engineers permits under section 404 of the Clean Water Act). Pipelines may convey materials including, but not limited to, air, brine, carbon dioxide, geothermal system fluids, hydrogen gas, natural gas, nitrogen gas, oil, produced water, steam, and water.",
+      "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2024-07-03",
+      "adoption_notice_url": "https://www.federalregister.gov/documents/2024/07/03/2024-14652/adoption-of-department-of-energy-categorical-exclusion-under-the-national-environmental-policy-act",
+      "adoption_scope": "full",
+      "notes": "Adopted for repair or replacement of pipelines under the Natural Gas Distribution Infrastructure Safety and Modernization Grant Program and similar PHMSA-funded or approved work. The notice also requires PHMSA to consider DOE's integral elements.",
+      "references": [
+        {
+          "citation": "89 FR 55303 (Adoption of Department of Energy Categorical Exclusion Under the National Environmental Policy Act)",
+          "document_date": "2024-07-03",
+          "role": "adoption",
+          "source_kind": "adoption_notice",
+          "url": "https://www.federalregister.gov/documents/2024/07/03/2024-14652/adoption-of-department-of-energy-categorical-exclusion-under-the-national-environmental-policy-act"
+        }
+      ],
+      "source_exclusion_id": "c01b1045-e5f6-5840-aff9-d55043fe7b7c"
+    }
+  ],
+  "agency": {
+    "abbreviation": "DOT-PHMSA",
+    "legal_reference": {
+      "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+      "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+    },
+    "name": "Pipeline and Hazardous Materials Safety Administration"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "Pipeline and Hazardous Materials Safety Administration categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "Equipment acquisition (including purchase or lease) of handheld and mobile methane detection equipment and associated vehicles.",
+        "citation": "DOT Order 5610.1D, Section 32 (Subpart E), paragraph c(1)",
+        "identity": {
+          "legacy_ids": [
+            "PHMSA---1-1"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 32 (Subpart E), paragraph c(1)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "1cf55b92-b193-55a0-b5d0-7055db67a545",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Granting, renewing, or denying a special permit related to waiving class location or odorization requirements, following the procedures set forth in 49 CFR 190.341, including the identification of any enforceable conditions, imposed pursuant to 49 CFR 190.341(d)(2), that are required to prevent and address pipeline safety and environmental risk.",
+        "citation": "DOT Order 5610.1D, Section 32 (Subpart E), paragraph c(2)",
+        "identity": {
+          "legacy_ids": [
+            "PHMSA---1-2"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 32 (Subpart E), paragraph c(2)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "12a57a0e-3182-5cbb-8c65-bee3be6c1a83",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Rulemaking actions by the Office of Hazardous Materials Safety, other than deregulatory rulemaking actions, within one of the following categories:\n(a) Policies, directives, regulations, and guidelines that are of an administrative, financial, legal, technical, or procedural nature;\n(b) Regulations designating, defining, or classifying regulated materials (hazardous materials, hazardous substances, hazardous wastes, marine pollutants, elevated temperature materials, materials designated as hazardous in the Hazardous Materials Table (49 CFR 172.101), and materials that meet the defining criteria for hazard classes and divisions in 49 CFR part 173);\n(c) Regulations imposing requirements on transportation of regulated materials, including shipping papers, marking, labeling, placarding, emergency response information, training, and safety and security plans;\n(d) Regulations concerning stowage and segregation of regulated materials in transportation, including rail car, portable tank, and cargo tank placement; loading, unloading, transportation, and storage of regulated materials by mode (rail, aircraft, vessel, and highway); revising standards for bulk and non- bulk packages (cylinders, portable tanks, cargo tanks, radioactive packages, intermediate bulk containers, drums, jerricans, boxes, and composite packagings, etc.); or incident reporting or tracking of regulated movements;\n(e) Editorial or technical revisions and clarifications to correct editorial errors and improve clarity; and\n(f) Training, testing, and qualification of regulated materials personnel.",
+        "citation": "DOT Order 5610.1D, Section 32 (Subpart E), paragraph c(3)",
+        "identity": {
+          "legacy_ids": [
+            "PHMSA---1-3"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 32 (Subpart E), paragraph c(3)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "f4b7e4e5-450c-54f8-80b8-70d61853e652",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Rulemaking actions by the Office of Pipeline Safety, other than deregulatory rulemaking actions, within one of the following categories:\n(a) Policies, directives, regulations, and guidelines that are of an administrative, financial, legal, technical, or procedural nature;\n(b) Regulations concerning corrosion control; training, testing, and qualification of operator personnel; or emergency response;\n(c) Editorial or technical revisions and clarifications to correct editorial errors and improve clarity; and\n(d) Revisions to civil penalty amounts that may be imposed for violations of certain DOT regulations.",
+        "citation": "DOT Order 5610.1D, Section 32 (Subpart E), paragraph c(4)",
+        "identity": {
+          "legacy_ids": [
+            "PHMSA---1-4"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 32 (Subpart E), paragraph c(4)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "e8292eaa-31e0-5dff-80fc-adf46186edaf",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Repair, rehabilitation, or replacement of natural gas distribution pipelines and associated equipment within existing rights-of-way or easements. Associated actions include but are not limited to replacement of service lines, meters, metering stations, valves, taps, abandonment in place or abandonment by removal, minor excavation, replacement of pavement of existing roadway and/or sidewalks, and relocation within existing rights-of-way or easements. Actions will follow the applicable safety standards and requirements described at 49 CFR part 192.",
+        "citation": "DOT Order 5610.1D, Section 32 (Subpart E), paragraph c(5)",
+        "identity": {
+          "legacy_ids": [
+            "PHMSA---1-5"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 32 (Subpart E), paragraph c(5)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "b44e9f80-de4a-5b9c-b695-acaf94aff731",
+        "status": "active"
+      },
+      {
+        "adopted": true,
+        "ce_core": "Repair, replacement, upgrading, rebuilding, or minor relocation of pipelines within existing rights-of-way, provided that the actions are in accordance with applicable requirements (such as Army Corps of Engineers permits under section 404 of the Clean Water Act). Pipelines may convey materials including, but not limited to, air, brine, carbon dioxide, geothermal system fluids, hydrogen gas, natural gas, nitrogen gas, oil, produced water, steam, and water.",
+        "citation": "DOT-PHMSA adoption of DOE CE B5.4",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "89 FR 55303 (Adoption of Department of Energy Categorical Exclusion Under the National Environmental Policy Act)",
+            "document_date": "2024-07-03",
+            "role": "adoption",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/07/03/2024-14652/adoption-of-department-of-energy-categorical-exclusion-under-the-national-environmental-policy-act"
+          }
+        ],
+        "source_exclusion_id": "c01b1045-e5f6-5840-aff9-d55043fe7b7c",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [],
+    "exclusion_details": [
+      {
+        "display_title": "(1)",
+        "header": "DOT Order 5610.1D, Section 32 (Subpart E), paragraph c(1)",
+        "source_exclusion_id": "1cf55b92-b193-55a0-b5d0-7055db67a545",
+        "source_url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+      },
+      {
+        "display_title": "(2)",
+        "header": "DOT Order 5610.1D, Section 32 (Subpart E), paragraph c(2)",
+        "source_exclusion_id": "12a57a0e-3182-5cbb-8c65-bee3be6c1a83",
+        "source_url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+      },
+      {
+        "display_title": "(3)",
+        "header": "DOT Order 5610.1D, Section 32 (Subpart E), paragraph c(3)",
+        "source_exclusion_id": "f4b7e4e5-450c-54f8-80b8-70d61853e652",
+        "source_url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+      },
+      {
+        "display_title": "(4)",
+        "header": "DOT Order 5610.1D, Section 32 (Subpart E), paragraph c(4)",
+        "source_exclusion_id": "e8292eaa-31e0-5dff-80fc-adf46186edaf",
+        "source_url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+      },
+      {
+        "display_title": "(5)",
+        "header": "DOT Order 5610.1D, Section 32 (Subpart E), paragraph c(5)",
+        "source_exclusion_id": "b44e9f80-de4a-5b9c-b695-acaf94aff731",
+        "source_url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+      },
+      {
+        "header": "DOT-PHMSA adoption of DOE CE B5.4 — Adopted from U.S. Department of Energy",
+        "intro_text": "Adopted for repair or replacement of pipelines under the Natural Gas Distribution Infrastructure Safety and Modernization Grant Program and similar PHMSA-funded or approved work. The notice also requires PHMSA to consider DOE's integral elements.",
+        "section_header": "Adopted from other agencies: U.S. Department of Energy",
+        "section_header_id": "header-adopted-from-other-agencies-u-s-department-of-energy",
+        "source_exclusion_id": "c01b1045-e5f6-5840-aff9-d55043fe7b7c",
+        "source_url": "https://www.federalregister.gov/documents/2024/07/03/2024-14652/adoption-of-department-of-energy-categorical-exclusion-under-the-national-environmental-policy-act"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": [
+      {
+        "circumstance_text": "Inconsistency with any applicable Federal, State, Tribal, or local law, requirement, or administrative determination relating to protection of the environment;",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-1",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 9.c(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "1cf55b92-b193-55a0-b5d0-7055db67a545"
+      },
+      {
+        "circumstance_text": "Substantial increases of noise in a noise-sensitive area;",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-2",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 9.c(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "1cf55b92-b193-55a0-b5d0-7055db67a545"
+      },
+      {
+        "circumstance_text": "Substantial adverse impacts on the following aspects of the environment:\n(a) Species listed or proposed to be listed on the List of Endangered or Threatened Species, or designated Critical Habitat for these species as promulgated under 16 U.S.C. § 1533(c)(1);\n(b) Properties protected under Section 106 of the National Historic Preservation Act of 1966, as amended (54 U.S.C. § 306108);\n(c) Properties protected under Section 4(f) of the U.S. Department of Transportation Act of 1966 (23 U.S.C. § 138 and 49 U.S.C. § 303);\n(d) A site that involves a unique characteristic of the geographic area, such as prime or unique agricultural land, a coastal zone, a historic or cultural resource, park land, a wetland, a wild and scenic river, a designated wilderness or wilderness study area, a sole source aquifer (potential source of drinking water), or an ecologically critical area; or\n(e) Applicable Federal, State, or local air quality standards, including those under the Clean Air Act, as amended;",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-3",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 9.c(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "1cf55b92-b193-55a0-b5d0-7055db67a545"
+      },
+      {
+        "circumstance_text": "Substantial short- or long-term increases in traffic congestion or traffic volumes on any mode of transportation; or",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-4",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 9.c(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "1cf55b92-b193-55a0-b5d0-7055db67a545"
+      },
+      {
+        "circumstance_text": "Substantial impacts on the environment resulting from the reasonably foreseeable release of hazardous or toxic substances.",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-5",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 9.c(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "1cf55b92-b193-55a0-b5d0-7055db67a545"
+      },
+      {
+        "circumstance_text": "The proposed action may increase the likelihood of a reasonably foreseeable release under the Hazardous Materials Regulations (49 CFR parts 171–180) or Pipeline Safety Regulations (49 CFR parts 190–199).",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-32-d-1",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 32 (Subpart E), paragraph d(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "1cf55b92-b193-55a0-b5d0-7055db67a545"
+      },
+      {
+        "circumstance_text": "The proposed action may have an adverse impact on Floodplains, as defined in Executive Order 11988, Floodplain Management, as amended by Executive Order 13690, and DOT Order 5650.2. PHMSA’s compliance with these Orders will inform its extraordinary circumstances analysis.",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-32-d-2",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 32 (Subpart E), paragraph d(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "1cf55b92-b193-55a0-b5d0-7055db67a545"
+      },
+      {
+        "circumstance_text": "Inconsistency with any applicable Federal, State, Tribal, or local law, requirement, or administrative determination relating to protection of the environment;",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-1",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 9.c(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "12a57a0e-3182-5cbb-8c65-bee3be6c1a83"
+      },
+      {
+        "circumstance_text": "Substantial increases of noise in a noise-sensitive area;",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-2",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 9.c(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "12a57a0e-3182-5cbb-8c65-bee3be6c1a83"
+      },
+      {
+        "circumstance_text": "Substantial adverse impacts on the following aspects of the environment:\n(a) Species listed or proposed to be listed on the List of Endangered or Threatened Species, or designated Critical Habitat for these species as promulgated under 16 U.S.C. § 1533(c)(1);\n(b) Properties protected under Section 106 of the National Historic Preservation Act of 1966, as amended (54 U.S.C. § 306108);\n(c) Properties protected under Section 4(f) of the U.S. Department of Transportation Act of 1966 (23 U.S.C. § 138 and 49 U.S.C. § 303);\n(d) A site that involves a unique characteristic of the geographic area, such as prime or unique agricultural land, a coastal zone, a historic or cultural resource, park land, a wetland, a wild and scenic river, a designated wilderness or wilderness study area, a sole source aquifer (potential source of drinking water), or an ecologically critical area; or\n(e) Applicable Federal, State, or local air quality standards, including those under the Clean Air Act, as amended;",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-3",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 9.c(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "12a57a0e-3182-5cbb-8c65-bee3be6c1a83"
+      },
+      {
+        "circumstance_text": "Substantial short- or long-term increases in traffic congestion or traffic volumes on any mode of transportation; or",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-4",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 9.c(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "12a57a0e-3182-5cbb-8c65-bee3be6c1a83"
+      },
+      {
+        "circumstance_text": "Substantial impacts on the environment resulting from the reasonably foreseeable release of hazardous or toxic substances.",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-5",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 9.c(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "12a57a0e-3182-5cbb-8c65-bee3be6c1a83"
+      },
+      {
+        "circumstance_text": "The proposed action may increase the likelihood of a reasonably foreseeable release under the Hazardous Materials Regulations (49 CFR parts 171–180) or Pipeline Safety Regulations (49 CFR parts 190–199).",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-32-d-1",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 32 (Subpart E), paragraph d(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "12a57a0e-3182-5cbb-8c65-bee3be6c1a83"
+      },
+      {
+        "circumstance_text": "The proposed action may have an adverse impact on Floodplains, as defined in Executive Order 11988, Floodplain Management, as amended by Executive Order 13690, and DOT Order 5650.2. PHMSA’s compliance with these Orders will inform its extraordinary circumstances analysis.",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-32-d-2",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 32 (Subpart E), paragraph d(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "12a57a0e-3182-5cbb-8c65-bee3be6c1a83"
+      },
+      {
+        "circumstance_text": "Inconsistency with any applicable Federal, State, Tribal, or local law, requirement, or administrative determination relating to protection of the environment;",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-1",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 9.c(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "f4b7e4e5-450c-54f8-80b8-70d61853e652"
+      },
+      {
+        "circumstance_text": "Substantial increases of noise in a noise-sensitive area;",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-2",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 9.c(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "f4b7e4e5-450c-54f8-80b8-70d61853e652"
+      },
+      {
+        "circumstance_text": "Substantial adverse impacts on the following aspects of the environment:\n(a) Species listed or proposed to be listed on the List of Endangered or Threatened Species, or designated Critical Habitat for these species as promulgated under 16 U.S.C. § 1533(c)(1);\n(b) Properties protected under Section 106 of the National Historic Preservation Act of 1966, as amended (54 U.S.C. § 306108);\n(c) Properties protected under Section 4(f) of the U.S. Department of Transportation Act of 1966 (23 U.S.C. § 138 and 49 U.S.C. § 303);\n(d) A site that involves a unique characteristic of the geographic area, such as prime or unique agricultural land, a coastal zone, a historic or cultural resource, park land, a wetland, a wild and scenic river, a designated wilderness or wilderness study area, a sole source aquifer (potential source of drinking water), or an ecologically critical area; or\n(e) Applicable Federal, State, or local air quality standards, including those under the Clean Air Act, as amended;",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-3",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 9.c(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "f4b7e4e5-450c-54f8-80b8-70d61853e652"
+      },
+      {
+        "circumstance_text": "Substantial short- or long-term increases in traffic congestion or traffic volumes on any mode of transportation; or",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-4",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 9.c(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "f4b7e4e5-450c-54f8-80b8-70d61853e652"
+      },
+      {
+        "circumstance_text": "Substantial impacts on the environment resulting from the reasonably foreseeable release of hazardous or toxic substances.",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-5",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 9.c(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "f4b7e4e5-450c-54f8-80b8-70d61853e652"
+      },
+      {
+        "circumstance_text": "The proposed action may increase the likelihood of a reasonably foreseeable release under the Hazardous Materials Regulations (49 CFR parts 171–180) or Pipeline Safety Regulations (49 CFR parts 190–199).",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-32-d-1",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 32 (Subpart E), paragraph d(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "f4b7e4e5-450c-54f8-80b8-70d61853e652"
+      },
+      {
+        "circumstance_text": "The proposed action may have an adverse impact on Floodplains, as defined in Executive Order 11988, Floodplain Management, as amended by Executive Order 13690, and DOT Order 5650.2. PHMSA’s compliance with these Orders will inform its extraordinary circumstances analysis.",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-32-d-2",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 32 (Subpart E), paragraph d(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "f4b7e4e5-450c-54f8-80b8-70d61853e652"
+      },
+      {
+        "circumstance_text": "Inconsistency with any applicable Federal, State, Tribal, or local law, requirement, or administrative determination relating to protection of the environment;",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-1",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 9.c(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "e8292eaa-31e0-5dff-80fc-adf46186edaf"
+      },
+      {
+        "circumstance_text": "Substantial increases of noise in a noise-sensitive area;",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-2",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 9.c(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "e8292eaa-31e0-5dff-80fc-adf46186edaf"
+      },
+      {
+        "circumstance_text": "Substantial adverse impacts on the following aspects of the environment:\n(a) Species listed or proposed to be listed on the List of Endangered or Threatened Species, or designated Critical Habitat for these species as promulgated under 16 U.S.C. § 1533(c)(1);\n(b) Properties protected under Section 106 of the National Historic Preservation Act of 1966, as amended (54 U.S.C. § 306108);\n(c) Properties protected under Section 4(f) of the U.S. Department of Transportation Act of 1966 (23 U.S.C. § 138 and 49 U.S.C. § 303);\n(d) A site that involves a unique characteristic of the geographic area, such as prime or unique agricultural land, a coastal zone, a historic or cultural resource, park land, a wetland, a wild and scenic river, a designated wilderness or wilderness study area, a sole source aquifer (potential source of drinking water), or an ecologically critical area; or\n(e) Applicable Federal, State, or local air quality standards, including those under the Clean Air Act, as amended;",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-3",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 9.c(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "e8292eaa-31e0-5dff-80fc-adf46186edaf"
+      },
+      {
+        "circumstance_text": "Substantial short- or long-term increases in traffic congestion or traffic volumes on any mode of transportation; or",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-4",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 9.c(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "e8292eaa-31e0-5dff-80fc-adf46186edaf"
+      },
+      {
+        "circumstance_text": "Substantial impacts on the environment resulting from the reasonably foreseeable release of hazardous or toxic substances.",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-5",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 9.c(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "e8292eaa-31e0-5dff-80fc-adf46186edaf"
+      },
+      {
+        "circumstance_text": "The proposed action may increase the likelihood of a reasonably foreseeable release under the Hazardous Materials Regulations (49 CFR parts 171–180) or Pipeline Safety Regulations (49 CFR parts 190–199).",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-32-d-1",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 32 (Subpart E), paragraph d(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "e8292eaa-31e0-5dff-80fc-adf46186edaf"
+      },
+      {
+        "circumstance_text": "The proposed action may have an adverse impact on Floodplains, as defined in Executive Order 11988, Floodplain Management, as amended by Executive Order 13690, and DOT Order 5650.2. PHMSA’s compliance with these Orders will inform its extraordinary circumstances analysis.",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-32-d-2",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 32 (Subpart E), paragraph d(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "e8292eaa-31e0-5dff-80fc-adf46186edaf"
+      },
+      {
+        "circumstance_text": "Inconsistency with any applicable Federal, State, Tribal, or local law, requirement, or administrative determination relating to protection of the environment;",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-1",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 9.c(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "b44e9f80-de4a-5b9c-b695-acaf94aff731"
+      },
+      {
+        "circumstance_text": "Substantial increases of noise in a noise-sensitive area;",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-2",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 9.c(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "b44e9f80-de4a-5b9c-b695-acaf94aff731"
+      },
+      {
+        "circumstance_text": "Substantial adverse impacts on the following aspects of the environment:\n(a) Species listed or proposed to be listed on the List of Endangered or Threatened Species, or designated Critical Habitat for these species as promulgated under 16 U.S.C. § 1533(c)(1);\n(b) Properties protected under Section 106 of the National Historic Preservation Act of 1966, as amended (54 U.S.C. § 306108);\n(c) Properties protected under Section 4(f) of the U.S. Department of Transportation Act of 1966 (23 U.S.C. § 138 and 49 U.S.C. § 303);\n(d) A site that involves a unique characteristic of the geographic area, such as prime or unique agricultural land, a coastal zone, a historic or cultural resource, park land, a wetland, a wild and scenic river, a designated wilderness or wilderness study area, a sole source aquifer (potential source of drinking water), or an ecologically critical area; or\n(e) Applicable Federal, State, or local air quality standards, including those under the Clean Air Act, as amended;",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-3",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 9.c(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "b44e9f80-de4a-5b9c-b695-acaf94aff731"
+      },
+      {
+        "circumstance_text": "Substantial short- or long-term increases in traffic congestion or traffic volumes on any mode of transportation; or",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-4",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 9.c(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "b44e9f80-de4a-5b9c-b695-acaf94aff731"
+      },
+      {
+        "circumstance_text": "Substantial impacts on the environment resulting from the reasonably foreseeable release of hazardous or toxic substances.",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-5",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 9.c(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "b44e9f80-de4a-5b9c-b695-acaf94aff731"
+      },
+      {
+        "circumstance_text": "The proposed action may increase the likelihood of a reasonably foreseeable release under the Hazardous Materials Regulations (49 CFR parts 171–180) or Pipeline Safety Regulations (49 CFR parts 190–199).",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-32-d-1",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 32 (Subpart E), paragraph d(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "b44e9f80-de4a-5b9c-b695-acaf94aff731"
+      },
+      {
+        "circumstance_text": "The proposed action may have an adverse impact on Floodplains, as defined in Executive Order 11988, Floodplain Management, as amended by Executive Order 13690, and DOT Order 5650.2. PHMSA’s compliance with these Orders will inform its extraordinary circumstances analysis.",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-32-d-2",
+        "references": [
+          {
+            "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+            "document_date": "2025-07-01",
+            "locator": "Section 32 (Subpart E), paragraph d(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+          }
+        ],
+        "source_exclusion_id": "b44e9f80-de4a-5b9c-b695-acaf94aff731"
+      },
+      {
+        "circumstance_text": "The proposed action is greater in scope or size than normally encompassed for actions in the category, or the proposed action is controversial or likely to create controversy on environmental grounds.",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-doe-b5-4-1",
+        "references": [
+          {
+            "citation": "89 FR 55303 (Adoption of Department of Energy Categorical Exclusion Under the National Environmental Policy Act)",
+            "document_date": "2024-07-03",
+            "locator": "89 FR 55303, 55305, section IV, item 1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/07/03/2024-14652/adoption-of-department-of-energy-categorical-exclusion-under-the-national-environmental-policy-act"
+          }
+        ],
+        "source_exclusion_id": "c01b1045-e5f6-5840-aff9-d55043fe7b7c"
+      },
+      {
+        "circumstance_text": "The proposed action has a high potential to increase the likelihood of a reportable release of hazardous material.",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-doe-b5-4-2",
+        "references": [
+          {
+            "citation": "89 FR 55303 (Adoption of Department of Energy Categorical Exclusion Under the National Environmental Policy Act)",
+            "document_date": "2024-07-03",
+            "locator": "89 FR 55303, 55305, section IV, item 2",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/07/03/2024-14652/adoption-of-department-of-energy-categorical-exclusion-under-the-national-environmental-policy-act"
+          }
+        ],
+        "source_exclusion_id": "c01b1045-e5f6-5840-aff9-d55043fe7b7c"
+      },
+      {
+        "circumstance_text": "The proposed action is reasonably likely to be inconsistent with or cause a violation of a federal, state, local, or tribal law or requirement.",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-doe-b5-4-3",
+        "references": [
+          {
+            "citation": "89 FR 55303 (Adoption of Department of Energy Categorical Exclusion Under the National Environmental Policy Act)",
+            "document_date": "2024-07-03",
+            "locator": "89 FR 55303, 55305, section IV, item 3",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/07/03/2024-14652/adoption-of-department-of-energy-categorical-exclusion-under-the-national-environmental-policy-act"
+          }
+        ],
+        "source_exclusion_id": "c01b1045-e5f6-5840-aff9-d55043fe7b7c"
+      },
+      {
+        "circumstance_text": "The proposed action is reasonably likely to result in substantial adverse effects associated with climate change.",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-doe-b5-4-4",
+        "references": [
+          {
+            "citation": "89 FR 55303 (Adoption of Department of Energy Categorical Exclusion Under the National Environmental Policy Act)",
+            "document_date": "2024-07-03",
+            "locator": "89 FR 55303, 55305, section IV, item 4",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/07/03/2024-14652/adoption-of-department-of-energy-categorical-exclusion-under-the-national-environmental-policy-act"
+          }
+        ],
+        "source_exclusion_id": "c01b1045-e5f6-5840-aff9-d55043fe7b7c"
+      },
+      {
+        "circumstance_text": "The proposed action is reasonably likely to have disproportionate and adverse effects on communities with environmental justice concerns as defined in the PHMSA Environmental Justice Procedures Document. [1]",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-doe-b5-4-5",
+        "references": [
+          {
+            "citation": "89 FR 55303 (Adoption of Department of Energy Categorical Exclusion Under the National Environmental Policy Act)",
+            "document_date": "2024-07-03",
+            "locator": "89 FR 55303, 55305, section IV, item 5",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/07/03/2024-14652/adoption-of-department-of-energy-categorical-exclusion-under-the-national-environmental-policy-act"
+          }
+        ],
+        "source_exclusion_id": "c01b1045-e5f6-5840-aff9-d55043fe7b7c"
+      },
+      {
+        "circumstance_text": "The proposed action is likely to have an effect on an environmentally sensitive resource, unless the effect has been resolved through another environmental process, such as the Clean Water Act or Coastal Zone Management Act. An environmentally sensitive resource includes:\n7. Wildlife or waterfowl refuges, historic sites, public parks, or other protected properties under section 4(f) of the Department of Transportation Act (49 U.S.C. 303) or section 6(f) of the Land and Water Conservation Fund Act of 1965 (54 U.S.C. 200305(f)(3)).\n8. Historic, architectural, archeological, or cultural resources protected under section 106 of the National Historic Preservation Act of 1966 (54 U.S.C. 306108) or the Archeological and Historic Preservation Act of 1974 (54 U.S.C. ch. 3125). PHMSA will consult with the National Register of Historic Places and the State Historic Preservation Officer.\n9. Farmland protected under the Farmland Protection Policy Act. This must involve the acquisition and conversion of the land to non-agricultural uses. PHMSA will consult with the U.S. Department of Agriculture (7 U.S.C. 4201 et seq.).\n10. Threatened or endangered species or their habitat, as defined under the Endangered Species Act (16 U.S.C. 1531 et seq.). PHMSA will consult with the U.S. Fish and Wildlife Service (non-marine species) or the National Marine Fisheries Service (marine species).\n11. Wetlands, as defined in Executive Order 11990, Protection of Wetlands, and DOT Order 5660.1A, Preservation of the Nation's Wetlands and Floodplains, as defined in Executive Order 11988, Floodplain Management, and DOT Order 5650.2. Generally, this definition refers to areas with aquatic or hydrophytic vegetation. PHMSA will consult with the Army Corps of Engineers.\n12. State coastal zones, as defined by state coastal zone management programs, or undeveloped coastal barriers along the Atlantic or Gulf Coasts. (Refer to the Coastal Zone Management Act, 16 U.S.C. 1451 et seq.) PHMSA will consult with the National Oceanic and Atmospheric Administration.\n13. Wild and scenic rivers in the National Inventory established by the Wild and Scenic Rivers Act (16 U.S.C. 1271-1287). PHMSA will consult with the National Park Service.",
+        "extraordinary_circumstance_id": "ec-dot-phmsa-doe-b5-4-6",
+        "references": [
+          {
+            "citation": "89 FR 55303 (Adoption of Department of Energy Categorical Exclusion Under the National Environmental Policy Act)",
+            "document_date": "2024-07-03",
+            "locator": "89 FR 55303, 55305-55306, section IV, items 6-13",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/07/03/2024-14652/adoption-of-department-of-energy-categorical-exclusion-under-the-national-environmental-policy-act"
+          }
+        ],
+        "source_exclusion_id": "c01b1045-e5f6-5840-aff9-d55043fe7b7c"
+      }
+    ]
+  },
+  "published": {
+    "current_as_of": "2026-12-01",
+    "last_updated": "2025-07-01",
+    "version": "as of 2025-07-01"
+  },
+  "references": [
+    {
+      "citation": "89 FR 55303 (Adoption of Department of Energy Categorical Exclusion Under the National Environmental Policy Act)",
+      "document_date": "2024-07-03",
+      "role": "adoption",
+      "source_kind": "adoption_notice",
+      "url": "https://www.federalregister.gov/documents/2024/07/03/2024-14652/adoption-of-department-of-energy-categorical-exclusion-under-the-national-environmental-policy-act"
+    },
+    {
+      "citation": "DOT Order 5610.1D, DOT's Procedures for Considering Environmental Impacts",
+      "document_date": "2025-07-01",
+      "role": "basis",
+      "source_kind": "implementing_procedures",
+      "url": "https://www.transportation.gov/sites/dot.gov/files/2025-07/DOT_Order_5610.1D_OST-P-250627-001_508_Compliant.pdf"
+    }
+  ],
+  "schema_version": "1.2"
+}

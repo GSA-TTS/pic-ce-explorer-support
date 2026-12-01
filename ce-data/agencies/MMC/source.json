@@ -1,0 +1,187 @@
+{
+  "adopted_categorical_exclusions": [],
+  "agency": {
+    "abbreviation": "MMC",
+    "legal_reference": {
+      "citation": "50 CFR part 530 (Marine Mammal Commission, Compliance with the National Environmental Policy Act), 44 FR 52837, Sept. 11, 1979; eCFR as of 2026-11-27",
+      "url": "https://www.ecfr.gov/current/title-50/chapter-V/part-530"
+    },
+    "name": "Marine Mammal Commission"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "Marine Mammal Commission categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "Consultation with and recommendations to other Federal agencies for actions relating to marine mammal protection and conservation for which an EIS or environmental assessment is either not required by the NEPA regulations or for which an EIS or environmental assessment is prepared by another Federal agency",
+        "citation": "50 CFR 530.3(a)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "50 CFR part 530 (Marine Mammal Commission, Compliance with the National Environmental Policy Act), 44 FR 52837, Sept. 11, 1979; eCFR as of 2026-11-27",
+            "document_date": "1979-09-11",
+            "locator": "50 CFR 530.3(a)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-50/chapter-V/part-530"
+          }
+        ],
+        "source_exclusion_id": "48824e17-b0c3-555f-a330-659107902d47",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Research contracts relating to policy issues, biological-ecological data needed to make sound management decisions, and better methods for collecting and analyzing data.",
+        "citation": "50 CFR 530.3(b)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "50 CFR part 530 (Marine Mammal Commission, Compliance with the National Environmental Policy Act), 44 FR 52837, Sept. 11, 1979; eCFR as of 2026-11-27",
+            "document_date": "1979-09-11",
+            "locator": "50 CFR 530.3(b)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-50/chapter-V/part-530"
+          }
+        ],
+        "source_exclusion_id": "84dbea80-8db0-529a-ae7b-357df73b045d",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [
+      {
+        "condition_id": "mmc-condition-0e7b1a283462",
+        "condition_text": "Section 1507.3(b)(2), in conjunction with § 1508.4, requires agencies to identify typical classes of action that warrant similar treatment under NEPA with respect to the preparation of EIS's or environmental assessments. As a general matter, the Commission's activities do not include actions for which EIS's or environmental assessments are required. Its activities involve:",
+        "references": [
+          {
+            "citation": "50 CFR part 530 (Marine Mammal Commission, Compliance with the National Environmental Policy Act), 44 FR 52837, Sept. 11, 1979; eCFR as of 2026-11-27",
+            "document_date": "1979-09-11",
+            "locator": "50 CFR 530.3, introductory text",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-50/chapter-V/part-530"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "48824e17-b0c3-555f-a330-659107902d47"
+      },
+      {
+        "condition_id": "mmc-condition-d6dcbebd26bb",
+        "condition_text": "These activities are not, by themselves, major Federal actions significantly affecting the quality of the human environment and the Commission's activities are therefore categorically excluded from the requirement to prepare an EIS or environmental assessment except for proposals for legislation which are initiated by the Commission, for which the Commission shall develop environmental assessments or EIS's, as appropriate, in accordance with the NEPA regulations.",
+        "references": [
+          {
+            "citation": "50 CFR part 530 (Marine Mammal Commission, Compliance with the National Environmental Policy Act), 44 FR 52837, Sept. 11, 1979; eCFR as of 2026-11-27",
+            "document_date": "1979-09-11",
+            "locator": "50 CFR 530.3, text following paragraph (b)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-50/chapter-V/part-530"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "48824e17-b0c3-555f-a330-659107902d47"
+      },
+      {
+        "condition_id": "mmc-condition-0e7b1a283462",
+        "condition_text": "Section 1507.3(b)(2), in conjunction with § 1508.4, requires agencies to identify typical classes of action that warrant similar treatment under NEPA with respect to the preparation of EIS's or environmental assessments. As a general matter, the Commission's activities do not include actions for which EIS's or environmental assessments are required. Its activities involve:",
+        "references": [
+          {
+            "citation": "50 CFR part 530 (Marine Mammal Commission, Compliance with the National Environmental Policy Act), 44 FR 52837, Sept. 11, 1979; eCFR as of 2026-11-27",
+            "document_date": "1979-09-11",
+            "locator": "50 CFR 530.3, introductory text",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-50/chapter-V/part-530"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "84dbea80-8db0-529a-ae7b-357df73b045d"
+      },
+      {
+        "condition_id": "mmc-condition-d6dcbebd26bb",
+        "condition_text": "These activities are not, by themselves, major Federal actions significantly affecting the quality of the human environment and the Commission's activities are therefore categorically excluded from the requirement to prepare an EIS or environmental assessment except for proposals for legislation which are initiated by the Commission, for which the Commission shall develop environmental assessments or EIS's, as appropriate, in accordance with the NEPA regulations.",
+        "references": [
+          {
+            "citation": "50 CFR part 530 (Marine Mammal Commission, Compliance with the National Environmental Policy Act), 44 FR 52837, Sept. 11, 1979; eCFR as of 2026-11-27",
+            "document_date": "1979-09-11",
+            "locator": "50 CFR 530.3, text following paragraph (b)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-50/chapter-V/part-530"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "84dbea80-8db0-529a-ae7b-357df73b045d"
+      }
+    ],
+    "exclusion_details": [
+      {
+        "display_title": "(a)",
+        "header": "50 CFR 530.3(a)",
+        "source_exclusion_id": "48824e17-b0c3-555f-a330-659107902d47",
+        "source_url": "https://www.ecfr.gov/current/title-50/section-530.3"
+      },
+      {
+        "display_title": "(b)",
+        "header": "50 CFR 530.3(b)",
+        "source_exclusion_id": "84dbea80-8db0-529a-ae7b-357df73b045d",
+        "source_url": "https://www.ecfr.gov/current/title-50/section-530.3"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": [
+      {
+        "circumstance_text": "The Commission shall independently determine whether an EIS or an environmental assessment is required where:\n(2) For actions which are covered, the presence of extraordinary circumstances indicates that some other level of environmental review may be appropriate.",
+        "extraordinary_circumstance_id": "ec-mmc-mmc-2",
+        "references": [
+          {
+            "citation": "50 CFR part 530 (Marine Mammal Commission, Compliance with the National Environmental Policy Act), 44 FR 52837, Sept. 11, 1979; eCFR as of 2026-11-27",
+            "document_date": "1979-09-11",
+            "locator": "50 CFR 530.3, final sentence and paragraph (2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-50/chapter-V/part-530"
+          }
+        ],
+        "source_exclusion_id": "48824e17-b0c3-555f-a330-659107902d47"
+      },
+      {
+        "circumstance_text": "The Commission shall independently determine whether an EIS or an environmental assessment is required where:\n(2) For actions which are covered, the presence of extraordinary circumstances indicates that some other level of environmental review may be appropriate.",
+        "extraordinary_circumstance_id": "ec-mmc-mmc-2",
+        "references": [
+          {
+            "citation": "50 CFR part 530 (Marine Mammal Commission, Compliance with the National Environmental Policy Act), 44 FR 52837, Sept. 11, 1979; eCFR as of 2026-11-27",
+            "document_date": "1979-09-11",
+            "locator": "50 CFR 530.3, final sentence and paragraph (2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-50/chapter-V/part-530"
+          }
+        ],
+        "source_exclusion_id": "84dbea80-8db0-529a-ae7b-357df73b045d"
+      }
+    ]
+  },
+  "published": {
+    "current_as_of": "2026-12-01",
+    "last_updated": "1979-09-11",
+    "version": "as of 1979-09-11"
+  },
+  "references": [
+    {
+      "citation": "50 CFR part 530 (Marine Mammal Commission, Compliance with the National Environmental Policy Act), 44 FR 52837, Sept. 11, 1979; eCFR as of 2026-11-27",
+      "document_date": "1979-09-11",
+      "role": "basis",
+      "source_kind": "regulation",
+      "url": "https://www.ecfr.gov/current/title-50/chapter-V/part-530"
+    }
+  ],
+  "schema_version": "1.2"
+}

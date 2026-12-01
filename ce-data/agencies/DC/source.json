@@ -1,0 +1,3318 @@
+{
+  "adopted_categorical_exclusions": [],
+  "agency": {
+    "abbreviation": "DC",
+    "legal_reference": {
+      "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+      "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+    },
+    "name": "Denali Commission"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "Denali Commission categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "Routine administrative and management activities including, but not limited to, those activities related to budgeting, finance, personnel actions, procurement activities, compliance with applicable executive orders and procedures for sustainable or “greened” procurement, retaining legal counsel, public affairs activities (e.g., issuing press releases, newsletters and notices of funding availability), internal and external program evaluation and monitoring (e.g., site visits), database development and maintenance, and computer systems administration.",
+        "citation": "45 CFR part 900, appendix A, A1",
+        "identity": {
+          "legacy_ids": [
+            "DC---1-1"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "Appendix A, A1",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "fee1d0f1-f730-56c5-a991-b71ec90979c8",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Routine activities that the Commission does to support its program partners and stakeholders, such as serving on task forces, ad hoc committees or representing Commission interests in other forums.",
+        "citation": "45 CFR part 900, appendix A, A2",
+        "identity": {
+          "legacy_ids": [
+            "DC---1-2"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "Appendix A, A2",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "5d66a598-31a8-5951-93bf-3edd011c4a52",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Approving and issuing grants for administrative overhead support.",
+        "citation": "45 CFR part 900, appendix A, A3",
+        "identity": {
+          "legacy_ids": [
+            "DC---1-3"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "Appendix A, A3",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "cf655c44-abef-5c72-838b-68e4b012957e",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Approving and issuing grants for social services, education and training programs, including but not limited to support for Head Start, senior citizen programs, drug treatment programs, and funding internships, except for projects involving construction, renovation, or changes in land use.",
+        "citation": "45 CFR part 900, appendix A, A4",
+        "identity": {
+          "legacy_ids": [
+            "DC---1-4"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "Appendix A, A4",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "87ec4637-67ac-5db5-8b65-457529ed4a86",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Approving and issuing grants for facility planning and design.",
+        "citation": "45 CFR part 900, appendix A, A5",
+        "identity": {
+          "legacy_ids": [
+            "DC---1-5"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "Appendix A, A5",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "2de6a7c5-98d8-59ed-bfc8-c91b03c18682",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Nondestructive data collection, inventory, study, research, and monitoring activities (e.g., field, aerial and satellite surveying and mapping).",
+        "citation": "45 CFR part 900, appendix A, A6",
+        "identity": {
+          "legacy_ids": [
+            "DC---1-6"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "Appendix A, A6",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "ed9a9e05-0f2b-5ac2-be3c-e8aaf18f1182",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Research, planning grants and technical assistance projects that are not reasonably expected to commit the federal government to a course of action, to result in legislative proposals, or to result in direct development.",
+        "citation": "45 CFR part 900, appendix A, A7",
+        "identity": {
+          "legacy_ids": [
+            "DC---1-7"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "Appendix A, A7",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "465d9148-7ac3-5df3-9650-4296908e2a4e",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Acquisition and installation of equipment including, but not limited to, EMS, emergency and non-expendable medical equipment (e.g., digital imaging devices and dental equipment), and communications equipment (e.g., computer upgrades).",
+        "citation": "45 CFR part 900, appendix A, A8",
+        "identity": {
+          "legacy_ids": [
+            "DC---1-8"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "Appendix A, A8",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "a20c31ee-d290-5f66-a9e3-f5fe590cb83f",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Upgrade, repair, maintenance, replacement, or minor renovations and additions to buildings, roads, harbors and other maritime facilities, grounds, equipment, and other facilities, including but not limited to, roof replacement, foundation repair, ADA access ramp and door improvements, weatherization and energy efficiency related improvements, HVAC renovations, painting, floor system replacement, repaving parking lots and ground maintenance, that do not result in a change in the functional use of the real property.",
+        "citation": "45 CFR part 900, appendix A, B1",
+        "identity": {
+          "legacy_ids": [
+            "DC--1-2-9"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "Appendix A, B1",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d7a8f01f-708d-5da5-a995-f633e4c93c13",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Engineering studies and investigations that do not permanently change the environment.",
+        "citation": "45 CFR part 900, appendix A, B2",
+        "identity": {
+          "legacy_ids": [
+            "DC--1-2-10"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "Appendix A, B2",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "90c6381b-3608-5820-8157-2b57f8212d89",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Construction or lease of new infrastructure including, but not limited to, health care facilities, community buildings, housing, and bulk fuel storage and power generation plants, where such lease or construction:\n(a) Is at the site of existing infrastructure and capacity is not substantially increased; or\n(b) Is for infrastructure of less than 12,000 square feet of useable space when less than two aces of surface land area are involved at a new site.",
+        "citation": "45 CFR part 900, appendix A, B3",
+        "identity": {
+          "legacy_ids": [
+            "DC--1-2-11"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "Appendix A, B3",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "e4e60f0f-8308-5121-b32f-a4982b6596fb",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Construction or modification of electric power stations or interconnection facilities (including, but not limited to, switching stations and support facilities).",
+        "citation": "45 CFR part 900, appendix A, B4",
+        "identity": {
+          "legacy_ids": [
+            "DC--1-2-12"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "Appendix A, B4",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d78fe7bd-3cc4-5d32-89e3-f804b42dccb4",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Construction of electric powerlines approximately ten miles in length or less, or approximately 20 miles in length or less within previously disturbed or developed powerline or pipeline rights-of-way.",
+        "citation": "45 CFR part 900, appendix A, B5",
+        "identity": {
+          "legacy_ids": [
+            "DC--1-2-13"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "Appendix A, B5",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d3f38b7f-6dde-5ec1-ae14-b4efdbdd0328",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Upgrading or rebuilding approximately twenty miles in length or less of existing electric powerlines, which may involve minor relocations of small segments or the powerlines.",
+        "citation": "45 CFR part 900, appendix A, B6",
+        "identity": {
+          "legacy_ids": [
+            "DC--1-2-14"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "Appendix A, B6",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "be4d0e18-91cc-5123-951f-43a1c0380b16",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Demolition, disposal, or improvements involving buildings or structures when done in accordance with applicable regulations, including those regulations applying to removal of asbestos, polychlorinated biphenyls (PCBs), and other hazardous materials.",
+        "citation": "45 CFR part 900, appendix A, B7",
+        "identity": {
+          "legacy_ids": [
+            "DC--1-2-15"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "Appendix A, B7",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "3f2aea4f-4db2-59a5-bbef-11f53ed37fdd",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [
+      {
+        "condition_id": "dc-condition-28fdf1fd9ea4",
+        "condition_text": "Actions consistent with any of the following categories are, in the absence of extraordinary circumstances, categorically excluded from further analysis and documentation in an EA or EIS upon completion of the Denali Commission CATEX checklist:",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "Appendix A, section B (introductory text)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "d7a8f01f-708d-5da5-a995-f633e4c93c13"
+      },
+      {
+        "condition_id": "dc-condition-28fdf1fd9ea4",
+        "condition_text": "Actions consistent with any of the following categories are, in the absence of extraordinary circumstances, categorically excluded from further analysis and documentation in an EA or EIS upon completion of the Denali Commission CATEX checklist:",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "Appendix A, section B (introductory text)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "90c6381b-3608-5820-8157-2b57f8212d89"
+      },
+      {
+        "condition_id": "dc-condition-28fdf1fd9ea4",
+        "condition_text": "Actions consistent with any of the following categories are, in the absence of extraordinary circumstances, categorically excluded from further analysis and documentation in an EA or EIS upon completion of the Denali Commission CATEX checklist:",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "Appendix A, section B (introductory text)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "e4e60f0f-8308-5121-b32f-a4982b6596fb"
+      },
+      {
+        "condition_id": "dc-condition-28fdf1fd9ea4",
+        "condition_text": "Actions consistent with any of the following categories are, in the absence of extraordinary circumstances, categorically excluded from further analysis and documentation in an EA or EIS upon completion of the Denali Commission CATEX checklist:",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "Appendix A, section B (introductory text)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "d78fe7bd-3cc4-5d32-89e3-f804b42dccb4"
+      },
+      {
+        "condition_id": "dc-condition-28fdf1fd9ea4",
+        "condition_text": "Actions consistent with any of the following categories are, in the absence of extraordinary circumstances, categorically excluded from further analysis and documentation in an EA or EIS upon completion of the Denali Commission CATEX checklist:",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "Appendix A, section B (introductory text)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "d3f38b7f-6dde-5ec1-ae14-b4efdbdd0328"
+      },
+      {
+        "condition_id": "dc-condition-28fdf1fd9ea4",
+        "condition_text": "Actions consistent with any of the following categories are, in the absence of extraordinary circumstances, categorically excluded from further analysis and documentation in an EA or EIS upon completion of the Denali Commission CATEX checklist:",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "Appendix A, section B (introductory text)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "be4d0e18-91cc-5123-951f-43a1c0380b16"
+      },
+      {
+        "condition_id": "dc-condition-28fdf1fd9ea4",
+        "condition_text": "Actions consistent with any of the following categories are, in the absence of extraordinary circumstances, categorically excluded from further analysis and documentation in an EA or EIS upon completion of the Denali Commission CATEX checklist:",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "Appendix A, section B (introductory text)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "3f2aea4f-4db2-59a5-bbef-11f53ed37fdd"
+      }
+    ],
+    "exclusion_details": [
+      {
+        "display_title": "A1",
+        "header": "45 CFR part 900, appendix A, A1",
+        "section_header": "A. General Categorical Exclusions",
+        "section_header_id": "header-a-general-categorical-exclusions",
+        "source_exclusion_id": "fee1d0f1-f730-56c5-a991-b71ec90979c8",
+        "source_url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900/appendix-Appendix%20A%20to%20Part%20900"
+      },
+      {
+        "display_title": "A2",
+        "header": "45 CFR part 900, appendix A, A2",
+        "section_header": "A. General Categorical Exclusions",
+        "section_header_id": "header-a-general-categorical-exclusions",
+        "source_exclusion_id": "5d66a598-31a8-5951-93bf-3edd011c4a52",
+        "source_url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900/appendix-Appendix%20A%20to%20Part%20900"
+      },
+      {
+        "display_title": "A3",
+        "header": "45 CFR part 900, appendix A, A3",
+        "section_header": "A. General Categorical Exclusions",
+        "section_header_id": "header-a-general-categorical-exclusions",
+        "source_exclusion_id": "cf655c44-abef-5c72-838b-68e4b012957e",
+        "source_url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900/appendix-Appendix%20A%20to%20Part%20900"
+      },
+      {
+        "display_title": "A4",
+        "header": "45 CFR part 900, appendix A, A4",
+        "section_header": "A. General Categorical Exclusions",
+        "section_header_id": "header-a-general-categorical-exclusions",
+        "source_exclusion_id": "87ec4637-67ac-5db5-8b65-457529ed4a86",
+        "source_url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900/appendix-Appendix%20A%20to%20Part%20900"
+      },
+      {
+        "display_title": "A5",
+        "header": "45 CFR part 900, appendix A, A5",
+        "section_header": "A. General Categorical Exclusions",
+        "section_header_id": "header-a-general-categorical-exclusions",
+        "source_exclusion_id": "2de6a7c5-98d8-59ed-bfc8-c91b03c18682",
+        "source_url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900/appendix-Appendix%20A%20to%20Part%20900"
+      },
+      {
+        "display_title": "A6",
+        "header": "45 CFR part 900, appendix A, A6",
+        "section_header": "A. General Categorical Exclusions",
+        "section_header_id": "header-a-general-categorical-exclusions",
+        "source_exclusion_id": "ed9a9e05-0f2b-5ac2-be3c-e8aaf18f1182",
+        "source_url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900/appendix-Appendix%20A%20to%20Part%20900"
+      },
+      {
+        "display_title": "A7",
+        "header": "45 CFR part 900, appendix A, A7",
+        "section_header": "A. General Categorical Exclusions",
+        "section_header_id": "header-a-general-categorical-exclusions",
+        "source_exclusion_id": "465d9148-7ac3-5df3-9650-4296908e2a4e",
+        "source_url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900/appendix-Appendix%20A%20to%20Part%20900"
+      },
+      {
+        "display_title": "A8",
+        "header": "45 CFR part 900, appendix A, A8",
+        "section_header": "A. General Categorical Exclusions",
+        "section_header_id": "header-a-general-categorical-exclusions",
+        "source_exclusion_id": "a20c31ee-d290-5f66-a9e3-f5fe590cb83f",
+        "source_url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900/appendix-Appendix%20A%20to%20Part%20900"
+      },
+      {
+        "display_title": "B1",
+        "header": "45 CFR part 900, appendix A, B1",
+        "section_header": "B. Program Categorical Exclusions",
+        "section_header_id": "header-b-program-categorical-exclusions",
+        "source_exclusion_id": "d7a8f01f-708d-5da5-a995-f633e4c93c13",
+        "source_url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900/appendix-Appendix%20A%20to%20Part%20900"
+      },
+      {
+        "display_title": "B2",
+        "header": "45 CFR part 900, appendix A, B2",
+        "section_header": "B. Program Categorical Exclusions",
+        "section_header_id": "header-b-program-categorical-exclusions",
+        "source_exclusion_id": "90c6381b-3608-5820-8157-2b57f8212d89",
+        "source_url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900/appendix-Appendix%20A%20to%20Part%20900"
+      },
+      {
+        "display_title": "B3",
+        "header": "45 CFR part 900, appendix A, B3",
+        "section_header": "B. Program Categorical Exclusions",
+        "section_header_id": "header-b-program-categorical-exclusions",
+        "source_exclusion_id": "e4e60f0f-8308-5121-b32f-a4982b6596fb",
+        "source_url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900/appendix-Appendix%20A%20to%20Part%20900"
+      },
+      {
+        "display_title": "B4",
+        "header": "45 CFR part 900, appendix A, B4",
+        "section_header": "B. Program Categorical Exclusions",
+        "section_header_id": "header-b-program-categorical-exclusions",
+        "source_exclusion_id": "d78fe7bd-3cc4-5d32-89e3-f804b42dccb4",
+        "source_url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900/appendix-Appendix%20A%20to%20Part%20900"
+      },
+      {
+        "display_title": "B5",
+        "header": "45 CFR part 900, appendix A, B5",
+        "section_header": "B. Program Categorical Exclusions",
+        "section_header_id": "header-b-program-categorical-exclusions",
+        "source_exclusion_id": "d3f38b7f-6dde-5ec1-ae14-b4efdbdd0328",
+        "source_url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900/appendix-Appendix%20A%20to%20Part%20900"
+      },
+      {
+        "display_title": "B6",
+        "header": "45 CFR part 900, appendix A, B6",
+        "section_header": "B. Program Categorical Exclusions",
+        "section_header_id": "header-b-program-categorical-exclusions",
+        "source_exclusion_id": "be4d0e18-91cc-5123-951f-43a1c0380b16",
+        "source_url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900/appendix-Appendix%20A%20to%20Part%20900"
+      },
+      {
+        "display_title": "B7",
+        "header": "45 CFR part 900, appendix A, B7",
+        "section_header": "B. Program Categorical Exclusions",
+        "section_header_id": "header-b-program-categorical-exclusions",
+        "source_exclusion_id": "3f2aea4f-4db2-59a5-bbef-11f53ed37fdd",
+        "source_url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900/appendix-Appendix%20A%20to%20Part%20900"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": [
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impacts on public health, public safety, or the environment;",
+        "extraordinary_circumstance_id": "ec-dc-dc-1",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "fee1d0f1-f730-56c5-a991-b71ec90979c8"
+      },
+      {
+        "circumstance_text": "Have effects on the environment that are likely to be highly controversial or involve unresolved conflicts concerning alternative uses of available resources;",
+        "extraordinary_circumstance_id": "ec-dc-dc-2",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "fee1d0f1-f730-56c5-a991-b71ec90979c8"
+      },
+      {
+        "circumstance_text": "Have possible effects on the human environment that are highly uncertain, involve unique or unknown risks, or are scientifically controversial;",
+        "extraordinary_circumstance_id": "ec-dc-dc-3",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "fee1d0f1-f730-56c5-a991-b71ec90979c8"
+      },
+      {
+        "circumstance_text": "Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-dc-dc-4",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "fee1d0f1-f730-56c5-a991-b71ec90979c8"
+      },
+      {
+        "circumstance_text": "Relate to other actions with individually insignificant but cumulatively significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-dc-dc-5",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "fee1d0f1-f730-56c5-a991-b71ec90979c8"
+      },
+      {
+        "circumstance_text": "Have a greater scope or size than is normal for the category of action;",
+        "extraordinary_circumstance_id": "ec-dc-dc-6",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(6)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "fee1d0f1-f730-56c5-a991-b71ec90979c8"
+      },
+      {
+        "circumstance_text": "Have the potential to degrade already existing poor environmental conditions or to initiate a degrading influence, activity, or effect in areas not already significantly modified from their natural condition;",
+        "extraordinary_circumstance_id": "ec-dc-dc-7",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(7)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "fee1d0f1-f730-56c5-a991-b71ec90979c8"
+      },
+      {
+        "circumstance_text": "Have a disproportionately high and adverse effect on low income or minority populations (see Executive Order 12898);",
+        "extraordinary_circumstance_id": "ec-dc-dc-8",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "fee1d0f1-f730-56c5-a991-b71ec90979c8"
+      },
+      {
+        "circumstance_text": "Limit access to and ceremonial use of Indian sacred sites on federal lands by Indian religious practitioners or adversely affect the physical integrity of such sacred sites (see Executive Order 13007);",
+        "extraordinary_circumstance_id": "ec-dc-dc-9",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(9)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "fee1d0f1-f730-56c5-a991-b71ec90979c8"
+      },
+      {
+        "circumstance_text": "Threaten a violation of a federal, tribal, state or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-dc-dc-10",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(10)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "fee1d0f1-f730-56c5-a991-b71ec90979c8"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impact to subsistence activities; or",
+        "extraordinary_circumstance_id": "ec-dc-dc-11",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(11)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "fee1d0f1-f730-56c5-a991-b71ec90979c8"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impacts on environmentally sensitive resources, such as:\n(i) Properties listed, or eligible for listing, in the National Register of Historic Places;\n(ii) Species listed, or proposed to be listed, on the List of Endangered or Threatened Species, or their habitat; or\n(iii) Natural resources and unique geographic characteristics such as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; special aquatic sites (defined under Section 404 of the Clean Water Act); floodplains; national monuments; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-dc-dc-12",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(12)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "fee1d0f1-f730-56c5-a991-b71ec90979c8"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impacts on public health, public safety, or the environment;",
+        "extraordinary_circumstance_id": "ec-dc-dc-1",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "5d66a598-31a8-5951-93bf-3edd011c4a52"
+      },
+      {
+        "circumstance_text": "Have effects on the environment that are likely to be highly controversial or involve unresolved conflicts concerning alternative uses of available resources;",
+        "extraordinary_circumstance_id": "ec-dc-dc-2",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "5d66a598-31a8-5951-93bf-3edd011c4a52"
+      },
+      {
+        "circumstance_text": "Have possible effects on the human environment that are highly uncertain, involve unique or unknown risks, or are scientifically controversial;",
+        "extraordinary_circumstance_id": "ec-dc-dc-3",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "5d66a598-31a8-5951-93bf-3edd011c4a52"
+      },
+      {
+        "circumstance_text": "Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-dc-dc-4",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "5d66a598-31a8-5951-93bf-3edd011c4a52"
+      },
+      {
+        "circumstance_text": "Relate to other actions with individually insignificant but cumulatively significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-dc-dc-5",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "5d66a598-31a8-5951-93bf-3edd011c4a52"
+      },
+      {
+        "circumstance_text": "Have a greater scope or size than is normal for the category of action;",
+        "extraordinary_circumstance_id": "ec-dc-dc-6",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(6)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "5d66a598-31a8-5951-93bf-3edd011c4a52"
+      },
+      {
+        "circumstance_text": "Have the potential to degrade already existing poor environmental conditions or to initiate a degrading influence, activity, or effect in areas not already significantly modified from their natural condition;",
+        "extraordinary_circumstance_id": "ec-dc-dc-7",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(7)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "5d66a598-31a8-5951-93bf-3edd011c4a52"
+      },
+      {
+        "circumstance_text": "Have a disproportionately high and adverse effect on low income or minority populations (see Executive Order 12898);",
+        "extraordinary_circumstance_id": "ec-dc-dc-8",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "5d66a598-31a8-5951-93bf-3edd011c4a52"
+      },
+      {
+        "circumstance_text": "Limit access to and ceremonial use of Indian sacred sites on federal lands by Indian religious practitioners or adversely affect the physical integrity of such sacred sites (see Executive Order 13007);",
+        "extraordinary_circumstance_id": "ec-dc-dc-9",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(9)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "5d66a598-31a8-5951-93bf-3edd011c4a52"
+      },
+      {
+        "circumstance_text": "Threaten a violation of a federal, tribal, state or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-dc-dc-10",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(10)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "5d66a598-31a8-5951-93bf-3edd011c4a52"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impact to subsistence activities; or",
+        "extraordinary_circumstance_id": "ec-dc-dc-11",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(11)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "5d66a598-31a8-5951-93bf-3edd011c4a52"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impacts on environmentally sensitive resources, such as:\n(i) Properties listed, or eligible for listing, in the National Register of Historic Places;\n(ii) Species listed, or proposed to be listed, on the List of Endangered or Threatened Species, or their habitat; or\n(iii) Natural resources and unique geographic characteristics such as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; special aquatic sites (defined under Section 404 of the Clean Water Act); floodplains; national monuments; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-dc-dc-12",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(12)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "5d66a598-31a8-5951-93bf-3edd011c4a52"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impacts on public health, public safety, or the environment;",
+        "extraordinary_circumstance_id": "ec-dc-dc-1",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "cf655c44-abef-5c72-838b-68e4b012957e"
+      },
+      {
+        "circumstance_text": "Have effects on the environment that are likely to be highly controversial or involve unresolved conflicts concerning alternative uses of available resources;",
+        "extraordinary_circumstance_id": "ec-dc-dc-2",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "cf655c44-abef-5c72-838b-68e4b012957e"
+      },
+      {
+        "circumstance_text": "Have possible effects on the human environment that are highly uncertain, involve unique or unknown risks, or are scientifically controversial;",
+        "extraordinary_circumstance_id": "ec-dc-dc-3",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "cf655c44-abef-5c72-838b-68e4b012957e"
+      },
+      {
+        "circumstance_text": "Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-dc-dc-4",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "cf655c44-abef-5c72-838b-68e4b012957e"
+      },
+      {
+        "circumstance_text": "Relate to other actions with individually insignificant but cumulatively significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-dc-dc-5",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "cf655c44-abef-5c72-838b-68e4b012957e"
+      },
+      {
+        "circumstance_text": "Have a greater scope or size than is normal for the category of action;",
+        "extraordinary_circumstance_id": "ec-dc-dc-6",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(6)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "cf655c44-abef-5c72-838b-68e4b012957e"
+      },
+      {
+        "circumstance_text": "Have the potential to degrade already existing poor environmental conditions or to initiate a degrading influence, activity, or effect in areas not already significantly modified from their natural condition;",
+        "extraordinary_circumstance_id": "ec-dc-dc-7",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(7)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "cf655c44-abef-5c72-838b-68e4b012957e"
+      },
+      {
+        "circumstance_text": "Have a disproportionately high and adverse effect on low income or minority populations (see Executive Order 12898);",
+        "extraordinary_circumstance_id": "ec-dc-dc-8",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "cf655c44-abef-5c72-838b-68e4b012957e"
+      },
+      {
+        "circumstance_text": "Limit access to and ceremonial use of Indian sacred sites on federal lands by Indian religious practitioners or adversely affect the physical integrity of such sacred sites (see Executive Order 13007);",
+        "extraordinary_circumstance_id": "ec-dc-dc-9",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(9)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "cf655c44-abef-5c72-838b-68e4b012957e"
+      },
+      {
+        "circumstance_text": "Threaten a violation of a federal, tribal, state or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-dc-dc-10",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(10)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "cf655c44-abef-5c72-838b-68e4b012957e"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impact to subsistence activities; or",
+        "extraordinary_circumstance_id": "ec-dc-dc-11",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(11)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "cf655c44-abef-5c72-838b-68e4b012957e"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impacts on environmentally sensitive resources, such as:\n(i) Properties listed, or eligible for listing, in the National Register of Historic Places;\n(ii) Species listed, or proposed to be listed, on the List of Endangered or Threatened Species, or their habitat; or\n(iii) Natural resources and unique geographic characteristics such as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; special aquatic sites (defined under Section 404 of the Clean Water Act); floodplains; national monuments; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-dc-dc-12",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(12)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "cf655c44-abef-5c72-838b-68e4b012957e"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impacts on public health, public safety, or the environment;",
+        "extraordinary_circumstance_id": "ec-dc-dc-1",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "87ec4637-67ac-5db5-8b65-457529ed4a86"
+      },
+      {
+        "circumstance_text": "Have effects on the environment that are likely to be highly controversial or involve unresolved conflicts concerning alternative uses of available resources;",
+        "extraordinary_circumstance_id": "ec-dc-dc-2",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "87ec4637-67ac-5db5-8b65-457529ed4a86"
+      },
+      {
+        "circumstance_text": "Have possible effects on the human environment that are highly uncertain, involve unique or unknown risks, or are scientifically controversial;",
+        "extraordinary_circumstance_id": "ec-dc-dc-3",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "87ec4637-67ac-5db5-8b65-457529ed4a86"
+      },
+      {
+        "circumstance_text": "Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-dc-dc-4",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "87ec4637-67ac-5db5-8b65-457529ed4a86"
+      },
+      {
+        "circumstance_text": "Relate to other actions with individually insignificant but cumulatively significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-dc-dc-5",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "87ec4637-67ac-5db5-8b65-457529ed4a86"
+      },
+      {
+        "circumstance_text": "Have a greater scope or size than is normal for the category of action;",
+        "extraordinary_circumstance_id": "ec-dc-dc-6",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(6)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "87ec4637-67ac-5db5-8b65-457529ed4a86"
+      },
+      {
+        "circumstance_text": "Have the potential to degrade already existing poor environmental conditions or to initiate a degrading influence, activity, or effect in areas not already significantly modified from their natural condition;",
+        "extraordinary_circumstance_id": "ec-dc-dc-7",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(7)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "87ec4637-67ac-5db5-8b65-457529ed4a86"
+      },
+      {
+        "circumstance_text": "Have a disproportionately high and adverse effect on low income or minority populations (see Executive Order 12898);",
+        "extraordinary_circumstance_id": "ec-dc-dc-8",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "87ec4637-67ac-5db5-8b65-457529ed4a86"
+      },
+      {
+        "circumstance_text": "Limit access to and ceremonial use of Indian sacred sites on federal lands by Indian religious practitioners or adversely affect the physical integrity of such sacred sites (see Executive Order 13007);",
+        "extraordinary_circumstance_id": "ec-dc-dc-9",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(9)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "87ec4637-67ac-5db5-8b65-457529ed4a86"
+      },
+      {
+        "circumstance_text": "Threaten a violation of a federal, tribal, state or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-dc-dc-10",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(10)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "87ec4637-67ac-5db5-8b65-457529ed4a86"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impact to subsistence activities; or",
+        "extraordinary_circumstance_id": "ec-dc-dc-11",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(11)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "87ec4637-67ac-5db5-8b65-457529ed4a86"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impacts on environmentally sensitive resources, such as:\n(i) Properties listed, or eligible for listing, in the National Register of Historic Places;\n(ii) Species listed, or proposed to be listed, on the List of Endangered or Threatened Species, or their habitat; or\n(iii) Natural resources and unique geographic characteristics such as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; special aquatic sites (defined under Section 404 of the Clean Water Act); floodplains; national monuments; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-dc-dc-12",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(12)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "87ec4637-67ac-5db5-8b65-457529ed4a86"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impacts on public health, public safety, or the environment;",
+        "extraordinary_circumstance_id": "ec-dc-dc-1",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "2de6a7c5-98d8-59ed-bfc8-c91b03c18682"
+      },
+      {
+        "circumstance_text": "Have effects on the environment that are likely to be highly controversial or involve unresolved conflicts concerning alternative uses of available resources;",
+        "extraordinary_circumstance_id": "ec-dc-dc-2",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "2de6a7c5-98d8-59ed-bfc8-c91b03c18682"
+      },
+      {
+        "circumstance_text": "Have possible effects on the human environment that are highly uncertain, involve unique or unknown risks, or are scientifically controversial;",
+        "extraordinary_circumstance_id": "ec-dc-dc-3",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "2de6a7c5-98d8-59ed-bfc8-c91b03c18682"
+      },
+      {
+        "circumstance_text": "Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-dc-dc-4",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "2de6a7c5-98d8-59ed-bfc8-c91b03c18682"
+      },
+      {
+        "circumstance_text": "Relate to other actions with individually insignificant but cumulatively significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-dc-dc-5",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "2de6a7c5-98d8-59ed-bfc8-c91b03c18682"
+      },
+      {
+        "circumstance_text": "Have a greater scope or size than is normal for the category of action;",
+        "extraordinary_circumstance_id": "ec-dc-dc-6",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(6)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "2de6a7c5-98d8-59ed-bfc8-c91b03c18682"
+      },
+      {
+        "circumstance_text": "Have the potential to degrade already existing poor environmental conditions or to initiate a degrading influence, activity, or effect in areas not already significantly modified from their natural condition;",
+        "extraordinary_circumstance_id": "ec-dc-dc-7",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(7)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "2de6a7c5-98d8-59ed-bfc8-c91b03c18682"
+      },
+      {
+        "circumstance_text": "Have a disproportionately high and adverse effect on low income or minority populations (see Executive Order 12898);",
+        "extraordinary_circumstance_id": "ec-dc-dc-8",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "2de6a7c5-98d8-59ed-bfc8-c91b03c18682"
+      },
+      {
+        "circumstance_text": "Limit access to and ceremonial use of Indian sacred sites on federal lands by Indian religious practitioners or adversely affect the physical integrity of such sacred sites (see Executive Order 13007);",
+        "extraordinary_circumstance_id": "ec-dc-dc-9",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(9)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "2de6a7c5-98d8-59ed-bfc8-c91b03c18682"
+      },
+      {
+        "circumstance_text": "Threaten a violation of a federal, tribal, state or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-dc-dc-10",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(10)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "2de6a7c5-98d8-59ed-bfc8-c91b03c18682"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impact to subsistence activities; or",
+        "extraordinary_circumstance_id": "ec-dc-dc-11",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(11)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "2de6a7c5-98d8-59ed-bfc8-c91b03c18682"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impacts on environmentally sensitive resources, such as:\n(i) Properties listed, or eligible for listing, in the National Register of Historic Places;\n(ii) Species listed, or proposed to be listed, on the List of Endangered or Threatened Species, or their habitat; or\n(iii) Natural resources and unique geographic characteristics such as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; special aquatic sites (defined under Section 404 of the Clean Water Act); floodplains; national monuments; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-dc-dc-12",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(12)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "2de6a7c5-98d8-59ed-bfc8-c91b03c18682"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impacts on public health, public safety, or the environment;",
+        "extraordinary_circumstance_id": "ec-dc-dc-1",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "ed9a9e05-0f2b-5ac2-be3c-e8aaf18f1182"
+      },
+      {
+        "circumstance_text": "Have effects on the environment that are likely to be highly controversial or involve unresolved conflicts concerning alternative uses of available resources;",
+        "extraordinary_circumstance_id": "ec-dc-dc-2",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "ed9a9e05-0f2b-5ac2-be3c-e8aaf18f1182"
+      },
+      {
+        "circumstance_text": "Have possible effects on the human environment that are highly uncertain, involve unique or unknown risks, or are scientifically controversial;",
+        "extraordinary_circumstance_id": "ec-dc-dc-3",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "ed9a9e05-0f2b-5ac2-be3c-e8aaf18f1182"
+      },
+      {
+        "circumstance_text": "Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-dc-dc-4",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "ed9a9e05-0f2b-5ac2-be3c-e8aaf18f1182"
+      },
+      {
+        "circumstance_text": "Relate to other actions with individually insignificant but cumulatively significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-dc-dc-5",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "ed9a9e05-0f2b-5ac2-be3c-e8aaf18f1182"
+      },
+      {
+        "circumstance_text": "Have a greater scope or size than is normal for the category of action;",
+        "extraordinary_circumstance_id": "ec-dc-dc-6",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(6)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "ed9a9e05-0f2b-5ac2-be3c-e8aaf18f1182"
+      },
+      {
+        "circumstance_text": "Have the potential to degrade already existing poor environmental conditions or to initiate a degrading influence, activity, or effect in areas not already significantly modified from their natural condition;",
+        "extraordinary_circumstance_id": "ec-dc-dc-7",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(7)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "ed9a9e05-0f2b-5ac2-be3c-e8aaf18f1182"
+      },
+      {
+        "circumstance_text": "Have a disproportionately high and adverse effect on low income or minority populations (see Executive Order 12898);",
+        "extraordinary_circumstance_id": "ec-dc-dc-8",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "ed9a9e05-0f2b-5ac2-be3c-e8aaf18f1182"
+      },
+      {
+        "circumstance_text": "Limit access to and ceremonial use of Indian sacred sites on federal lands by Indian religious practitioners or adversely affect the physical integrity of such sacred sites (see Executive Order 13007);",
+        "extraordinary_circumstance_id": "ec-dc-dc-9",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(9)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "ed9a9e05-0f2b-5ac2-be3c-e8aaf18f1182"
+      },
+      {
+        "circumstance_text": "Threaten a violation of a federal, tribal, state or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-dc-dc-10",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(10)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "ed9a9e05-0f2b-5ac2-be3c-e8aaf18f1182"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impact to subsistence activities; or",
+        "extraordinary_circumstance_id": "ec-dc-dc-11",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(11)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "ed9a9e05-0f2b-5ac2-be3c-e8aaf18f1182"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impacts on environmentally sensitive resources, such as:\n(i) Properties listed, or eligible for listing, in the National Register of Historic Places;\n(ii) Species listed, or proposed to be listed, on the List of Endangered or Threatened Species, or their habitat; or\n(iii) Natural resources and unique geographic characteristics such as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; special aquatic sites (defined under Section 404 of the Clean Water Act); floodplains; national monuments; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-dc-dc-12",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(12)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "ed9a9e05-0f2b-5ac2-be3c-e8aaf18f1182"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impacts on public health, public safety, or the environment;",
+        "extraordinary_circumstance_id": "ec-dc-dc-1",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "465d9148-7ac3-5df3-9650-4296908e2a4e"
+      },
+      {
+        "circumstance_text": "Have effects on the environment that are likely to be highly controversial or involve unresolved conflicts concerning alternative uses of available resources;",
+        "extraordinary_circumstance_id": "ec-dc-dc-2",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "465d9148-7ac3-5df3-9650-4296908e2a4e"
+      },
+      {
+        "circumstance_text": "Have possible effects on the human environment that are highly uncertain, involve unique or unknown risks, or are scientifically controversial;",
+        "extraordinary_circumstance_id": "ec-dc-dc-3",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "465d9148-7ac3-5df3-9650-4296908e2a4e"
+      },
+      {
+        "circumstance_text": "Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-dc-dc-4",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "465d9148-7ac3-5df3-9650-4296908e2a4e"
+      },
+      {
+        "circumstance_text": "Relate to other actions with individually insignificant but cumulatively significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-dc-dc-5",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "465d9148-7ac3-5df3-9650-4296908e2a4e"
+      },
+      {
+        "circumstance_text": "Have a greater scope or size than is normal for the category of action;",
+        "extraordinary_circumstance_id": "ec-dc-dc-6",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(6)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "465d9148-7ac3-5df3-9650-4296908e2a4e"
+      },
+      {
+        "circumstance_text": "Have the potential to degrade already existing poor environmental conditions or to initiate a degrading influence, activity, or effect in areas not already significantly modified from their natural condition;",
+        "extraordinary_circumstance_id": "ec-dc-dc-7",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(7)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "465d9148-7ac3-5df3-9650-4296908e2a4e"
+      },
+      {
+        "circumstance_text": "Have a disproportionately high and adverse effect on low income or minority populations (see Executive Order 12898);",
+        "extraordinary_circumstance_id": "ec-dc-dc-8",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "465d9148-7ac3-5df3-9650-4296908e2a4e"
+      },
+      {
+        "circumstance_text": "Limit access to and ceremonial use of Indian sacred sites on federal lands by Indian religious practitioners or adversely affect the physical integrity of such sacred sites (see Executive Order 13007);",
+        "extraordinary_circumstance_id": "ec-dc-dc-9",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(9)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "465d9148-7ac3-5df3-9650-4296908e2a4e"
+      },
+      {
+        "circumstance_text": "Threaten a violation of a federal, tribal, state or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-dc-dc-10",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(10)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "465d9148-7ac3-5df3-9650-4296908e2a4e"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impact to subsistence activities; or",
+        "extraordinary_circumstance_id": "ec-dc-dc-11",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(11)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "465d9148-7ac3-5df3-9650-4296908e2a4e"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impacts on environmentally sensitive resources, such as:\n(i) Properties listed, or eligible for listing, in the National Register of Historic Places;\n(ii) Species listed, or proposed to be listed, on the List of Endangered or Threatened Species, or their habitat; or\n(iii) Natural resources and unique geographic characteristics such as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; special aquatic sites (defined under Section 404 of the Clean Water Act); floodplains; national monuments; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-dc-dc-12",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(12)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "465d9148-7ac3-5df3-9650-4296908e2a4e"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impacts on public health, public safety, or the environment;",
+        "extraordinary_circumstance_id": "ec-dc-dc-1",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "a20c31ee-d290-5f66-a9e3-f5fe590cb83f"
+      },
+      {
+        "circumstance_text": "Have effects on the environment that are likely to be highly controversial or involve unresolved conflicts concerning alternative uses of available resources;",
+        "extraordinary_circumstance_id": "ec-dc-dc-2",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "a20c31ee-d290-5f66-a9e3-f5fe590cb83f"
+      },
+      {
+        "circumstance_text": "Have possible effects on the human environment that are highly uncertain, involve unique or unknown risks, or are scientifically controversial;",
+        "extraordinary_circumstance_id": "ec-dc-dc-3",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "a20c31ee-d290-5f66-a9e3-f5fe590cb83f"
+      },
+      {
+        "circumstance_text": "Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-dc-dc-4",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "a20c31ee-d290-5f66-a9e3-f5fe590cb83f"
+      },
+      {
+        "circumstance_text": "Relate to other actions with individually insignificant but cumulatively significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-dc-dc-5",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "a20c31ee-d290-5f66-a9e3-f5fe590cb83f"
+      },
+      {
+        "circumstance_text": "Have a greater scope or size than is normal for the category of action;",
+        "extraordinary_circumstance_id": "ec-dc-dc-6",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(6)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "a20c31ee-d290-5f66-a9e3-f5fe590cb83f"
+      },
+      {
+        "circumstance_text": "Have the potential to degrade already existing poor environmental conditions or to initiate a degrading influence, activity, or effect in areas not already significantly modified from their natural condition;",
+        "extraordinary_circumstance_id": "ec-dc-dc-7",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(7)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "a20c31ee-d290-5f66-a9e3-f5fe590cb83f"
+      },
+      {
+        "circumstance_text": "Have a disproportionately high and adverse effect on low income or minority populations (see Executive Order 12898);",
+        "extraordinary_circumstance_id": "ec-dc-dc-8",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "a20c31ee-d290-5f66-a9e3-f5fe590cb83f"
+      },
+      {
+        "circumstance_text": "Limit access to and ceremonial use of Indian sacred sites on federal lands by Indian religious practitioners or adversely affect the physical integrity of such sacred sites (see Executive Order 13007);",
+        "extraordinary_circumstance_id": "ec-dc-dc-9",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(9)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "a20c31ee-d290-5f66-a9e3-f5fe590cb83f"
+      },
+      {
+        "circumstance_text": "Threaten a violation of a federal, tribal, state or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-dc-dc-10",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(10)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "a20c31ee-d290-5f66-a9e3-f5fe590cb83f"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impact to subsistence activities; or",
+        "extraordinary_circumstance_id": "ec-dc-dc-11",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(11)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "a20c31ee-d290-5f66-a9e3-f5fe590cb83f"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impacts on environmentally sensitive resources, such as:\n(i) Properties listed, or eligible for listing, in the National Register of Historic Places;\n(ii) Species listed, or proposed to be listed, on the List of Endangered or Threatened Species, or their habitat; or\n(iii) Natural resources and unique geographic characteristics such as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; special aquatic sites (defined under Section 404 of the Clean Water Act); floodplains; national monuments; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-dc-dc-12",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(12)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "a20c31ee-d290-5f66-a9e3-f5fe590cb83f"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impacts on public health, public safety, or the environment;",
+        "extraordinary_circumstance_id": "ec-dc-dc-1",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d7a8f01f-708d-5da5-a995-f633e4c93c13"
+      },
+      {
+        "circumstance_text": "Have effects on the environment that are likely to be highly controversial or involve unresolved conflicts concerning alternative uses of available resources;",
+        "extraordinary_circumstance_id": "ec-dc-dc-2",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d7a8f01f-708d-5da5-a995-f633e4c93c13"
+      },
+      {
+        "circumstance_text": "Have possible effects on the human environment that are highly uncertain, involve unique or unknown risks, or are scientifically controversial;",
+        "extraordinary_circumstance_id": "ec-dc-dc-3",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d7a8f01f-708d-5da5-a995-f633e4c93c13"
+      },
+      {
+        "circumstance_text": "Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-dc-dc-4",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d7a8f01f-708d-5da5-a995-f633e4c93c13"
+      },
+      {
+        "circumstance_text": "Relate to other actions with individually insignificant but cumulatively significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-dc-dc-5",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d7a8f01f-708d-5da5-a995-f633e4c93c13"
+      },
+      {
+        "circumstance_text": "Have a greater scope or size than is normal for the category of action;",
+        "extraordinary_circumstance_id": "ec-dc-dc-6",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(6)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d7a8f01f-708d-5da5-a995-f633e4c93c13"
+      },
+      {
+        "circumstance_text": "Have the potential to degrade already existing poor environmental conditions or to initiate a degrading influence, activity, or effect in areas not already significantly modified from their natural condition;",
+        "extraordinary_circumstance_id": "ec-dc-dc-7",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(7)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d7a8f01f-708d-5da5-a995-f633e4c93c13"
+      },
+      {
+        "circumstance_text": "Have a disproportionately high and adverse effect on low income or minority populations (see Executive Order 12898);",
+        "extraordinary_circumstance_id": "ec-dc-dc-8",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d7a8f01f-708d-5da5-a995-f633e4c93c13"
+      },
+      {
+        "circumstance_text": "Limit access to and ceremonial use of Indian sacred sites on federal lands by Indian religious practitioners or adversely affect the physical integrity of such sacred sites (see Executive Order 13007);",
+        "extraordinary_circumstance_id": "ec-dc-dc-9",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(9)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d7a8f01f-708d-5da5-a995-f633e4c93c13"
+      },
+      {
+        "circumstance_text": "Threaten a violation of a federal, tribal, state or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-dc-dc-10",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(10)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d7a8f01f-708d-5da5-a995-f633e4c93c13"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impact to subsistence activities; or",
+        "extraordinary_circumstance_id": "ec-dc-dc-11",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(11)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d7a8f01f-708d-5da5-a995-f633e4c93c13"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impacts on environmentally sensitive resources, such as:\n(i) Properties listed, or eligible for listing, in the National Register of Historic Places;\n(ii) Species listed, or proposed to be listed, on the List of Endangered or Threatened Species, or their habitat; or\n(iii) Natural resources and unique geographic characteristics such as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; special aquatic sites (defined under Section 404 of the Clean Water Act); floodplains; national monuments; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-dc-dc-12",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(12)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d7a8f01f-708d-5da5-a995-f633e4c93c13"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impacts on public health, public safety, or the environment;",
+        "extraordinary_circumstance_id": "ec-dc-dc-1",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "90c6381b-3608-5820-8157-2b57f8212d89"
+      },
+      {
+        "circumstance_text": "Have effects on the environment that are likely to be highly controversial or involve unresolved conflicts concerning alternative uses of available resources;",
+        "extraordinary_circumstance_id": "ec-dc-dc-2",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "90c6381b-3608-5820-8157-2b57f8212d89"
+      },
+      {
+        "circumstance_text": "Have possible effects on the human environment that are highly uncertain, involve unique or unknown risks, or are scientifically controversial;",
+        "extraordinary_circumstance_id": "ec-dc-dc-3",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "90c6381b-3608-5820-8157-2b57f8212d89"
+      },
+      {
+        "circumstance_text": "Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-dc-dc-4",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "90c6381b-3608-5820-8157-2b57f8212d89"
+      },
+      {
+        "circumstance_text": "Relate to other actions with individually insignificant but cumulatively significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-dc-dc-5",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "90c6381b-3608-5820-8157-2b57f8212d89"
+      },
+      {
+        "circumstance_text": "Have a greater scope or size than is normal for the category of action;",
+        "extraordinary_circumstance_id": "ec-dc-dc-6",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(6)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "90c6381b-3608-5820-8157-2b57f8212d89"
+      },
+      {
+        "circumstance_text": "Have the potential to degrade already existing poor environmental conditions or to initiate a degrading influence, activity, or effect in areas not already significantly modified from their natural condition;",
+        "extraordinary_circumstance_id": "ec-dc-dc-7",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(7)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "90c6381b-3608-5820-8157-2b57f8212d89"
+      },
+      {
+        "circumstance_text": "Have a disproportionately high and adverse effect on low income or minority populations (see Executive Order 12898);",
+        "extraordinary_circumstance_id": "ec-dc-dc-8",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "90c6381b-3608-5820-8157-2b57f8212d89"
+      },
+      {
+        "circumstance_text": "Limit access to and ceremonial use of Indian sacred sites on federal lands by Indian religious practitioners or adversely affect the physical integrity of such sacred sites (see Executive Order 13007);",
+        "extraordinary_circumstance_id": "ec-dc-dc-9",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(9)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "90c6381b-3608-5820-8157-2b57f8212d89"
+      },
+      {
+        "circumstance_text": "Threaten a violation of a federal, tribal, state or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-dc-dc-10",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(10)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "90c6381b-3608-5820-8157-2b57f8212d89"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impact to subsistence activities; or",
+        "extraordinary_circumstance_id": "ec-dc-dc-11",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(11)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "90c6381b-3608-5820-8157-2b57f8212d89"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impacts on environmentally sensitive resources, such as:\n(i) Properties listed, or eligible for listing, in the National Register of Historic Places;\n(ii) Species listed, or proposed to be listed, on the List of Endangered or Threatened Species, or their habitat; or\n(iii) Natural resources and unique geographic characteristics such as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; special aquatic sites (defined under Section 404 of the Clean Water Act); floodplains; national monuments; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-dc-dc-12",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(12)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "90c6381b-3608-5820-8157-2b57f8212d89"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impacts on public health, public safety, or the environment;",
+        "extraordinary_circumstance_id": "ec-dc-dc-1",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "e4e60f0f-8308-5121-b32f-a4982b6596fb"
+      },
+      {
+        "circumstance_text": "Have effects on the environment that are likely to be highly controversial or involve unresolved conflicts concerning alternative uses of available resources;",
+        "extraordinary_circumstance_id": "ec-dc-dc-2",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "e4e60f0f-8308-5121-b32f-a4982b6596fb"
+      },
+      {
+        "circumstance_text": "Have possible effects on the human environment that are highly uncertain, involve unique or unknown risks, or are scientifically controversial;",
+        "extraordinary_circumstance_id": "ec-dc-dc-3",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "e4e60f0f-8308-5121-b32f-a4982b6596fb"
+      },
+      {
+        "circumstance_text": "Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-dc-dc-4",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "e4e60f0f-8308-5121-b32f-a4982b6596fb"
+      },
+      {
+        "circumstance_text": "Relate to other actions with individually insignificant but cumulatively significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-dc-dc-5",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "e4e60f0f-8308-5121-b32f-a4982b6596fb"
+      },
+      {
+        "circumstance_text": "Have a greater scope or size than is normal for the category of action;",
+        "extraordinary_circumstance_id": "ec-dc-dc-6",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(6)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "e4e60f0f-8308-5121-b32f-a4982b6596fb"
+      },
+      {
+        "circumstance_text": "Have the potential to degrade already existing poor environmental conditions or to initiate a degrading influence, activity, or effect in areas not already significantly modified from their natural condition;",
+        "extraordinary_circumstance_id": "ec-dc-dc-7",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(7)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "e4e60f0f-8308-5121-b32f-a4982b6596fb"
+      },
+      {
+        "circumstance_text": "Have a disproportionately high and adverse effect on low income or minority populations (see Executive Order 12898);",
+        "extraordinary_circumstance_id": "ec-dc-dc-8",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "e4e60f0f-8308-5121-b32f-a4982b6596fb"
+      },
+      {
+        "circumstance_text": "Limit access to and ceremonial use of Indian sacred sites on federal lands by Indian religious practitioners or adversely affect the physical integrity of such sacred sites (see Executive Order 13007);",
+        "extraordinary_circumstance_id": "ec-dc-dc-9",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(9)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "e4e60f0f-8308-5121-b32f-a4982b6596fb"
+      },
+      {
+        "circumstance_text": "Threaten a violation of a federal, tribal, state or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-dc-dc-10",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(10)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "e4e60f0f-8308-5121-b32f-a4982b6596fb"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impact to subsistence activities; or",
+        "extraordinary_circumstance_id": "ec-dc-dc-11",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(11)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "e4e60f0f-8308-5121-b32f-a4982b6596fb"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impacts on environmentally sensitive resources, such as:\n(i) Properties listed, or eligible for listing, in the National Register of Historic Places;\n(ii) Species listed, or proposed to be listed, on the List of Endangered or Threatened Species, or their habitat; or\n(iii) Natural resources and unique geographic characteristics such as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; special aquatic sites (defined under Section 404 of the Clean Water Act); floodplains; national monuments; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-dc-dc-12",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(12)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "e4e60f0f-8308-5121-b32f-a4982b6596fb"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impacts on public health, public safety, or the environment;",
+        "extraordinary_circumstance_id": "ec-dc-dc-1",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d78fe7bd-3cc4-5d32-89e3-f804b42dccb4"
+      },
+      {
+        "circumstance_text": "Have effects on the environment that are likely to be highly controversial or involve unresolved conflicts concerning alternative uses of available resources;",
+        "extraordinary_circumstance_id": "ec-dc-dc-2",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d78fe7bd-3cc4-5d32-89e3-f804b42dccb4"
+      },
+      {
+        "circumstance_text": "Have possible effects on the human environment that are highly uncertain, involve unique or unknown risks, or are scientifically controversial;",
+        "extraordinary_circumstance_id": "ec-dc-dc-3",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d78fe7bd-3cc4-5d32-89e3-f804b42dccb4"
+      },
+      {
+        "circumstance_text": "Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-dc-dc-4",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d78fe7bd-3cc4-5d32-89e3-f804b42dccb4"
+      },
+      {
+        "circumstance_text": "Relate to other actions with individually insignificant but cumulatively significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-dc-dc-5",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d78fe7bd-3cc4-5d32-89e3-f804b42dccb4"
+      },
+      {
+        "circumstance_text": "Have a greater scope or size than is normal for the category of action;",
+        "extraordinary_circumstance_id": "ec-dc-dc-6",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(6)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d78fe7bd-3cc4-5d32-89e3-f804b42dccb4"
+      },
+      {
+        "circumstance_text": "Have the potential to degrade already existing poor environmental conditions or to initiate a degrading influence, activity, or effect in areas not already significantly modified from their natural condition;",
+        "extraordinary_circumstance_id": "ec-dc-dc-7",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(7)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d78fe7bd-3cc4-5d32-89e3-f804b42dccb4"
+      },
+      {
+        "circumstance_text": "Have a disproportionately high and adverse effect on low income or minority populations (see Executive Order 12898);",
+        "extraordinary_circumstance_id": "ec-dc-dc-8",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d78fe7bd-3cc4-5d32-89e3-f804b42dccb4"
+      },
+      {
+        "circumstance_text": "Limit access to and ceremonial use of Indian sacred sites on federal lands by Indian religious practitioners or adversely affect the physical integrity of such sacred sites (see Executive Order 13007);",
+        "extraordinary_circumstance_id": "ec-dc-dc-9",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(9)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d78fe7bd-3cc4-5d32-89e3-f804b42dccb4"
+      },
+      {
+        "circumstance_text": "Threaten a violation of a federal, tribal, state or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-dc-dc-10",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(10)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d78fe7bd-3cc4-5d32-89e3-f804b42dccb4"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impact to subsistence activities; or",
+        "extraordinary_circumstance_id": "ec-dc-dc-11",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(11)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d78fe7bd-3cc4-5d32-89e3-f804b42dccb4"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impacts on environmentally sensitive resources, such as:\n(i) Properties listed, or eligible for listing, in the National Register of Historic Places;\n(ii) Species listed, or proposed to be listed, on the List of Endangered or Threatened Species, or their habitat; or\n(iii) Natural resources and unique geographic characteristics such as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; special aquatic sites (defined under Section 404 of the Clean Water Act); floodplains; national monuments; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-dc-dc-12",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(12)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d78fe7bd-3cc4-5d32-89e3-f804b42dccb4"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impacts on public health, public safety, or the environment;",
+        "extraordinary_circumstance_id": "ec-dc-dc-1",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d3f38b7f-6dde-5ec1-ae14-b4efdbdd0328"
+      },
+      {
+        "circumstance_text": "Have effects on the environment that are likely to be highly controversial or involve unresolved conflicts concerning alternative uses of available resources;",
+        "extraordinary_circumstance_id": "ec-dc-dc-2",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d3f38b7f-6dde-5ec1-ae14-b4efdbdd0328"
+      },
+      {
+        "circumstance_text": "Have possible effects on the human environment that are highly uncertain, involve unique or unknown risks, or are scientifically controversial;",
+        "extraordinary_circumstance_id": "ec-dc-dc-3",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d3f38b7f-6dde-5ec1-ae14-b4efdbdd0328"
+      },
+      {
+        "circumstance_text": "Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-dc-dc-4",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d3f38b7f-6dde-5ec1-ae14-b4efdbdd0328"
+      },
+      {
+        "circumstance_text": "Relate to other actions with individually insignificant but cumulatively significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-dc-dc-5",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d3f38b7f-6dde-5ec1-ae14-b4efdbdd0328"
+      },
+      {
+        "circumstance_text": "Have a greater scope or size than is normal for the category of action;",
+        "extraordinary_circumstance_id": "ec-dc-dc-6",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(6)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d3f38b7f-6dde-5ec1-ae14-b4efdbdd0328"
+      },
+      {
+        "circumstance_text": "Have the potential to degrade already existing poor environmental conditions or to initiate a degrading influence, activity, or effect in areas not already significantly modified from their natural condition;",
+        "extraordinary_circumstance_id": "ec-dc-dc-7",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(7)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d3f38b7f-6dde-5ec1-ae14-b4efdbdd0328"
+      },
+      {
+        "circumstance_text": "Have a disproportionately high and adverse effect on low income or minority populations (see Executive Order 12898);",
+        "extraordinary_circumstance_id": "ec-dc-dc-8",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d3f38b7f-6dde-5ec1-ae14-b4efdbdd0328"
+      },
+      {
+        "circumstance_text": "Limit access to and ceremonial use of Indian sacred sites on federal lands by Indian religious practitioners or adversely affect the physical integrity of such sacred sites (see Executive Order 13007);",
+        "extraordinary_circumstance_id": "ec-dc-dc-9",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(9)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d3f38b7f-6dde-5ec1-ae14-b4efdbdd0328"
+      },
+      {
+        "circumstance_text": "Threaten a violation of a federal, tribal, state or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-dc-dc-10",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(10)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d3f38b7f-6dde-5ec1-ae14-b4efdbdd0328"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impact to subsistence activities; or",
+        "extraordinary_circumstance_id": "ec-dc-dc-11",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(11)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d3f38b7f-6dde-5ec1-ae14-b4efdbdd0328"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impacts on environmentally sensitive resources, such as:\n(i) Properties listed, or eligible for listing, in the National Register of Historic Places;\n(ii) Species listed, or proposed to be listed, on the List of Endangered or Threatened Species, or their habitat; or\n(iii) Natural resources and unique geographic characteristics such as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; special aquatic sites (defined under Section 404 of the Clean Water Act); floodplains; national monuments; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-dc-dc-12",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(12)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "d3f38b7f-6dde-5ec1-ae14-b4efdbdd0328"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impacts on public health, public safety, or the environment;",
+        "extraordinary_circumstance_id": "ec-dc-dc-1",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "be4d0e18-91cc-5123-951f-43a1c0380b16"
+      },
+      {
+        "circumstance_text": "Have effects on the environment that are likely to be highly controversial or involve unresolved conflicts concerning alternative uses of available resources;",
+        "extraordinary_circumstance_id": "ec-dc-dc-2",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "be4d0e18-91cc-5123-951f-43a1c0380b16"
+      },
+      {
+        "circumstance_text": "Have possible effects on the human environment that are highly uncertain, involve unique or unknown risks, or are scientifically controversial;",
+        "extraordinary_circumstance_id": "ec-dc-dc-3",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "be4d0e18-91cc-5123-951f-43a1c0380b16"
+      },
+      {
+        "circumstance_text": "Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-dc-dc-4",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "be4d0e18-91cc-5123-951f-43a1c0380b16"
+      },
+      {
+        "circumstance_text": "Relate to other actions with individually insignificant but cumulatively significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-dc-dc-5",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "be4d0e18-91cc-5123-951f-43a1c0380b16"
+      },
+      {
+        "circumstance_text": "Have a greater scope or size than is normal for the category of action;",
+        "extraordinary_circumstance_id": "ec-dc-dc-6",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(6)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "be4d0e18-91cc-5123-951f-43a1c0380b16"
+      },
+      {
+        "circumstance_text": "Have the potential to degrade already existing poor environmental conditions or to initiate a degrading influence, activity, or effect in areas not already significantly modified from their natural condition;",
+        "extraordinary_circumstance_id": "ec-dc-dc-7",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(7)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "be4d0e18-91cc-5123-951f-43a1c0380b16"
+      },
+      {
+        "circumstance_text": "Have a disproportionately high and adverse effect on low income or minority populations (see Executive Order 12898);",
+        "extraordinary_circumstance_id": "ec-dc-dc-8",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "be4d0e18-91cc-5123-951f-43a1c0380b16"
+      },
+      {
+        "circumstance_text": "Limit access to and ceremonial use of Indian sacred sites on federal lands by Indian religious practitioners or adversely affect the physical integrity of such sacred sites (see Executive Order 13007);",
+        "extraordinary_circumstance_id": "ec-dc-dc-9",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(9)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "be4d0e18-91cc-5123-951f-43a1c0380b16"
+      },
+      {
+        "circumstance_text": "Threaten a violation of a federal, tribal, state or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-dc-dc-10",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(10)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "be4d0e18-91cc-5123-951f-43a1c0380b16"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impact to subsistence activities; or",
+        "extraordinary_circumstance_id": "ec-dc-dc-11",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(11)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "be4d0e18-91cc-5123-951f-43a1c0380b16"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impacts on environmentally sensitive resources, such as:\n(i) Properties listed, or eligible for listing, in the National Register of Historic Places;\n(ii) Species listed, or proposed to be listed, on the List of Endangered or Threatened Species, or their habitat; or\n(iii) Natural resources and unique geographic characteristics such as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; special aquatic sites (defined under Section 404 of the Clean Water Act); floodplains; national monuments; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-dc-dc-12",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(12)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "be4d0e18-91cc-5123-951f-43a1c0380b16"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impacts on public health, public safety, or the environment;",
+        "extraordinary_circumstance_id": "ec-dc-dc-1",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "3f2aea4f-4db2-59a5-bbef-11f53ed37fdd"
+      },
+      {
+        "circumstance_text": "Have effects on the environment that are likely to be highly controversial or involve unresolved conflicts concerning alternative uses of available resources;",
+        "extraordinary_circumstance_id": "ec-dc-dc-2",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "3f2aea4f-4db2-59a5-bbef-11f53ed37fdd"
+      },
+      {
+        "circumstance_text": "Have possible effects on the human environment that are highly uncertain, involve unique or unknown risks, or are scientifically controversial;",
+        "extraordinary_circumstance_id": "ec-dc-dc-3",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "3f2aea4f-4db2-59a5-bbef-11f53ed37fdd"
+      },
+      {
+        "circumstance_text": "Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-dc-dc-4",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "3f2aea4f-4db2-59a5-bbef-11f53ed37fdd"
+      },
+      {
+        "circumstance_text": "Relate to other actions with individually insignificant but cumulatively significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-dc-dc-5",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "3f2aea4f-4db2-59a5-bbef-11f53ed37fdd"
+      },
+      {
+        "circumstance_text": "Have a greater scope or size than is normal for the category of action;",
+        "extraordinary_circumstance_id": "ec-dc-dc-6",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(6)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "3f2aea4f-4db2-59a5-bbef-11f53ed37fdd"
+      },
+      {
+        "circumstance_text": "Have the potential to degrade already existing poor environmental conditions or to initiate a degrading influence, activity, or effect in areas not already significantly modified from their natural condition;",
+        "extraordinary_circumstance_id": "ec-dc-dc-7",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(7)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "3f2aea4f-4db2-59a5-bbef-11f53ed37fdd"
+      },
+      {
+        "circumstance_text": "Have a disproportionately high and adverse effect on low income or minority populations (see Executive Order 12898);",
+        "extraordinary_circumstance_id": "ec-dc-dc-8",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "3f2aea4f-4db2-59a5-bbef-11f53ed37fdd"
+      },
+      {
+        "circumstance_text": "Limit access to and ceremonial use of Indian sacred sites on federal lands by Indian religious practitioners or adversely affect the physical integrity of such sacred sites (see Executive Order 13007);",
+        "extraordinary_circumstance_id": "ec-dc-dc-9",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(9)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "3f2aea4f-4db2-59a5-bbef-11f53ed37fdd"
+      },
+      {
+        "circumstance_text": "Threaten a violation of a federal, tribal, state or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-dc-dc-10",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(10)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "3f2aea4f-4db2-59a5-bbef-11f53ed37fdd"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impact to subsistence activities; or",
+        "extraordinary_circumstance_id": "ec-dc-dc-11",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(11)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "3f2aea4f-4db2-59a5-bbef-11f53ed37fdd"
+      },
+      {
+        "circumstance_text": "Have a reasonable likelihood of significant impacts on environmentally sensitive resources, such as:\n(i) Properties listed, or eligible for listing, in the National Register of Historic Places;\n(ii) Species listed, or proposed to be listed, on the List of Endangered or Threatened Species, or their habitat; or\n(iii) Natural resources and unique geographic characteristics such as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; special aquatic sites (defined under Section 404 of the Clean Water Act); floodplains; national monuments; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-dc-dc-12",
+        "references": [
+          {
+            "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+            "document_date": "2016-08-11",
+            "locator": "45 CFR 900.204(c)(12)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+          }
+        ],
+        "source_exclusion_id": "3f2aea4f-4db2-59a5-bbef-11f53ed37fdd"
+      }
+    ]
+  },
+  "published": {
+    "current_as_of": "2026-12-01",
+    "last_updated": "2016-08-11",
+    "version": "as of 2016-08-11"
+  },
+  "references": [
+    {
+      "citation": "45 CFR part 900, National Environmental Policy Act Implementing Procedures (81 FR 53033, Aug. 11, 2016)",
+      "document_date": "2016-08-11",
+      "role": "basis",
+      "source_kind": "regulation",
+      "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-IX/part-900"
+    }
+  ],
+  "schema_version": "1.2"
+}

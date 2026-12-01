@@ -1,0 +1,3129 @@
+{
+  "adopted_categorical_exclusions": [],
+  "agency": {
+    "abbreviation": "VA",
+    "legal_reference": {
+      "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+      "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+    },
+    "name": "U.S. Department of Veterans Affairs"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "U.S. Department of Veterans Affairs categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "Training with field exercises (such as for medical, police, fire, and emergency management personnel) for emergency preparedness that substantially conforms to the use of the space where the training is proposed or does not otherwise impact the proposed training area (no ground disturbance or adverse effects to air, water, historic resources, or wildlife habitat).",
+        "citation": "38 CFR 26.32(a)(1)(i), CATEX 1",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "§ 26.32(a)(1)(i)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "cbf3a1ac-5482-54bf-be42-696c064af4b5",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Site characterization studies and environmental monitoring, including siting, erecting, operating, and dismantling or closing of characterization and monitoring devices, in compliance with applicable environmental and historic preservation requirements. Such activities include, but are not limited to:\n(A) Site characterization and environmental monitoring activities;\n(B) Feasibility studies;\n(C) Geological, geophysical, geochemical, and engineering surveys, including the establishment of survey marks;\n(D) Installation and operation of ambient air monitoring equipment;\n(E) Sampling and characterization of surface and ground waters, soils, rocks, spills, or contaminants;\n(F) Sampling and characterization of water effluents, air emissions, or solid waste streams;\n(G) Sampling of flora or fauna; and\n(H) Historic property identification and evaluation studies.",
+        "citation": "38 CFR 26.32(a)(1)(ii), CATEX 2",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "§ 26.32(a)(1)(ii)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "d94f1ab2-5e76-54cb-b41f-ff2e440c0829",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Hosting of special events or short-term ceremonies, including erection of temporary shelters or other structures to be used for the event or ceremony at VA cemeteries, medical centers, or ancillary facilities, including but not limited to Federal holiday events. The event must not exceed applicable noise ordinances or site capacity. The associated structures must be used only for the purposes of the event or ceremony and the duration of such structures must not substantially exceed the duration of the event.",
+        "citation": "38 CFR 26.32(a)(1)(iii), CATEX 3",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "§ 26.32(a)(1)(iii)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "dde584e3-cb0d-526f-8b1f-80b055d1924b",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Routine waste management, including transportation, collection, storage, treatment, removal, and disposition activities for solid waste, medical waste, special hazards (for example, asbestos, polychlorinated biphenyls, lead-based paint), and hazardous waste that comply with existing Federal, State, and local laws and regulations. This CATEX is not applicable to new construction of facilities for such management purposes.",
+        "citation": "38 CFR 26.32(a)(1)(iv), CATEX 4",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "§ 26.32(a)(1)(iv)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "86db8c28-d371-543b-a52a-81590475a1dc",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Routine transportation of veterans, VA employees, and/or other eligible persons and supplies for medical care, administrative, or other mission-related purposes using existing roads and vehicles.",
+        "citation": "38 CFR 26.32(a)(1)(v), CATEX 5",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "§ 26.32(a)(1)(v)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "a99a97b7-df19-5e4b-9574-17d04207b130",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Provision of VA housing services to veterans, VA employees, or other eligible persons in existing structures on property with substantially completed infrastructure when the placement does not exceed the capacity of existing transportation, waste, energy, or water infrastructure.",
+        "citation": "38 CFR 26.32(a)(2)(i), CATEX 6",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "§ 26.32(a)(2)(i)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "6d22aa0a-c6db-5abb-9c95-be0510c731bb",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "VA acquisition of space within an existing structure where there is no change in the general type of use and no more than a 20 percent increase in maximum occupancy level is proposed (previous occupant need not have been a Federal tenant). This also includes lease extensions, renewals, or succeeding leases for VA-occupied space provided the continued use(s) are the same as those contained in the original lease.",
+        "citation": "38 CFR 26.32(a)(3)(i), CATEX 7",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "§ 26.32(a)(3)(i)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "672ed676-e256-505f-823b-6b656c1e4a57",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "VA acquisition of land and/or buildings in the following circumstances:\n(A) Acquisition of land where there is no near-term (within approximately five years) proposed change in the general type of use; where, if the land is previously undisturbed, it will remain undisturbed for the near term; or where the continued use will not create significant impacts to the surrounding environment; or\n(B) If there are structures or buildings on the land, the acquisition will not increase the previous maximum occupancy level by more than 20 percent (previous occupant need not have been a Federal tenant), although demolition in compliance with environmental and historic preservation requirements may occur.",
+        "citation": "38 CFR 26.32(a)(3)(ii), CATEX 8",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "§ 26.32(a)(3)(ii)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "1d676315-15b3-53cd-920b-f89d70870d23",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Out-leases to third party tenants of buildings and/or land, where there is no change in the general type of use and no more than a 20 percent increase in the previous maximum occupancy level is proposed, where the out-lease and use by third party tenants will comply with applicable environmental and historic preservation requirements.",
+        "citation": "38 CFR 26.32(a)(3)(iii), CATEX 9",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "§ 26.32(a)(3)(iii)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "a6e91e4d-1dc1-50a9-af26-f3cd4b68a457",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Agreements (for example, permits or licenses) for use of VA-owned space with other Federal or State agencies or entities for sharing of space and resources consistent with their previous use by either agency or entity. This includes agreement extensions, renewals, or succeeding permits or licenses provided the continued use(s) are the same as those contained in the original permit or license to other agencies or entities on VA land.",
+        "citation": "38 CFR 26.32(a)(3)(iv), CATEX 10",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "§ 26.32(a)(3)(iv)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "d48e9e70-322d-51c2-8045-21634d6159a4",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Disposal of real property to another Federal, State, or local agency; Tribe; private entity; or non-profit group, including demolition and site restoration, that conforms to the requirements of the General Services Administration Real Property Utilization and Disposal Resource Guide or subsequent similar guidance and where the reasonably foreseeable subsequent use is of similar intensity to VA's use and meets the requirements of all applicable environmental and historic preservation laws and guidance.",
+        "citation": "38 CFR 26.32(a)(3)(v), CATEX 11",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "§ 26.32(a)(3)(v)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "b0355f5a-5490-532c-910c-e44beeb4eca5",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Provision of medical care to veterans or other eligible persons including but not limited to medical diagnostic, treatment, and care services; distribution (and return) of pharmaceuticals, prosthetics, home oxygen, and other medical supplies; and provision of home healthcare services in support of normal day-to-day activities for provision of medical care.",
+        "citation": "38 CFR 26.32(a)(4)(i), CATEX 12",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "§ 26.32(a)(4)(i)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "88bc32a3-0849-509d-b946-8220f9bf9d77",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Research activities conducted within an existing laboratory or other contained facility where all applicable safety and environmental requirements are met. May include use and disposition of radionuclides or hazardous or biological materials for research purposes that comply with VA master materials license requirements and any other applicable environmental and health and safety requirements.",
+        "citation": "38 CFR 26.32(a)(4)(ii), CATEX 13",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "§ 26.32(a)(4)(ii)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "055eac87-734d-52fb-8256-642a87898fe6",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Laundry and food services operations from existing facilities conducted on-site at VA medical centers or ancillary VA facilities in compliance with applicable environmental, historic, and health and safety requirements.",
+        "citation": "38 CFR 26.32(a)(4)(iii), CATEX 14",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "§ 26.32(a)(4)(iii)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "84134631-c382-5b24-99ac-25ff4b8ef69d",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Procurement and/or lease, transport, storage, and disposition of materials, supplies, and equipment related to medical treatment, diagnostic support, or research; cemetery operations; and other agency functions. Materials, supplies, and equipment must comply with applicable Federal, State, and local requirements and be purchased in accordance with applicable Federal procurement policies and VA procurement requirements.",
+        "citation": "38 CFR 26.32(a)(4)(iv), CATEX 15",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "§ 26.32(a)(4)(iv)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "b212c0d0-cd45-5772-83cc-9b11546a4812",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Interment ceremony services including but not limited to the committal service, motorcade, burial, and rendering of military honors.",
+        "citation": "38 CFR 26.32(a)(5)(i), CATEX 16",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "§ 26.32(a)(5)(i)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "cb33d58d-d582-548c-9a3c-44a2006c7753",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Soil excavation and replacement for access to pre-placed crypts for interment and for direct burials in designated interment areas in compliance with applicable environmental and historic preservation requirements.",
+        "citation": "38 CFR 26.32(a)(5)(ii), CATEX 17",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "§ 26.32(a)(5)(ii)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "125e2a3e-9d4c-5a85-94dc-923373232397",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Expansion of cemeteries where the expansion is limited to the construction and development of one or more new crypt fields or columbaria within the boundaries of an existing cemetery, and in compliance with applicable environmental and historic preservation requirements.",
+        "citation": "38 CFR 26.32(a)(5)(iii), CATEX 18",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "§ 26.32(a)(5)(iii)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "d861e56f-6bf7-54c5-95dd-1816947fa868",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Procurement, installation, operation, modification, removal, or disposal of communication systems, computers, data processing equipment, fiber optic cables, alarm systems, wiring, antennae, and other communications equipment in accordance with applicable Federal, State, and local requirements. Includes installing or modifying communications equipment by VA, a vendor, or telecommunications provider within or on existing structures, erecting free-standing antennae, and constructing buildings or additions.",
+        "citation": "38 CFR 26.32(a)(6)(i), CATEX 19",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "§ 26.32(a)(6)(i)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "3711ae60-5794-5cfe-b6c4-85236269b7bb",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "New construction in either of the following circumstances:\n(A) Construction on existing VA property with substantially developed infrastructure, in developed or undeveloped areas of the property, the use or operation of which, when completed, is consistent with existing VA use of the overall property, does not change the function of the facility or modify VA's intended land use, and does not exceed the capacity of existing transportation, waste, energy, or water infrastructure serving the property. These activities include but are not limited to new structures or additions to existing buildings that comply with applicable environmental and historic preservation requirements; associated utility extensions and connections; and installation, use, and removal of facilities such as construction trailers and use of materials laydown areas during the construction process; or\n(B) Acquisition of property and subsequent construction, with construction that does not exceed a total building footprint of 75,000 square feet including by build-to-suit lease, and/or 20 acres of interment space installation to be associated with an existing cemetery, and may include installation, use, and removal of facilities such as construction trailers and use of materials laydown areas during the construction process; where use will not exceed the capacity of existing transportation, waste, energy, or water infrastructure serving the property; and construction and use will comply with applicable Federal, State, and local environmental and historic preservation laws, regulations, and ordinances.",
+        "citation": "38 CFR 26.32(a)(7)(i), CATEX 20",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "§ 26.32(a)(7)(i)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "256a99b7-39cb-50ca-aad1-fe5792bb8d92",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Interior renovation, alteration, restoration, or rehabilitation projects that do not adversely affect properties listed on or eligible for the National Register of Historic Places and are done in accordance with applicable environmental and historic preservation requirements.",
+        "citation": "38 CFR 26.32(a)(7)(ii), CATEX 21",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "§ 26.32(a)(7)(ii)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "dbfbe92f-968f-5604-a67a-10336712a4d0",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Installing, replacing, retrofitting, upgrading, or relocating onsite in a manner that substantially conforms to the pre-existing design, function, and location and complies with applicable environmental and historic preservation requirements. These activities include but are not limited to:\n(A) Installation or replacement of building components such as windows, doors, roofs, HVAC equipment, or electrical distribution system components in existing facilities;\n(B) Installation or replacement of VA facility site elements such as sidewalks, patios, fences, sheds, retaining walls, curbs, parking lots, trails, memorials, fountains, benches, roads, garages, drainage structures, signs, and entrance features;\n(C) Installation or replacement of site utilities whether by VA or a third party, such as water distribution lines and storage, storm or sanitary sewer lines, system generators, tanks for heating systems and/or generators, or primary or secondary electrical or communications lines, steam lines, and holding ponds, where the action does not exceed the site or system's capacity and including granting easements to utility companies to conduct these activities on VA property;\n(D) Installation or replacement of equipment to support vehicular maintenance and operation (such as fuel storage, repair equipment);\n(E) Installation or replacement of headstones, grave markers, statues, and monuments in existing VA cemeteries so long as the activity does not negatively affect the historic integrity or national shrine cemetery characteristics and is to a site that has been previously disturbed and can reasonably accommodate the activity; and\n(F) Relocation of statues and monuments in existing VA cemeteries so long as the activity does not negatively affect historic integrity or national shrine cemetery characteristics and is to a site that has been previously disturbed and can reasonably accommodate the activity.",
+        "citation": "38 CFR 26.32(a)(7)(iii), CATEX 22",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "§ 26.32(a)(7)(iii)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "ace64967-992b-5844-ba95-0c29b84876f1",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Repair, renovation, maintenance, grounds-keeping, and custodial activities at VA facilities provided that the activities conform to pre-existing design and are performed in accordance with applicable environmental and historic preservation requirements such as those governing the use of toxic or hazardous materials. These activities include but are not limited to:\n(A) Repair, renovation, and maintenance of building components such as windows, doors, roofs, HVAC equipment, and electrical distribution system components in existing facilities;\n(B) Repair, renovation, and maintenance of VA facility site elements such as sidewalks, patios, fences, sheds, retaining walls, curbs, parking lots, trails, memorials, fountains, and benches;\n(C) Repair, renovation, and maintenance of site utilities such as water distribution lines and storage (including water towers), storage tanks, storm or sanitary sewer lines, primary or secondary electrical or communications lines, steam lines, and holding ponds where the action is in accordance with applicable regulations and does not exceed the site or system's capacity, including granting easements to utility companies for conducting these actions on VA property;\n(D) Repair, renovation, and maintenance activities for property site elements such as roads, garages, drainage structures, signs, and entrance features;\n(E) Interior and exterior facility maintenance, renovation, and custodial actions to preserve facility appearance, working conditions, and sanitation, and maintain and preserve buildings, structures, infrastructures, and equipment in a condition suitable for a facility to be used for its designed purpose such as pest management measures, window washing, surface coatings, paint, street sweeping, trash collecting, and snow removal that do not adversely impact wildlife habitat or historic resources; and safety, environmental, and historic preservation requirements are met;\n(F) Grounds repairs, renovation, and maintenance activities including but not limited to use of irrigation systems where there is sufficient available water to do so; mowing and trimming of vegetation; and application of fertilizers, pesticides, and herbicides;\n(G) Repair, renovation, and maintenance of VA equipment and other similar assets that are not attached to a structure; and\n(H) Repair, maintenance, and treatment of headstones, grave markers, columbaria, statues, monuments, and flagpoles in existing VA cemeteries so long as the activities do not negatively affect the historic integrity or national shrine cemetery characteristics.",
+        "citation": "38 CFR 26.32(a)(7)(iv), CATEX 23",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "§ 26.32(a)(7)(iv)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "dc572ca1-6690-5935-b7e0-1f4a66efceac",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Actions involving partial or complete demolition of non-historic structures or historic structures in accordance with applicable environmental and historic preservation requirements including but not limited to parking structures, medical center buildings, and unused buildings.",
+        "citation": "38 CFR 26.32(a)(7)(v), CATEX 24",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "§ 26.32(a)(7)(v)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "65efee81-77cd-5a2f-b675-2db209b972e3",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Actions undertaken in accordance with applicable environmental and historic preservation requirements for remediating contamination of soil, water, air, biota, structures, or other environmental components and associated disposal; waste remediation or disposal; or abatement, containment, or removal and disposal of asbestos-containing material or lead-based paint from VA-owned, leased, or operated facilities.",
+        "citation": "38 CFR 26.32(a)(7)(vi), CATEX 25",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "§ 26.32(a)(7)(vi)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "5f89dd5c-4b04-5905-840c-db36d389bc6a",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Installation, modification, operation, and removal on property owned or leased by VA of solar photovoltaic systems and wind turbines mounted on existing non-historic buildings or structures (for example, buildings, carports) or, if located on land, generally comprising less than 10 acres, in accordance with all applicable environmental and historic preservation requirements. For wind turbines, total height would be generally less than 200 feet (measured from ground to maximum height of blade rotation) and would comply with Federal Aviation Administration, National Weather Service, and U.S. Fish and Wildlife Service siting and design requirements and guidelines.",
+        "citation": "38 CFR 26.32(a)(8)(i), CATEX 26",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "§ 26.32(a)(8)(i)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "19da3f64-e61e-5024-8202-a921488c0442",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Retro commissioning or re-commissioning of existing structures in accordance with applicable environmental and historic preservation requirements.",
+        "citation": "38 CFR 26.32(a)(8)(ii), CATEX 27",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "§ 26.32(a)(8)(ii)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "cf57cf44-bf4f-546a-9bac-73750224603a",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Actions to conserve water or energy, demonstrate potential water or energy conservation, or promote energy efficiency improvements that do not exceed capacity of system components or have the potential to change concentrations of potentially harmful substances including but not limited to:\n(A) Upgrading equipment and systems with more efficient components, green-roof retrofits, weatherization, timers on hot water heaters, energy efficient lighting, low-flow plumbing fixtures, drip-irrigation systems, and efficiency rating improvements for facilities or vehicles;\n(B) Ground source heat pump and combined heat and power systems (CXdoc);\n(C) Beneficial landscaping;\n(D) Power storage (CXdoc); and\n(E) Small-scale research and development for energy efficiency and conservation (CXdoc).",
+        "citation": "38 CFR 26.32(a)(8)(iii), CATEX 28",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "§ 26.32(a)(8)(iii)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "9be6b088-7d2b-5787-9787-03fe57c42c47",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [
+      {
+        "condition_id": "va-condition-bb292db45030",
+        "condition_text": "The actions in this section followed by the parenthetic notation “(CXdoc)” require preparation of a CATEX document for each action, in accordance with § 26.30.",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.32(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "672ed676-e256-505f-823b-6b656c1e4a57"
+      },
+      {
+        "condition_id": "va-condition-bb292db45030",
+        "condition_text": "The actions in this section followed by the parenthetic notation “(CXdoc)” require preparation of a CATEX document for each action, in accordance with § 26.30.",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.32(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "1d676315-15b3-53cd-920b-f89d70870d23"
+      },
+      {
+        "condition_id": "va-condition-bb292db45030",
+        "condition_text": "The actions in this section followed by the parenthetic notation “(CXdoc)” require preparation of a CATEX document for each action, in accordance with § 26.30.",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.32(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "a6e91e4d-1dc1-50a9-af26-f3cd4b68a457"
+      },
+      {
+        "condition_id": "va-condition-bb292db45030",
+        "condition_text": "The actions in this section followed by the parenthetic notation “(CXdoc)” require preparation of a CATEX document for each action, in accordance with § 26.30.",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.32(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "d48e9e70-322d-51c2-8045-21634d6159a4"
+      },
+      {
+        "condition_id": "va-condition-bb292db45030",
+        "condition_text": "The actions in this section followed by the parenthetic notation “(CXdoc)” require preparation of a CATEX document for each action, in accordance with § 26.30.",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.32(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "b0355f5a-5490-532c-910c-e44beeb4eca5"
+      },
+      {
+        "condition_id": "va-condition-bb292db45030",
+        "condition_text": "The actions in this section followed by the parenthetic notation “(CXdoc)” require preparation of a CATEX document for each action, in accordance with § 26.30.",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.32(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "d861e56f-6bf7-54c5-95dd-1816947fa868"
+      },
+      {
+        "condition_id": "va-condition-bb292db45030",
+        "condition_text": "The actions in this section followed by the parenthetic notation “(CXdoc)” require preparation of a CATEX document for each action, in accordance with § 26.30.",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.32(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "3711ae60-5794-5cfe-b6c4-85236269b7bb"
+      },
+      {
+        "condition_id": "va-condition-bb292db45030",
+        "condition_text": "The actions in this section followed by the parenthetic notation “(CXdoc)” require preparation of a CATEX document for each action, in accordance with § 26.30.",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.32(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "256a99b7-39cb-50ca-aad1-fe5792bb8d92"
+      },
+      {
+        "condition_id": "va-condition-bb292db45030",
+        "condition_text": "The actions in this section followed by the parenthetic notation “(CXdoc)” require preparation of a CATEX document for each action, in accordance with § 26.30.",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.32(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "ace64967-992b-5844-ba95-0c29b84876f1"
+      },
+      {
+        "condition_id": "va-condition-bb292db45030",
+        "condition_text": "The actions in this section followed by the parenthetic notation “(CXdoc)” require preparation of a CATEX document for each action, in accordance with § 26.30.",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.32(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "65efee81-77cd-5a2f-b675-2db209b972e3"
+      },
+      {
+        "condition_id": "va-condition-bb292db45030",
+        "condition_text": "The actions in this section followed by the parenthetic notation “(CXdoc)” require preparation of a CATEX document for each action, in accordance with § 26.30.",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.32(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "19da3f64-e61e-5024-8202-a921488c0442"
+      },
+      {
+        "condition_id": "va-condition-bb292db45030",
+        "condition_text": "The actions in this section followed by the parenthetic notation “(CXdoc)” require preparation of a CATEX document for each action, in accordance with § 26.30.",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.32(a)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "9be6b088-7d2b-5787-9787-03fe57c42c47"
+      }
+    ],
+    "exclusion_details": [
+      {
+        "display_title": "Field exercises and training",
+        "header": "38 CFR 26.32(a)(1)(i), CATEX 1",
+        "section_header": "VA-wide operations",
+        "section_header_id": "header-va-wide-operations",
+        "source_exclusion_id": "cbf3a1ac-5482-54bf-be42-696c064af4b5",
+        "source_url": "https://www.ecfr.gov/current/title-38/section-26.32#p-26.32(a)(1)(i)"
+      },
+      {
+        "display_title": "Field studies and surveys",
+        "header": "38 CFR 26.32(a)(1)(ii), CATEX 2",
+        "section_header": "VA-wide operations",
+        "section_header_id": "header-va-wide-operations",
+        "source_exclusion_id": "d94f1ab2-5e76-54cb-b41f-ff2e440c0829",
+        "source_url": "https://www.ecfr.gov/current/title-38/section-26.32#p-26.32(a)(1)(ii)"
+      },
+      {
+        "display_title": "Special events, ceremonies, and related activities",
+        "header": "38 CFR 26.32(a)(1)(iii), CATEX 3",
+        "section_header": "VA-wide operations",
+        "section_header_id": "header-va-wide-operations",
+        "source_exclusion_id": "dde584e3-cb0d-526f-8b1f-80b055d1924b",
+        "source_url": "https://www.ecfr.gov/current/title-38/section-26.32#p-26.32(a)(1)(iii)"
+      },
+      {
+        "display_title": "Waste management",
+        "header": "38 CFR 26.32(a)(1)(iv), CATEX 4",
+        "section_header": "VA-wide operations",
+        "section_header_id": "header-va-wide-operations",
+        "source_exclusion_id": "86db8c28-d371-543b-a52a-81590475a1dc",
+        "source_url": "https://www.ecfr.gov/current/title-38/section-26.32#p-26.32(a)(1)(iv)"
+      },
+      {
+        "display_title": "Transportation",
+        "header": "38 CFR 26.32(a)(1)(v), CATEX 5",
+        "section_header": "VA-wide operations",
+        "section_header_id": "header-va-wide-operations",
+        "source_exclusion_id": "a99a97b7-df19-5e4b-9574-17d04207b130",
+        "source_url": "https://www.ecfr.gov/current/title-38/section-26.32#p-26.32(a)(1)(v)"
+      },
+      {
+        "display_title": "Provision of housing",
+        "header": "38 CFR 26.32(a)(2)(i), CATEX 6",
+        "section_header": "Housing operations",
+        "section_header_id": "header-housing-operations",
+        "source_exclusion_id": "6d22aa0a-c6db-5abb-9c95-be0510c731bb",
+        "source_url": "https://www.ecfr.gov/current/title-38/section-26.32#p-26.32(a)(2)(i)"
+      },
+      {
+        "display_title": "Acquisition of space within an existing structure",
+        "header": "38 CFR 26.32(a)(3)(i), CATEX 7",
+        "intro_text": "The heading of this CATEX carries the annotation “(CXdoc)”.",
+        "section_header": "Acquisition or disposition of land, buildings, or space",
+        "section_header_id": "header-acquisition-or-disposition-of-land-buildings-or-space",
+        "source_exclusion_id": "672ed676-e256-505f-823b-6b656c1e4a57",
+        "source_url": "https://www.ecfr.gov/current/title-38/section-26.32#p-26.32(a)(3)(i)"
+      },
+      {
+        "display_title": "Acquisition of land and/or buildings",
+        "header": "38 CFR 26.32(a)(3)(ii), CATEX 8",
+        "intro_text": "The heading of this CATEX carries the annotation “(CXdoc)”.",
+        "section_header": "Acquisition or disposition of land, buildings, or space",
+        "section_header_id": "header-acquisition-or-disposition-of-land-buildings-or-space",
+        "source_exclusion_id": "1d676315-15b3-53cd-920b-f89d70870d23",
+        "source_url": "https://www.ecfr.gov/current/title-38/section-26.32#p-26.32(a)(3)(ii)"
+      },
+      {
+        "display_title": "Out-leases to third party tenants",
+        "header": "38 CFR 26.32(a)(3)(iii), CATEX 9",
+        "intro_text": "The heading of this CATEX carries the annotation “(CXdoc)”.",
+        "section_header": "Acquisition or disposition of land, buildings, or space",
+        "section_header_id": "header-acquisition-or-disposition-of-land-buildings-or-space",
+        "source_exclusion_id": "a6e91e4d-1dc1-50a9-af26-f3cd4b68a457",
+        "source_url": "https://www.ecfr.gov/current/title-38/section-26.32#p-26.32(a)(3)(iii)"
+      },
+      {
+        "display_title": "Agreements for use of VA-owned space",
+        "header": "38 CFR 26.32(a)(3)(iv), CATEX 10",
+        "intro_text": "The heading of this CATEX carries the annotation “(CXdoc)”.",
+        "section_header": "Acquisition or disposition of land, buildings, or space",
+        "section_header_id": "header-acquisition-or-disposition-of-land-buildings-or-space",
+        "source_exclusion_id": "d48e9e70-322d-51c2-8045-21634d6159a4",
+        "source_url": "https://www.ecfr.gov/current/title-38/section-26.32#p-26.32(a)(3)(iv)"
+      },
+      {
+        "display_title": "Disposal of real property",
+        "header": "38 CFR 26.32(a)(3)(v), CATEX 11",
+        "intro_text": "The heading of this CATEX carries the annotation “(CXdoc)”.",
+        "section_header": "Acquisition or disposition of land, buildings, or space",
+        "section_header_id": "header-acquisition-or-disposition-of-land-buildings-or-space",
+        "source_exclusion_id": "b0355f5a-5490-532c-910c-e44beeb4eca5",
+        "source_url": "https://www.ecfr.gov/current/title-38/section-26.32#p-26.32(a)(3)(v)"
+      },
+      {
+        "display_title": "Medical-related services",
+        "header": "38 CFR 26.32(a)(4)(i), CATEX 12",
+        "section_header": "Services and procurement",
+        "section_header_id": "header-services-and-procurement",
+        "source_exclusion_id": "88bc32a3-0849-509d-b946-8220f9bf9d77",
+        "source_url": "https://www.ecfr.gov/current/title-38/section-26.32#p-26.32(a)(4)(i)"
+      },
+      {
+        "display_title": "Research",
+        "header": "38 CFR 26.32(a)(4)(ii), CATEX 13",
+        "section_header": "Services and procurement",
+        "section_header_id": "header-services-and-procurement",
+        "source_exclusion_id": "055eac87-734d-52fb-8256-642a87898fe6",
+        "source_url": "https://www.ecfr.gov/current/title-38/section-26.32#p-26.32(a)(4)(ii)"
+      },
+      {
+        "display_title": "Laundry and food services",
+        "header": "38 CFR 26.32(a)(4)(iii), CATEX 14",
+        "section_header": "Services and procurement",
+        "section_header_id": "header-services-and-procurement",
+        "source_exclusion_id": "84134631-c382-5b24-99ac-25ff4b8ef69d",
+        "source_url": "https://www.ecfr.gov/current/title-38/section-26.32#p-26.32(a)(4)(iii)"
+      },
+      {
+        "display_title": "Procurement, lease, transport, storage, and disposition of supplies, materials, and equipment",
+        "header": "38 CFR 26.32(a)(4)(iv), CATEX 15",
+        "section_header": "Services and procurement",
+        "section_header_id": "header-services-and-procurement",
+        "source_exclusion_id": "b212c0d0-cd45-5772-83cc-9b11546a4812",
+        "source_url": "https://www.ecfr.gov/current/title-38/section-26.32#p-26.32(a)(4)(iv)"
+      },
+      {
+        "display_title": "Interment ceremony services",
+        "header": "38 CFR 26.32(a)(5)(i), CATEX 16",
+        "section_header": "Cemetery Operations",
+        "section_header_id": "header-cemetery-operations",
+        "source_exclusion_id": "cb33d58d-d582-548c-9a3c-44a2006c7753",
+        "source_url": "https://www.ecfr.gov/current/title-38/section-26.32#p-26.32(a)(5)(i)"
+      },
+      {
+        "display_title": "Soil excavation and replacement for interments",
+        "header": "38 CFR 26.32(a)(5)(ii), CATEX 17",
+        "section_header": "Cemetery Operations",
+        "section_header_id": "header-cemetery-operations",
+        "source_exclusion_id": "125e2a3e-9d4c-5a85-94dc-923373232397",
+        "source_url": "https://www.ecfr.gov/current/title-38/section-26.32#p-26.32(a)(5)(ii)"
+      },
+      {
+        "display_title": "Cemetery land development",
+        "header": "38 CFR 26.32(a)(5)(iii), CATEX 18",
+        "intro_text": "The heading of this CATEX carries the annotation “(CXdoc)”.",
+        "section_header": "Cemetery Operations",
+        "section_header_id": "header-cemetery-operations",
+        "source_exclusion_id": "d861e56f-6bf7-54c5-95dd-1816947fa868",
+        "source_url": "https://www.ecfr.gov/current/title-38/section-26.32#p-26.32(a)(5)(iii)"
+      },
+      {
+        "display_title": "Communication systems",
+        "header": "38 CFR 26.32(a)(6)(i), CATEX 19",
+        "intro_text": "The heading of this CATEX carries the annotation “(CXdoc for ground-disturbing actions only)”.",
+        "section_header": "Electronics",
+        "section_header_id": "header-electronics",
+        "source_exclusion_id": "3711ae60-5794-5cfe-b6c4-85236269b7bb",
+        "source_url": "https://www.ecfr.gov/current/title-38/section-26.32#p-26.32(a)(6)(i)"
+      },
+      {
+        "display_title": "New construction",
+        "header": "38 CFR 26.32(a)(7)(i), CATEX 20",
+        "intro_text": "The heading of this CATEX carries the annotation “(CXdoc)”.",
+        "section_header": "New construction and related activities",
+        "section_header_id": "header-new-construction-and-related-activities",
+        "source_exclusion_id": "256a99b7-39cb-50ca-aad1-fe5792bb8d92",
+        "source_url": "https://www.ecfr.gov/current/title-38/section-26.32#p-26.32(a)(7)(i)"
+      },
+      {
+        "display_title": "Interior renovation",
+        "header": "38 CFR 26.32(a)(7)(ii), CATEX 21",
+        "section_header": "New construction and related activities",
+        "section_header_id": "header-new-construction-and-related-activities",
+        "source_exclusion_id": "dbfbe92f-968f-5604-a67a-10336712a4d0",
+        "source_url": "https://www.ecfr.gov/current/title-38/section-26.32#p-26.32(a)(7)(ii)"
+      },
+      {
+        "display_title": "Installing new or replacing or relocating onsite existing building components, site elements, utilities, and equipment",
+        "header": "38 CFR 26.32(a)(7)(iii), CATEX 22",
+        "intro_text": "The heading of this CATEX carries the annotation “(CXdoc)”.",
+        "section_header": "New construction and related activities",
+        "section_header_id": "header-new-construction-and-related-activities",
+        "source_exclusion_id": "ace64967-992b-5844-ba95-0c29b84876f1",
+        "source_url": "https://www.ecfr.gov/current/title-38/section-26.32#p-26.32(a)(7)(iii)"
+      },
+      {
+        "display_title": "Repair, renovation, and maintenance",
+        "header": "38 CFR 26.32(a)(7)(iv), CATEX 23",
+        "section_header": "New construction and related activities",
+        "section_header_id": "header-new-construction-and-related-activities",
+        "source_exclusion_id": "dc572ca1-6690-5935-b7e0-1f4a66efceac",
+        "source_url": "https://www.ecfr.gov/current/title-38/section-26.32#p-26.32(a)(7)(iv)"
+      },
+      {
+        "display_title": "Demolition",
+        "header": "38 CFR 26.32(a)(7)(v), CATEX 24",
+        "intro_text": "The heading of this CATEX carries the annotation “(CXdoc)”.",
+        "section_header": "New construction and related activities",
+        "section_header_id": "header-new-construction-and-related-activities",
+        "source_exclusion_id": "65efee81-77cd-5a2f-b675-2db209b972e3",
+        "source_url": "https://www.ecfr.gov/current/title-38/section-26.32#p-26.32(a)(7)(v)"
+      },
+      {
+        "display_title": "Environmental remediation and abatement",
+        "header": "38 CFR 26.32(a)(7)(vi), CATEX 25",
+        "section_header": "New construction and related activities",
+        "section_header_id": "header-new-construction-and-related-activities",
+        "source_exclusion_id": "5f89dd5c-4b04-5905-840c-db36d389bc6a",
+        "source_url": "https://www.ecfr.gov/current/title-38/section-26.32#p-26.32(a)(7)(vi)"
+      },
+      {
+        "display_title": "Solar and wind energy",
+        "header": "38 CFR 26.32(a)(8)(i), CATEX 26",
+        "intro_text": "The heading of this CATEX carries the annotation “(CXdoc)”.",
+        "section_header": "Energy",
+        "section_header_id": "header-energy",
+        "source_exclusion_id": "19da3f64-e61e-5024-8202-a921488c0442",
+        "source_url": "https://www.ecfr.gov/current/title-38/section-26.32#p-26.32(a)(8)(i)"
+      },
+      {
+        "display_title": "Retro commissioning",
+        "header": "38 CFR 26.32(a)(8)(ii), CATEX 27",
+        "section_header": "Energy",
+        "section_header_id": "header-energy",
+        "source_exclusion_id": "cf57cf44-bf4f-546a-9bac-73750224603a",
+        "source_url": "https://www.ecfr.gov/current/title-38/section-26.32#p-26.32(a)(8)(ii)"
+      },
+      {
+        "display_title": "Conservation and energy efficiency measures",
+        "header": "38 CFR 26.32(a)(8)(iii), CATEX 28",
+        "intro_text": "The heading of this CATEX carries the annotation “(CXdoc for certain project types)”.",
+        "section_header": "Energy",
+        "section_header_id": "header-energy",
+        "source_exclusion_id": "9be6b088-7d2b-5787-9787-03fe57c42c47",
+        "source_url": "https://www.ecfr.gov/current/title-38/section-26.32#p-26.32(a)(8)(iii)"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": [
+      {
+        "circumstance_text": "Introduces and/or uses technology with unknown environmental impacts;",
+        "extraordinary_circumstance_id": "ec-va-va-1",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "cbf3a1ac-5482-54bf-be42-696c064af4b5"
+      },
+      {
+        "circumstance_text": "Has a reasonable likelihood of violating any Federal, State, or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-va-va-2",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "cbf3a1ac-5482-54bf-be42-696c064af4b5"
+      },
+      {
+        "circumstance_text": "Has an effect that has not been satisfactorily resolved through another applicable environmental review or consultation process such as Coastal Zone Management Act (16 U.S.C. 1451-1466) consistency, NHPA section 106 (54 U.S.C. 306108) consultation, Endangered Species Act section 7 (16 U.S.C. 1536) consultation, or issuance of a relevant permit;",
+        "extraordinary_circumstance_id": "ec-va-va-3",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "cbf3a1ac-5482-54bf-be42-696c064af4b5"
+      },
+      {
+        "circumstance_text": "Involves effects on the environment that are highly uncertain, or involve unique or unknown risks; or",
+        "extraordinary_circumstance_id": "ec-va-va-4",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "cbf3a1ac-5482-54bf-be42-696c064af4b5"
+      },
+      {
+        "circumstance_text": "Establishes a precedent (or makes decisions in principle) for future or subsequent actions that are reasonably likely to have a future significant effect.",
+        "extraordinary_circumstance_id": "ec-va-va-5",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "cbf3a1ac-5482-54bf-be42-696c064af4b5"
+      },
+      {
+        "circumstance_text": "Introduces and/or uses technology with unknown environmental impacts;",
+        "extraordinary_circumstance_id": "ec-va-va-1",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "d94f1ab2-5e76-54cb-b41f-ff2e440c0829"
+      },
+      {
+        "circumstance_text": "Has a reasonable likelihood of violating any Federal, State, or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-va-va-2",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "d94f1ab2-5e76-54cb-b41f-ff2e440c0829"
+      },
+      {
+        "circumstance_text": "Has an effect that has not been satisfactorily resolved through another applicable environmental review or consultation process such as Coastal Zone Management Act (16 U.S.C. 1451-1466) consistency, NHPA section 106 (54 U.S.C. 306108) consultation, Endangered Species Act section 7 (16 U.S.C. 1536) consultation, or issuance of a relevant permit;",
+        "extraordinary_circumstance_id": "ec-va-va-3",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "d94f1ab2-5e76-54cb-b41f-ff2e440c0829"
+      },
+      {
+        "circumstance_text": "Involves effects on the environment that are highly uncertain, or involve unique or unknown risks; or",
+        "extraordinary_circumstance_id": "ec-va-va-4",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "d94f1ab2-5e76-54cb-b41f-ff2e440c0829"
+      },
+      {
+        "circumstance_text": "Establishes a precedent (or makes decisions in principle) for future or subsequent actions that are reasonably likely to have a future significant effect.",
+        "extraordinary_circumstance_id": "ec-va-va-5",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "d94f1ab2-5e76-54cb-b41f-ff2e440c0829"
+      },
+      {
+        "circumstance_text": "Introduces and/or uses technology with unknown environmental impacts;",
+        "extraordinary_circumstance_id": "ec-va-va-1",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "dde584e3-cb0d-526f-8b1f-80b055d1924b"
+      },
+      {
+        "circumstance_text": "Has a reasonable likelihood of violating any Federal, State, or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-va-va-2",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "dde584e3-cb0d-526f-8b1f-80b055d1924b"
+      },
+      {
+        "circumstance_text": "Has an effect that has not been satisfactorily resolved through another applicable environmental review or consultation process such as Coastal Zone Management Act (16 U.S.C. 1451-1466) consistency, NHPA section 106 (54 U.S.C. 306108) consultation, Endangered Species Act section 7 (16 U.S.C. 1536) consultation, or issuance of a relevant permit;",
+        "extraordinary_circumstance_id": "ec-va-va-3",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "dde584e3-cb0d-526f-8b1f-80b055d1924b"
+      },
+      {
+        "circumstance_text": "Involves effects on the environment that are highly uncertain, or involve unique or unknown risks; or",
+        "extraordinary_circumstance_id": "ec-va-va-4",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "dde584e3-cb0d-526f-8b1f-80b055d1924b"
+      },
+      {
+        "circumstance_text": "Establishes a precedent (or makes decisions in principle) for future or subsequent actions that are reasonably likely to have a future significant effect.",
+        "extraordinary_circumstance_id": "ec-va-va-5",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "dde584e3-cb0d-526f-8b1f-80b055d1924b"
+      },
+      {
+        "circumstance_text": "Introduces and/or uses technology with unknown environmental impacts;",
+        "extraordinary_circumstance_id": "ec-va-va-1",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "86db8c28-d371-543b-a52a-81590475a1dc"
+      },
+      {
+        "circumstance_text": "Has a reasonable likelihood of violating any Federal, State, or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-va-va-2",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "86db8c28-d371-543b-a52a-81590475a1dc"
+      },
+      {
+        "circumstance_text": "Has an effect that has not been satisfactorily resolved through another applicable environmental review or consultation process such as Coastal Zone Management Act (16 U.S.C. 1451-1466) consistency, NHPA section 106 (54 U.S.C. 306108) consultation, Endangered Species Act section 7 (16 U.S.C. 1536) consultation, or issuance of a relevant permit;",
+        "extraordinary_circumstance_id": "ec-va-va-3",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "86db8c28-d371-543b-a52a-81590475a1dc"
+      },
+      {
+        "circumstance_text": "Involves effects on the environment that are highly uncertain, or involve unique or unknown risks; or",
+        "extraordinary_circumstance_id": "ec-va-va-4",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "86db8c28-d371-543b-a52a-81590475a1dc"
+      },
+      {
+        "circumstance_text": "Establishes a precedent (or makes decisions in principle) for future or subsequent actions that are reasonably likely to have a future significant effect.",
+        "extraordinary_circumstance_id": "ec-va-va-5",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "86db8c28-d371-543b-a52a-81590475a1dc"
+      },
+      {
+        "circumstance_text": "Introduces and/or uses technology with unknown environmental impacts;",
+        "extraordinary_circumstance_id": "ec-va-va-1",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "a99a97b7-df19-5e4b-9574-17d04207b130"
+      },
+      {
+        "circumstance_text": "Has a reasonable likelihood of violating any Federal, State, or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-va-va-2",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "a99a97b7-df19-5e4b-9574-17d04207b130"
+      },
+      {
+        "circumstance_text": "Has an effect that has not been satisfactorily resolved through another applicable environmental review or consultation process such as Coastal Zone Management Act (16 U.S.C. 1451-1466) consistency, NHPA section 106 (54 U.S.C. 306108) consultation, Endangered Species Act section 7 (16 U.S.C. 1536) consultation, or issuance of a relevant permit;",
+        "extraordinary_circumstance_id": "ec-va-va-3",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "a99a97b7-df19-5e4b-9574-17d04207b130"
+      },
+      {
+        "circumstance_text": "Involves effects on the environment that are highly uncertain, or involve unique or unknown risks; or",
+        "extraordinary_circumstance_id": "ec-va-va-4",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "a99a97b7-df19-5e4b-9574-17d04207b130"
+      },
+      {
+        "circumstance_text": "Establishes a precedent (or makes decisions in principle) for future or subsequent actions that are reasonably likely to have a future significant effect.",
+        "extraordinary_circumstance_id": "ec-va-va-5",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "a99a97b7-df19-5e4b-9574-17d04207b130"
+      },
+      {
+        "circumstance_text": "Introduces and/or uses technology with unknown environmental impacts;",
+        "extraordinary_circumstance_id": "ec-va-va-1",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "6d22aa0a-c6db-5abb-9c95-be0510c731bb"
+      },
+      {
+        "circumstance_text": "Has a reasonable likelihood of violating any Federal, State, or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-va-va-2",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "6d22aa0a-c6db-5abb-9c95-be0510c731bb"
+      },
+      {
+        "circumstance_text": "Has an effect that has not been satisfactorily resolved through another applicable environmental review or consultation process such as Coastal Zone Management Act (16 U.S.C. 1451-1466) consistency, NHPA section 106 (54 U.S.C. 306108) consultation, Endangered Species Act section 7 (16 U.S.C. 1536) consultation, or issuance of a relevant permit;",
+        "extraordinary_circumstance_id": "ec-va-va-3",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "6d22aa0a-c6db-5abb-9c95-be0510c731bb"
+      },
+      {
+        "circumstance_text": "Involves effects on the environment that are highly uncertain, or involve unique or unknown risks; or",
+        "extraordinary_circumstance_id": "ec-va-va-4",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "6d22aa0a-c6db-5abb-9c95-be0510c731bb"
+      },
+      {
+        "circumstance_text": "Establishes a precedent (or makes decisions in principle) for future or subsequent actions that are reasonably likely to have a future significant effect.",
+        "extraordinary_circumstance_id": "ec-va-va-5",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "6d22aa0a-c6db-5abb-9c95-be0510c731bb"
+      },
+      {
+        "circumstance_text": "Introduces and/or uses technology with unknown environmental impacts;",
+        "extraordinary_circumstance_id": "ec-va-va-1",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "672ed676-e256-505f-823b-6b656c1e4a57"
+      },
+      {
+        "circumstance_text": "Has a reasonable likelihood of violating any Federal, State, or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-va-va-2",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "672ed676-e256-505f-823b-6b656c1e4a57"
+      },
+      {
+        "circumstance_text": "Has an effect that has not been satisfactorily resolved through another applicable environmental review or consultation process such as Coastal Zone Management Act (16 U.S.C. 1451-1466) consistency, NHPA section 106 (54 U.S.C. 306108) consultation, Endangered Species Act section 7 (16 U.S.C. 1536) consultation, or issuance of a relevant permit;",
+        "extraordinary_circumstance_id": "ec-va-va-3",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "672ed676-e256-505f-823b-6b656c1e4a57"
+      },
+      {
+        "circumstance_text": "Involves effects on the environment that are highly uncertain, or involve unique or unknown risks; or",
+        "extraordinary_circumstance_id": "ec-va-va-4",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "672ed676-e256-505f-823b-6b656c1e4a57"
+      },
+      {
+        "circumstance_text": "Establishes a precedent (or makes decisions in principle) for future or subsequent actions that are reasonably likely to have a future significant effect.",
+        "extraordinary_circumstance_id": "ec-va-va-5",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "672ed676-e256-505f-823b-6b656c1e4a57"
+      },
+      {
+        "circumstance_text": "Introduces and/or uses technology with unknown environmental impacts;",
+        "extraordinary_circumstance_id": "ec-va-va-1",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "1d676315-15b3-53cd-920b-f89d70870d23"
+      },
+      {
+        "circumstance_text": "Has a reasonable likelihood of violating any Federal, State, or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-va-va-2",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "1d676315-15b3-53cd-920b-f89d70870d23"
+      },
+      {
+        "circumstance_text": "Has an effect that has not been satisfactorily resolved through another applicable environmental review or consultation process such as Coastal Zone Management Act (16 U.S.C. 1451-1466) consistency, NHPA section 106 (54 U.S.C. 306108) consultation, Endangered Species Act section 7 (16 U.S.C. 1536) consultation, or issuance of a relevant permit;",
+        "extraordinary_circumstance_id": "ec-va-va-3",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "1d676315-15b3-53cd-920b-f89d70870d23"
+      },
+      {
+        "circumstance_text": "Involves effects on the environment that are highly uncertain, or involve unique or unknown risks; or",
+        "extraordinary_circumstance_id": "ec-va-va-4",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "1d676315-15b3-53cd-920b-f89d70870d23"
+      },
+      {
+        "circumstance_text": "Establishes a precedent (or makes decisions in principle) for future or subsequent actions that are reasonably likely to have a future significant effect.",
+        "extraordinary_circumstance_id": "ec-va-va-5",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "1d676315-15b3-53cd-920b-f89d70870d23"
+      },
+      {
+        "circumstance_text": "Introduces and/or uses technology with unknown environmental impacts;",
+        "extraordinary_circumstance_id": "ec-va-va-1",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "a6e91e4d-1dc1-50a9-af26-f3cd4b68a457"
+      },
+      {
+        "circumstance_text": "Has a reasonable likelihood of violating any Federal, State, or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-va-va-2",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "a6e91e4d-1dc1-50a9-af26-f3cd4b68a457"
+      },
+      {
+        "circumstance_text": "Has an effect that has not been satisfactorily resolved through another applicable environmental review or consultation process such as Coastal Zone Management Act (16 U.S.C. 1451-1466) consistency, NHPA section 106 (54 U.S.C. 306108) consultation, Endangered Species Act section 7 (16 U.S.C. 1536) consultation, or issuance of a relevant permit;",
+        "extraordinary_circumstance_id": "ec-va-va-3",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "a6e91e4d-1dc1-50a9-af26-f3cd4b68a457"
+      },
+      {
+        "circumstance_text": "Involves effects on the environment that are highly uncertain, or involve unique or unknown risks; or",
+        "extraordinary_circumstance_id": "ec-va-va-4",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "a6e91e4d-1dc1-50a9-af26-f3cd4b68a457"
+      },
+      {
+        "circumstance_text": "Establishes a precedent (or makes decisions in principle) for future or subsequent actions that are reasonably likely to have a future significant effect.",
+        "extraordinary_circumstance_id": "ec-va-va-5",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "a6e91e4d-1dc1-50a9-af26-f3cd4b68a457"
+      },
+      {
+        "circumstance_text": "Introduces and/or uses technology with unknown environmental impacts;",
+        "extraordinary_circumstance_id": "ec-va-va-1",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "d48e9e70-322d-51c2-8045-21634d6159a4"
+      },
+      {
+        "circumstance_text": "Has a reasonable likelihood of violating any Federal, State, or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-va-va-2",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "d48e9e70-322d-51c2-8045-21634d6159a4"
+      },
+      {
+        "circumstance_text": "Has an effect that has not been satisfactorily resolved through another applicable environmental review or consultation process such as Coastal Zone Management Act (16 U.S.C. 1451-1466) consistency, NHPA section 106 (54 U.S.C. 306108) consultation, Endangered Species Act section 7 (16 U.S.C. 1536) consultation, or issuance of a relevant permit;",
+        "extraordinary_circumstance_id": "ec-va-va-3",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "d48e9e70-322d-51c2-8045-21634d6159a4"
+      },
+      {
+        "circumstance_text": "Involves effects on the environment that are highly uncertain, or involve unique or unknown risks; or",
+        "extraordinary_circumstance_id": "ec-va-va-4",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "d48e9e70-322d-51c2-8045-21634d6159a4"
+      },
+      {
+        "circumstance_text": "Establishes a precedent (or makes decisions in principle) for future or subsequent actions that are reasonably likely to have a future significant effect.",
+        "extraordinary_circumstance_id": "ec-va-va-5",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "d48e9e70-322d-51c2-8045-21634d6159a4"
+      },
+      {
+        "circumstance_text": "Introduces and/or uses technology with unknown environmental impacts;",
+        "extraordinary_circumstance_id": "ec-va-va-1",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "b0355f5a-5490-532c-910c-e44beeb4eca5"
+      },
+      {
+        "circumstance_text": "Has a reasonable likelihood of violating any Federal, State, or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-va-va-2",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "b0355f5a-5490-532c-910c-e44beeb4eca5"
+      },
+      {
+        "circumstance_text": "Has an effect that has not been satisfactorily resolved through another applicable environmental review or consultation process such as Coastal Zone Management Act (16 U.S.C. 1451-1466) consistency, NHPA section 106 (54 U.S.C. 306108) consultation, Endangered Species Act section 7 (16 U.S.C. 1536) consultation, or issuance of a relevant permit;",
+        "extraordinary_circumstance_id": "ec-va-va-3",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "b0355f5a-5490-532c-910c-e44beeb4eca5"
+      },
+      {
+        "circumstance_text": "Involves effects on the environment that are highly uncertain, or involve unique or unknown risks; or",
+        "extraordinary_circumstance_id": "ec-va-va-4",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "b0355f5a-5490-532c-910c-e44beeb4eca5"
+      },
+      {
+        "circumstance_text": "Establishes a precedent (or makes decisions in principle) for future or subsequent actions that are reasonably likely to have a future significant effect.",
+        "extraordinary_circumstance_id": "ec-va-va-5",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "b0355f5a-5490-532c-910c-e44beeb4eca5"
+      },
+      {
+        "circumstance_text": "Introduces and/or uses technology with unknown environmental impacts;",
+        "extraordinary_circumstance_id": "ec-va-va-1",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "88bc32a3-0849-509d-b946-8220f9bf9d77"
+      },
+      {
+        "circumstance_text": "Has a reasonable likelihood of violating any Federal, State, or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-va-va-2",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "88bc32a3-0849-509d-b946-8220f9bf9d77"
+      },
+      {
+        "circumstance_text": "Has an effect that has not been satisfactorily resolved through another applicable environmental review or consultation process such as Coastal Zone Management Act (16 U.S.C. 1451-1466) consistency, NHPA section 106 (54 U.S.C. 306108) consultation, Endangered Species Act section 7 (16 U.S.C. 1536) consultation, or issuance of a relevant permit;",
+        "extraordinary_circumstance_id": "ec-va-va-3",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "88bc32a3-0849-509d-b946-8220f9bf9d77"
+      },
+      {
+        "circumstance_text": "Involves effects on the environment that are highly uncertain, or involve unique or unknown risks; or",
+        "extraordinary_circumstance_id": "ec-va-va-4",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "88bc32a3-0849-509d-b946-8220f9bf9d77"
+      },
+      {
+        "circumstance_text": "Establishes a precedent (or makes decisions in principle) for future or subsequent actions that are reasonably likely to have a future significant effect.",
+        "extraordinary_circumstance_id": "ec-va-va-5",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "88bc32a3-0849-509d-b946-8220f9bf9d77"
+      },
+      {
+        "circumstance_text": "Introduces and/or uses technology with unknown environmental impacts;",
+        "extraordinary_circumstance_id": "ec-va-va-1",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "055eac87-734d-52fb-8256-642a87898fe6"
+      },
+      {
+        "circumstance_text": "Has a reasonable likelihood of violating any Federal, State, or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-va-va-2",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "055eac87-734d-52fb-8256-642a87898fe6"
+      },
+      {
+        "circumstance_text": "Has an effect that has not been satisfactorily resolved through another applicable environmental review or consultation process such as Coastal Zone Management Act (16 U.S.C. 1451-1466) consistency, NHPA section 106 (54 U.S.C. 306108) consultation, Endangered Species Act section 7 (16 U.S.C. 1536) consultation, or issuance of a relevant permit;",
+        "extraordinary_circumstance_id": "ec-va-va-3",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "055eac87-734d-52fb-8256-642a87898fe6"
+      },
+      {
+        "circumstance_text": "Involves effects on the environment that are highly uncertain, or involve unique or unknown risks; or",
+        "extraordinary_circumstance_id": "ec-va-va-4",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "055eac87-734d-52fb-8256-642a87898fe6"
+      },
+      {
+        "circumstance_text": "Establishes a precedent (or makes decisions in principle) for future or subsequent actions that are reasonably likely to have a future significant effect.",
+        "extraordinary_circumstance_id": "ec-va-va-5",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "055eac87-734d-52fb-8256-642a87898fe6"
+      },
+      {
+        "circumstance_text": "Introduces and/or uses technology with unknown environmental impacts;",
+        "extraordinary_circumstance_id": "ec-va-va-1",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "84134631-c382-5b24-99ac-25ff4b8ef69d"
+      },
+      {
+        "circumstance_text": "Has a reasonable likelihood of violating any Federal, State, or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-va-va-2",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "84134631-c382-5b24-99ac-25ff4b8ef69d"
+      },
+      {
+        "circumstance_text": "Has an effect that has not been satisfactorily resolved through another applicable environmental review or consultation process such as Coastal Zone Management Act (16 U.S.C. 1451-1466) consistency, NHPA section 106 (54 U.S.C. 306108) consultation, Endangered Species Act section 7 (16 U.S.C. 1536) consultation, or issuance of a relevant permit;",
+        "extraordinary_circumstance_id": "ec-va-va-3",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "84134631-c382-5b24-99ac-25ff4b8ef69d"
+      },
+      {
+        "circumstance_text": "Involves effects on the environment that are highly uncertain, or involve unique or unknown risks; or",
+        "extraordinary_circumstance_id": "ec-va-va-4",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "84134631-c382-5b24-99ac-25ff4b8ef69d"
+      },
+      {
+        "circumstance_text": "Establishes a precedent (or makes decisions in principle) for future or subsequent actions that are reasonably likely to have a future significant effect.",
+        "extraordinary_circumstance_id": "ec-va-va-5",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "84134631-c382-5b24-99ac-25ff4b8ef69d"
+      },
+      {
+        "circumstance_text": "Introduces and/or uses technology with unknown environmental impacts;",
+        "extraordinary_circumstance_id": "ec-va-va-1",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "b212c0d0-cd45-5772-83cc-9b11546a4812"
+      },
+      {
+        "circumstance_text": "Has a reasonable likelihood of violating any Federal, State, or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-va-va-2",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "b212c0d0-cd45-5772-83cc-9b11546a4812"
+      },
+      {
+        "circumstance_text": "Has an effect that has not been satisfactorily resolved through another applicable environmental review or consultation process such as Coastal Zone Management Act (16 U.S.C. 1451-1466) consistency, NHPA section 106 (54 U.S.C. 306108) consultation, Endangered Species Act section 7 (16 U.S.C. 1536) consultation, or issuance of a relevant permit;",
+        "extraordinary_circumstance_id": "ec-va-va-3",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "b212c0d0-cd45-5772-83cc-9b11546a4812"
+      },
+      {
+        "circumstance_text": "Involves effects on the environment that are highly uncertain, or involve unique or unknown risks; or",
+        "extraordinary_circumstance_id": "ec-va-va-4",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "b212c0d0-cd45-5772-83cc-9b11546a4812"
+      },
+      {
+        "circumstance_text": "Establishes a precedent (or makes decisions in principle) for future or subsequent actions that are reasonably likely to have a future significant effect.",
+        "extraordinary_circumstance_id": "ec-va-va-5",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "b212c0d0-cd45-5772-83cc-9b11546a4812"
+      },
+      {
+        "circumstance_text": "Introduces and/or uses technology with unknown environmental impacts;",
+        "extraordinary_circumstance_id": "ec-va-va-1",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "cb33d58d-d582-548c-9a3c-44a2006c7753"
+      },
+      {
+        "circumstance_text": "Has a reasonable likelihood of violating any Federal, State, or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-va-va-2",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "cb33d58d-d582-548c-9a3c-44a2006c7753"
+      },
+      {
+        "circumstance_text": "Has an effect that has not been satisfactorily resolved through another applicable environmental review or consultation process such as Coastal Zone Management Act (16 U.S.C. 1451-1466) consistency, NHPA section 106 (54 U.S.C. 306108) consultation, Endangered Species Act section 7 (16 U.S.C. 1536) consultation, or issuance of a relevant permit;",
+        "extraordinary_circumstance_id": "ec-va-va-3",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "cb33d58d-d582-548c-9a3c-44a2006c7753"
+      },
+      {
+        "circumstance_text": "Involves effects on the environment that are highly uncertain, or involve unique or unknown risks; or",
+        "extraordinary_circumstance_id": "ec-va-va-4",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "cb33d58d-d582-548c-9a3c-44a2006c7753"
+      },
+      {
+        "circumstance_text": "Establishes a precedent (or makes decisions in principle) for future or subsequent actions that are reasonably likely to have a future significant effect.",
+        "extraordinary_circumstance_id": "ec-va-va-5",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "cb33d58d-d582-548c-9a3c-44a2006c7753"
+      },
+      {
+        "circumstance_text": "Introduces and/or uses technology with unknown environmental impacts;",
+        "extraordinary_circumstance_id": "ec-va-va-1",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "125e2a3e-9d4c-5a85-94dc-923373232397"
+      },
+      {
+        "circumstance_text": "Has a reasonable likelihood of violating any Federal, State, or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-va-va-2",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "125e2a3e-9d4c-5a85-94dc-923373232397"
+      },
+      {
+        "circumstance_text": "Has an effect that has not been satisfactorily resolved through another applicable environmental review or consultation process such as Coastal Zone Management Act (16 U.S.C. 1451-1466) consistency, NHPA section 106 (54 U.S.C. 306108) consultation, Endangered Species Act section 7 (16 U.S.C. 1536) consultation, or issuance of a relevant permit;",
+        "extraordinary_circumstance_id": "ec-va-va-3",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "125e2a3e-9d4c-5a85-94dc-923373232397"
+      },
+      {
+        "circumstance_text": "Involves effects on the environment that are highly uncertain, or involve unique or unknown risks; or",
+        "extraordinary_circumstance_id": "ec-va-va-4",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "125e2a3e-9d4c-5a85-94dc-923373232397"
+      },
+      {
+        "circumstance_text": "Establishes a precedent (or makes decisions in principle) for future or subsequent actions that are reasonably likely to have a future significant effect.",
+        "extraordinary_circumstance_id": "ec-va-va-5",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "125e2a3e-9d4c-5a85-94dc-923373232397"
+      },
+      {
+        "circumstance_text": "Introduces and/or uses technology with unknown environmental impacts;",
+        "extraordinary_circumstance_id": "ec-va-va-1",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "d861e56f-6bf7-54c5-95dd-1816947fa868"
+      },
+      {
+        "circumstance_text": "Has a reasonable likelihood of violating any Federal, State, or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-va-va-2",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "d861e56f-6bf7-54c5-95dd-1816947fa868"
+      },
+      {
+        "circumstance_text": "Has an effect that has not been satisfactorily resolved through another applicable environmental review or consultation process such as Coastal Zone Management Act (16 U.S.C. 1451-1466) consistency, NHPA section 106 (54 U.S.C. 306108) consultation, Endangered Species Act section 7 (16 U.S.C. 1536) consultation, or issuance of a relevant permit;",
+        "extraordinary_circumstance_id": "ec-va-va-3",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "d861e56f-6bf7-54c5-95dd-1816947fa868"
+      },
+      {
+        "circumstance_text": "Involves effects on the environment that are highly uncertain, or involve unique or unknown risks; or",
+        "extraordinary_circumstance_id": "ec-va-va-4",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "d861e56f-6bf7-54c5-95dd-1816947fa868"
+      },
+      {
+        "circumstance_text": "Establishes a precedent (or makes decisions in principle) for future or subsequent actions that are reasonably likely to have a future significant effect.",
+        "extraordinary_circumstance_id": "ec-va-va-5",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "d861e56f-6bf7-54c5-95dd-1816947fa868"
+      },
+      {
+        "circumstance_text": "Introduces and/or uses technology with unknown environmental impacts;",
+        "extraordinary_circumstance_id": "ec-va-va-1",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "3711ae60-5794-5cfe-b6c4-85236269b7bb"
+      },
+      {
+        "circumstance_text": "Has a reasonable likelihood of violating any Federal, State, or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-va-va-2",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "3711ae60-5794-5cfe-b6c4-85236269b7bb"
+      },
+      {
+        "circumstance_text": "Has an effect that has not been satisfactorily resolved through another applicable environmental review or consultation process such as Coastal Zone Management Act (16 U.S.C. 1451-1466) consistency, NHPA section 106 (54 U.S.C. 306108) consultation, Endangered Species Act section 7 (16 U.S.C. 1536) consultation, or issuance of a relevant permit;",
+        "extraordinary_circumstance_id": "ec-va-va-3",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "3711ae60-5794-5cfe-b6c4-85236269b7bb"
+      },
+      {
+        "circumstance_text": "Involves effects on the environment that are highly uncertain, or involve unique or unknown risks; or",
+        "extraordinary_circumstance_id": "ec-va-va-4",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "3711ae60-5794-5cfe-b6c4-85236269b7bb"
+      },
+      {
+        "circumstance_text": "Establishes a precedent (or makes decisions in principle) for future or subsequent actions that are reasonably likely to have a future significant effect.",
+        "extraordinary_circumstance_id": "ec-va-va-5",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "3711ae60-5794-5cfe-b6c4-85236269b7bb"
+      },
+      {
+        "circumstance_text": "Introduces and/or uses technology with unknown environmental impacts;",
+        "extraordinary_circumstance_id": "ec-va-va-1",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "256a99b7-39cb-50ca-aad1-fe5792bb8d92"
+      },
+      {
+        "circumstance_text": "Has a reasonable likelihood of violating any Federal, State, or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-va-va-2",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "256a99b7-39cb-50ca-aad1-fe5792bb8d92"
+      },
+      {
+        "circumstance_text": "Has an effect that has not been satisfactorily resolved through another applicable environmental review or consultation process such as Coastal Zone Management Act (16 U.S.C. 1451-1466) consistency, NHPA section 106 (54 U.S.C. 306108) consultation, Endangered Species Act section 7 (16 U.S.C. 1536) consultation, or issuance of a relevant permit;",
+        "extraordinary_circumstance_id": "ec-va-va-3",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "256a99b7-39cb-50ca-aad1-fe5792bb8d92"
+      },
+      {
+        "circumstance_text": "Involves effects on the environment that are highly uncertain, or involve unique or unknown risks; or",
+        "extraordinary_circumstance_id": "ec-va-va-4",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "256a99b7-39cb-50ca-aad1-fe5792bb8d92"
+      },
+      {
+        "circumstance_text": "Establishes a precedent (or makes decisions in principle) for future or subsequent actions that are reasonably likely to have a future significant effect.",
+        "extraordinary_circumstance_id": "ec-va-va-5",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "256a99b7-39cb-50ca-aad1-fe5792bb8d92"
+      },
+      {
+        "circumstance_text": "Introduces and/or uses technology with unknown environmental impacts;",
+        "extraordinary_circumstance_id": "ec-va-va-1",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "dbfbe92f-968f-5604-a67a-10336712a4d0"
+      },
+      {
+        "circumstance_text": "Has a reasonable likelihood of violating any Federal, State, or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-va-va-2",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "dbfbe92f-968f-5604-a67a-10336712a4d0"
+      },
+      {
+        "circumstance_text": "Has an effect that has not been satisfactorily resolved through another applicable environmental review or consultation process such as Coastal Zone Management Act (16 U.S.C. 1451-1466) consistency, NHPA section 106 (54 U.S.C. 306108) consultation, Endangered Species Act section 7 (16 U.S.C. 1536) consultation, or issuance of a relevant permit;",
+        "extraordinary_circumstance_id": "ec-va-va-3",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "dbfbe92f-968f-5604-a67a-10336712a4d0"
+      },
+      {
+        "circumstance_text": "Involves effects on the environment that are highly uncertain, or involve unique or unknown risks; or",
+        "extraordinary_circumstance_id": "ec-va-va-4",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "dbfbe92f-968f-5604-a67a-10336712a4d0"
+      },
+      {
+        "circumstance_text": "Establishes a precedent (or makes decisions in principle) for future or subsequent actions that are reasonably likely to have a future significant effect.",
+        "extraordinary_circumstance_id": "ec-va-va-5",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "dbfbe92f-968f-5604-a67a-10336712a4d0"
+      },
+      {
+        "circumstance_text": "Introduces and/or uses technology with unknown environmental impacts;",
+        "extraordinary_circumstance_id": "ec-va-va-1",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "ace64967-992b-5844-ba95-0c29b84876f1"
+      },
+      {
+        "circumstance_text": "Has a reasonable likelihood of violating any Federal, State, or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-va-va-2",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "ace64967-992b-5844-ba95-0c29b84876f1"
+      },
+      {
+        "circumstance_text": "Has an effect that has not been satisfactorily resolved through another applicable environmental review or consultation process such as Coastal Zone Management Act (16 U.S.C. 1451-1466) consistency, NHPA section 106 (54 U.S.C. 306108) consultation, Endangered Species Act section 7 (16 U.S.C. 1536) consultation, or issuance of a relevant permit;",
+        "extraordinary_circumstance_id": "ec-va-va-3",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "ace64967-992b-5844-ba95-0c29b84876f1"
+      },
+      {
+        "circumstance_text": "Involves effects on the environment that are highly uncertain, or involve unique or unknown risks; or",
+        "extraordinary_circumstance_id": "ec-va-va-4",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "ace64967-992b-5844-ba95-0c29b84876f1"
+      },
+      {
+        "circumstance_text": "Establishes a precedent (or makes decisions in principle) for future or subsequent actions that are reasonably likely to have a future significant effect.",
+        "extraordinary_circumstance_id": "ec-va-va-5",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "ace64967-992b-5844-ba95-0c29b84876f1"
+      },
+      {
+        "circumstance_text": "Introduces and/or uses technology with unknown environmental impacts;",
+        "extraordinary_circumstance_id": "ec-va-va-1",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "dc572ca1-6690-5935-b7e0-1f4a66efceac"
+      },
+      {
+        "circumstance_text": "Has a reasonable likelihood of violating any Federal, State, or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-va-va-2",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "dc572ca1-6690-5935-b7e0-1f4a66efceac"
+      },
+      {
+        "circumstance_text": "Has an effect that has not been satisfactorily resolved through another applicable environmental review or consultation process such as Coastal Zone Management Act (16 U.S.C. 1451-1466) consistency, NHPA section 106 (54 U.S.C. 306108) consultation, Endangered Species Act section 7 (16 U.S.C. 1536) consultation, or issuance of a relevant permit;",
+        "extraordinary_circumstance_id": "ec-va-va-3",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "dc572ca1-6690-5935-b7e0-1f4a66efceac"
+      },
+      {
+        "circumstance_text": "Involves effects on the environment that are highly uncertain, or involve unique or unknown risks; or",
+        "extraordinary_circumstance_id": "ec-va-va-4",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "dc572ca1-6690-5935-b7e0-1f4a66efceac"
+      },
+      {
+        "circumstance_text": "Establishes a precedent (or makes decisions in principle) for future or subsequent actions that are reasonably likely to have a future significant effect.",
+        "extraordinary_circumstance_id": "ec-va-va-5",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "dc572ca1-6690-5935-b7e0-1f4a66efceac"
+      },
+      {
+        "circumstance_text": "Introduces and/or uses technology with unknown environmental impacts;",
+        "extraordinary_circumstance_id": "ec-va-va-1",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "65efee81-77cd-5a2f-b675-2db209b972e3"
+      },
+      {
+        "circumstance_text": "Has a reasonable likelihood of violating any Federal, State, or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-va-va-2",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "65efee81-77cd-5a2f-b675-2db209b972e3"
+      },
+      {
+        "circumstance_text": "Has an effect that has not been satisfactorily resolved through another applicable environmental review or consultation process such as Coastal Zone Management Act (16 U.S.C. 1451-1466) consistency, NHPA section 106 (54 U.S.C. 306108) consultation, Endangered Species Act section 7 (16 U.S.C. 1536) consultation, or issuance of a relevant permit;",
+        "extraordinary_circumstance_id": "ec-va-va-3",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "65efee81-77cd-5a2f-b675-2db209b972e3"
+      },
+      {
+        "circumstance_text": "Involves effects on the environment that are highly uncertain, or involve unique or unknown risks; or",
+        "extraordinary_circumstance_id": "ec-va-va-4",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "65efee81-77cd-5a2f-b675-2db209b972e3"
+      },
+      {
+        "circumstance_text": "Establishes a precedent (or makes decisions in principle) for future or subsequent actions that are reasonably likely to have a future significant effect.",
+        "extraordinary_circumstance_id": "ec-va-va-5",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "65efee81-77cd-5a2f-b675-2db209b972e3"
+      },
+      {
+        "circumstance_text": "Introduces and/or uses technology with unknown environmental impacts;",
+        "extraordinary_circumstance_id": "ec-va-va-1",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "5f89dd5c-4b04-5905-840c-db36d389bc6a"
+      },
+      {
+        "circumstance_text": "Has a reasonable likelihood of violating any Federal, State, or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-va-va-2",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "5f89dd5c-4b04-5905-840c-db36d389bc6a"
+      },
+      {
+        "circumstance_text": "Has an effect that has not been satisfactorily resolved through another applicable environmental review or consultation process such as Coastal Zone Management Act (16 U.S.C. 1451-1466) consistency, NHPA section 106 (54 U.S.C. 306108) consultation, Endangered Species Act section 7 (16 U.S.C. 1536) consultation, or issuance of a relevant permit;",
+        "extraordinary_circumstance_id": "ec-va-va-3",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "5f89dd5c-4b04-5905-840c-db36d389bc6a"
+      },
+      {
+        "circumstance_text": "Involves effects on the environment that are highly uncertain, or involve unique or unknown risks; or",
+        "extraordinary_circumstance_id": "ec-va-va-4",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "5f89dd5c-4b04-5905-840c-db36d389bc6a"
+      },
+      {
+        "circumstance_text": "Establishes a precedent (or makes decisions in principle) for future or subsequent actions that are reasonably likely to have a future significant effect.",
+        "extraordinary_circumstance_id": "ec-va-va-5",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "5f89dd5c-4b04-5905-840c-db36d389bc6a"
+      },
+      {
+        "circumstance_text": "Introduces and/or uses technology with unknown environmental impacts;",
+        "extraordinary_circumstance_id": "ec-va-va-1",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "19da3f64-e61e-5024-8202-a921488c0442"
+      },
+      {
+        "circumstance_text": "Has a reasonable likelihood of violating any Federal, State, or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-va-va-2",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "19da3f64-e61e-5024-8202-a921488c0442"
+      },
+      {
+        "circumstance_text": "Has an effect that has not been satisfactorily resolved through another applicable environmental review or consultation process such as Coastal Zone Management Act (16 U.S.C. 1451-1466) consistency, NHPA section 106 (54 U.S.C. 306108) consultation, Endangered Species Act section 7 (16 U.S.C. 1536) consultation, or issuance of a relevant permit;",
+        "extraordinary_circumstance_id": "ec-va-va-3",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "19da3f64-e61e-5024-8202-a921488c0442"
+      },
+      {
+        "circumstance_text": "Involves effects on the environment that are highly uncertain, or involve unique or unknown risks; or",
+        "extraordinary_circumstance_id": "ec-va-va-4",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "19da3f64-e61e-5024-8202-a921488c0442"
+      },
+      {
+        "circumstance_text": "Establishes a precedent (or makes decisions in principle) for future or subsequent actions that are reasonably likely to have a future significant effect.",
+        "extraordinary_circumstance_id": "ec-va-va-5",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "19da3f64-e61e-5024-8202-a921488c0442"
+      },
+      {
+        "circumstance_text": "Introduces and/or uses technology with unknown environmental impacts;",
+        "extraordinary_circumstance_id": "ec-va-va-1",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "cf57cf44-bf4f-546a-9bac-73750224603a"
+      },
+      {
+        "circumstance_text": "Has a reasonable likelihood of violating any Federal, State, or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-va-va-2",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "cf57cf44-bf4f-546a-9bac-73750224603a"
+      },
+      {
+        "circumstance_text": "Has an effect that has not been satisfactorily resolved through another applicable environmental review or consultation process such as Coastal Zone Management Act (16 U.S.C. 1451-1466) consistency, NHPA section 106 (54 U.S.C. 306108) consultation, Endangered Species Act section 7 (16 U.S.C. 1536) consultation, or issuance of a relevant permit;",
+        "extraordinary_circumstance_id": "ec-va-va-3",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "cf57cf44-bf4f-546a-9bac-73750224603a"
+      },
+      {
+        "circumstance_text": "Involves effects on the environment that are highly uncertain, or involve unique or unknown risks; or",
+        "extraordinary_circumstance_id": "ec-va-va-4",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "cf57cf44-bf4f-546a-9bac-73750224603a"
+      },
+      {
+        "circumstance_text": "Establishes a precedent (or makes decisions in principle) for future or subsequent actions that are reasonably likely to have a future significant effect.",
+        "extraordinary_circumstance_id": "ec-va-va-5",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "cf57cf44-bf4f-546a-9bac-73750224603a"
+      },
+      {
+        "circumstance_text": "Introduces and/or uses technology with unknown environmental impacts;",
+        "extraordinary_circumstance_id": "ec-va-va-1",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "9be6b088-7d2b-5787-9787-03fe57c42c47"
+      },
+      {
+        "circumstance_text": "Has a reasonable likelihood of violating any Federal, State, or local law or requirement imposed for the protection of the environment;",
+        "extraordinary_circumstance_id": "ec-va-va-2",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "9be6b088-7d2b-5787-9787-03fe57c42c47"
+      },
+      {
+        "circumstance_text": "Has an effect that has not been satisfactorily resolved through another applicable environmental review or consultation process such as Coastal Zone Management Act (16 U.S.C. 1451-1466) consistency, NHPA section 106 (54 U.S.C. 306108) consultation, Endangered Species Act section 7 (16 U.S.C. 1536) consultation, or issuance of a relevant permit;",
+        "extraordinary_circumstance_id": "ec-va-va-3",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "9be6b088-7d2b-5787-9787-03fe57c42c47"
+      },
+      {
+        "circumstance_text": "Involves effects on the environment that are highly uncertain, or involve unique or unknown risks; or",
+        "extraordinary_circumstance_id": "ec-va-va-4",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "9be6b088-7d2b-5787-9787-03fe57c42c47"
+      },
+      {
+        "circumstance_text": "Establishes a precedent (or makes decisions in principle) for future or subsequent actions that are reasonably likely to have a future significant effect.",
+        "extraordinary_circumstance_id": "ec-va-va-5",
+        "references": [
+          {
+            "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+            "document_date": "2026-06-15",
+            "locator": "38 CFR 26.30(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+          }
+        ],
+        "source_exclusion_id": "9be6b088-7d2b-5787-9787-03fe57c42c47"
+      }
+    ]
+  },
+  "published": {
+    "current_as_of": "2026-12-01",
+    "last_updated": "2026-06-15",
+    "version": "as of 2026-06-15"
+  },
+  "references": [
+    {
+      "citation": "38 CFR part 26, Environmental Effects of the Department of Veterans Affairs (VA) Actions (eCFR as of 2026-08-27; source 91 FR 36054, June 15, 2026)",
+      "document_date": "2026-06-15",
+      "role": "basis",
+      "source_kind": "regulation",
+      "url": "https://www.ecfr.gov/current/title-38/chapter-I/part-26"
+    }
+  ],
+  "schema_version": "1.2"
+}

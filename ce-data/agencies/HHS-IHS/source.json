@@ -1,0 +1,2127 @@
+{
+  "adopted_categorical_exclusions": [],
+  "agency": {
+    "abbreviation": "HHS-IHS",
+    "legal_reference": {
+      "citation": "58 FR 569 (January 6, 1993), Indian Health Service, Categorical Exclusions (pages 569-571 of the scanned issue)",
+      "url": "https://www.govinfo.gov/content/pkg/FR-1993-01-06/pdf/FR-1993-01-06.pdf"
+    },
+    "name": "Indian Health Service"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "Indian Health Service categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "Direct delivery of medical, dental, nursing, and other related health services; e.g., patient care/counseling administered from hospitals, health centers, health stations, satellite clinics, and in private homes by IHS staff or contract providers to authorized recipients.",
+        "citation": "Indian Health Service categorical exclusions, A. Health Services (58 FR 569, January 6, 1993; IHS Environmental Review Manual, January 2007)",
+        "identity": {
+          "legacy_ids": [
+            "IHS-1--1-1"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "IHS sheet, A.",
+            "role": "basis",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "0e8f2078-29c3-5d16-9726-cb132f073942",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Research activities that are consistent with the mission of IHS including: (a) biological and behavioral studies conducted in laboratories, clinics, and the field; (b) studies on the development and delivery of prevention and treatment services and their administration and financing; and (c) evaluations of prevention and treatment.",
+        "citation": "Indian Health Service categorical exclusions, B. Research (58 FR 569, January 6, 1993; IHS Environmental Review Manual, January 2007)",
+        "identity": {
+          "legacy_ids": [
+            "IHS-1--1-2"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "IHS sheet, B.",
+            "role": "basis",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "0979aa85-5763-5f5c-8148-5afa2c7373cc",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Application of pesticides which are not classified for restricted use under provisions of the Federal Insecticide, Fungicide and Rodenticide Act when used for routine pest control purposes.",
+        "citation": "Indian Health Service categorical exclusions, C. Pesticides (58 FR 569, January 6, 1993; IHS Environmental Review Manual, January 2007)",
+        "identity": {
+          "legacy_ids": [
+            "IHS-1--1-3"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "IHS sheet, C.",
+            "role": "basis",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "1bfa55f6-de5b-5649-b4be-0af2259030a6",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Contracts, grants, and cooperative agreements and continuations, supplements, extensions, and amendments of these documents for IHS programs or actions that are categorically excluded. (Includes Self-Determination Act contracts, Contract Health Care contracts, etc.)",
+        "citation": "Indian Health Service categorical exclusions, D. Contracts, Grants, and Cooperative Agreements (58 FR 569, January 6, 1993; IHS Environmental Review Manual, January 2007)",
+        "identity": {
+          "legacy_ids": [
+            "IHS-1--1-4"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "IHS sheet, D.",
+            "role": "basis",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "ec4612da-a942-5acc-9f78-a74b7d7122ac",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Action involving the provision of technical assistance to American Indian and Alaska Native tribes and groups, other Federal agencies, State and local governments and non-profit organizations are excluded. These actions include but are not limited to:\n1. The provision of technical assistance to American Indian and Alaska Native tribes and groups for the purpose of developing management capabilities needed to enable eventual tribal assumption of health program operations;\n2. The provision of technical assistance to American Indian and Alaska Native tribes and groups for the purpose of developing capabilities in the areas of epidemiology, disease reduction, injury prevention, environmental improvement, and the operation and maintenance of sanitationfacilities; and\n3. The assignment of IHS personnel to agencies/organizations for the purpose of providing technical expertise (e.g., investigation, diagnosis, consultation, counseling) in health programs.",
+        "citation": "Indian Health Service categorical exclusions, E. Technical Assistance (58 FR 569, January 6, 1993; IHS Environmental Review Manual, January 2007)",
+        "identity": {
+          "legacy_ids": [
+            "IHS-1--1-5"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "IHS sheet, E.",
+            "role": "basis",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "3b8d256c-41fb-56cd-a394-a36595894292",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Routine management and administrative support actions.",
+        "citation": "Indian Health Service categorical exclusions, F. Management and Administrative Support (58 FR 569, January 6, 1993; IHS Environmental Review Manual, January 2007)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "IHS sheet, F.",
+            "role": "basis",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "d2ef2ea3-c5c7-54f1-8204-c1b714f4bcc7",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "The award of training grants, scholarships, and the provision of other types of training and educational assistance are excluded. These actions include:\n1. Support for development of professional and paraprofessional health competencies;\n2. Support for development of American Indian and Alaskan Native health management capabilities;\n3. Support for development of tribal and community capabilities in the areas of environmental improvement, disease reduction, injury control, and operation and maintenance of sanitation facilities;\n4. Support for training and education of IHS personnel necessary for the efficient accomplishment of the IHS program; and\n5. Educational activities including development of disease prevention and treatment and presentation of such material to American Indians and Alaskan Natives.",
+        "citation": "Indian Health Service categorical exclusions, G. Training, Education, and Manpower Development (58 FR 569, January 6, 1993; IHS Environmental Review Manual, January 2007)",
+        "identity": {
+          "legacy_ids": [
+            "IHS-1--1-7"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "IHS sheet, G.",
+            "role": "basis",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "b7309fb4-66f6-5bb6-8bd3-a74ae0833fab",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Actions associated with statistics and information collection and dissemination are excluded. These actions typically involve:\n1. Collection of demographic or morbidity data and analysis for program management and budget justification;\n2. Epidemiologic studies;\n3. Environmental surveillance activities (e.g., sample collection, analysis, and monitoring of air, food, water, and wastewater) to determine quality as a basis for ensuring necessary corrective action;\n4. Engineering studies and investigations including soil boring and test well drilling to gather data for the purpose of determining engineering feasibility and to permit facility design;\n5. Updating existing databases and data processing;\n6. Printing and distributing reports; and\n7. Developing new/redesignating existing data systems to meet specific program needs.",
+        "citation": "Indian Health Service categorical exclusions, H. Statistics, Data Processing, and Information Gathering (58 FR 569, January 6, 1993; IHS Environmental Review Manual, January 2007)",
+        "identity": {
+          "legacy_ids": [
+            "IHS-1--1-8"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "IHS sheet, H.",
+            "role": "basis",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "80ef7dc5-e90e-5b21-8ec4-d1b7a4f484f6",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Actions related to the IHS owned and leased facilities, or actions funded by IHS at tribally owned (or leased) and managed facilities as listed below, are excluded:\n1. Maintenance and day-to-day operation of the physical plant and repairs to plant and equipment, or replacement-in-kind of utilities and building components;\n2. Acquisition of equipment, provided all requirements for permits, registrations, and licenses are met, and provided the equipment involved use of generally accepted technology;\n3. Building alteration and renovation that does not substantially change the function or general appearance of existing buildings;\n4. Construction or lease of new facilities (including portable facilities and trailers) where such lease or construction:\n(a) Is at the site of an existing health care facility and the facility capacity is not substantially increased,\n(b) Is for buildings of less than 12,000 square feet of useable space when less than five acres of surface land area are involved at a new site, or\n(c) Is for projects other than buildings when less than five acres of surface land area are involved at a new site;\n5. Facility planning and design including funding of such activities;\n6. Acquisition of space by lease, use agreement, transfer, gift or similar arrangement for which:\n(a) The intended use of the space is consistent with the functional design of the building, and\n(b) The acquisition is consistent with an applicable master plan, if such plan exists;\n7. The acquisition, sale, release, abandonment, closure or transfer of real property, provided the action:\n(a) Is consistent with any applicable master plan, if such a plan exists,\n(b) Conforms to local zoning and land use ordinances, if such ordinances exist,\n(c) Is consistent with the functional design of the facility,\n(d) Would not violate applicable Federal, State, or local environmental protection or historic preservation laws, and\n(e) Satisfies the requirements of applicable comprehensive Environmental Response, Compensation, and Liability Act (CERCLA) section 120 (h) provisions.",
+        "citation": "Indian Health Service categorical exclusions, I. Indian Health Service Owned and Leased Facilities (58 FR 569, January 6, 1993; IHS Environmental Review Manual, January 2007)",
+        "identity": {
+          "legacy_ids": [
+            "IHS-1--1-9"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "IHS sheet, I.",
+            "role": "basis",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "c46ff34f-6719-518a-9510-5961f43daf8a",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Actions associated with construction of sanitation facilities to serve Indian homes and communities, except that the following actions are not excluded:\n1. Construction of a sanitary landfill at a new solid waste disposal site, and\n2. Construction of a new wastewater treatment facility with direct discharge of treated sewage to surface waters.",
+        "citation": "Indian Health Service categorical exclusions, J. Construction of Sanitation Facilities (58 FR 569, January 6, 1993; IHS Environmental Review Manual, January 2007)",
+        "identity": {
+          "legacy_ids": [
+            "IHS-1--1-10"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "IHS sheet, J.",
+            "role": "basis",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "6c48672d-81b5-5c3c-a0bd-9285ff081a2f",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [],
+    "exclusion_details": [
+      {
+        "display_title": "Health Services",
+        "header": "Indian Health Service categorical exclusions, A. Health Services (58 FR 569, January 6, 1993; IHS Environmental Review Manual, January 2007)",
+        "source_exclusion_id": "0e8f2078-29c3-5d16-9726-cb132f073942",
+        "source_url": "https://nepa.gov/october-2026-ce-list"
+      },
+      {
+        "display_title": "Research",
+        "header": "Indian Health Service categorical exclusions, B. Research (58 FR 569, January 6, 1993; IHS Environmental Review Manual, January 2007)",
+        "source_exclusion_id": "0979aa85-5763-5f5c-8148-5afa2c7373cc",
+        "source_url": "https://nepa.gov/october-2026-ce-list"
+      },
+      {
+        "display_title": "Pesticides",
+        "header": "Indian Health Service categorical exclusions, C. Pesticides (58 FR 569, January 6, 1993; IHS Environmental Review Manual, January 2007)",
+        "source_exclusion_id": "1bfa55f6-de5b-5649-b4be-0af2259030a6",
+        "source_url": "https://nepa.gov/october-2026-ce-list"
+      },
+      {
+        "display_title": "Contracts, Grants, and Cooperative Agreements",
+        "header": "Indian Health Service categorical exclusions, D. Contracts, Grants, and Cooperative Agreements (58 FR 569, January 6, 1993; IHS Environmental Review Manual, January 2007)",
+        "source_exclusion_id": "ec4612da-a942-5acc-9f78-a74b7d7122ac",
+        "source_url": "https://nepa.gov/october-2026-ce-list"
+      },
+      {
+        "display_title": "Technical Assistance",
+        "header": "Indian Health Service categorical exclusions, E. Technical Assistance (58 FR 569, January 6, 1993; IHS Environmental Review Manual, January 2007)",
+        "source_exclusion_id": "3b8d256c-41fb-56cd-a394-a36595894292",
+        "source_url": "https://nepa.gov/october-2026-ce-list"
+      },
+      {
+        "display_title": "Management and Administrative Support",
+        "header": "Indian Health Service categorical exclusions, F. Management and Administrative Support (58 FR 569, January 6, 1993; IHS Environmental Review Manual, January 2007)",
+        "source_exclusion_id": "d2ef2ea3-c5c7-54f1-8204-c1b714f4bcc7",
+        "source_url": "https://nepa.gov/october-2026-ce-list"
+      },
+      {
+        "display_title": "Training, Education, and Manpower Development",
+        "header": "Indian Health Service categorical exclusions, G. Training, Education, and Manpower Development (58 FR 569, January 6, 1993; IHS Environmental Review Manual, January 2007)",
+        "source_exclusion_id": "b7309fb4-66f6-5bb6-8bd3-a74ae0833fab",
+        "source_url": "https://nepa.gov/october-2026-ce-list"
+      },
+      {
+        "display_title": "Statistics, Data Processing, and Information Gathering",
+        "header": "Indian Health Service categorical exclusions, H. Statistics, Data Processing, and Information Gathering (58 FR 569, January 6, 1993; IHS Environmental Review Manual, January 2007)",
+        "source_exclusion_id": "80ef7dc5-e90e-5b21-8ec4-d1b7a4f484f6",
+        "source_url": "https://nepa.gov/october-2026-ce-list"
+      },
+      {
+        "display_title": "Indian Health Service Owned and Leased Facilities",
+        "header": "Indian Health Service categorical exclusions, I. Indian Health Service Owned and Leased Facilities (58 FR 569, January 6, 1993; IHS Environmental Review Manual, January 2007)",
+        "source_exclusion_id": "c46ff34f-6719-518a-9510-5961f43daf8a",
+        "source_url": "https://nepa.gov/october-2026-ce-list"
+      },
+      {
+        "display_title": "Construction of Sanitation Facilities",
+        "header": "Indian Health Service categorical exclusions, J. Construction of Sanitation Facilities (58 FR 569, January 6, 1993; IHS Environmental Review Manual, January 2007)",
+        "source_exclusion_id": "6c48672d-81b5-5c3c-a0bd-9285ff081a2f",
+        "source_url": "https://nepa.gov/october-2026-ce-list"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": [
+      {
+        "circumstance_text": "Under extraordinary circumstances, the normally excuded actions described above may have a significant environmental effect; such actions are not categorically excluded. Actions that can be characterized by, or may cause any of, the conditions described below are examples of actions that are not categorically excluded:",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K. Extraordinary or Exceptional Circumstances",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "0e8f2078-29c3-5d16-9726-cb132f073942"
+      },
+      {
+        "circumstance_text": "Those with potential to change the existing environment where such change violates directives or other controls that are imposed by any governmental body having jurisdiction, for the purpose of protecting or otherwise affecting that environment;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-1",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "0e8f2078-29c3-5d16-9726-cb132f073942"
+      },
+      {
+        "circumstance_text": "Those with potential or real threat of violation, or continued violation, of an applicable Federal, State, or local law or requirement imposed for protection of the environment or to ensure public health and safety;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-2",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.2",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "0e8f2078-29c3-5d16-9726-cb132f073942"
+      },
+      {
+        "circumstance_text": "Those likely to cause controversy with respect to the types or extent of the resulting environmental effects where such controversy is based on pertinent and substantial issues;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-3",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.3",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "0e8f2078-29c3-5d16-9726-cb132f073942"
+      },
+      {
+        "circumstance_text": "Those involving the use of technology where the possible effects are highly uncertain or involve unique or unknown risks and where such technology has not been assessed previously for environmental impact;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-4",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.4",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "0e8f2078-29c3-5d16-9726-cb132f073942"
+      },
+      {
+        "circumstance_text": "Those which have adverse effects on unique geographic characteristics (e.g., historic, archeological, or cultural resources, park recreation or refuge lands, wilderness areas, wild or scenic rivers, sole or principal drinking water aquifers, prime farmlands, wetlands, floodplains, coastal management zones or ecological or critical areas including those listed in the Department of Interior's National Register of National Landmarks);",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-5",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.5",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "0e8f2078-29c3-5d16-9726-cb132f073942"
+      },
+      {
+        "circumstance_text": "Those which establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-6",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.6",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "0e8f2078-29c3-5d16-9726-cb132f073942"
+      },
+      {
+        "circumstance_text": "Those which have adverse effects on properties listed or eligible for listing on the National Register of Historic Places;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-7",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.7",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "0e8f2078-29c3-5d16-9726-cb132f073942"
+      },
+      {
+        "circumstance_text": "Those which have adverse effects on species listed by the Federal Government as endangered or Threatened Species, or which have adverse effects on any designated critical habitat for these species;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-8",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.8",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "0e8f2078-29c3-5d16-9726-cb132f073942"
+      },
+      {
+        "circumstance_text": "Those which require assessment in accordance with Executive Order 11988 (Floodplain Management), or Executive Order 11990 (Protection of Wetlands), or the Fish and Wildlife Coordination Act;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-9",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.9",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "0e8f2078-29c3-5d16-9726-cb132f073942"
+      },
+      {
+        "circumstance_text": "Those which involve the use, transfer, or lease of real property which has been determined, after investigation in accordance with the provisions of CERCLA 120 (h), to have been used as a storage facility for hazardous waste for more than 1 year; and",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-10",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.10",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "0e8f2078-29c3-5d16-9726-cb132f073942"
+      },
+      {
+        "circumstance_text": "Construction projects which are signifcantly greater in scope or size than normally experienced for a particular category of action.",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-11",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.11",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "0e8f2078-29c3-5d16-9726-cb132f073942"
+      },
+      {
+        "circumstance_text": "Under extraordinary circumstances, the normally excuded actions described above may have a significant environmental effect; such actions are not categorically excluded. Actions that can be characterized by, or may cause any of, the conditions described below are examples of actions that are not categorically excluded:",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K. Extraordinary or Exceptional Circumstances",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "0979aa85-5763-5f5c-8148-5afa2c7373cc"
+      },
+      {
+        "circumstance_text": "Those with potential to change the existing environment where such change violates directives or other controls that are imposed by any governmental body having jurisdiction, for the purpose of protecting or otherwise affecting that environment;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-1",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "0979aa85-5763-5f5c-8148-5afa2c7373cc"
+      },
+      {
+        "circumstance_text": "Those with potential or real threat of violation, or continued violation, of an applicable Federal, State, or local law or requirement imposed for protection of the environment or to ensure public health and safety;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-2",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.2",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "0979aa85-5763-5f5c-8148-5afa2c7373cc"
+      },
+      {
+        "circumstance_text": "Those likely to cause controversy with respect to the types or extent of the resulting environmental effects where such controversy is based on pertinent and substantial issues;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-3",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.3",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "0979aa85-5763-5f5c-8148-5afa2c7373cc"
+      },
+      {
+        "circumstance_text": "Those involving the use of technology where the possible effects are highly uncertain or involve unique or unknown risks and where such technology has not been assessed previously for environmental impact;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-4",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.4",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "0979aa85-5763-5f5c-8148-5afa2c7373cc"
+      },
+      {
+        "circumstance_text": "Those which have adverse effects on unique geographic characteristics (e.g., historic, archeological, or cultural resources, park recreation or refuge lands, wilderness areas, wild or scenic rivers, sole or principal drinking water aquifers, prime farmlands, wetlands, floodplains, coastal management zones or ecological or critical areas including those listed in the Department of Interior's National Register of National Landmarks);",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-5",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.5",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "0979aa85-5763-5f5c-8148-5afa2c7373cc"
+      },
+      {
+        "circumstance_text": "Those which establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-6",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.6",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "0979aa85-5763-5f5c-8148-5afa2c7373cc"
+      },
+      {
+        "circumstance_text": "Those which have adverse effects on properties listed or eligible for listing on the National Register of Historic Places;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-7",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.7",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "0979aa85-5763-5f5c-8148-5afa2c7373cc"
+      },
+      {
+        "circumstance_text": "Those which have adverse effects on species listed by the Federal Government as endangered or Threatened Species, or which have adverse effects on any designated critical habitat for these species;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-8",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.8",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "0979aa85-5763-5f5c-8148-5afa2c7373cc"
+      },
+      {
+        "circumstance_text": "Those which require assessment in accordance with Executive Order 11988 (Floodplain Management), or Executive Order 11990 (Protection of Wetlands), or the Fish and Wildlife Coordination Act;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-9",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.9",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "0979aa85-5763-5f5c-8148-5afa2c7373cc"
+      },
+      {
+        "circumstance_text": "Those which involve the use, transfer, or lease of real property which has been determined, after investigation in accordance with the provisions of CERCLA 120 (h), to have been used as a storage facility for hazardous waste for more than 1 year; and",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-10",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.10",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "0979aa85-5763-5f5c-8148-5afa2c7373cc"
+      },
+      {
+        "circumstance_text": "Construction projects which are signifcantly greater in scope or size than normally experienced for a particular category of action.",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-11",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.11",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "0979aa85-5763-5f5c-8148-5afa2c7373cc"
+      },
+      {
+        "circumstance_text": "Under extraordinary circumstances, the normally excuded actions described above may have a significant environmental effect; such actions are not categorically excluded. Actions that can be characterized by, or may cause any of, the conditions described below are examples of actions that are not categorically excluded:",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K. Extraordinary or Exceptional Circumstances",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "1bfa55f6-de5b-5649-b4be-0af2259030a6"
+      },
+      {
+        "circumstance_text": "Those with potential to change the existing environment where such change violates directives or other controls that are imposed by any governmental body having jurisdiction, for the purpose of protecting or otherwise affecting that environment;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-1",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "1bfa55f6-de5b-5649-b4be-0af2259030a6"
+      },
+      {
+        "circumstance_text": "Those with potential or real threat of violation, or continued violation, of an applicable Federal, State, or local law or requirement imposed for protection of the environment or to ensure public health and safety;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-2",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.2",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "1bfa55f6-de5b-5649-b4be-0af2259030a6"
+      },
+      {
+        "circumstance_text": "Those likely to cause controversy with respect to the types or extent of the resulting environmental effects where such controversy is based on pertinent and substantial issues;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-3",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.3",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "1bfa55f6-de5b-5649-b4be-0af2259030a6"
+      },
+      {
+        "circumstance_text": "Those involving the use of technology where the possible effects are highly uncertain or involve unique or unknown risks and where such technology has not been assessed previously for environmental impact;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-4",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.4",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "1bfa55f6-de5b-5649-b4be-0af2259030a6"
+      },
+      {
+        "circumstance_text": "Those which have adverse effects on unique geographic characteristics (e.g., historic, archeological, or cultural resources, park recreation or refuge lands, wilderness areas, wild or scenic rivers, sole or principal drinking water aquifers, prime farmlands, wetlands, floodplains, coastal management zones or ecological or critical areas including those listed in the Department of Interior's National Register of National Landmarks);",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-5",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.5",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "1bfa55f6-de5b-5649-b4be-0af2259030a6"
+      },
+      {
+        "circumstance_text": "Those which establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-6",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.6",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "1bfa55f6-de5b-5649-b4be-0af2259030a6"
+      },
+      {
+        "circumstance_text": "Those which have adverse effects on properties listed or eligible for listing on the National Register of Historic Places;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-7",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.7",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "1bfa55f6-de5b-5649-b4be-0af2259030a6"
+      },
+      {
+        "circumstance_text": "Those which have adverse effects on species listed by the Federal Government as endangered or Threatened Species, or which have adverse effects on any designated critical habitat for these species;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-8",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.8",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "1bfa55f6-de5b-5649-b4be-0af2259030a6"
+      },
+      {
+        "circumstance_text": "Those which require assessment in accordance with Executive Order 11988 (Floodplain Management), or Executive Order 11990 (Protection of Wetlands), or the Fish and Wildlife Coordination Act;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-9",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.9",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "1bfa55f6-de5b-5649-b4be-0af2259030a6"
+      },
+      {
+        "circumstance_text": "Those which involve the use, transfer, or lease of real property which has been determined, after investigation in accordance with the provisions of CERCLA 120 (h), to have been used as a storage facility for hazardous waste for more than 1 year; and",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-10",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.10",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "1bfa55f6-de5b-5649-b4be-0af2259030a6"
+      },
+      {
+        "circumstance_text": "Construction projects which are signifcantly greater in scope or size than normally experienced for a particular category of action.",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-11",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.11",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "1bfa55f6-de5b-5649-b4be-0af2259030a6"
+      },
+      {
+        "circumstance_text": "Under extraordinary circumstances, the normally excuded actions described above may have a significant environmental effect; such actions are not categorically excluded. Actions that can be characterized by, or may cause any of, the conditions described below are examples of actions that are not categorically excluded:",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K. Extraordinary or Exceptional Circumstances",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "ec4612da-a942-5acc-9f78-a74b7d7122ac"
+      },
+      {
+        "circumstance_text": "Those with potential to change the existing environment where such change violates directives or other controls that are imposed by any governmental body having jurisdiction, for the purpose of protecting or otherwise affecting that environment;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-1",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "ec4612da-a942-5acc-9f78-a74b7d7122ac"
+      },
+      {
+        "circumstance_text": "Those with potential or real threat of violation, or continued violation, of an applicable Federal, State, or local law or requirement imposed for protection of the environment or to ensure public health and safety;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-2",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.2",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "ec4612da-a942-5acc-9f78-a74b7d7122ac"
+      },
+      {
+        "circumstance_text": "Those likely to cause controversy with respect to the types or extent of the resulting environmental effects where such controversy is based on pertinent and substantial issues;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-3",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.3",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "ec4612da-a942-5acc-9f78-a74b7d7122ac"
+      },
+      {
+        "circumstance_text": "Those involving the use of technology where the possible effects are highly uncertain or involve unique or unknown risks and where such technology has not been assessed previously for environmental impact;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-4",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.4",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "ec4612da-a942-5acc-9f78-a74b7d7122ac"
+      },
+      {
+        "circumstance_text": "Those which have adverse effects on unique geographic characteristics (e.g., historic, archeological, or cultural resources, park recreation or refuge lands, wilderness areas, wild or scenic rivers, sole or principal drinking water aquifers, prime farmlands, wetlands, floodplains, coastal management zones or ecological or critical areas including those listed in the Department of Interior's National Register of National Landmarks);",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-5",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.5",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "ec4612da-a942-5acc-9f78-a74b7d7122ac"
+      },
+      {
+        "circumstance_text": "Those which establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-6",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.6",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "ec4612da-a942-5acc-9f78-a74b7d7122ac"
+      },
+      {
+        "circumstance_text": "Those which have adverse effects on properties listed or eligible for listing on the National Register of Historic Places;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-7",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.7",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "ec4612da-a942-5acc-9f78-a74b7d7122ac"
+      },
+      {
+        "circumstance_text": "Those which have adverse effects on species listed by the Federal Government as endangered or Threatened Species, or which have adverse effects on any designated critical habitat for these species;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-8",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.8",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "ec4612da-a942-5acc-9f78-a74b7d7122ac"
+      },
+      {
+        "circumstance_text": "Those which require assessment in accordance with Executive Order 11988 (Floodplain Management), or Executive Order 11990 (Protection of Wetlands), or the Fish and Wildlife Coordination Act;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-9",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.9",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "ec4612da-a942-5acc-9f78-a74b7d7122ac"
+      },
+      {
+        "circumstance_text": "Those which involve the use, transfer, or lease of real property which has been determined, after investigation in accordance with the provisions of CERCLA 120 (h), to have been used as a storage facility for hazardous waste for more than 1 year; and",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-10",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.10",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "ec4612da-a942-5acc-9f78-a74b7d7122ac"
+      },
+      {
+        "circumstance_text": "Construction projects which are signifcantly greater in scope or size than normally experienced for a particular category of action.",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-11",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.11",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "ec4612da-a942-5acc-9f78-a74b7d7122ac"
+      },
+      {
+        "circumstance_text": "Under extraordinary circumstances, the normally excuded actions described above may have a significant environmental effect; such actions are not categorically excluded. Actions that can be characterized by, or may cause any of, the conditions described below are examples of actions that are not categorically excluded:",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K. Extraordinary or Exceptional Circumstances",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "3b8d256c-41fb-56cd-a394-a36595894292"
+      },
+      {
+        "circumstance_text": "Those with potential to change the existing environment where such change violates directives or other controls that are imposed by any governmental body having jurisdiction, for the purpose of protecting or otherwise affecting that environment;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-1",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "3b8d256c-41fb-56cd-a394-a36595894292"
+      },
+      {
+        "circumstance_text": "Those with potential or real threat of violation, or continued violation, of an applicable Federal, State, or local law or requirement imposed for protection of the environment or to ensure public health and safety;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-2",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.2",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "3b8d256c-41fb-56cd-a394-a36595894292"
+      },
+      {
+        "circumstance_text": "Those likely to cause controversy with respect to the types or extent of the resulting environmental effects where such controversy is based on pertinent and substantial issues;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-3",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.3",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "3b8d256c-41fb-56cd-a394-a36595894292"
+      },
+      {
+        "circumstance_text": "Those involving the use of technology where the possible effects are highly uncertain or involve unique or unknown risks and where such technology has not been assessed previously for environmental impact;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-4",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.4",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "3b8d256c-41fb-56cd-a394-a36595894292"
+      },
+      {
+        "circumstance_text": "Those which have adverse effects on unique geographic characteristics (e.g., historic, archeological, or cultural resources, park recreation or refuge lands, wilderness areas, wild or scenic rivers, sole or principal drinking water aquifers, prime farmlands, wetlands, floodplains, coastal management zones or ecological or critical areas including those listed in the Department of Interior's National Register of National Landmarks);",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-5",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.5",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "3b8d256c-41fb-56cd-a394-a36595894292"
+      },
+      {
+        "circumstance_text": "Those which establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-6",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.6",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "3b8d256c-41fb-56cd-a394-a36595894292"
+      },
+      {
+        "circumstance_text": "Those which have adverse effects on properties listed or eligible for listing on the National Register of Historic Places;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-7",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.7",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "3b8d256c-41fb-56cd-a394-a36595894292"
+      },
+      {
+        "circumstance_text": "Those which have adverse effects on species listed by the Federal Government as endangered or Threatened Species, or which have adverse effects on any designated critical habitat for these species;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-8",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.8",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "3b8d256c-41fb-56cd-a394-a36595894292"
+      },
+      {
+        "circumstance_text": "Those which require assessment in accordance with Executive Order 11988 (Floodplain Management), or Executive Order 11990 (Protection of Wetlands), or the Fish and Wildlife Coordination Act;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-9",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.9",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "3b8d256c-41fb-56cd-a394-a36595894292"
+      },
+      {
+        "circumstance_text": "Those which involve the use, transfer, or lease of real property which has been determined, after investigation in accordance with the provisions of CERCLA 120 (h), to have been used as a storage facility for hazardous waste for more than 1 year; and",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-10",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.10",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "3b8d256c-41fb-56cd-a394-a36595894292"
+      },
+      {
+        "circumstance_text": "Construction projects which are signifcantly greater in scope or size than normally experienced for a particular category of action.",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-11",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.11",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "3b8d256c-41fb-56cd-a394-a36595894292"
+      },
+      {
+        "circumstance_text": "Under extraordinary circumstances, the normally excuded actions described above may have a significant environmental effect; such actions are not categorically excluded. Actions that can be characterized by, or may cause any of, the conditions described below are examples of actions that are not categorically excluded:",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K. Extraordinary or Exceptional Circumstances",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "d2ef2ea3-c5c7-54f1-8204-c1b714f4bcc7"
+      },
+      {
+        "circumstance_text": "Those with potential to change the existing environment where such change violates directives or other controls that are imposed by any governmental body having jurisdiction, for the purpose of protecting or otherwise affecting that environment;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-1",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "d2ef2ea3-c5c7-54f1-8204-c1b714f4bcc7"
+      },
+      {
+        "circumstance_text": "Those with potential or real threat of violation, or continued violation, of an applicable Federal, State, or local law or requirement imposed for protection of the environment or to ensure public health and safety;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-2",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.2",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "d2ef2ea3-c5c7-54f1-8204-c1b714f4bcc7"
+      },
+      {
+        "circumstance_text": "Those likely to cause controversy with respect to the types or extent of the resulting environmental effects where such controversy is based on pertinent and substantial issues;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-3",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.3",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "d2ef2ea3-c5c7-54f1-8204-c1b714f4bcc7"
+      },
+      {
+        "circumstance_text": "Those involving the use of technology where the possible effects are highly uncertain or involve unique or unknown risks and where such technology has not been assessed previously for environmental impact;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-4",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.4",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "d2ef2ea3-c5c7-54f1-8204-c1b714f4bcc7"
+      },
+      {
+        "circumstance_text": "Those which have adverse effects on unique geographic characteristics (e.g., historic, archeological, or cultural resources, park recreation or refuge lands, wilderness areas, wild or scenic rivers, sole or principal drinking water aquifers, prime farmlands, wetlands, floodplains, coastal management zones or ecological or critical areas including those listed in the Department of Interior's National Register of National Landmarks);",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-5",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.5",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "d2ef2ea3-c5c7-54f1-8204-c1b714f4bcc7"
+      },
+      {
+        "circumstance_text": "Those which establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-6",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.6",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "d2ef2ea3-c5c7-54f1-8204-c1b714f4bcc7"
+      },
+      {
+        "circumstance_text": "Those which have adverse effects on properties listed or eligible for listing on the National Register of Historic Places;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-7",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.7",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "d2ef2ea3-c5c7-54f1-8204-c1b714f4bcc7"
+      },
+      {
+        "circumstance_text": "Those which have adverse effects on species listed by the Federal Government as endangered or Threatened Species, or which have adverse effects on any designated critical habitat for these species;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-8",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.8",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "d2ef2ea3-c5c7-54f1-8204-c1b714f4bcc7"
+      },
+      {
+        "circumstance_text": "Those which require assessment in accordance with Executive Order 11988 (Floodplain Management), or Executive Order 11990 (Protection of Wetlands), or the Fish and Wildlife Coordination Act;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-9",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.9",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "d2ef2ea3-c5c7-54f1-8204-c1b714f4bcc7"
+      },
+      {
+        "circumstance_text": "Those which involve the use, transfer, or lease of real property which has been determined, after investigation in accordance with the provisions of CERCLA 120 (h), to have been used as a storage facility for hazardous waste for more than 1 year; and",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-10",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.10",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "d2ef2ea3-c5c7-54f1-8204-c1b714f4bcc7"
+      },
+      {
+        "circumstance_text": "Construction projects which are signifcantly greater in scope or size than normally experienced for a particular category of action.",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-11",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.11",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "d2ef2ea3-c5c7-54f1-8204-c1b714f4bcc7"
+      },
+      {
+        "circumstance_text": "Under extraordinary circumstances, the normally excuded actions described above may have a significant environmental effect; such actions are not categorically excluded. Actions that can be characterized by, or may cause any of, the conditions described below are examples of actions that are not categorically excluded:",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K. Extraordinary or Exceptional Circumstances",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "b7309fb4-66f6-5bb6-8bd3-a74ae0833fab"
+      },
+      {
+        "circumstance_text": "Those with potential to change the existing environment where such change violates directives or other controls that are imposed by any governmental body having jurisdiction, for the purpose of protecting or otherwise affecting that environment;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-1",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "b7309fb4-66f6-5bb6-8bd3-a74ae0833fab"
+      },
+      {
+        "circumstance_text": "Those with potential or real threat of violation, or continued violation, of an applicable Federal, State, or local law or requirement imposed for protection of the environment or to ensure public health and safety;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-2",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.2",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "b7309fb4-66f6-5bb6-8bd3-a74ae0833fab"
+      },
+      {
+        "circumstance_text": "Those likely to cause controversy with respect to the types or extent of the resulting environmental effects where such controversy is based on pertinent and substantial issues;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-3",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.3",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "b7309fb4-66f6-5bb6-8bd3-a74ae0833fab"
+      },
+      {
+        "circumstance_text": "Those involving the use of technology where the possible effects are highly uncertain or involve unique or unknown risks and where such technology has not been assessed previously for environmental impact;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-4",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.4",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "b7309fb4-66f6-5bb6-8bd3-a74ae0833fab"
+      },
+      {
+        "circumstance_text": "Those which have adverse effects on unique geographic characteristics (e.g., historic, archeological, or cultural resources, park recreation or refuge lands, wilderness areas, wild or scenic rivers, sole or principal drinking water aquifers, prime farmlands, wetlands, floodplains, coastal management zones or ecological or critical areas including those listed in the Department of Interior's National Register of National Landmarks);",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-5",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.5",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "b7309fb4-66f6-5bb6-8bd3-a74ae0833fab"
+      },
+      {
+        "circumstance_text": "Those which establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-6",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.6",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "b7309fb4-66f6-5bb6-8bd3-a74ae0833fab"
+      },
+      {
+        "circumstance_text": "Those which have adverse effects on properties listed or eligible for listing on the National Register of Historic Places;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-7",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.7",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "b7309fb4-66f6-5bb6-8bd3-a74ae0833fab"
+      },
+      {
+        "circumstance_text": "Those which have adverse effects on species listed by the Federal Government as endangered or Threatened Species, or which have adverse effects on any designated critical habitat for these species;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-8",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.8",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "b7309fb4-66f6-5bb6-8bd3-a74ae0833fab"
+      },
+      {
+        "circumstance_text": "Those which require assessment in accordance with Executive Order 11988 (Floodplain Management), or Executive Order 11990 (Protection of Wetlands), or the Fish and Wildlife Coordination Act;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-9",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.9",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "b7309fb4-66f6-5bb6-8bd3-a74ae0833fab"
+      },
+      {
+        "circumstance_text": "Those which involve the use, transfer, or lease of real property which has been determined, after investigation in accordance with the provisions of CERCLA 120 (h), to have been used as a storage facility for hazardous waste for more than 1 year; and",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-10",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.10",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "b7309fb4-66f6-5bb6-8bd3-a74ae0833fab"
+      },
+      {
+        "circumstance_text": "Construction projects which are signifcantly greater in scope or size than normally experienced for a particular category of action.",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-11",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.11",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "b7309fb4-66f6-5bb6-8bd3-a74ae0833fab"
+      },
+      {
+        "circumstance_text": "Under extraordinary circumstances, the normally excuded actions described above may have a significant environmental effect; such actions are not categorically excluded. Actions that can be characterized by, or may cause any of, the conditions described below are examples of actions that are not categorically excluded:",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K. Extraordinary or Exceptional Circumstances",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "80ef7dc5-e90e-5b21-8ec4-d1b7a4f484f6"
+      },
+      {
+        "circumstance_text": "Those with potential to change the existing environment where such change violates directives or other controls that are imposed by any governmental body having jurisdiction, for the purpose of protecting or otherwise affecting that environment;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-1",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "80ef7dc5-e90e-5b21-8ec4-d1b7a4f484f6"
+      },
+      {
+        "circumstance_text": "Those with potential or real threat of violation, or continued violation, of an applicable Federal, State, or local law or requirement imposed for protection of the environment or to ensure public health and safety;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-2",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.2",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "80ef7dc5-e90e-5b21-8ec4-d1b7a4f484f6"
+      },
+      {
+        "circumstance_text": "Those likely to cause controversy with respect to the types or extent of the resulting environmental effects where such controversy is based on pertinent and substantial issues;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-3",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.3",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "80ef7dc5-e90e-5b21-8ec4-d1b7a4f484f6"
+      },
+      {
+        "circumstance_text": "Those involving the use of technology where the possible effects are highly uncertain or involve unique or unknown risks and where such technology has not been assessed previously for environmental impact;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-4",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.4",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "80ef7dc5-e90e-5b21-8ec4-d1b7a4f484f6"
+      },
+      {
+        "circumstance_text": "Those which have adverse effects on unique geographic characteristics (e.g., historic, archeological, or cultural resources, park recreation or refuge lands, wilderness areas, wild or scenic rivers, sole or principal drinking water aquifers, prime farmlands, wetlands, floodplains, coastal management zones or ecological or critical areas including those listed in the Department of Interior's National Register of National Landmarks);",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-5",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.5",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "80ef7dc5-e90e-5b21-8ec4-d1b7a4f484f6"
+      },
+      {
+        "circumstance_text": "Those which establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-6",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.6",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "80ef7dc5-e90e-5b21-8ec4-d1b7a4f484f6"
+      },
+      {
+        "circumstance_text": "Those which have adverse effects on properties listed or eligible for listing on the National Register of Historic Places;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-7",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.7",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "80ef7dc5-e90e-5b21-8ec4-d1b7a4f484f6"
+      },
+      {
+        "circumstance_text": "Those which have adverse effects on species listed by the Federal Government as endangered or Threatened Species, or which have adverse effects on any designated critical habitat for these species;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-8",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.8",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "80ef7dc5-e90e-5b21-8ec4-d1b7a4f484f6"
+      },
+      {
+        "circumstance_text": "Those which require assessment in accordance with Executive Order 11988 (Floodplain Management), or Executive Order 11990 (Protection of Wetlands), or the Fish and Wildlife Coordination Act;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-9",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.9",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "80ef7dc5-e90e-5b21-8ec4-d1b7a4f484f6"
+      },
+      {
+        "circumstance_text": "Those which involve the use, transfer, or lease of real property which has been determined, after investigation in accordance with the provisions of CERCLA 120 (h), to have been used as a storage facility for hazardous waste for more than 1 year; and",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-10",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.10",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "80ef7dc5-e90e-5b21-8ec4-d1b7a4f484f6"
+      },
+      {
+        "circumstance_text": "Construction projects which are signifcantly greater in scope or size than normally experienced for a particular category of action.",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-11",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.11",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "80ef7dc5-e90e-5b21-8ec4-d1b7a4f484f6"
+      },
+      {
+        "circumstance_text": "Under extraordinary circumstances, the normally excuded actions described above may have a significant environmental effect; such actions are not categorically excluded. Actions that can be characterized by, or may cause any of, the conditions described below are examples of actions that are not categorically excluded:",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K. Extraordinary or Exceptional Circumstances",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "c46ff34f-6719-518a-9510-5961f43daf8a"
+      },
+      {
+        "circumstance_text": "Those with potential to change the existing environment where such change violates directives or other controls that are imposed by any governmental body having jurisdiction, for the purpose of protecting or otherwise affecting that environment;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-1",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "c46ff34f-6719-518a-9510-5961f43daf8a"
+      },
+      {
+        "circumstance_text": "Those with potential or real threat of violation, or continued violation, of an applicable Federal, State, or local law or requirement imposed for protection of the environment or to ensure public health and safety;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-2",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.2",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "c46ff34f-6719-518a-9510-5961f43daf8a"
+      },
+      {
+        "circumstance_text": "Those likely to cause controversy with respect to the types or extent of the resulting environmental effects where such controversy is based on pertinent and substantial issues;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-3",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.3",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "c46ff34f-6719-518a-9510-5961f43daf8a"
+      },
+      {
+        "circumstance_text": "Those involving the use of technology where the possible effects are highly uncertain or involve unique or unknown risks and where such technology has not been assessed previously for environmental impact;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-4",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.4",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "c46ff34f-6719-518a-9510-5961f43daf8a"
+      },
+      {
+        "circumstance_text": "Those which have adverse effects on unique geographic characteristics (e.g., historic, archeological, or cultural resources, park recreation or refuge lands, wilderness areas, wild or scenic rivers, sole or principal drinking water aquifers, prime farmlands, wetlands, floodplains, coastal management zones or ecological or critical areas including those listed in the Department of Interior's National Register of National Landmarks);",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-5",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.5",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "c46ff34f-6719-518a-9510-5961f43daf8a"
+      },
+      {
+        "circumstance_text": "Those which establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-6",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.6",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "c46ff34f-6719-518a-9510-5961f43daf8a"
+      },
+      {
+        "circumstance_text": "Those which have adverse effects on properties listed or eligible for listing on the National Register of Historic Places;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-7",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.7",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "c46ff34f-6719-518a-9510-5961f43daf8a"
+      },
+      {
+        "circumstance_text": "Those which have adverse effects on species listed by the Federal Government as endangered or Threatened Species, or which have adverse effects on any designated critical habitat for these species;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-8",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.8",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "c46ff34f-6719-518a-9510-5961f43daf8a"
+      },
+      {
+        "circumstance_text": "Those which require assessment in accordance with Executive Order 11988 (Floodplain Management), or Executive Order 11990 (Protection of Wetlands), or the Fish and Wildlife Coordination Act;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-9",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.9",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "c46ff34f-6719-518a-9510-5961f43daf8a"
+      },
+      {
+        "circumstance_text": "Those which involve the use, transfer, or lease of real property which has been determined, after investigation in accordance with the provisions of CERCLA 120 (h), to have been used as a storage facility for hazardous waste for more than 1 year; and",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-10",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.10",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "c46ff34f-6719-518a-9510-5961f43daf8a"
+      },
+      {
+        "circumstance_text": "Construction projects which are signifcantly greater in scope or size than normally experienced for a particular category of action.",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-11",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.11",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "c46ff34f-6719-518a-9510-5961f43daf8a"
+      },
+      {
+        "circumstance_text": "Under extraordinary circumstances, the normally excuded actions described above may have a significant environmental effect; such actions are not categorically excluded. Actions that can be characterized by, or may cause any of, the conditions described below are examples of actions that are not categorically excluded:",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K. Extraordinary or Exceptional Circumstances",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "6c48672d-81b5-5c3c-a0bd-9285ff081a2f"
+      },
+      {
+        "circumstance_text": "Those with potential to change the existing environment where such change violates directives or other controls that are imposed by any governmental body having jurisdiction, for the purpose of protecting or otherwise affecting that environment;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-1",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "6c48672d-81b5-5c3c-a0bd-9285ff081a2f"
+      },
+      {
+        "circumstance_text": "Those with potential or real threat of violation, or continued violation, of an applicable Federal, State, or local law or requirement imposed for protection of the environment or to ensure public health and safety;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-2",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.2",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "6c48672d-81b5-5c3c-a0bd-9285ff081a2f"
+      },
+      {
+        "circumstance_text": "Those likely to cause controversy with respect to the types or extent of the resulting environmental effects where such controversy is based on pertinent and substantial issues;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-3",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.3",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "6c48672d-81b5-5c3c-a0bd-9285ff081a2f"
+      },
+      {
+        "circumstance_text": "Those involving the use of technology where the possible effects are highly uncertain or involve unique or unknown risks and where such technology has not been assessed previously for environmental impact;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-4",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.4",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "6c48672d-81b5-5c3c-a0bd-9285ff081a2f"
+      },
+      {
+        "circumstance_text": "Those which have adverse effects on unique geographic characteristics (e.g., historic, archeological, or cultural resources, park recreation or refuge lands, wilderness areas, wild or scenic rivers, sole or principal drinking water aquifers, prime farmlands, wetlands, floodplains, coastal management zones or ecological or critical areas including those listed in the Department of Interior's National Register of National Landmarks);",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-5",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.5",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "6c48672d-81b5-5c3c-a0bd-9285ff081a2f"
+      },
+      {
+        "circumstance_text": "Those which establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-6",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.6",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "6c48672d-81b5-5c3c-a0bd-9285ff081a2f"
+      },
+      {
+        "circumstance_text": "Those which have adverse effects on properties listed or eligible for listing on the National Register of Historic Places;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-7",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.7",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "6c48672d-81b5-5c3c-a0bd-9285ff081a2f"
+      },
+      {
+        "circumstance_text": "Those which have adverse effects on species listed by the Federal Government as endangered or Threatened Species, or which have adverse effects on any designated critical habitat for these species;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-8",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.8",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "6c48672d-81b5-5c3c-a0bd-9285ff081a2f"
+      },
+      {
+        "circumstance_text": "Those which require assessment in accordance with Executive Order 11988 (Floodplain Management), or Executive Order 11990 (Protection of Wetlands), or the Fish and Wildlife Coordination Act;",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-9",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.9",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "6c48672d-81b5-5c3c-a0bd-9285ff081a2f"
+      },
+      {
+        "circumstance_text": "Those which involve the use, transfer, or lease of real property which has been determined, after investigation in accordance with the provisions of CERCLA 120 (h), to have been used as a storage facility for hazardous waste for more than 1 year; and",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-10",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.10",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "6c48672d-81b5-5c3c-a0bd-9285ff081a2f"
+      },
+      {
+        "circumstance_text": "Construction projects which are signifcantly greater in scope or size than normally experienced for a particular category of action.",
+        "extraordinary_circumstance_id": "ec-hhs-ihs-k-11",
+        "references": [
+          {
+            "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+            "document_date": "2026-10-01",
+            "locator": "K.11",
+            "role": "extraordinary_circumstance",
+            "source_kind": "other",
+            "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+          }
+        ],
+        "source_exclusion_id": "6c48672d-81b5-5c3c-a0bd-9285ff081a2f"
+      }
+    ]
+  },
+  "published": {
+    "current_as_of": "2026-12-01",
+    "last_updated": "2007-01-01",
+    "version": "as of 2007-01-01"
+  },
+  "references": [
+    {
+      "citation": "Council on Environmental Quality, List of Federal Agency Categorical Exclusions (CE List), October 2026, sheet “IHS”",
+      "document_date": "2026-10-01",
+      "role": "basis",
+      "source_kind": "other",
+      "url": "https://nepa.gov/sites/default/files/documents/October%202026%20CE%20List.xlsx"
+    }
+  ],
+  "schema_version": "1.2"
+}
