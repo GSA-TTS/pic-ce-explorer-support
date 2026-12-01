@@ -25,8 +25,11 @@ Open http://127.0.0.1:4317 and choose an agency. The app listens only on your
 own computer and asks for no password. Reviews are saved under
 `review-app/.local/`.
 
-Starting takes about a minute, because the app checks every listed file first.
-To start faster, shorten `agencies.json` to the agencies you need.
+The app checks every listed file before it starts. To start faster, serve only the agencies you need:
+
+```sh
+REVIEW_AGENCIES=doe,epa npm start
+```
 
 ## What reviewers can do
 
@@ -98,6 +101,7 @@ an HTTPS origin and at least one agency password.
 | Variable | Default | Purpose |
 |---|---|---|
 | `REVIEW_PORT` or `PORT` | `4317` | Port to listen on |
+| `REVIEW_AGENCIES` | all | Comma-separated codes of the agencies to serve |
 | `REVIEW_DATA_DIR` | `.local` | Where local reviews are saved |
 | `REVIEW_PYTHON` | `.venv/bin/python`, else `python3` | Python used to check files |
 | `REVIEW_SOURCE_ROOT` | `..` | Folder that `source.file` paths start from |
