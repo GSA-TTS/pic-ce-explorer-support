@@ -1,0 +1,433 @@
+[
+  {
+    "code": "doe",
+    "abbreviation": "DOE",
+    "name": "U.S. Department of Energy",
+    "heading": "Department of Energy",
+    "workspace": "doe-reviewed-20261026-v12",
+    "localData": "",
+    "source": {
+      "file": "ce-data/agencies/DOE/source.json"
+    }
+  },
+  {
+    "code": "epa",
+    "abbreviation": "EPA",
+    "name": "U.S. Environmental Protection Agency",
+    "heading": "Environmental Protection Agency",
+    "workspace": "epa-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/EPA/source.json"
+    }
+  },
+  {
+    "code": "doi",
+    "abbreviation": "DOI",
+    "name": "U.S. Department of the Interior",
+    "heading": "Department of the Interior",
+    "workspace": "doi-pilot-v1",
+    "source": {
+      "file": "review-app/agencies/DOI/source.json"
+    }
+  },
+  {
+    "code": "usda",
+    "abbreviation": "USDA",
+    "name": "U.S. Department of Agriculture",
+    "heading": "Department of Agriculture",
+    "workspace": "usda-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/USDA/source.json"
+    }
+  },
+  {
+    "code": "abilityone",
+    "abbreviation": "ABILITYONE",
+    "name": "Committee for Purchase From People Who Are Blind or Severely Disabled (U.S. AbilityOne Commission)",
+    "heading": "U.S. AbilityOne Commission",
+    "workspace": "abilityone-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/ABILITYONE/source.json"
+    }
+  },
+  {
+    "code": "achp",
+    "abbreviation": "ACHP",
+    "name": "Advisory Council on Historic Preservation",
+    "heading": "Advisory Council on Historic Preservation",
+    "workspace": "achp-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/ACHP/source.json"
+    }
+  },
+  {
+    "code": "afrh",
+    "abbreviation": "AFRH",
+    "name": "Armed Forces Retirement Home",
+    "heading": "Armed Forces Retirement Home",
+    "workspace": "afrh-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/AFRH/source.json"
+    }
+  },
+  {
+    "code": "americorps",
+    "abbreviation": "AMERICORPS",
+    "name": "Corporation for National and Community Service (AmeriCorps)",
+    "heading": "AmeriCorps",
+    "workspace": "americorps-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/AMERICORPS/source.json"
+    }
+  },
+  {
+    "code": "cpsc",
+    "abbreviation": "CPSC",
+    "name": "U.S. Consumer Product Safety Commission",
+    "heading": "Consumer Product Safety Commission",
+    "workspace": "cpsc-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/CPSC/source.json"
+    }
+  },
+  {
+    "code": "dc",
+    "abbreviation": "DC",
+    "name": "Denali Commission",
+    "heading": "Denali Commission",
+    "workspace": "dc-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/DC/source.json"
+    }
+  },
+  {
+    "code": "dhs",
+    "abbreviation": "DHS",
+    "name": "U.S. Department of Homeland Security",
+    "heading": "Department of Homeland Security",
+    "workspace": "dhs-pilot-v1",
+    "source": {
+      "file": "review-app/agencies/DHS/source.json"
+    }
+  },
+  {
+    "code": "doc",
+    "abbreviation": "DOC",
+    "name": "U.S. Department of Commerce",
+    "heading": "Department of Commerce",
+    "workspace": "doc-pilot-v1",
+    "source": {
+      "file": "review-app/agencies/DOC/source.json"
+    }
+  },
+  {
+    "code": "dod",
+    "abbreviation": "DOD",
+    "name": "U.S. Department of War (Department of Defense)",
+    "heading": "Department of War",
+    "workspace": "dod-pilot-v1",
+    "source": {
+      "file": "review-app/agencies/DOD/source.json"
+    }
+  },
+  {
+    "code": "doj",
+    "abbreviation": "DOJ",
+    "name": "U.S. Department of Justice",
+    "heading": "Department of Justice",
+    "workspace": "doj-pilot-v1",
+    "source": {
+      "file": "review-app/agencies/DOJ/source.json"
+    }
+  },
+  {
+    "code": "dol",
+    "abbreviation": "DOL",
+    "name": "U.S. Department of Labor",
+    "heading": "Department of Labor",
+    "workspace": "dol-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/DOL/source.json"
+    }
+  },
+  {
+    "code": "dos",
+    "abbreviation": "DOS",
+    "name": "U.S. Department of State",
+    "heading": "Department of State",
+    "workspace": "dos-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/DOS/source.json"
+    }
+  },
+  {
+    "code": "dot",
+    "abbreviation": "DOT",
+    "name": "U.S. Department of Transportation",
+    "heading": "Department of Transportation",
+    "workspace": "dot-pilot-v1",
+    "source": {
+      "file": "review-app/agencies/DOT/source.json"
+    }
+  },
+  {
+    "code": "exim",
+    "abbreviation": "EXIM",
+    "name": "Export-Import Bank of the United States",
+    "heading": "Export-Import Bank of the United States",
+    "workspace": "exim-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/EXIM/source.json"
+    }
+  },
+  {
+    "code": "fcc",
+    "abbreviation": "FCC",
+    "name": "Federal Communications Commission",
+    "heading": "Federal Communications Commission",
+    "workspace": "fcc-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/FCC/source.json"
+    }
+  },
+  {
+    "code": "ferc",
+    "abbreviation": "FERC",
+    "name": "Federal Energy Regulatory Commission",
+    "heading": "Federal Energy Regulatory Commission",
+    "workspace": "ferc-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/FERC/source.json"
+    }
+  },
+  {
+    "code": "fmc",
+    "abbreviation": "FMC",
+    "name": "Federal Maritime Commission",
+    "heading": "Federal Maritime Commission",
+    "workspace": "fmc-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/FMC/source.json"
+    }
+  },
+  {
+    "code": "gsa",
+    "abbreviation": "GSA",
+    "name": "U.S. General Services Administration",
+    "heading": "General Services Administration",
+    "workspace": "gsa-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/GSA/source.json"
+    }
+  },
+  {
+    "code": "hhs",
+    "abbreviation": "HHS",
+    "name": "U.S. Department of Health and Human Services",
+    "heading": "Department of Health and Human Services",
+    "workspace": "hhs-pilot-v1",
+    "source": {
+      "file": "review-app/agencies/HHS/source.json"
+    }
+  },
+  {
+    "code": "hud",
+    "abbreviation": "HUD",
+    "name": "U.S. Department of Housing and Urban Development",
+    "heading": "Department of Housing and Urban Development",
+    "workspace": "hud-pilot-v1",
+    "source": {
+      "file": "review-app/agencies/HUD/source.json"
+    }
+  },
+  {
+    "code": "ibwc",
+    "abbreviation": "IBWC",
+    "name": "International Boundary and Water Commission, United States and Mexico, United States Section",
+    "heading": "International Boundary and Water Commission, U.S. Section",
+    "workspace": "ibwc-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/IBWC/source.json"
+    }
+  },
+  {
+    "code": "mmc",
+    "abbreviation": "MMC",
+    "name": "Marine Mammal Commission",
+    "heading": "Marine Mammal Commission",
+    "workspace": "mmc-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/MMC/source.json"
+    }
+  },
+  {
+    "code": "nasa",
+    "abbreviation": "NASA",
+    "name": "National Aeronautics and Space Administration",
+    "heading": "National Aeronautics and Space Administration",
+    "workspace": "nasa-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/NASA/source.json"
+    }
+  },
+  {
+    "code": "nbrc",
+    "abbreviation": "NBRC",
+    "name": "Northern Border Regional Commission",
+    "heading": "Northern Border Regional Commission",
+    "workspace": "nbrc-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/NBRC/source.json"
+    }
+  },
+  {
+    "code": "ncpc",
+    "abbreviation": "NCPC",
+    "name": "National Capital Planning Commission",
+    "heading": "National Capital Planning Commission",
+    "workspace": "ncpc-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/NCPC/source.json"
+    }
+  },
+  {
+    "code": "neh",
+    "abbreviation": "NEH",
+    "name": "National Endowment for the Humanities",
+    "heading": "National Endowment for the Humanities",
+    "workspace": "neh-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/NEH/source.json"
+    }
+  },
+  {
+    "code": "nigc",
+    "abbreviation": "NIGC",
+    "name": "National Indian Gaming Commission",
+    "heading": "National Indian Gaming Commission",
+    "workspace": "nigc-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/NIGC/source.json"
+    }
+  },
+  {
+    "code": "nrc",
+    "abbreviation": "NRC",
+    "name": "U.S. Nuclear Regulatory Commission",
+    "heading": "Nuclear Regulatory Commission",
+    "workspace": "nrc-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/NRC/source.json"
+    }
+  },
+  {
+    "code": "nsf",
+    "abbreviation": "NSF",
+    "name": "U.S. National Science Foundation",
+    "heading": "National Science Foundation",
+    "workspace": "nsf-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/NSF/source.json"
+    }
+  },
+  {
+    "code": "presidio",
+    "abbreviation": "PRESIDIO",
+    "name": "Presidio Trust",
+    "heading": "Presidio Trust",
+    "workspace": "presidio-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/PRESIDIO/source.json"
+    }
+  },
+  {
+    "code": "restore",
+    "abbreviation": "RESTORE",
+    "name": "Gulf Coast Ecosystem Restoration Council",
+    "heading": "Gulf Coast Ecosystem Restoration Council",
+    "workspace": "restore-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/RESTORE/source.json"
+    }
+  },
+  {
+    "code": "sba",
+    "abbreviation": "SBA",
+    "name": "U.S. Small Business Administration",
+    "heading": "Small Business Administration",
+    "workspace": "sba-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/SBA/source.json"
+    }
+  },
+  {
+    "code": "stb",
+    "abbreviation": "STB",
+    "name": "Surface Transportation Board",
+    "heading": "Surface Transportation Board",
+    "workspace": "stb-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/STB/source.json"
+    }
+  },
+  {
+    "code": "treas",
+    "abbreviation": "TREAS",
+    "name": "U.S. Department of the Treasury",
+    "heading": "Department of the Treasury",
+    "workspace": "treas-pilot-v1",
+    "source": {
+      "file": "review-app/agencies/TREAS/source.json"
+    }
+  },
+  {
+    "code": "tva",
+    "abbreviation": "TVA",
+    "name": "Tennessee Valley Authority",
+    "heading": "Tennessee Valley Authority",
+    "workspace": "tva-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/TVA/source.json"
+    }
+  },
+  {
+    "code": "urmcc",
+    "abbreviation": "URMCC",
+    "name": "Utah Reclamation Mitigation and Conservation Commission",
+    "heading": "Utah Reclamation Mitigation and Conservation Commission",
+    "workspace": "urmcc-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/URMCC/source.json"
+    }
+  },
+  {
+    "code": "usaid",
+    "abbreviation": "USAID",
+    "name": "U.S. Agency for International Development",
+    "heading": "U.S. Agency for International Development",
+    "workspace": "usaid-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/USAID/source.json"
+    }
+  },
+  {
+    "code": "usps",
+    "abbreviation": "USPS",
+    "name": "United States Postal Service",
+    "heading": "U.S. Postal Service",
+    "workspace": "usps-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/USPS/source.json"
+    }
+  },
+  {
+    "code": "va",
+    "abbreviation": "VA",
+    "name": "U.S. Department of Veterans Affairs",
+    "heading": "Department of Veterans Affairs",
+    "workspace": "va-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/VA/source.json"
+    }
+  }
+]

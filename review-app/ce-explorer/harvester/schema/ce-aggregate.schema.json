@@ -1,0 +1,819 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ce-explorer.pic.gov/schema/ce-aggregate.schema.json",
+  "title": "CE Explorer — Aggregate (Merged Output) Feed v1.2",
+  "description": "The merged, enriched Aggregate feed the harvester publishes (ADR-0011 — relational-only). CE data is normalized into related tables joined on the composite identity (agency_abbreviation, source_exclusion_id). This relational feed is the sole supported export (/data/exclusions.relational.json); the site may derive an internal flat card feed from it. Per-agency provenance lives in sources[]. The full agency display name is resolved from the PIC registry; there is no unit/unit_label — per-agency granularity is expressed by agency_abbreviation + the sources[] table.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "generated_at",
+    "sources",
+    "categorical_exclusions"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "enum": [
+        "1.0",
+        "1.1",
+        "1.2"
+      ],
+      "description": "Contract version. 1.0 remains supported; 1.1 adds lifecycle and structured provenance. Version 1.2 adds validated source deletion annotations."
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 UTC timestamp of when the harvester built this feed."
+    },
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "description": "Per-agency harvest provenance, one entry per ingested (validated) source. `name` is the registry-resolved display name.",
+      "items": {
+        "$ref": "#/$defs/source_provenance"
+      }
+    },
+    "categorical_exclusions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "core_exclusions",
+        "exclusion_details",
+        "exclusion_conditions",
+        "exclusion_extraordinary_circumstances",
+        "classifications",
+        "adoption_relationships"
+      ],
+      "description": "The merged CE data normalized into tables. All child rows join to a parent core_exclusion by the composite key (agency_abbreviation, source_exclusion_id).",
+      "properties": {
+        "core_exclusions": {
+          "type": "array",
+          "minItems": 1,
+          "description": "One row per categorical exclusion (the parent table).",
+          "items": {
+            "$ref": "#/$defs/coreExclusion"
+          }
+        },
+        "exclusion_details": {
+          "type": "array",
+          "description": "Presentation/provenance detail, at most one row per CE.",
+          "items": {
+            "$ref": "#/$defs/exclusionDetail"
+          }
+        },
+        "exclusion_conditions": {
+          "type": "array",
+          "description": "Conditions attached to a CE (zero or more per CE).",
+          "items": {
+            "$ref": "#/$defs/exclusionCondition"
+          }
+        },
+        "exclusion_extraordinary_circumstances": {
+          "type": "array",
+          "description": "Extraordinary circumstances attached to a CE (zero or more per CE).",
+          "items": {
+            "$ref": "#/$defs/exclusionExtraordinaryCircumstance"
+          }
+        },
+        "classifications": {
+          "type": "array",
+          "description": "PIC-curated classification overlay rows, at most one per CE (Phase 4). Absent CE = not yet classified.",
+          "items": {
+            "$ref": "#/$defs/classificationRow"
+          }
+        },
+        "adoption_relationships": {
+          "type": "array",
+          "description": "Adoption lineage rows, one per adopted CE (ADR-0005). Includes the agency-owned origin key plus the optional PIC-derived resolved link (CEH-16).",
+          "items": {
+            "$ref": "#/$defs/adoptionRow"
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "ce_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "agency_abbreviation",
+        "source_exclusion_id"
+      ],
+      "description": "The composite identity key (agency_abbreviation, source_exclusion_id) used as the foreign key from every child table to core_exclusions (CEH-4).",
+      "properties": {
+        "agency_abbreviation": {
+          "type": "string",
+          "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+          "maxLength": 16
+        },
+        "source_exclusion_id": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "source_provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "abbreviation",
+        "name",
+        "source_url",
+        "fetched_at",
+        "snapshot_sha256",
+        "schema_version",
+        "authoritative"
+      ],
+      "properties": {
+        "abbreviation": {
+          "type": "string",
+          "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+          "maxLength": 16,
+          "description": "Uppercase abbreviation; matches the PIC registry and links CEs to this source."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Full agency display name, resolved from the PIC registry by abbreviation."
+        },
+        "source_url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://",
+          "description": "HTTPS URL the file was fetched from."
+        },
+        "fetched_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "ISO 8601 UTC timestamp of the fetch."
+        },
+        "snapshot_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$",
+          "description": "SHA-256 digest of the archived snapshot body (tamper-evidence; R7)."
+        },
+        "schema_version": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Source schema version the ingested file conformed to."
+        },
+        "authoritative": {
+          "type": "boolean",
+          "description": "True when this source is an agency-hosted file; false for CEQ-compiled / legacy seed data. Story #457."
+        },
+        "source_type": {
+          "type": "string",
+          "enum": [
+            "agency_hosted",
+            "legacy_seed"
+          ],
+          "description": "Optional classification of how this source is produced. Story #457."
+        },
+        "current_as_of": {
+          "type": "string",
+          "format": "date",
+          "description": "Agency's asserted data-currency date. Optional."
+        },
+        "legal_reference": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "citation",
+            "url"
+          ],
+          "description": "Program-level authority carried from the Source file. Optional.",
+          "properties": {
+            "citation": {
+              "type": "string",
+              "minLength": 1
+            },
+            "url": {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https://"
+            }
+          }
+        },
+        "catalog": {
+          "$ref": "#/$defs/catalog"
+        },
+        "references": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/reference"
+          }
+        },
+        "published": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "version": {
+              "type": "string"
+            },
+            "last_updated": {
+              "type": "string",
+              "format": "date"
+            },
+            "current_as_of": {
+              "type": "string",
+              "format": "date"
+            }
+          }
+        }
+      }
+    },
+    "coreExclusion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "agency_abbreviation",
+        "source_exclusion_id",
+        "citation",
+        "ce_core",
+        "authoritative"
+      ],
+      "description": "The agency-owned core row. Identity is the composite (agency_abbreviation, source_exclusion_id). authoritative is denormalized from the source so consumers filter without a join.",
+      "properties": {
+        "agency_abbreviation": {
+          "type": "string",
+          "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+          "maxLength": 16,
+          "description": "Which source this CE came from; links to sources[]."
+        },
+        "source_exclusion_id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Stable join key, carried UNCHANGED from Source (ADR-0003)."
+        },
+        "citation": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Human-facing citation/code. NOT the identity key."
+        },
+        "ce_core": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The core CE text (maps to `text` in the self-contained lens)."
+        },
+        "authoritative": {
+          "type": "boolean",
+          "description": "Denormalized from sources[].authoritative. Story #457."
+        },
+        "adopted": {
+          "type": "boolean",
+          "default": false,
+          "description": "Agency-asserted adoption flag (ADR-0005). If true, a matching adoption_relationships row is REQUIRED (enforced referentially by the harvester)."
+        },
+        "status": {
+          "enum": [
+            "active",
+            "deprecated"
+          ],
+          "default": "active",
+          "description": "Consumers must hide deprecated records by default; preserve them for provenance."
+        },
+        "status_note": {
+          "type": "string",
+          "minLength": 1
+        },
+        "effective_from": {
+          "type": "string",
+          "format": "date"
+        },
+        "effective_to": {
+          "type": "string",
+          "format": "date"
+        },
+        "identity": {
+          "$ref": "#/$defs/identity"
+        },
+        "review": {
+          "$ref": "#/$defs/review"
+        },
+        "references": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/reference"
+          }
+        },
+        "ce_core_annotations": {
+          "$ref": "#/$defs/textAnnotations"
+        }
+      }
+    },
+    "exclusionDetail": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "agency_abbreviation",
+        "source_exclusion_id"
+      ],
+      "properties": {
+        "agency_abbreviation": {
+          "type": "string",
+          "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+          "maxLength": 16
+        },
+        "source_exclusion_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "header": {
+          "type": "string",
+          "description": "Short human-readable header. Optional."
+        },
+        "intro_text": {
+          "type": "string",
+          "description": "Introductory/header text this CE falls under. Optional."
+        },
+        "source_url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://",
+          "description": "HTTPS link to the authoritative source for this CE. Optional."
+        },
+        "display_title": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Individual CE title, distinct from a shared section heading."
+        },
+        "section_header": {
+          "type": "string",
+          "minLength": 1
+        },
+        "section_header_id": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "exclusionCondition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "agency_abbreviation",
+        "source_exclusion_id",
+        "condition_text"
+      ],
+      "properties": {
+        "agency_abbreviation": {
+          "type": "string",
+          "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+          "maxLength": 16
+        },
+        "source_exclusion_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "condition_text": {
+          "type": "string",
+          "minLength": 1,
+          "description": "A single condition applying to the CE."
+        },
+        "condition_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "requirement_type": {
+          "enum": [
+            "application_condition",
+            "application_procedure",
+            "interpretive_guidance",
+            "documentation_requirement"
+          ]
+        },
+        "references": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/reference"
+          }
+        }
+      }
+    },
+    "exclusionExtraordinaryCircumstance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "agency_abbreviation",
+        "source_exclusion_id",
+        "circumstance_text"
+      ],
+      "properties": {
+        "agency_abbreviation": {
+          "type": "string",
+          "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+          "maxLength": 16
+        },
+        "source_exclusion_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "circumstance_text": {
+          "type": "string",
+          "minLength": 1,
+          "description": "A single extraordinary circumstance applying to the CE."
+        },
+        "extraordinary_circumstance_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "references": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/reference"
+          }
+        }
+      }
+    },
+    "classificationRow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "agency_abbreviation",
+        "source_exclusion_id"
+      ],
+      "description": "PIC-curated overlay row (Phase 4). One per classified CE.",
+      "properties": {
+        "agency_abbreviation": {
+          "type": "string",
+          "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+          "maxLength": 16
+        },
+        "source_exclusion_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "type": "string",
+          "minLength": 1,
+          "description": "PIC classification category."
+        },
+        "tags": {
+          "type": "array",
+          "default": [],
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": "Free-form PIC tags."
+        }
+      }
+    },
+    "adoptionRow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "agency_abbreviation",
+        "source_exclusion_id",
+        "adopted_from_agency_abbreviation",
+        "adopted_from_source_exclusion_id",
+        "adopted_text"
+      ],
+      "description": "Agency-owned adoption lineage (ADR-0005) plus optional PIC-derived resolved link. Present when the referenced core row has adopted=true. Correlation joins on adopted_from_source_exclusion_id (CEQ-issued id), not citation.",
+      "properties": {
+        "agency_abbreviation": {
+          "type": "string",
+          "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+          "maxLength": 16,
+          "description": "The adopting agency (joins to core_exclusions)."
+        },
+        "source_exclusion_id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "The adopting agency's CE (joins to core_exclusions)."
+        },
+        "adopted_from_agency_abbreviation": {
+          "type": "string",
+          "pattern": "^[A-Z0-9][A-Z0-9-]*$",
+          "maxLength": 16,
+          "description": "Agency-owned. Originating agency abbreviation."
+        },
+        "adopted_from_source_exclusion_id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Agency-owned. Originating agency's stable source_exclusion_id (CEQ-issued, ADR-0003). PRIMARY correlation key."
+        },
+        "adopted_text": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Agency-owned. Full adopted CE text snapshotted by the adopting agency (it may have altered it)."
+        },
+        "adopted_from_citation": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Agency-owned. Originating agency's citation. Optional context (NOT the correlation key)."
+        },
+        "adopted_from_agency": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Agency-owned. Full originating agency name, if supplied. Optional."
+        },
+        "adopted_notes": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Scope/authority/modification context. Optional."
+        },
+        "resolved_source_exclusion_id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "PIC-derived. The correlation stage's link to the original CE, when found by id lookup. Absent = not yet linked."
+        },
+        "adoption_scope": {
+          "enum": [
+            "full",
+            "partial",
+            "modified"
+          ]
+        },
+        "adopted_from_locator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "adopted_from_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "adoption_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "adoption_notice_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "adoption_notice_url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "adoption_authority_citation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "effective_from": {
+          "type": "string",
+          "format": "date"
+        },
+        "effective_to": {
+          "type": "string",
+          "format": "date"
+        },
+        "references": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/reference"
+          }
+        },
+        "adopted_text_annotations": {
+          "$ref": "#/$defs/textAnnotations"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "adoption_scope": {
+                "const": "partial"
+              }
+            },
+            "required": [
+              "adoption_scope"
+            ]
+          },
+          "then": {
+            "required": [
+              "adopted_from_locator"
+            ]
+          }
+        }
+      ]
+    },
+    "reference": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "citation"
+      ],
+      "properties": {
+        "citation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "document_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "document_date": {
+          "type": "string",
+          "format": "date"
+        },
+        "source_kind": {
+          "enum": [
+            "implementing_procedures",
+            "regulation",
+            "statute",
+            "adoption_notice",
+            "guidance",
+            "other"
+          ]
+        },
+        "role": {
+          "enum": [
+            "basis",
+            "condition",
+            "extraordinary_circumstance",
+            "adoption",
+            "related"
+          ]
+        }
+      }
+    },
+    "catalog": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scope",
+        "is_complete_catalog"
+      ],
+      "properties": {
+        "scope": {
+          "enum": [
+            "agency",
+            "bureau",
+            "program"
+          ]
+        },
+        "is_complete_catalog": {
+          "type": "boolean",
+          "description": "Publisher asserts complete coverage of the declared scope; this is not proof of completeness."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "identity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "bootstrap",
+            "ceq_issued",
+            "provisional"
+          ],
+          "description": "bootstrap may be a prototype baseline, not formal CEQ issuance; provisional retains an unissued supplemental id."
+        },
+        "issuer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "issuance_reference": {
+          "$ref": "#/$defs/reference"
+        },
+        "legacy_ids": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "unreviewed",
+            "reviewed"
+          ]
+        },
+        "reviewed_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "reviewing_organization": {
+          "type": "string",
+          "minLength": 1
+        },
+        "notes": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "reviewed"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "reviewed_at",
+              "reviewing_organization"
+            ]
+          }
+        }
+      ]
+    },
+    "textAnnotations": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 64,
+      "description": "Version 1.2 only. Exact source deletion spans; Unicode code-point offsets, exclusive end. Plain text remains unchanged.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "start",
+          "end",
+          "text"
+        ],
+        "properties": {
+          "type": {
+            "const": "deletion"
+          },
+          "start": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 2147483647
+          },
+          "end": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 2147483647
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  },
+  "$comment": "Rules the harvester enforces beyond JSON Schema: (1) the composite key (agency_abbreviation, source_exclusion_id) is unique across core_exclusions; (2) every child-table row's composite key exists in core_exclusions; (3) every agency_abbreviation appears in sources[]; (4) only sources that PASSED Source validation appear (fail-closed); (5) an adoption_relationships row exists iff the core row has adopted=true; (6) resolved_source_exclusion_id is best-effort (resolved by id lookup on adopted_from_source_exclusion_id) and never blocks publishing; (7) this feed is emitted from the harvester's internal model; the site may derive a flat card feed from it (ADR-0011). Version 1.1 adds catalog completeness, lifecycle, effective dates, qualifier identity/purpose, references, issuance/review context, and adoption scope/events. Referential cardinality and consistent qualifier definitions are validated in code. No legal correctness or formal issuance is inferred.",
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "schema_version": {
+            "not": {
+              "const": "1.2"
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "categorical_exclusions": {
+            "properties": {
+              "core_exclusions": {
+                "items": {
+                  "not": {
+                    "required": [
+                      "ce_core_annotations"
+                    ]
+                  }
+                }
+              },
+              "adoption_relationships": {
+                "items": {
+                  "not": {
+                    "required": [
+                      "adopted_text_annotations"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}
