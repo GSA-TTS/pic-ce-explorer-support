@@ -1,0 +1,90 @@
+{
+  "adopted_categorical_exclusions": [
+    {
+      "adopted_from_agency": "U.S. Department of Homeland Security",
+      "adopted_from_agency_abbreviation": "DHS",
+      "adopted_from_citation": "DHS Instruction Manual 023-01-001-01, Revision 01, Appendix A, Table 1, A3",
+      "adopted_from_locator": "A3",
+      "adopted_from_source_exclusion_id": "d5496fd3-cb04-5f22-a1b2-9f10bf3fe77d",
+      "adopted_text": "Promulgation of rules, issuance of rulings or interpretations, and the development and publication of policies, orders, directives, notices, procedures, manuals, advisory circulars, and other guidance documents of the following nature:\n(a) Those of a strictly administrative or procedural nature;\n(b) Those that implement, without substantive change, statutory or regulatory requirements;\n(c) Those that implement, without substantive change, procedures, manuals, and other guidance documents;\n(d) Those that interpret or amend an existing regulation without changing its environmental effect;\n(e) Technical guidance on safety and security matters; or\n(f) Guidance for the preparation of security plans.",
+      "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2024-07-29",
+      "adoption_notice_url": "https://www.federalregister.gov/documents/2024/05/29/2024-11121/efficient-case-and-docket-management-in-immigration-proceedings",
+      "adoption_scope": "partial",
+      "notes": "Adopted in the preamble of an Executive Office for Immigration Review final rule, for application to that rulemaking only. The Department applied DHS's extraordinary circumstances (DHS Instruction Manual 023-01-001-01, section V.B.2.c), which are not reproduced in the notice.",
+      "references": [
+        {
+          "citation": "Efficient Case and Docket Management in Immigration Proceedings, 89 FR 46742 (May 29, 2024)",
+          "document_date": "2024-05-29",
+          "role": "adoption",
+          "source_kind": "adoption_notice",
+          "url": "https://www.federalregister.gov/documents/2024/05/29/2024-11121/efficient-case-and-docket-management-in-immigration-proceedings"
+        }
+      ],
+      "source_exclusion_id": "ed89231c-7f91-51b1-955e-5a961730ef2c"
+    }
+  ],
+  "agency": {
+    "abbreviation": "DOJ",
+    "legal_reference": {
+      "citation": "Efficient Case and Docket Management in Immigration Proceedings, 89 FR 46742 (May 29, 2024)",
+      "url": "https://www.federalregister.gov/documents/2024/05/29/2024-11121/efficient-case-and-docket-management-in-immigration-proceedings"
+    },
+    "name": "U.S. Department of Justice"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "U.S. Department of Justice categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": true,
+        "ce_core": "Promulgation of rules, issuance of rulings or interpretations, and the development and publication of policies, orders, directives, notices, procedures, manuals, advisory circulars, and other guidance documents of the following nature:\n(a) Those of a strictly administrative or procedural nature;\n(b) Those that implement, without substantive change, statutory or regulatory requirements;\n(c) Those that implement, without substantive change, procedures, manuals, and other guidance documents;\n(d) Those that interpret or amend an existing regulation without changing its environmental effect;\n(e) Technical guidance on safety and security matters; or\n(f) Guidance for the preparation of security plans.",
+        "citation": "DOJ adoption of DHS CE A3",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "Efficient Case and Docket Management in Immigration Proceedings, 89 FR 46742 (May 29, 2024)",
+            "document_date": "2024-05-29",
+            "role": "adoption",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/05/29/2024-11121/efficient-case-and-docket-management-in-immigration-proceedings"
+          }
+        ],
+        "source_exclusion_id": "ed89231c-7f91-51b1-955e-5a961730ef2c",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [],
+    "exclusion_details": [
+      {
+        "header": "DOJ adoption of DHS CE A3 — Adopted from U.S. Department of Homeland Security",
+        "intro_text": "Adopted in the preamble of an Executive Office for Immigration Review final rule, for application to that rulemaking only. The Department applied DHS's extraordinary circumstances (DHS Instruction Manual 023-01-001-01, section V.B.2.c), which are not reproduced in the notice.",
+        "section_header": "Adopted from other agencies: U.S. Department of Homeland Security",
+        "section_header_id": "header-adopted-from-other-agencies-u-s-department-of-homeland-security",
+        "source_exclusion_id": "ed89231c-7f91-51b1-955e-5a961730ef2c",
+        "source_url": "https://www.federalregister.gov/documents/2024/05/29/2024-11121/efficient-case-and-docket-management-in-immigration-proceedings"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": []
+  },
+  "published": {
+    "current_as_of": "2026-12-01",
+    "last_updated": "2024-07-29",
+    "version": "as of 2024-07-29"
+  },
+  "references": [
+    {
+      "citation": "Efficient Case and Docket Management in Immigration Proceedings, 89 FR 46742 (May 29, 2024)",
+      "document_date": "2024-05-29",
+      "role": "adoption",
+      "source_kind": "adoption_notice",
+      "url": "https://www.federalregister.gov/documents/2024/05/29/2024-11121/efficient-case-and-docket-management-in-immigration-proceedings"
+    }
+  ],
+  "schema_version": "1.2"
+}

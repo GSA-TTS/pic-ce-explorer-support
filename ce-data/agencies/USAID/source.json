@@ -1,0 +1,941 @@
+{
+  "adopted_categorical_exclusions": [],
+  "agency": {
+    "abbreviation": "USAID",
+    "legal_reference": {
+      "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+      "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+    },
+    "name": "U.S. Agency for International Development"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "U.S. Agency for International Development categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "Education, technical assistance, or training programs except to the extent such programs include activities directly affecting the environment (such as construction of facilities, etc.);",
+        "citation": "22 CFR 216.2(c)(2)(i)",
+        "identity": {
+          "legacy_ids": [
+            "USAID--1-1-1"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "§ 216.2(c)(2)(i)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "source_exclusion_id": "c6cb75d0-ea27-5bab-9843-dfd65f4be46e",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Controlled experimentation exclusively for the purpose of research and field evaluation which are confined to small areas and carefully monitored;",
+        "citation": "22 CFR 216.2(c)(2)(ii)",
+        "identity": {
+          "legacy_ids": [
+            "USAID--1-1-2"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "§ 216.2(c)(2)(ii)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "source_exclusion_id": "3444e81b-d583-56e2-b37a-85370533ef25",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Analyses, studies, academic or research workshops and meetings;",
+        "citation": "22 CFR 216.2(c)(2)(iii)",
+        "identity": {
+          "legacy_ids": [
+            "USAID--1-1-3"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "§ 216.2(c)(2)(iii)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "source_exclusion_id": "85b23354-6fb4-52b5-afde-f56a3835b650",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Projects in which A.I.D. is a minor donor to a multidonor project and there is no potential significant effects upon the environment of the United States, areas outside any nation's jurisdiction or endangered or threatened species or their critical habitat;",
+        "citation": "22 CFR 216.2(c)(2)(iv)",
+        "identity": {
+          "legacy_ids": [
+            "USAID--1-1-4"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "§ 216.2(c)(2)(iv)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "source_exclusion_id": "ce29081c-17c4-5255-8488-324b82fa00cc",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Document and information transfers;",
+        "citation": "22 CFR 216.2(c)(2)(v)",
+        "identity": {
+          "legacy_ids": [
+            "USAID--1-1-5"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "§ 216.2(c)(2)(v)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "source_exclusion_id": "35aba6b3-80c9-5633-af95-f773e435ed01",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Contributions to international, regional or national organizations by the United States which are not for the purpose of carrying out a specifically identifiable project or projects;",
+        "citation": "22 CFR 216.2(c)(2)(vi)",
+        "identity": {
+          "legacy_ids": [
+            "USAID--1-1-6"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "§ 216.2(c)(2)(vi)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "source_exclusion_id": "f2809b01-6458-5b88-9326-268911e53ac0",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Institution building grants to research and educational institutions in the United States such as those provided for under section 122(d) and title XII of chapter 2 of part I of the FAA (22 USCA 2151 p. (b) 2220a. (1979));",
+        "citation": "22 CFR 216.2(c)(2)(vii)",
+        "identity": {
+          "legacy_ids": [
+            "USAID--1-1-7"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "§ 216.2(c)(2)(vii)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "source_exclusion_id": "53c87552-246d-5d4d-8ceb-9b1f5d8dd41f",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Programs involving nutrition, health care or population and family planning services except to the extent designed to include activities directly affecting the environment (such as construction of facilities, water supply systems, waste water treatment, etc.)",
+        "citation": "22 CFR 216.2(c)(2)(viii)",
+        "identity": {
+          "legacy_ids": [
+            "USAID--1-1-8"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "§ 216.2(c)(2)(viii)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "source_exclusion_id": "f8ff9b7e-0684-53ba-bdbf-2f4ea48e7985",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Assistance provided under a Commodity Import Program when, prior to approval, A.I.D. does not have knowledge of the specific commodities to be financed and when the objective in furnishing such assistance requires neither knowledge, at the time the assistance is authorized, nor control, during implementation, of the commodities or their use in the host country.",
+        "citation": "22 CFR 216.2(c)(2)(ix)",
+        "identity": {
+          "legacy_ids": [
+            "USAID--1-1-9"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "§ 216.2(c)(2)(ix)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "source_exclusion_id": "da8657a1-465b-5288-938d-6bee62f3482e",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Support for intermediate credit institutions when the objective is to assist in the capitalization of the institution or part thereof and when such support does not involve reservation of the right to review and approve individual loans made by the institution;",
+        "citation": "22 CFR 216.2(c)(2)(x)",
+        "identity": {
+          "legacy_ids": [
+            "USAID--1-1-10"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "§ 216.2(c)(2)(x)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "source_exclusion_id": "5e5d035c-27a2-5887-a179-20f787665887",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Programs of maternal or child feeding conducted under title II of Pub. L. 480;",
+        "citation": "22 CFR 216.2(c)(2)(xi)",
+        "identity": {
+          "legacy_ids": [
+            "USAID--1-1-11"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "§ 216.2(c)(2)(xi)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "source_exclusion_id": "877358c0-fd70-5712-868f-ae5ddb57741f",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Food for development programs conducted by food recipient countries under title III of Pub. L. 480, when achieving A.I.D.'s objectives in such programs does not require knowledge of or control over the details of the specific activities conducted by the foreign country under such program;",
+        "citation": "22 CFR 216.2(c)(2)(xii)",
+        "identity": {
+          "legacy_ids": [
+            "USAID--1-1-12"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "§ 216.2(c)(2)(xii)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "source_exclusion_id": "1c5b339d-4684-5c25-8323-4c4779ca693d",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Matching, general support and institutional support grants provided to private voluntary organizations (PVOs) to assist in financing programs where A.I.D.'s objective in providing such financing does not require knowledge of or control over the details of the specific activities conducted by the PVO;",
+        "citation": "22 CFR 216.2(c)(2)(xiii)",
+        "identity": {
+          "legacy_ids": [
+            "USAID--1-1-13"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "§ 216.2(c)(2)(xiii)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "source_exclusion_id": "09b68f2d-aa53-5ed4-9b6d-fcd4c720f0e5",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Studies, projects or programs intended to develop the capability of recipient countries to engage in development planning, except to the extent designed to result in activities directly affecting the environment (such as construction of facilities, etc.); and",
+        "citation": "22 CFR 216.2(c)(2)(xiv)",
+        "identity": {
+          "legacy_ids": [
+            "USAID--1-1-14"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "§ 216.2(c)(2)(xiv)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "source_exclusion_id": "4d78a497-9ec1-5700-a659-2d9c13a3f66e",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Activities which involve the application of design criteria or standards developed and approved by A.I.D.",
+        "citation": "22 CFR 216.2(c)(2)(xv)",
+        "identity": {
+          "legacy_ids": [
+            "USAID--1-1-15"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "§ 216.2(c)(2)(xv)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "source_exclusion_id": "6fcb4662-a951-53b5-a672-59607b057d12",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [
+      {
+        "condition_id": "usaid-condition-b7725f4d5cd7",
+        "condition_text": "The originator of a project, program or activity shall determine the extent to which it is within the classes of actions described in paragraph (c)(2) of this section. This determination shall be made in writing and be submitted with the PID, PAIP or comparable document. This determination, which must include a brief statement supporting application of the exclusion shall be reviewed by the Bureau Environmental Officer in the same manner as a Threshold Decision under § 216.3(a)(2) of these procedures.",
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "22 CFR 216.2(c)(3), first three sentences",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "c6cb75d0-ea27-5bab-9843-dfd65f4be46e"
+      },
+      {
+        "condition_id": "usaid-condition-b7725f4d5cd7",
+        "condition_text": "The originator of a project, program or activity shall determine the extent to which it is within the classes of actions described in paragraph (c)(2) of this section. This determination shall be made in writing and be submitted with the PID, PAIP or comparable document. This determination, which must include a brief statement supporting application of the exclusion shall be reviewed by the Bureau Environmental Officer in the same manner as a Threshold Decision under § 216.3(a)(2) of these procedures.",
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "22 CFR 216.2(c)(3), first three sentences",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "3444e81b-d583-56e2-b37a-85370533ef25"
+      },
+      {
+        "condition_id": "usaid-condition-b7725f4d5cd7",
+        "condition_text": "The originator of a project, program or activity shall determine the extent to which it is within the classes of actions described in paragraph (c)(2) of this section. This determination shall be made in writing and be submitted with the PID, PAIP or comparable document. This determination, which must include a brief statement supporting application of the exclusion shall be reviewed by the Bureau Environmental Officer in the same manner as a Threshold Decision under § 216.3(a)(2) of these procedures.",
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "22 CFR 216.2(c)(3), first three sentences",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "85b23354-6fb4-52b5-afde-f56a3835b650"
+      },
+      {
+        "condition_id": "usaid-condition-b7725f4d5cd7",
+        "condition_text": "The originator of a project, program or activity shall determine the extent to which it is within the classes of actions described in paragraph (c)(2) of this section. This determination shall be made in writing and be submitted with the PID, PAIP or comparable document. This determination, which must include a brief statement supporting application of the exclusion shall be reviewed by the Bureau Environmental Officer in the same manner as a Threshold Decision under § 216.3(a)(2) of these procedures.",
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "22 CFR 216.2(c)(3), first three sentences",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "ce29081c-17c4-5255-8488-324b82fa00cc"
+      },
+      {
+        "condition_id": "usaid-condition-b7725f4d5cd7",
+        "condition_text": "The originator of a project, program or activity shall determine the extent to which it is within the classes of actions described in paragraph (c)(2) of this section. This determination shall be made in writing and be submitted with the PID, PAIP or comparable document. This determination, which must include a brief statement supporting application of the exclusion shall be reviewed by the Bureau Environmental Officer in the same manner as a Threshold Decision under § 216.3(a)(2) of these procedures.",
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "22 CFR 216.2(c)(3), first three sentences",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "35aba6b3-80c9-5633-af95-f773e435ed01"
+      },
+      {
+        "condition_id": "usaid-condition-b7725f4d5cd7",
+        "condition_text": "The originator of a project, program or activity shall determine the extent to which it is within the classes of actions described in paragraph (c)(2) of this section. This determination shall be made in writing and be submitted with the PID, PAIP or comparable document. This determination, which must include a brief statement supporting application of the exclusion shall be reviewed by the Bureau Environmental Officer in the same manner as a Threshold Decision under § 216.3(a)(2) of these procedures.",
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "22 CFR 216.2(c)(3), first three sentences",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "f2809b01-6458-5b88-9326-268911e53ac0"
+      },
+      {
+        "condition_id": "usaid-condition-b7725f4d5cd7",
+        "condition_text": "The originator of a project, program or activity shall determine the extent to which it is within the classes of actions described in paragraph (c)(2) of this section. This determination shall be made in writing and be submitted with the PID, PAIP or comparable document. This determination, which must include a brief statement supporting application of the exclusion shall be reviewed by the Bureau Environmental Officer in the same manner as a Threshold Decision under § 216.3(a)(2) of these procedures.",
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "22 CFR 216.2(c)(3), first three sentences",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "53c87552-246d-5d4d-8ceb-9b1f5d8dd41f"
+      },
+      {
+        "condition_id": "usaid-condition-b7725f4d5cd7",
+        "condition_text": "The originator of a project, program or activity shall determine the extent to which it is within the classes of actions described in paragraph (c)(2) of this section. This determination shall be made in writing and be submitted with the PID, PAIP or comparable document. This determination, which must include a brief statement supporting application of the exclusion shall be reviewed by the Bureau Environmental Officer in the same manner as a Threshold Decision under § 216.3(a)(2) of these procedures.",
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "22 CFR 216.2(c)(3), first three sentences",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "f8ff9b7e-0684-53ba-bdbf-2f4ea48e7985"
+      },
+      {
+        "condition_id": "usaid-condition-b7725f4d5cd7",
+        "condition_text": "The originator of a project, program or activity shall determine the extent to which it is within the classes of actions described in paragraph (c)(2) of this section. This determination shall be made in writing and be submitted with the PID, PAIP or comparable document. This determination, which must include a brief statement supporting application of the exclusion shall be reviewed by the Bureau Environmental Officer in the same manner as a Threshold Decision under § 216.3(a)(2) of these procedures.",
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "22 CFR 216.2(c)(3), first three sentences",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "da8657a1-465b-5288-938d-6bee62f3482e"
+      },
+      {
+        "condition_id": "usaid-condition-b7725f4d5cd7",
+        "condition_text": "The originator of a project, program or activity shall determine the extent to which it is within the classes of actions described in paragraph (c)(2) of this section. This determination shall be made in writing and be submitted with the PID, PAIP or comparable document. This determination, which must include a brief statement supporting application of the exclusion shall be reviewed by the Bureau Environmental Officer in the same manner as a Threshold Decision under § 216.3(a)(2) of these procedures.",
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "22 CFR 216.2(c)(3), first three sentences",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "5e5d035c-27a2-5887-a179-20f787665887"
+      },
+      {
+        "condition_id": "usaid-condition-b7725f4d5cd7",
+        "condition_text": "The originator of a project, program or activity shall determine the extent to which it is within the classes of actions described in paragraph (c)(2) of this section. This determination shall be made in writing and be submitted with the PID, PAIP or comparable document. This determination, which must include a brief statement supporting application of the exclusion shall be reviewed by the Bureau Environmental Officer in the same manner as a Threshold Decision under § 216.3(a)(2) of these procedures.",
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "22 CFR 216.2(c)(3), first three sentences",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "877358c0-fd70-5712-868f-ae5ddb57741f"
+      },
+      {
+        "condition_id": "usaid-condition-b7725f4d5cd7",
+        "condition_text": "The originator of a project, program or activity shall determine the extent to which it is within the classes of actions described in paragraph (c)(2) of this section. This determination shall be made in writing and be submitted with the PID, PAIP or comparable document. This determination, which must include a brief statement supporting application of the exclusion shall be reviewed by the Bureau Environmental Officer in the same manner as a Threshold Decision under § 216.3(a)(2) of these procedures.",
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "22 CFR 216.2(c)(3), first three sentences",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "1c5b339d-4684-5c25-8323-4c4779ca693d"
+      },
+      {
+        "condition_id": "usaid-condition-b7725f4d5cd7",
+        "condition_text": "The originator of a project, program or activity shall determine the extent to which it is within the classes of actions described in paragraph (c)(2) of this section. This determination shall be made in writing and be submitted with the PID, PAIP or comparable document. This determination, which must include a brief statement supporting application of the exclusion shall be reviewed by the Bureau Environmental Officer in the same manner as a Threshold Decision under § 216.3(a)(2) of these procedures.",
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "22 CFR 216.2(c)(3), first three sentences",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "09b68f2d-aa53-5ed4-9b6d-fcd4c720f0e5"
+      },
+      {
+        "condition_id": "usaid-condition-b7725f4d5cd7",
+        "condition_text": "The originator of a project, program or activity shall determine the extent to which it is within the classes of actions described in paragraph (c)(2) of this section. This determination shall be made in writing and be submitted with the PID, PAIP or comparable document. This determination, which must include a brief statement supporting application of the exclusion shall be reviewed by the Bureau Environmental Officer in the same manner as a Threshold Decision under § 216.3(a)(2) of these procedures.",
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "22 CFR 216.2(c)(3), first three sentences",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "4d78a497-9ec1-5700-a659-2d9c13a3f66e"
+      },
+      {
+        "condition_id": "usaid-condition-b7725f4d5cd7",
+        "condition_text": "The originator of a project, program or activity shall determine the extent to which it is within the classes of actions described in paragraph (c)(2) of this section. This determination shall be made in writing and be submitted with the PID, PAIP or comparable document. This determination, which must include a brief statement supporting application of the exclusion shall be reviewed by the Bureau Environmental Officer in the same manner as a Threshold Decision under § 216.3(a)(2) of these procedures.",
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "22 CFR 216.2(c)(3), first three sentences",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "6fcb4662-a951-53b5-a672-59607b057d12"
+      }
+    ],
+    "exclusion_details": [
+      {
+        "display_title": "(c)(2)(i)",
+        "header": "22 CFR 216.2(c)(2)(i)",
+        "source_exclusion_id": "c6cb75d0-ea27-5bab-9843-dfd65f4be46e",
+        "source_url": "https://www.ecfr.gov/current/title-22/section-216.2#p-216.2(c)(2)(i)"
+      },
+      {
+        "display_title": "(c)(2)(ii)",
+        "header": "22 CFR 216.2(c)(2)(ii)",
+        "source_exclusion_id": "3444e81b-d583-56e2-b37a-85370533ef25",
+        "source_url": "https://www.ecfr.gov/current/title-22/section-216.2#p-216.2(c)(2)(ii)"
+      },
+      {
+        "display_title": "(c)(2)(iii)",
+        "header": "22 CFR 216.2(c)(2)(iii)",
+        "source_exclusion_id": "85b23354-6fb4-52b5-afde-f56a3835b650",
+        "source_url": "https://www.ecfr.gov/current/title-22/section-216.2#p-216.2(c)(2)(iii)"
+      },
+      {
+        "display_title": "(c)(2)(iv)",
+        "header": "22 CFR 216.2(c)(2)(iv)",
+        "source_exclusion_id": "ce29081c-17c4-5255-8488-324b82fa00cc",
+        "source_url": "https://www.ecfr.gov/current/title-22/section-216.2#p-216.2(c)(2)(iv)"
+      },
+      {
+        "display_title": "(c)(2)(v)",
+        "header": "22 CFR 216.2(c)(2)(v)",
+        "source_exclusion_id": "35aba6b3-80c9-5633-af95-f773e435ed01",
+        "source_url": "https://www.ecfr.gov/current/title-22/section-216.2#p-216.2(c)(2)(v)"
+      },
+      {
+        "display_title": "(c)(2)(vi)",
+        "header": "22 CFR 216.2(c)(2)(vi)",
+        "source_exclusion_id": "f2809b01-6458-5b88-9326-268911e53ac0",
+        "source_url": "https://www.ecfr.gov/current/title-22/section-216.2#p-216.2(c)(2)(vi)"
+      },
+      {
+        "display_title": "(c)(2)(vii)",
+        "header": "22 CFR 216.2(c)(2)(vii)",
+        "source_exclusion_id": "53c87552-246d-5d4d-8ceb-9b1f5d8dd41f",
+        "source_url": "https://www.ecfr.gov/current/title-22/section-216.2#p-216.2(c)(2)(vii)"
+      },
+      {
+        "display_title": "(c)(2)(viii)",
+        "header": "22 CFR 216.2(c)(2)(viii)",
+        "source_exclusion_id": "f8ff9b7e-0684-53ba-bdbf-2f4ea48e7985",
+        "source_url": "https://www.ecfr.gov/current/title-22/section-216.2#p-216.2(c)(2)(viii)"
+      },
+      {
+        "display_title": "(c)(2)(ix)",
+        "header": "22 CFR 216.2(c)(2)(ix)",
+        "source_exclusion_id": "da8657a1-465b-5288-938d-6bee62f3482e",
+        "source_url": "https://www.ecfr.gov/current/title-22/section-216.2#p-216.2(c)(2)(ix)"
+      },
+      {
+        "display_title": "(c)(2)(x)",
+        "header": "22 CFR 216.2(c)(2)(x)",
+        "source_exclusion_id": "5e5d035c-27a2-5887-a179-20f787665887",
+        "source_url": "https://www.ecfr.gov/current/title-22/section-216.2#p-216.2(c)(2)(x)"
+      },
+      {
+        "display_title": "(c)(2)(xi)",
+        "header": "22 CFR 216.2(c)(2)(xi)",
+        "source_exclusion_id": "877358c0-fd70-5712-868f-ae5ddb57741f",
+        "source_url": "https://www.ecfr.gov/current/title-22/section-216.2#p-216.2(c)(2)(xi)"
+      },
+      {
+        "display_title": "(c)(2)(xii)",
+        "header": "22 CFR 216.2(c)(2)(xii)",
+        "source_exclusion_id": "1c5b339d-4684-5c25-8323-4c4779ca693d",
+        "source_url": "https://www.ecfr.gov/current/title-22/section-216.2#p-216.2(c)(2)(xii)"
+      },
+      {
+        "display_title": "(c)(2)(xiii)",
+        "header": "22 CFR 216.2(c)(2)(xiii)",
+        "source_exclusion_id": "09b68f2d-aa53-5ed4-9b6d-fcd4c720f0e5",
+        "source_url": "https://www.ecfr.gov/current/title-22/section-216.2#p-216.2(c)(2)(xiii)"
+      },
+      {
+        "display_title": "(c)(2)(xiv)",
+        "header": "22 CFR 216.2(c)(2)(xiv)",
+        "source_exclusion_id": "4d78a497-9ec1-5700-a659-2d9c13a3f66e",
+        "source_url": "https://www.ecfr.gov/current/title-22/section-216.2#p-216.2(c)(2)(xiv)"
+      },
+      {
+        "display_title": "(c)(2)(xv)",
+        "header": "22 CFR 216.2(c)(2)(xv)",
+        "source_exclusion_id": "6fcb4662-a951-53b5-a672-59607b057d12",
+        "source_url": "https://www.ecfr.gov/current/title-22/section-216.2#p-216.2(c)(2)(xv)"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": [
+      {
+        "circumstance_text": "Notwithstanding paragraph (c)(2) of this section, the procedures set forth in § 216.3 shall apply to any project, program or activity included in the classes of actions listed in paragraph (c)(2) of this section, or any aspect or component thereof, if at any time in the design, review or approval of the activity it is determined that the project, program or activity, or aspect or component thereof, is subject to the control of A.I.D. and may have a significant effect on the environment.",
+        "extraordinary_circumstance_id": "ec-usaid-usaid-c3",
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "22 CFR 216.2(c)(3), last sentence",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "source_exclusion_id": "c6cb75d0-ea27-5bab-9843-dfd65f4be46e"
+      },
+      {
+        "circumstance_text": "Notwithstanding paragraph (c)(2) of this section, the procedures set forth in § 216.3 shall apply to any project, program or activity included in the classes of actions listed in paragraph (c)(2) of this section, or any aspect or component thereof, if at any time in the design, review or approval of the activity it is determined that the project, program or activity, or aspect or component thereof, is subject to the control of A.I.D. and may have a significant effect on the environment.",
+        "extraordinary_circumstance_id": "ec-usaid-usaid-c3",
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "22 CFR 216.2(c)(3), last sentence",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "source_exclusion_id": "3444e81b-d583-56e2-b37a-85370533ef25"
+      },
+      {
+        "circumstance_text": "Notwithstanding paragraph (c)(2) of this section, the procedures set forth in § 216.3 shall apply to any project, program or activity included in the classes of actions listed in paragraph (c)(2) of this section, or any aspect or component thereof, if at any time in the design, review or approval of the activity it is determined that the project, program or activity, or aspect or component thereof, is subject to the control of A.I.D. and may have a significant effect on the environment.",
+        "extraordinary_circumstance_id": "ec-usaid-usaid-c3",
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "22 CFR 216.2(c)(3), last sentence",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "source_exclusion_id": "85b23354-6fb4-52b5-afde-f56a3835b650"
+      },
+      {
+        "circumstance_text": "Notwithstanding paragraph (c)(2) of this section, the procedures set forth in § 216.3 shall apply to any project, program or activity included in the classes of actions listed in paragraph (c)(2) of this section, or any aspect or component thereof, if at any time in the design, review or approval of the activity it is determined that the project, program or activity, or aspect or component thereof, is subject to the control of A.I.D. and may have a significant effect on the environment.",
+        "extraordinary_circumstance_id": "ec-usaid-usaid-c3",
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "22 CFR 216.2(c)(3), last sentence",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "source_exclusion_id": "ce29081c-17c4-5255-8488-324b82fa00cc"
+      },
+      {
+        "circumstance_text": "Notwithstanding paragraph (c)(2) of this section, the procedures set forth in § 216.3 shall apply to any project, program or activity included in the classes of actions listed in paragraph (c)(2) of this section, or any aspect or component thereof, if at any time in the design, review or approval of the activity it is determined that the project, program or activity, or aspect or component thereof, is subject to the control of A.I.D. and may have a significant effect on the environment.",
+        "extraordinary_circumstance_id": "ec-usaid-usaid-c3",
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "22 CFR 216.2(c)(3), last sentence",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "source_exclusion_id": "35aba6b3-80c9-5633-af95-f773e435ed01"
+      },
+      {
+        "circumstance_text": "Notwithstanding paragraph (c)(2) of this section, the procedures set forth in § 216.3 shall apply to any project, program or activity included in the classes of actions listed in paragraph (c)(2) of this section, or any aspect or component thereof, if at any time in the design, review or approval of the activity it is determined that the project, program or activity, or aspect or component thereof, is subject to the control of A.I.D. and may have a significant effect on the environment.",
+        "extraordinary_circumstance_id": "ec-usaid-usaid-c3",
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "22 CFR 216.2(c)(3), last sentence",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "source_exclusion_id": "f2809b01-6458-5b88-9326-268911e53ac0"
+      },
+      {
+        "circumstance_text": "Notwithstanding paragraph (c)(2) of this section, the procedures set forth in § 216.3 shall apply to any project, program or activity included in the classes of actions listed in paragraph (c)(2) of this section, or any aspect or component thereof, if at any time in the design, review or approval of the activity it is determined that the project, program or activity, or aspect or component thereof, is subject to the control of A.I.D. and may have a significant effect on the environment.",
+        "extraordinary_circumstance_id": "ec-usaid-usaid-c3",
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "22 CFR 216.2(c)(3), last sentence",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "source_exclusion_id": "53c87552-246d-5d4d-8ceb-9b1f5d8dd41f"
+      },
+      {
+        "circumstance_text": "Notwithstanding paragraph (c)(2) of this section, the procedures set forth in § 216.3 shall apply to any project, program or activity included in the classes of actions listed in paragraph (c)(2) of this section, or any aspect or component thereof, if at any time in the design, review or approval of the activity it is determined that the project, program or activity, or aspect or component thereof, is subject to the control of A.I.D. and may have a significant effect on the environment.",
+        "extraordinary_circumstance_id": "ec-usaid-usaid-c3",
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "22 CFR 216.2(c)(3), last sentence",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "source_exclusion_id": "f8ff9b7e-0684-53ba-bdbf-2f4ea48e7985"
+      },
+      {
+        "circumstance_text": "Notwithstanding paragraph (c)(2) of this section, the procedures set forth in § 216.3 shall apply to any project, program or activity included in the classes of actions listed in paragraph (c)(2) of this section, or any aspect or component thereof, if at any time in the design, review or approval of the activity it is determined that the project, program or activity, or aspect or component thereof, is subject to the control of A.I.D. and may have a significant effect on the environment.",
+        "extraordinary_circumstance_id": "ec-usaid-usaid-c3",
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "22 CFR 216.2(c)(3), last sentence",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "source_exclusion_id": "da8657a1-465b-5288-938d-6bee62f3482e"
+      },
+      {
+        "circumstance_text": "Notwithstanding paragraph (c)(2) of this section, the procedures set forth in § 216.3 shall apply to any project, program or activity included in the classes of actions listed in paragraph (c)(2) of this section, or any aspect or component thereof, if at any time in the design, review or approval of the activity it is determined that the project, program or activity, or aspect or component thereof, is subject to the control of A.I.D. and may have a significant effect on the environment.",
+        "extraordinary_circumstance_id": "ec-usaid-usaid-c3",
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "22 CFR 216.2(c)(3), last sentence",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "source_exclusion_id": "5e5d035c-27a2-5887-a179-20f787665887"
+      },
+      {
+        "circumstance_text": "Notwithstanding paragraph (c)(2) of this section, the procedures set forth in § 216.3 shall apply to any project, program or activity included in the classes of actions listed in paragraph (c)(2) of this section, or any aspect or component thereof, if at any time in the design, review or approval of the activity it is determined that the project, program or activity, or aspect or component thereof, is subject to the control of A.I.D. and may have a significant effect on the environment.",
+        "extraordinary_circumstance_id": "ec-usaid-usaid-c3",
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "22 CFR 216.2(c)(3), last sentence",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "source_exclusion_id": "877358c0-fd70-5712-868f-ae5ddb57741f"
+      },
+      {
+        "circumstance_text": "Notwithstanding paragraph (c)(2) of this section, the procedures set forth in § 216.3 shall apply to any project, program or activity included in the classes of actions listed in paragraph (c)(2) of this section, or any aspect or component thereof, if at any time in the design, review or approval of the activity it is determined that the project, program or activity, or aspect or component thereof, is subject to the control of A.I.D. and may have a significant effect on the environment.",
+        "extraordinary_circumstance_id": "ec-usaid-usaid-c3",
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "22 CFR 216.2(c)(3), last sentence",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "source_exclusion_id": "1c5b339d-4684-5c25-8323-4c4779ca693d"
+      },
+      {
+        "circumstance_text": "Notwithstanding paragraph (c)(2) of this section, the procedures set forth in § 216.3 shall apply to any project, program or activity included in the classes of actions listed in paragraph (c)(2) of this section, or any aspect or component thereof, if at any time in the design, review or approval of the activity it is determined that the project, program or activity, or aspect or component thereof, is subject to the control of A.I.D. and may have a significant effect on the environment.",
+        "extraordinary_circumstance_id": "ec-usaid-usaid-c3",
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "22 CFR 216.2(c)(3), last sentence",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "source_exclusion_id": "09b68f2d-aa53-5ed4-9b6d-fcd4c720f0e5"
+      },
+      {
+        "circumstance_text": "Notwithstanding paragraph (c)(2) of this section, the procedures set forth in § 216.3 shall apply to any project, program or activity included in the classes of actions listed in paragraph (c)(2) of this section, or any aspect or component thereof, if at any time in the design, review or approval of the activity it is determined that the project, program or activity, or aspect or component thereof, is subject to the control of A.I.D. and may have a significant effect on the environment.",
+        "extraordinary_circumstance_id": "ec-usaid-usaid-c3",
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "22 CFR 216.2(c)(3), last sentence",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "source_exclusion_id": "4d78a497-9ec1-5700-a659-2d9c13a3f66e"
+      },
+      {
+        "circumstance_text": "Notwithstanding paragraph (c)(2) of this section, the procedures set forth in § 216.3 shall apply to any project, program or activity included in the classes of actions listed in paragraph (c)(2) of this section, or any aspect or component thereof, if at any time in the design, review or approval of the activity it is determined that the project, program or activity, or aspect or component thereof, is subject to the control of A.I.D. and may have a significant effect on the environment.",
+        "extraordinary_circumstance_id": "ec-usaid-usaid-c3",
+        "references": [
+          {
+            "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+            "document_date": "1980-10-23",
+            "locator": "22 CFR 216.2(c)(3), last sentence",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+          }
+        ],
+        "source_exclusion_id": "6fcb4662-a951-53b5-a672-59607b057d12"
+      }
+    ]
+  },
+  "published": {
+    "current_as_of": "2026-12-01",
+    "last_updated": "1980-10-23",
+    "version": "as of 1980-10-23"
+  },
+  "references": [
+    {
+      "citation": "22 CFR part 216, Environmental Procedures (41 FR 26913, June 30, 1976; § 216.2 revised 45 FR 70244, Oct. 23, 1980)",
+      "document_date": "1980-10-23",
+      "role": "basis",
+      "source_kind": "regulation",
+      "url": "https://www.ecfr.gov/current/title-22/chapter-II/part-216"
+    }
+  ],
+  "schema_version": "1.2"
+}

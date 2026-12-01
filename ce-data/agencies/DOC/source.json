@@ -1,0 +1,568 @@
+{
+  "adopted_categorical_exclusions": [],
+  "agency": {
+    "abbreviation": "DOC",
+    "legal_reference": {
+      "citation": "Department Administrative Order 216-6, Implementing the National Environmental Policy Act (effective June 30, 2025)",
+      "url": "https://www.commerce.gov/opog/directives/DAO_216-6"
+    },
+    "name": "U.S. Department of Commerce"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "U.S. Department of Commerce categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "Minor renovations and additions to buildings, roads, airfields, grounds, equipment, and other facilities that do not result in a change in the functional use of the real property (e.g. realigning interior spaces of an existing building, adding a small storage shed to an existing building, retrofitting for energy conservation, or installing a small antenna on an already existing antenna tower that does not cause the total height to exceed 200 feet and where the FCC would not require an environmental assessment or environmental impact statement for the installation). This CE does not apply in instances where the project must be submitted to the National Capital Planning Commission (NCPC) for review and NCPC determines that it does not have an applicable Categorical Exclusion.",
+        "citation": "74 FR 33204, Department-Wide Categorical Exclusions, A-1",
+        "identity": {
+          "legacy_ids": [
+            "DOC---1-1"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "74 FR 33204 (National Environmental Policy Act- Categorical Exclusions)",
+            "document_date": "2009-07-10",
+            "locator": "74 FR 33204, 33205-33207, A-1",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2009/07/10/E9-16394/national-environmental-policy-act--categorical-exclusions"
+          }
+        ],
+        "source_exclusion_id": "fd3e821f-168c-5f51-aa49-ce3461dd710f",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "New construction upon or improvement of land where all of the following conditions are met:\n(a) The site is in a developed area and/or a previously disturbed site,\n(b) The structure and proposed use are compatible with applicable Federal, Tribal, State, and local planning and zoning standards and consistent with Federally approved State coastal management programs,\n(c) The proposed use will not substantially increase the number of motor vehicles at the facility or in the area,\n(d) The site and scale of construction or improvement are consistent with those of existing, adjacent, or nearby buildings, and\n(e) The construction or improvement will not result in uses that exceed existing support infrastructure capacities (roads, sewer, water, parking, etc.).\nThis CE does not apply where the project must be submitted to the National Capital Planning Commission (NCPC) for review and NCPC determines that it does not have an applicable Categorical Exclusion.",
+        "citation": "74 FR 33204, Department-Wide Categorical Exclusions, A-2",
+        "identity": {
+          "legacy_ids": [
+            "DOC---1-2"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "74 FR 33204 (National Environmental Policy Act- Categorical Exclusions)",
+            "document_date": "2009-07-10",
+            "locator": "74 FR 33204, 33205-33207, A-2",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2009/07/10/E9-16394/national-environmental-policy-act--categorical-exclusions"
+          }
+        ],
+        "source_exclusion_id": "39aaa9db-b7e7-5536-ae93-1828c8a8a6b6",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Software development, data analysis, or testing, including but not limited to computer modeling in existing facilities.",
+        "citation": "74 FR 33204, Department-Wide Categorical Exclusions, A-3",
+        "identity": {
+          "legacy_ids": [
+            "DOC---1-3"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "74 FR 33204 (National Environmental Policy Act- Categorical Exclusions)",
+            "document_date": "2009-07-10",
+            "locator": "74 FR 33204, 33205-33207, A-3",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2009/07/10/E9-16394/national-environmental-policy-act--categorical-exclusions"
+          }
+        ],
+        "source_exclusion_id": "f7d5455a-cdc9-54c3-bbc1-4189a92a7f84",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Siting/construction/operation of microwave/radio communication towers less than 200 feet in height without guy wires on previously disturbed ground.",
+        "citation": "74 FR 33204, Department-Wide Categorical Exclusions, A-4",
+        "identity": {
+          "legacy_ids": [
+            "DOC---1-4"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "74 FR 33204 (National Environmental Policy Act- Categorical Exclusions)",
+            "document_date": "2009-07-10",
+            "locator": "74 FR 33204, 33205-33207, A-4",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2009/07/10/E9-16394/national-environmental-policy-act--categorical-exclusions"
+          }
+        ],
+        "source_exclusion_id": "10b04dc6-c2b3-5838-9e20-b97b43288a68",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Retrofit/upgrade existing microwave/radio communication towers that do not require ground disturbance.",
+        "citation": "74 FR 33204, Department-Wide Categorical Exclusions, A-5",
+        "identity": {
+          "legacy_ids": [
+            "DOC---1-5"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "74 FR 33204 (National Environmental Policy Act- Categorical Exclusions)",
+            "document_date": "2009-07-10",
+            "locator": "74 FR 33204, 33205-33207, A-5",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2009/07/10/E9-16394/national-environmental-policy-act--categorical-exclusions"
+          }
+        ],
+        "source_exclusion_id": "0fad1aad-b4c0-5b46-a67c-e013030a3c94",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Adding fiber optic cable to transmission structures or burying fiber optic cable in existing transmission line rights-of-way.",
+        "citation": "74 FR 33204, Department-Wide Categorical Exclusions, A-6",
+        "identity": {
+          "legacy_ids": [
+            "DOC---1-6"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "74 FR 33204 (National Environmental Policy Act- Categorical Exclusions)",
+            "document_date": "2009-07-10",
+            "locator": "74 FR 33204, 33205-33207, A-6",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2009/07/10/E9-16394/national-environmental-policy-act--categorical-exclusions"
+          }
+        ],
+        "source_exclusion_id": "bab8264f-0e22-5967-990a-25b18cd184ae",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Acquisition, installation, operation, and removal of communications systems, data processing equipment, and similar electronic equipment.",
+        "citation": "74 FR 33204, Department-Wide Categorical Exclusions, A-7",
+        "identity": {
+          "legacy_ids": [
+            "DOC---1-7"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "74 FR 33204 (National Environmental Policy Act- Categorical Exclusions)",
+            "document_date": "2009-07-10",
+            "locator": "74 FR 33204, 33205-33207, A-7",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2009/07/10/E9-16394/national-environmental-policy-act--categorical-exclusions"
+          }
+        ],
+        "source_exclusion_id": "78f96bb7-7e4b-539b-a07f-c3ac5a3e1b08",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Planning activities and classroom-based training and classroom-based exercises using existing conference rooms and training facilities.",
+        "citation": "74 FR 33204, Department-Wide Categorical Exclusions, A-8",
+        "identity": {
+          "legacy_ids": [
+            "DOC---1-8"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "74 FR 33204 (National Environmental Policy Act- Categorical Exclusions)",
+            "document_date": "2009-07-10",
+            "locator": "74 FR 33204, 33205-33207, A-8",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2009/07/10/E9-16394/national-environmental-policy-act--categorical-exclusions"
+          }
+        ],
+        "source_exclusion_id": "85bd03d9-9cf0-504d-bd4e-582d88b0fe89",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Purchase of mobile and portable equipment and infrastructure which is stored in previously existing structures or facilities.",
+        "citation": "74 FR 33204, Department-Wide Categorical Exclusions, A-9",
+        "identity": {
+          "legacy_ids": [
+            "DOC---1-9"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "74 FR 33204 (National Environmental Policy Act- Categorical Exclusions)",
+            "document_date": "2009-07-10",
+            "locator": "74 FR 33204, 33205-33207, A-9",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2009/07/10/E9-16394/national-environmental-policy-act--categorical-exclusions"
+          }
+        ],
+        "source_exclusion_id": "f3a02b41-9c53-5409-89b1-996d9069e642",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Siting, construction (or modification), and operation of support buildings and support structures (including, but not limited to, trailers and prefabricated buildings) within or contiguous to an already developed area (where active utilities and currently used roads are readily accessible). This CE does not apply where the project must be submitted to the National Capital Planning Commission (NCPC) for review and NCPC determines that it does not have an applicable Categorical Exclusion.",
+        "citation": "74 FR 33204, Department-Wide Categorical Exclusions, A-10",
+        "identity": {
+          "legacy_ids": [
+            "DOC---1-10"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "74 FR 33204 (National Environmental Policy Act- Categorical Exclusions)",
+            "document_date": "2009-07-10",
+            "locator": "74 FR 33204, 33205-33207, A-10",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2009/07/10/E9-16394/national-environmental-policy-act--categorical-exclusions"
+          }
+        ],
+        "source_exclusion_id": "5f256abb-aed6-52e0-8209-6e71623a437a",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Personnel, fiscal, management, and administrative activities, such as recruiting, processing, paying, recordkeeping, resource management, budgeting, personnel actions, and travel.",
+        "citation": "74 FR 33204, Department-Wide Categorical Exclusions, A-11",
+        "identity": {
+          "legacy_ids": [
+            "DOC---1-11"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "74 FR 33204 (National Environmental Policy Act- Categorical Exclusions)",
+            "document_date": "2009-07-10",
+            "locator": "74 FR 33204, 33205-33207, A-11",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2009/07/10/E9-16394/national-environmental-policy-act--categorical-exclusions"
+          }
+        ],
+        "source_exclusion_id": "89f6cfe2-12cf-5457-afc2-36f36c357996",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [
+      {
+        "condition_id": "doc-condition-a8a5e279cb4e",
+        "condition_text": "The Department has developed Department-wide categorical exclusions (74 Fed. Reg. 33,204 (July 10, 2009)). All Operating Units may use the Department-wide categorical exclusions where appropriate to proposed actions.",
+        "references": [
+          {
+            "citation": "Department Administrative Order 216-6, Implementing the National Environmental Policy Act (effective June 30, 2025)",
+            "document_date": "2025-06-30",
+            "locator": "DAO 216-6, section 5.01",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.commerce.gov/opog/directives/DAO_216-6"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "fd3e821f-168c-5f51-aa49-ce3461dd710f"
+      },
+      {
+        "condition_id": "doc-condition-a8a5e279cb4e",
+        "condition_text": "The Department has developed Department-wide categorical exclusions (74 Fed. Reg. 33,204 (July 10, 2009)). All Operating Units may use the Department-wide categorical exclusions where appropriate to proposed actions.",
+        "references": [
+          {
+            "citation": "Department Administrative Order 216-6, Implementing the National Environmental Policy Act (effective June 30, 2025)",
+            "document_date": "2025-06-30",
+            "locator": "DAO 216-6, section 5.01",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.commerce.gov/opog/directives/DAO_216-6"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "39aaa9db-b7e7-5536-ae93-1828c8a8a6b6"
+      },
+      {
+        "condition_id": "doc-condition-a8a5e279cb4e",
+        "condition_text": "The Department has developed Department-wide categorical exclusions (74 Fed. Reg. 33,204 (July 10, 2009)). All Operating Units may use the Department-wide categorical exclusions where appropriate to proposed actions.",
+        "references": [
+          {
+            "citation": "Department Administrative Order 216-6, Implementing the National Environmental Policy Act (effective June 30, 2025)",
+            "document_date": "2025-06-30",
+            "locator": "DAO 216-6, section 5.01",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.commerce.gov/opog/directives/DAO_216-6"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "f7d5455a-cdc9-54c3-bbc1-4189a92a7f84"
+      },
+      {
+        "condition_id": "doc-condition-a8a5e279cb4e",
+        "condition_text": "The Department has developed Department-wide categorical exclusions (74 Fed. Reg. 33,204 (July 10, 2009)). All Operating Units may use the Department-wide categorical exclusions where appropriate to proposed actions.",
+        "references": [
+          {
+            "citation": "Department Administrative Order 216-6, Implementing the National Environmental Policy Act (effective June 30, 2025)",
+            "document_date": "2025-06-30",
+            "locator": "DAO 216-6, section 5.01",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.commerce.gov/opog/directives/DAO_216-6"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "10b04dc6-c2b3-5838-9e20-b97b43288a68"
+      },
+      {
+        "condition_id": "doc-condition-a8a5e279cb4e",
+        "condition_text": "The Department has developed Department-wide categorical exclusions (74 Fed. Reg. 33,204 (July 10, 2009)). All Operating Units may use the Department-wide categorical exclusions where appropriate to proposed actions.",
+        "references": [
+          {
+            "citation": "Department Administrative Order 216-6, Implementing the National Environmental Policy Act (effective June 30, 2025)",
+            "document_date": "2025-06-30",
+            "locator": "DAO 216-6, section 5.01",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.commerce.gov/opog/directives/DAO_216-6"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "0fad1aad-b4c0-5b46-a67c-e013030a3c94"
+      },
+      {
+        "condition_id": "doc-condition-a8a5e279cb4e",
+        "condition_text": "The Department has developed Department-wide categorical exclusions (74 Fed. Reg. 33,204 (July 10, 2009)). All Operating Units may use the Department-wide categorical exclusions where appropriate to proposed actions.",
+        "references": [
+          {
+            "citation": "Department Administrative Order 216-6, Implementing the National Environmental Policy Act (effective June 30, 2025)",
+            "document_date": "2025-06-30",
+            "locator": "DAO 216-6, section 5.01",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.commerce.gov/opog/directives/DAO_216-6"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "bab8264f-0e22-5967-990a-25b18cd184ae"
+      },
+      {
+        "condition_id": "doc-condition-a8a5e279cb4e",
+        "condition_text": "The Department has developed Department-wide categorical exclusions (74 Fed. Reg. 33,204 (July 10, 2009)). All Operating Units may use the Department-wide categorical exclusions where appropriate to proposed actions.",
+        "references": [
+          {
+            "citation": "Department Administrative Order 216-6, Implementing the National Environmental Policy Act (effective June 30, 2025)",
+            "document_date": "2025-06-30",
+            "locator": "DAO 216-6, section 5.01",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.commerce.gov/opog/directives/DAO_216-6"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "78f96bb7-7e4b-539b-a07f-c3ac5a3e1b08"
+      },
+      {
+        "condition_id": "doc-condition-a8a5e279cb4e",
+        "condition_text": "The Department has developed Department-wide categorical exclusions (74 Fed. Reg. 33,204 (July 10, 2009)). All Operating Units may use the Department-wide categorical exclusions where appropriate to proposed actions.",
+        "references": [
+          {
+            "citation": "Department Administrative Order 216-6, Implementing the National Environmental Policy Act (effective June 30, 2025)",
+            "document_date": "2025-06-30",
+            "locator": "DAO 216-6, section 5.01",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.commerce.gov/opog/directives/DAO_216-6"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "85bd03d9-9cf0-504d-bd4e-582d88b0fe89"
+      },
+      {
+        "condition_id": "doc-condition-a8a5e279cb4e",
+        "condition_text": "The Department has developed Department-wide categorical exclusions (74 Fed. Reg. 33,204 (July 10, 2009)). All Operating Units may use the Department-wide categorical exclusions where appropriate to proposed actions.",
+        "references": [
+          {
+            "citation": "Department Administrative Order 216-6, Implementing the National Environmental Policy Act (effective June 30, 2025)",
+            "document_date": "2025-06-30",
+            "locator": "DAO 216-6, section 5.01",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.commerce.gov/opog/directives/DAO_216-6"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "f3a02b41-9c53-5409-89b1-996d9069e642"
+      },
+      {
+        "condition_id": "doc-condition-a8a5e279cb4e",
+        "condition_text": "The Department has developed Department-wide categorical exclusions (74 Fed. Reg. 33,204 (July 10, 2009)). All Operating Units may use the Department-wide categorical exclusions where appropriate to proposed actions.",
+        "references": [
+          {
+            "citation": "Department Administrative Order 216-6, Implementing the National Environmental Policy Act (effective June 30, 2025)",
+            "document_date": "2025-06-30",
+            "locator": "DAO 216-6, section 5.01",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.commerce.gov/opog/directives/DAO_216-6"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "5f256abb-aed6-52e0-8209-6e71623a437a"
+      },
+      {
+        "condition_id": "doc-condition-a8a5e279cb4e",
+        "condition_text": "The Department has developed Department-wide categorical exclusions (74 Fed. Reg. 33,204 (July 10, 2009)). All Operating Units may use the Department-wide categorical exclusions where appropriate to proposed actions.",
+        "references": [
+          {
+            "citation": "Department Administrative Order 216-6, Implementing the National Environmental Policy Act (effective June 30, 2025)",
+            "document_date": "2025-06-30",
+            "locator": "DAO 216-6, section 5.01",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.commerce.gov/opog/directives/DAO_216-6"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "89f6cfe2-12cf-5457-afc2-36f36c357996"
+      }
+    ],
+    "exclusion_details": [
+      {
+        "display_title": "A-1",
+        "header": "74 FR 33204, Department-Wide Categorical Exclusions, A-1",
+        "intro_text": "Department-wide CE that every Commerce operating unit may use (DAO 216-6, section 5.01, effective June 30, 2025). The current DAO 216-6 has no extraordinary-circumstances list of its own; the operating unit applying the CE uses the list in its own NEPA procedures.",
+        "section_header": "Department-Wide Categorical Exclusions",
+        "section_header_id": "header-department-wide-categorical-exclusions",
+        "source_exclusion_id": "fd3e821f-168c-5f51-aa49-ce3461dd710f",
+        "source_url": "https://www.federalregister.gov/documents/2009/07/10/E9-16394/national-environmental-policy-act--categorical-exclusions"
+      },
+      {
+        "display_title": "A-2",
+        "header": "74 FR 33204, Department-Wide Categorical Exclusions, A-2",
+        "intro_text": "Department-wide CE that every Commerce operating unit may use (DAO 216-6, section 5.01, effective June 30, 2025). The current DAO 216-6 has no extraordinary-circumstances list of its own; the operating unit applying the CE uses the list in its own NEPA procedures.",
+        "section_header": "Department-Wide Categorical Exclusions",
+        "section_header_id": "header-department-wide-categorical-exclusions",
+        "source_exclusion_id": "39aaa9db-b7e7-5536-ae93-1828c8a8a6b6",
+        "source_url": "https://www.federalregister.gov/documents/2009/07/10/E9-16394/national-environmental-policy-act--categorical-exclusions"
+      },
+      {
+        "display_title": "A-3",
+        "header": "74 FR 33204, Department-Wide Categorical Exclusions, A-3",
+        "intro_text": "Department-wide CE that every Commerce operating unit may use (DAO 216-6, section 5.01, effective June 30, 2025). The current DAO 216-6 has no extraordinary-circumstances list of its own; the operating unit applying the CE uses the list in its own NEPA procedures.",
+        "section_header": "Department-Wide Categorical Exclusions",
+        "section_header_id": "header-department-wide-categorical-exclusions",
+        "source_exclusion_id": "f7d5455a-cdc9-54c3-bbc1-4189a92a7f84",
+        "source_url": "https://www.federalregister.gov/documents/2009/07/10/E9-16394/national-environmental-policy-act--categorical-exclusions"
+      },
+      {
+        "display_title": "A-4",
+        "header": "74 FR 33204, Department-Wide Categorical Exclusions, A-4",
+        "intro_text": "Department-wide CE that every Commerce operating unit may use (DAO 216-6, section 5.01, effective June 30, 2025). The current DAO 216-6 has no extraordinary-circumstances list of its own; the operating unit applying the CE uses the list in its own NEPA procedures.",
+        "section_header": "Department-Wide Categorical Exclusions",
+        "section_header_id": "header-department-wide-categorical-exclusions",
+        "source_exclusion_id": "10b04dc6-c2b3-5838-9e20-b97b43288a68",
+        "source_url": "https://www.federalregister.gov/documents/2009/07/10/E9-16394/national-environmental-policy-act--categorical-exclusions"
+      },
+      {
+        "display_title": "A-5",
+        "header": "74 FR 33204, Department-Wide Categorical Exclusions, A-5",
+        "intro_text": "Department-wide CE that every Commerce operating unit may use (DAO 216-6, section 5.01, effective June 30, 2025). The current DAO 216-6 has no extraordinary-circumstances list of its own; the operating unit applying the CE uses the list in its own NEPA procedures.",
+        "section_header": "Department-Wide Categorical Exclusions",
+        "section_header_id": "header-department-wide-categorical-exclusions",
+        "source_exclusion_id": "0fad1aad-b4c0-5b46-a67c-e013030a3c94",
+        "source_url": "https://www.federalregister.gov/documents/2009/07/10/E9-16394/national-environmental-policy-act--categorical-exclusions"
+      },
+      {
+        "display_title": "A-6",
+        "header": "74 FR 33204, Department-Wide Categorical Exclusions, A-6",
+        "intro_text": "Department-wide CE that every Commerce operating unit may use (DAO 216-6, section 5.01, effective June 30, 2025). The current DAO 216-6 has no extraordinary-circumstances list of its own; the operating unit applying the CE uses the list in its own NEPA procedures.",
+        "section_header": "Department-Wide Categorical Exclusions",
+        "section_header_id": "header-department-wide-categorical-exclusions",
+        "source_exclusion_id": "bab8264f-0e22-5967-990a-25b18cd184ae",
+        "source_url": "https://www.federalregister.gov/documents/2009/07/10/E9-16394/national-environmental-policy-act--categorical-exclusions"
+      },
+      {
+        "display_title": "A-7",
+        "header": "74 FR 33204, Department-Wide Categorical Exclusions, A-7",
+        "intro_text": "Department-wide CE that every Commerce operating unit may use (DAO 216-6, section 5.01, effective June 30, 2025). The current DAO 216-6 has no extraordinary-circumstances list of its own; the operating unit applying the CE uses the list in its own NEPA procedures.",
+        "section_header": "Department-Wide Categorical Exclusions",
+        "section_header_id": "header-department-wide-categorical-exclusions",
+        "source_exclusion_id": "78f96bb7-7e4b-539b-a07f-c3ac5a3e1b08",
+        "source_url": "https://www.federalregister.gov/documents/2009/07/10/E9-16394/national-environmental-policy-act--categorical-exclusions"
+      },
+      {
+        "display_title": "A-8",
+        "header": "74 FR 33204, Department-Wide Categorical Exclusions, A-8",
+        "intro_text": "Department-wide CE that every Commerce operating unit may use (DAO 216-6, section 5.01, effective June 30, 2025). The current DAO 216-6 has no extraordinary-circumstances list of its own; the operating unit applying the CE uses the list in its own NEPA procedures.",
+        "section_header": "Department-Wide Categorical Exclusions",
+        "section_header_id": "header-department-wide-categorical-exclusions",
+        "source_exclusion_id": "85bd03d9-9cf0-504d-bd4e-582d88b0fe89",
+        "source_url": "https://www.federalregister.gov/documents/2009/07/10/E9-16394/national-environmental-policy-act--categorical-exclusions"
+      },
+      {
+        "display_title": "A-9",
+        "header": "74 FR 33204, Department-Wide Categorical Exclusions, A-9",
+        "intro_text": "Department-wide CE that every Commerce operating unit may use (DAO 216-6, section 5.01, effective June 30, 2025). The current DAO 216-6 has no extraordinary-circumstances list of its own; the operating unit applying the CE uses the list in its own NEPA procedures.",
+        "section_header": "Department-Wide Categorical Exclusions",
+        "section_header_id": "header-department-wide-categorical-exclusions",
+        "source_exclusion_id": "f3a02b41-9c53-5409-89b1-996d9069e642",
+        "source_url": "https://www.federalregister.gov/documents/2009/07/10/E9-16394/national-environmental-policy-act--categorical-exclusions"
+      },
+      {
+        "display_title": "A-10",
+        "header": "74 FR 33204, Department-Wide Categorical Exclusions, A-10",
+        "intro_text": "Department-wide CE that every Commerce operating unit may use (DAO 216-6, section 5.01, effective June 30, 2025). The current DAO 216-6 has no extraordinary-circumstances list of its own; the operating unit applying the CE uses the list in its own NEPA procedures.",
+        "section_header": "Department-Wide Categorical Exclusions",
+        "section_header_id": "header-department-wide-categorical-exclusions",
+        "source_exclusion_id": "5f256abb-aed6-52e0-8209-6e71623a437a",
+        "source_url": "https://www.federalregister.gov/documents/2009/07/10/E9-16394/national-environmental-policy-act--categorical-exclusions"
+      },
+      {
+        "display_title": "A-11",
+        "header": "74 FR 33204, Department-Wide Categorical Exclusions, A-11",
+        "intro_text": "Department-wide CE that every Commerce operating unit may use (DAO 216-6, section 5.01, effective June 30, 2025). The current DAO 216-6 has no extraordinary-circumstances list of its own; the operating unit applying the CE uses the list in its own NEPA procedures.",
+        "section_header": "Department-Wide Categorical Exclusions",
+        "section_header_id": "header-department-wide-categorical-exclusions",
+        "source_exclusion_id": "89f6cfe2-12cf-5457-afc2-36f36c357996",
+        "source_url": "https://www.federalregister.gov/documents/2009/07/10/E9-16394/national-environmental-policy-act--categorical-exclusions"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": []
+  },
+  "published": {
+    "current_as_of": "2026-12-01",
+    "last_updated": "2009-07-10",
+    "version": "as of 2009-07-10"
+  },
+  "references": [
+    {
+      "citation": "74 FR 33204 (National Environmental Policy Act- Categorical Exclusions)",
+      "document_date": "2009-07-10",
+      "role": "basis",
+      "source_kind": "implementing_procedures",
+      "url": "https://www.federalregister.gov/documents/2009/07/10/E9-16394/national-environmental-policy-act--categorical-exclusions"
+    }
+  ],
+  "schema_version": "1.2"
+}

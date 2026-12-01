@@ -1,0 +1,1957 @@
+{
+  "adopted_categorical_exclusions": [],
+  "agency": {
+    "abbreviation": "USPS",
+    "legal_reference": {
+      "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+      "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+    },
+    "name": "United States Postal Service"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "United States Postal Service categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "Minor reassignment of motor vehicles and purchase or deployment of motor vehicles to new locations that do not have significant adverse impacts to traffic safety, congestion or air quality.",
+        "citation": "39 CFR part 775, appendix B, B1(a)",
+        "identity": {
+          "legacy_ids": [
+            "USPS---1-11"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "Appendix B to part 775, B1(a)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "source_exclusion_id": "a07b5c87-9c7c-50bc-b9ba-7e2e4e39c3cb",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Procurement, installation, operation, removal or disposal of communication systems, computers, data processing equipment, and electrical equipment.",
+        "citation": "39 CFR part 775, appendix B, B1(b)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "Appendix B to part 775, B1(b)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "source_exclusion_id": "9a058c03-d00a-5015-abcf-5c85e2b2b3b9",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Postal facility function changes, unless the proposed action is listed as requiring an environmental assessment (EA) in the Postal Service's procedures implementing the National Environmental Policy Act (NEPA).",
+        "citation": "39 CFR part 775, appendix B, B1(c)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "Appendix B to part 775, B1(c)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "source_exclusion_id": "ea574f7c-2455-5548-a7dd-afb54317ba3a",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Closure or consolidation of post offices under 39 U.S.C. 404(d).",
+        "citation": "39 CFR part 775, appendix B, B1(d)",
+        "identity": {
+          "legacy_ids": [
+            "USPS---1-15"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "Appendix B to part 775, B1(d)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "source_exclusion_id": "a7f8eee2-b222-5c0c-ab25-64d034f2d714",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Actions which have an insignificant effect upon the environment as established in a previously written EA and Finding of No Significant Impact (FONSI) or Environmental Impact Statement (EIS). Such repetitive actions shall be considered “reference actions” and a record of all decisions concerning these “reference actions” shall be maintained by the Chief Environmental Officer or designee. The proposed action must be essentially the same in context and the same or less in intensity or create fewer impacts than the “reference action” previously studied under an EA or EIS in order to qualify for this exclusion.",
+        "citation": "39 CFR part 775, appendix B, B1(e)",
+        "identity": {
+          "legacy_ids": [
+            "USPS---1-17"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "Appendix B to part 775, B1(e)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "source_exclusion_id": "63a67d1b-09cb-5a6b-b3e8-bb195c64b6c8",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Procurement and/or fuel conversion of vehicles, whether owned or leased, where the vehicles being procured or converted have both: (i) comparable or improved relative fuel efficiency and (ii) comparable or lower relative air emissions, as compared with the vehicles they are replacing in use or service, whether due to vehicle replacement, route growth or change in business needs.",
+        "citation": "39 CFR part 775, appendix B, B1(f)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "Appendix B to part 775, B1(f)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "source_exclusion_id": "96d6303d-c221-517c-9292-87337d299265",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Processing network actions necessary to improve performance and achieve operational efficiencies, including service standard changes and route optimization, that do not significantly adversely impact traffic safety, congestion or air quality.",
+        "citation": "39 CFR part 775, appendix B, B1(g)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "Appendix B to part 775, B1(g)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "source_exclusion_id": "c4ab30b6-320b-521f-a349-d71c09e5fccd",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Any cleanup, remediation or removal action conducted under the provisions of the Comprehensive Environmental Response Compensation and Liability Act (CERCLA) or the Resource Conservation and Recovery Act (RCRA), any asbestos abatement actions regulated under the provisions of the Occupational Safety and Health Act (OSHA), or the Clean Air Act or any PCB transformer replacement or any lead based paint abatement actions regulated under the provisions of the Toxic Substances Control Act (TSCA), OSHA or RCRA.",
+        "citation": "39 CFR part 775, appendix B, B2(a)",
+        "identity": {
+          "legacy_ids": [
+            "USPS---2-19"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "Appendix B to part 775, B2(a)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "source_exclusion_id": "187af4f4-219d-5293-bd07-4d0adbe6e234",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Testing associated with environmental cleanups or site investigations.",
+        "citation": "39 CFR part 775, appendix B, B2(b)",
+        "identity": {
+          "legacy_ids": [
+            "USPS---2-20"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "Appendix B to part 775, B2(b)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "source_exclusion_id": "b2e8bd41-b435-5fdf-9975-dcb6fa0ba848",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Siting, construction or operation of temporary support buildings or support structures.",
+        "citation": "39 CFR part 775, appendix B, B3(a)",
+        "identity": {
+          "legacy_ids": [
+            "USPS---3-21"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "Appendix B to part 775, B3(a)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "source_exclusion_id": "337d0b87-4cfa-5d5b-b021-3a3cd084f2eb",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Routine maintenance and minor activities, such as fencing, that occur in floodplains or state and local wetlands or pursuant to the nationwide, regional or general permitting process of the US Army Corps of Engineers.",
+        "citation": "39 CFR part 775, appendix B, B3(b)",
+        "identity": {
+          "legacy_ids": [
+            "USPS---3-22"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "Appendix B to part 775, B3(b)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "source_exclusion_id": "87ffd117-06db-5bed-9c84-e8c56d9361c5",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Routine actions normally conducted to protect and maintain properties and which do not alter the configuration of the building.",
+        "citation": "39 CFR part 775, appendix B, B3(c)",
+        "identity": {
+          "legacy_ids": [
+            "USPS---3-23"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "Appendix B to part 775, B3(c)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "source_exclusion_id": "36f23f6c-c6a8-58da-82b0-8d78e2b4b17d",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Changes in configuration of buildings required to promote handicapped accessibility pursuant to the Architectural Barriers Act.",
+        "citation": "39 CFR part 775, appendix B, B3(d)",
+        "identity": {
+          "legacy_ids": [
+            "USPS---3-24"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "Appendix B to part 775, B3(d)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "source_exclusion_id": "d6b0cc85-0f22-5393-80f9-a47ce9494888",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Repair to, or replacement in kind or equivalent of building equipment or components (e.g., electrical distribution, HVAC systems, doors, windows, roofs, etc.).",
+        "citation": "39 CFR part 775, appendix B, B3(e)",
+        "identity": {
+          "legacy_ids": [
+            "USPS---3-25"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "Appendix B to part 775, B3(e)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "source_exclusion_id": "55444edd-c3b2-5a12-b41e-e7d30f8c9c49",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Internal modifications or improvements to structure, or buildings to accommodate mail processing, computer, communication or other similar types of equipment or other actions which do not involve modification to the external walls of the facility.",
+        "citation": "39 CFR part 775, appendix B, B3(f)",
+        "identity": {
+          "legacy_ids": [
+            "USPS---3-26"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "Appendix B to part 775, B3(f)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "source_exclusion_id": "8ddcd239-ea72-5530-90d7-e62167c1eafe",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Joint development and/or joint use projects that only involve internal modifications to an existing facility.",
+        "citation": "39 CFR part 775, appendix B, B3(g)",
+        "identity": {
+          "legacy_ids": [
+            "USPS---3-27"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "Appendix B to part 775, B3(g)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "source_exclusion_id": "73f0cb32-853b-577f-b5fe-640ed9fa0225",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Noise abatement measures, such as construction of noise barriers and installation of noise control materials.",
+        "citation": "39 CFR part 775, appendix B, B3(h)",
+        "identity": {
+          "legacy_ids": [
+            "USPS---3-28"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "Appendix B to part 775, B3(h)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "source_exclusion_id": "6e871318-4434-59ff-bdeb-caa1cc3ea452",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Actions which require concurrence or approval of another Federal agency where the action is a categorical exclusion under the NEPA regulations of that Federal agency.",
+        "citation": "39 CFR part 775, appendix B, B3(i)",
+        "identity": {
+          "legacy_ids": [
+            "USPS---3-29"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "Appendix B to part 775, B3(i)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "source_exclusion_id": "783a5b18-6b87-592a-bd5c-76bdb74f26b5",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Obtaining, granting, disposing, or changing of easements, licenses and permits, rights-of-way and similar interests.",
+        "citation": "39 CFR part 775, appendix B, B4(a)",
+        "identity": {
+          "legacy_ids": [
+            "USPS---4-30"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "Appendix B to part 775, B4(a)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "source_exclusion_id": "2a46ae04-a94c-51d9-9d6a-aa35fb84512c",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Extension, renewal, renegotiation, or termination of existing lease agreements.",
+        "citation": "39 CFR part 775, appendix B, B4(b)",
+        "identity": {
+          "legacy_ids": [
+            "USPS---4-31"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "Appendix B to part 775, B4(b)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "source_exclusion_id": "8cb39194-90f7-5d0a-aab2-12b5fbd28461",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Purchase of Postal Service occupied leased property where the planned postal uses do not differ significantly from the past uses of the site.",
+        "citation": "39 CFR part 775, appendix B, B4(c)",
+        "identity": {
+          "legacy_ids": [
+            "USPS---4-32"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "Appendix B to part 775, B4(c)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "source_exclusion_id": "a3b0aa06-e610-592f-9ce7-0154e528e435",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Acquisition or disposal of existing facilities and real property where the planned uses do not differ significantly from past uses of the site.",
+        "citation": "39 CFR part 775, appendix B, B4(d)",
+        "identity": {
+          "legacy_ids": [
+            "USPS---4-33"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "Appendix B to part 775, B4(d)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "source_exclusion_id": "a6c3961e-129b-5349-a58f-f7fcd51f9f0b",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Disposal through sale or outlease of unimproved real property.",
+        "citation": "39 CFR part 775, appendix B, B4(e)",
+        "identity": {
+          "legacy_ids": [
+            "USPS---4-35"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "Appendix B to part 775, B4(e)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "source_exclusion_id": "a7d34b53-4e84-56a5-af12-88f982104ca5",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Disposal through sale, outlease, transfer or exchange of real property to other Federal or State agencies.",
+        "citation": "39 CFR part 775, appendix B, B4(f)",
+        "identity": {
+          "legacy_ids": [
+            "USPS---4-36"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "Appendix B to part 775, B4(f)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "source_exclusion_id": "bd850697-8b38-5f99-80b5-12be36337fd3",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Disposal or acquisition, whether through sale, lease, outlease, transfer or exchange, of properties where the size, area, topography, and zoning are similar to existing surrounding properties and/or where current, planned or reasonably anticipated uses are or would be similar to current surrounding uses (e.g., commercial store in a commercial strip, warehouse in an urban complex, office building in downtown area, or parking lot in an urban area).",
+        "citation": "39 CFR part 775, appendix B, B4(g)",
+        "identity": {
+          "legacy_ids": [
+            "USPS---4-37"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "Appendix B to part 775, B4(g)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "source_exclusion_id": "8fa410c2-1aea-52d2-ba38-d03e513357ac",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Acquisition of real property not connected to specific facility plans or when necessary to protect the interests of the Postal Service in advance of final project approval. This categorical exclusion only applies to the acquisition. Any subsequent use of the site for a facility project must be considered under this part.",
+        "citation": "39 CFR part 775, appendix B, B4(h)",
+        "identity": {
+          "legacy_ids": [
+            "USPS---4-34"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "Appendix B to part 775, B4(h)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "source_exclusion_id": "86b68873-6895-5c48-adaa-5c505d76131e",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Acquisition and disposal through sale, lease, transfer, reservation or exchange of real property for nature and habitat preservation, conservation, a park or wildlife management.",
+        "citation": "39 CFR part 775, appendix B, B4(i)",
+        "identity": {
+          "legacy_ids": [
+            "USPS---4-38"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "Appendix B to part 775, B4(i)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "source_exclusion_id": "66723a63-edc3-5fe4-aaa7-6849782f5f30",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "New construction of Postal Service owned or leased, or joint development and joint use projects, of any facility unless the proposed action is listed as requiring an EA in the Postal Service's NEPA procedures.",
+        "citation": "39 CFR part 775, appendix B, B4(j)",
+        "identity": {
+          "legacy_ids": [
+            "USPS---4-39"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "Appendix B to part 775, B4(j)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "source_exclusion_id": "87b9092e-21a3-5985-83f2-be149f00a8d0",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Expansion or improvement of an existing facility where the expansion is within the boundaries of the site or occurs in a previously developed area unless the proposed action is listed as requiring an EA in the Postal Service's NEPA procedures.",
+        "citation": "39 CFR part 775, appendix B, B4(k)",
+        "identity": {
+          "legacy_ids": [
+            "USPS---4-40"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "Appendix B to part 775, B4(k)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "source_exclusion_id": "c2c67e7b-4a5c-5771-a6d6-ecfcf7136a2d",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Construction and disturbance pursuant to a nationwide, regional or general permit issued by the US Army Corps of Engineers.",
+        "citation": "39 CFR part 775, appendix B, B4(l)",
+        "identity": {
+          "legacy_ids": [
+            "USPS---4-41"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "Appendix B to part 775, B4(l)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "source_exclusion_id": "7a7b82e3-7584-56c1-b198-df609aca1095",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Any activity in floodplains being regulated pursuant to part 776 of this chapter and is not listed as requiring an EA in the Postal Service's NEPA procedures.",
+        "citation": "39 CFR part 775, appendix B, B4(m)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "Appendix B to part 775, B4(m)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "source_exclusion_id": "5db7f80c-8936-5d53-b958-ffea99573795",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [
+      {
+        "condition_id": "usps-condition-b323e8d9de1e",
+        "condition_text": "The Postal Service will document in a Record of Environmental Consideration (REC) its evaluation of the applicability of one or more categorical exclusions listed in appendix B to this part for actions that may have extraordinary circumstances.",
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "39 CFR 775.4(e)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "a07b5c87-9c7c-50bc-b9ba-7e2e4e39c3cb"
+      },
+      {
+        "condition_id": "usps-condition-5c4e65bc1e15",
+        "condition_text": "Some of the categorical exclusions listed in appendix B cover actions for which there are no reasonable expectations of any changes in use or other changes that could cause an environmental impact and/or have little or no potential for extraordinary circumstances. These are designated with an asterisk (*) in appendix B. When using a categorical exclusion for these actions, the Postal Service may prepare a simple written record (which may already be included in documentation prepared during the course of normal project development) that a specific categorical exclusion was determined to apply to a proposed action.",
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "39 CFR 775.4(e)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "9a058c03-d00a-5015-abcf-5c85e2b2b3b9"
+      },
+      {
+        "condition_id": "usps-condition-b323e8d9de1e",
+        "condition_text": "The Postal Service will document in a Record of Environmental Consideration (REC) its evaluation of the applicability of one or more categorical exclusions listed in appendix B to this part for actions that may have extraordinary circumstances.",
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "39 CFR 775.4(e)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "ea574f7c-2455-5548-a7dd-afb54317ba3a"
+      },
+      {
+        "condition_id": "usps-condition-b323e8d9de1e",
+        "condition_text": "The Postal Service will document in a Record of Environmental Consideration (REC) its evaluation of the applicability of one or more categorical exclusions listed in appendix B to this part for actions that may have extraordinary circumstances.",
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "39 CFR 775.4(e)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "a7f8eee2-b222-5c0c-ab25-64d034f2d714"
+      },
+      {
+        "condition_id": "usps-condition-b323e8d9de1e",
+        "condition_text": "The Postal Service will document in a Record of Environmental Consideration (REC) its evaluation of the applicability of one or more categorical exclusions listed in appendix B to this part for actions that may have extraordinary circumstances.",
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "39 CFR 775.4(e)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "63a67d1b-09cb-5a6b-b3e8-bb195c64b6c8"
+      },
+      {
+        "condition_id": "usps-condition-b323e8d9de1e",
+        "condition_text": "The Postal Service will document in a Record of Environmental Consideration (REC) its evaluation of the applicability of one or more categorical exclusions listed in appendix B to this part for actions that may have extraordinary circumstances.",
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "39 CFR 775.4(e)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "96d6303d-c221-517c-9292-87337d299265"
+      },
+      {
+        "condition_id": "usps-condition-b323e8d9de1e",
+        "condition_text": "The Postal Service will document in a Record of Environmental Consideration (REC) its evaluation of the applicability of one or more categorical exclusions listed in appendix B to this part for actions that may have extraordinary circumstances.",
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "39 CFR 775.4(e)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "c4ab30b6-320b-521f-a349-d71c09e5fccd"
+      },
+      {
+        "condition_id": "usps-condition-5c4e65bc1e15",
+        "condition_text": "Some of the categorical exclusions listed in appendix B cover actions for which there are no reasonable expectations of any changes in use or other changes that could cause an environmental impact and/or have little or no potential for extraordinary circumstances. These are designated with an asterisk (*) in appendix B. When using a categorical exclusion for these actions, the Postal Service may prepare a simple written record (which may already be included in documentation prepared during the course of normal project development) that a specific categorical exclusion was determined to apply to a proposed action.",
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "39 CFR 775.4(e)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "187af4f4-219d-5293-bd07-4d0adbe6e234"
+      },
+      {
+        "condition_id": "usps-condition-5c4e65bc1e15",
+        "condition_text": "Some of the categorical exclusions listed in appendix B cover actions for which there are no reasonable expectations of any changes in use or other changes that could cause an environmental impact and/or have little or no potential for extraordinary circumstances. These are designated with an asterisk (*) in appendix B. When using a categorical exclusion for these actions, the Postal Service may prepare a simple written record (which may already be included in documentation prepared during the course of normal project development) that a specific categorical exclusion was determined to apply to a proposed action.",
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "39 CFR 775.4(e)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "b2e8bd41-b435-5fdf-9975-dcb6fa0ba848"
+      },
+      {
+        "condition_id": "usps-condition-b323e8d9de1e",
+        "condition_text": "The Postal Service will document in a Record of Environmental Consideration (REC) its evaluation of the applicability of one or more categorical exclusions listed in appendix B to this part for actions that may have extraordinary circumstances.",
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "39 CFR 775.4(e)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "337d0b87-4cfa-5d5b-b021-3a3cd084f2eb"
+      },
+      {
+        "condition_id": "usps-condition-5c4e65bc1e15",
+        "condition_text": "Some of the categorical exclusions listed in appendix B cover actions for which there are no reasonable expectations of any changes in use or other changes that could cause an environmental impact and/or have little or no potential for extraordinary circumstances. These are designated with an asterisk (*) in appendix B. When using a categorical exclusion for these actions, the Postal Service may prepare a simple written record (which may already be included in documentation prepared during the course of normal project development) that a specific categorical exclusion was determined to apply to a proposed action.",
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "39 CFR 775.4(e)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "87ffd117-06db-5bed-9c84-e8c56d9361c5"
+      },
+      {
+        "condition_id": "usps-condition-5c4e65bc1e15",
+        "condition_text": "Some of the categorical exclusions listed in appendix B cover actions for which there are no reasonable expectations of any changes in use or other changes that could cause an environmental impact and/or have little or no potential for extraordinary circumstances. These are designated with an asterisk (*) in appendix B. When using a categorical exclusion for these actions, the Postal Service may prepare a simple written record (which may already be included in documentation prepared during the course of normal project development) that a specific categorical exclusion was determined to apply to a proposed action.",
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "39 CFR 775.4(e)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "36f23f6c-c6a8-58da-82b0-8d78e2b4b17d"
+      },
+      {
+        "condition_id": "usps-condition-5c4e65bc1e15",
+        "condition_text": "Some of the categorical exclusions listed in appendix B cover actions for which there are no reasonable expectations of any changes in use or other changes that could cause an environmental impact and/or have little or no potential for extraordinary circumstances. These are designated with an asterisk (*) in appendix B. When using a categorical exclusion for these actions, the Postal Service may prepare a simple written record (which may already be included in documentation prepared during the course of normal project development) that a specific categorical exclusion was determined to apply to a proposed action.",
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "39 CFR 775.4(e)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "d6b0cc85-0f22-5393-80f9-a47ce9494888"
+      },
+      {
+        "condition_id": "usps-condition-5c4e65bc1e15",
+        "condition_text": "Some of the categorical exclusions listed in appendix B cover actions for which there are no reasonable expectations of any changes in use or other changes that could cause an environmental impact and/or have little or no potential for extraordinary circumstances. These are designated with an asterisk (*) in appendix B. When using a categorical exclusion for these actions, the Postal Service may prepare a simple written record (which may already be included in documentation prepared during the course of normal project development) that a specific categorical exclusion was determined to apply to a proposed action.",
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "39 CFR 775.4(e)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "55444edd-c3b2-5a12-b41e-e7d30f8c9c49"
+      },
+      {
+        "condition_id": "usps-condition-5c4e65bc1e15",
+        "condition_text": "Some of the categorical exclusions listed in appendix B cover actions for which there are no reasonable expectations of any changes in use or other changes that could cause an environmental impact and/or have little or no potential for extraordinary circumstances. These are designated with an asterisk (*) in appendix B. When using a categorical exclusion for these actions, the Postal Service may prepare a simple written record (which may already be included in documentation prepared during the course of normal project development) that a specific categorical exclusion was determined to apply to a proposed action.",
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "39 CFR 775.4(e)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "8ddcd239-ea72-5530-90d7-e62167c1eafe"
+      },
+      {
+        "condition_id": "usps-condition-b323e8d9de1e",
+        "condition_text": "The Postal Service will document in a Record of Environmental Consideration (REC) its evaluation of the applicability of one or more categorical exclusions listed in appendix B to this part for actions that may have extraordinary circumstances.",
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "39 CFR 775.4(e)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "73f0cb32-853b-577f-b5fe-640ed9fa0225"
+      },
+      {
+        "condition_id": "usps-condition-b323e8d9de1e",
+        "condition_text": "The Postal Service will document in a Record of Environmental Consideration (REC) its evaluation of the applicability of one or more categorical exclusions listed in appendix B to this part for actions that may have extraordinary circumstances.",
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "39 CFR 775.4(e)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "6e871318-4434-59ff-bdeb-caa1cc3ea452"
+      },
+      {
+        "condition_id": "usps-condition-b323e8d9de1e",
+        "condition_text": "The Postal Service will document in a Record of Environmental Consideration (REC) its evaluation of the applicability of one or more categorical exclusions listed in appendix B to this part for actions that may have extraordinary circumstances.",
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "39 CFR 775.4(e)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "783a5b18-6b87-592a-bd5c-76bdb74f26b5"
+      },
+      {
+        "condition_id": "usps-condition-b323e8d9de1e",
+        "condition_text": "The Postal Service will document in a Record of Environmental Consideration (REC) its evaluation of the applicability of one or more categorical exclusions listed in appendix B to this part for actions that may have extraordinary circumstances.",
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "39 CFR 775.4(e)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "2a46ae04-a94c-51d9-9d6a-aa35fb84512c"
+      },
+      {
+        "condition_id": "usps-condition-5c4e65bc1e15",
+        "condition_text": "Some of the categorical exclusions listed in appendix B cover actions for which there are no reasonable expectations of any changes in use or other changes that could cause an environmental impact and/or have little or no potential for extraordinary circumstances. These are designated with an asterisk (*) in appendix B. When using a categorical exclusion for these actions, the Postal Service may prepare a simple written record (which may already be included in documentation prepared during the course of normal project development) that a specific categorical exclusion was determined to apply to a proposed action.",
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "39 CFR 775.4(e)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "8cb39194-90f7-5d0a-aab2-12b5fbd28461"
+      },
+      {
+        "condition_id": "usps-condition-b323e8d9de1e",
+        "condition_text": "The Postal Service will document in a Record of Environmental Consideration (REC) its evaluation of the applicability of one or more categorical exclusions listed in appendix B to this part for actions that may have extraordinary circumstances.",
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "39 CFR 775.4(e)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "a3b0aa06-e610-592f-9ce7-0154e528e435"
+      },
+      {
+        "condition_id": "usps-condition-b323e8d9de1e",
+        "condition_text": "The Postal Service will document in a Record of Environmental Consideration (REC) its evaluation of the applicability of one or more categorical exclusions listed in appendix B to this part for actions that may have extraordinary circumstances.",
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "39 CFR 775.4(e)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "a6c3961e-129b-5349-a58f-f7fcd51f9f0b"
+      },
+      {
+        "condition_id": "usps-condition-b323e8d9de1e",
+        "condition_text": "The Postal Service will document in a Record of Environmental Consideration (REC) its evaluation of the applicability of one or more categorical exclusions listed in appendix B to this part for actions that may have extraordinary circumstances.",
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "39 CFR 775.4(e)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "a7d34b53-4e84-56a5-af12-88f982104ca5"
+      },
+      {
+        "condition_id": "usps-condition-b323e8d9de1e",
+        "condition_text": "The Postal Service will document in a Record of Environmental Consideration (REC) its evaluation of the applicability of one or more categorical exclusions listed in appendix B to this part for actions that may have extraordinary circumstances.",
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "39 CFR 775.4(e)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "bd850697-8b38-5f99-80b5-12be36337fd3"
+      },
+      {
+        "condition_id": "usps-condition-b323e8d9de1e",
+        "condition_text": "The Postal Service will document in a Record of Environmental Consideration (REC) its evaluation of the applicability of one or more categorical exclusions listed in appendix B to this part for actions that may have extraordinary circumstances.",
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "39 CFR 775.4(e)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "8fa410c2-1aea-52d2-ba38-d03e513357ac"
+      },
+      {
+        "condition_id": "usps-condition-b323e8d9de1e",
+        "condition_text": "The Postal Service will document in a Record of Environmental Consideration (REC) its evaluation of the applicability of one or more categorical exclusions listed in appendix B to this part for actions that may have extraordinary circumstances.",
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "39 CFR 775.4(e)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "86b68873-6895-5c48-adaa-5c505d76131e"
+      },
+      {
+        "condition_id": "usps-condition-b323e8d9de1e",
+        "condition_text": "The Postal Service will document in a Record of Environmental Consideration (REC) its evaluation of the applicability of one or more categorical exclusions listed in appendix B to this part for actions that may have extraordinary circumstances.",
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "39 CFR 775.4(e)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "66723a63-edc3-5fe4-aaa7-6849782f5f30"
+      },
+      {
+        "condition_id": "usps-condition-b323e8d9de1e",
+        "condition_text": "The Postal Service will document in a Record of Environmental Consideration (REC) its evaluation of the applicability of one or more categorical exclusions listed in appendix B to this part for actions that may have extraordinary circumstances.",
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "39 CFR 775.4(e)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "87b9092e-21a3-5985-83f2-be149f00a8d0"
+      },
+      {
+        "condition_id": "usps-condition-b323e8d9de1e",
+        "condition_text": "The Postal Service will document in a Record of Environmental Consideration (REC) its evaluation of the applicability of one or more categorical exclusions listed in appendix B to this part for actions that may have extraordinary circumstances.",
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "39 CFR 775.4(e)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "c2c67e7b-4a5c-5771-a6d6-ecfcf7136a2d"
+      },
+      {
+        "condition_id": "usps-condition-b323e8d9de1e",
+        "condition_text": "The Postal Service will document in a Record of Environmental Consideration (REC) its evaluation of the applicability of one or more categorical exclusions listed in appendix B to this part for actions that may have extraordinary circumstances.",
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "39 CFR 775.4(e)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "7a7b82e3-7584-56c1-b198-df609aca1095"
+      },
+      {
+        "condition_id": "usps-condition-b323e8d9de1e",
+        "condition_text": "The Postal Service will document in a Record of Environmental Consideration (REC) its evaluation of the applicability of one or more categorical exclusions listed in appendix B to this part for actions that may have extraordinary circumstances.",
+        "references": [
+          {
+            "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+            "document_date": "2026-09-25",
+            "locator": "39 CFR 775.4(e)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "5db7f80c-8936-5d53-b958-ffea99573795"
+      }
+    ],
+    "exclusion_details": [
+      {
+        "display_title": "B1(a)",
+        "header": "39 CFR part 775, appendix B, B1(a)",
+        "section_header": "Categorical Exclusions Relating to General Postal Service Actions",
+        "section_header_id": "header-categorical-exclusions-relating-to-general-postal-service-actions",
+        "source_exclusion_id": "a07b5c87-9c7c-50bc-b9ba-7e2e4e39c3cb",
+        "source_url": "https://www.ecfr.gov/current/title-39/part-775/appendix-Appendix%20B%20to%20Part%20775"
+      },
+      {
+        "display_title": "B1(b)",
+        "header": "39 CFR part 775, appendix B, B1(b)",
+        "intro_text": "Marked with an asterisk (*) in appendix B: a simple written record may be used instead of a Record of Environmental Consideration (39 CFR 775.4(e)(3)).",
+        "section_header": "Categorical Exclusions Relating to General Postal Service Actions",
+        "section_header_id": "header-categorical-exclusions-relating-to-general-postal-service-actions",
+        "source_exclusion_id": "9a058c03-d00a-5015-abcf-5c85e2b2b3b9",
+        "source_url": "https://www.ecfr.gov/current/title-39/part-775/appendix-Appendix%20B%20to%20Part%20775"
+      },
+      {
+        "display_title": "B1(c)",
+        "header": "39 CFR part 775, appendix B, B1(c)",
+        "section_header": "Categorical Exclusions Relating to General Postal Service Actions",
+        "section_header_id": "header-categorical-exclusions-relating-to-general-postal-service-actions",
+        "source_exclusion_id": "ea574f7c-2455-5548-a7dd-afb54317ba3a",
+        "source_url": "https://www.ecfr.gov/current/title-39/part-775/appendix-Appendix%20B%20to%20Part%20775"
+      },
+      {
+        "display_title": "B1(d)",
+        "header": "39 CFR part 775, appendix B, B1(d)",
+        "section_header": "Categorical Exclusions Relating to General Postal Service Actions",
+        "section_header_id": "header-categorical-exclusions-relating-to-general-postal-service-actions",
+        "source_exclusion_id": "a7f8eee2-b222-5c0c-ab25-64d034f2d714",
+        "source_url": "https://www.ecfr.gov/current/title-39/part-775/appendix-Appendix%20B%20to%20Part%20775"
+      },
+      {
+        "display_title": "B1(e)",
+        "header": "39 CFR part 775, appendix B, B1(e)",
+        "section_header": "Categorical Exclusions Relating to General Postal Service Actions",
+        "section_header_id": "header-categorical-exclusions-relating-to-general-postal-service-actions",
+        "source_exclusion_id": "63a67d1b-09cb-5a6b-b3e8-bb195c64b6c8",
+        "source_url": "https://www.ecfr.gov/current/title-39/part-775/appendix-Appendix%20B%20to%20Part%20775"
+      },
+      {
+        "display_title": "B1(f)",
+        "header": "39 CFR part 775, appendix B, B1(f)",
+        "section_header": "Categorical Exclusions Relating to General Postal Service Actions",
+        "section_header_id": "header-categorical-exclusions-relating-to-general-postal-service-actions",
+        "source_exclusion_id": "96d6303d-c221-517c-9292-87337d299265",
+        "source_url": "https://www.ecfr.gov/current/title-39/part-775/appendix-Appendix%20B%20to%20Part%20775"
+      },
+      {
+        "display_title": "B1(g)",
+        "header": "39 CFR part 775, appendix B, B1(g)",
+        "section_header": "Categorical Exclusions Relating to General Postal Service Actions",
+        "section_header_id": "header-categorical-exclusions-relating-to-general-postal-service-actions",
+        "source_exclusion_id": "c4ab30b6-320b-521f-a349-d71c09e5fccd",
+        "source_url": "https://www.ecfr.gov/current/title-39/part-775/appendix-Appendix%20B%20to%20Part%20775"
+      },
+      {
+        "display_title": "B2(a)",
+        "header": "39 CFR part 775, appendix B, B2(a)",
+        "intro_text": "Marked with an asterisk (*) in appendix B: a simple written record may be used instead of a Record of Environmental Consideration (39 CFR 775.4(e)(3)).",
+        "section_header": "Categorical Exclusions Relating to Emergency or Restoration Actions",
+        "section_header_id": "header-categorical-exclusions-relating-to-emergency-or-restoration-actions",
+        "source_exclusion_id": "187af4f4-219d-5293-bd07-4d0adbe6e234",
+        "source_url": "https://www.ecfr.gov/current/title-39/part-775/appendix-Appendix%20B%20to%20Part%20775"
+      },
+      {
+        "display_title": "B2(b)",
+        "header": "39 CFR part 775, appendix B, B2(b)",
+        "intro_text": "Marked with an asterisk (*) in appendix B: a simple written record may be used instead of a Record of Environmental Consideration (39 CFR 775.4(e)(3)).",
+        "section_header": "Categorical Exclusions Relating to Emergency or Restoration Actions",
+        "section_header_id": "header-categorical-exclusions-relating-to-emergency-or-restoration-actions",
+        "source_exclusion_id": "b2e8bd41-b435-5fdf-9975-dcb6fa0ba848",
+        "source_url": "https://www.ecfr.gov/current/title-39/part-775/appendix-Appendix%20B%20to%20Part%20775"
+      },
+      {
+        "display_title": "B3(a)",
+        "header": "39 CFR part 775, appendix B, B3(a)",
+        "section_header": "Categorical Exclusions Relating to Maintenance or Repair Actions at Existing Facilities",
+        "section_header_id": "header-categorical-exclusions-relating-to-maintenance-or-repair-actions-at-existing-facilities",
+        "source_exclusion_id": "337d0b87-4cfa-5d5b-b021-3a3cd084f2eb",
+        "source_url": "https://www.ecfr.gov/current/title-39/part-775/appendix-Appendix%20B%20to%20Part%20775"
+      },
+      {
+        "display_title": "B3(b)",
+        "header": "39 CFR part 775, appendix B, B3(b)",
+        "intro_text": "Marked with an asterisk (*) in appendix B: a simple written record may be used instead of a Record of Environmental Consideration (39 CFR 775.4(e)(3)).",
+        "section_header": "Categorical Exclusions Relating to Maintenance or Repair Actions at Existing Facilities",
+        "section_header_id": "header-categorical-exclusions-relating-to-maintenance-or-repair-actions-at-existing-facilities",
+        "source_exclusion_id": "87ffd117-06db-5bed-9c84-e8c56d9361c5",
+        "source_url": "https://www.ecfr.gov/current/title-39/part-775/appendix-Appendix%20B%20to%20Part%20775"
+      },
+      {
+        "display_title": "B3(c)",
+        "header": "39 CFR part 775, appendix B, B3(c)",
+        "intro_text": "Marked with an asterisk (*) in appendix B: a simple written record may be used instead of a Record of Environmental Consideration (39 CFR 775.4(e)(3)).",
+        "section_header": "Categorical Exclusions Relating to Maintenance or Repair Actions at Existing Facilities",
+        "section_header_id": "header-categorical-exclusions-relating-to-maintenance-or-repair-actions-at-existing-facilities",
+        "source_exclusion_id": "36f23f6c-c6a8-58da-82b0-8d78e2b4b17d",
+        "source_url": "https://www.ecfr.gov/current/title-39/part-775/appendix-Appendix%20B%20to%20Part%20775"
+      },
+      {
+        "display_title": "B3(d)",
+        "header": "39 CFR part 775, appendix B, B3(d)",
+        "intro_text": "Marked with an asterisk (*) in appendix B: a simple written record may be used instead of a Record of Environmental Consideration (39 CFR 775.4(e)(3)).",
+        "section_header": "Categorical Exclusions Relating to Maintenance or Repair Actions at Existing Facilities",
+        "section_header_id": "header-categorical-exclusions-relating-to-maintenance-or-repair-actions-at-existing-facilities",
+        "source_exclusion_id": "d6b0cc85-0f22-5393-80f9-a47ce9494888",
+        "source_url": "https://www.ecfr.gov/current/title-39/part-775/appendix-Appendix%20B%20to%20Part%20775"
+      },
+      {
+        "display_title": "B3(e)",
+        "header": "39 CFR part 775, appendix B, B3(e)",
+        "intro_text": "Marked with an asterisk (*) in appendix B: a simple written record may be used instead of a Record of Environmental Consideration (39 CFR 775.4(e)(3)).",
+        "section_header": "Categorical Exclusions Relating to Maintenance or Repair Actions at Existing Facilities",
+        "section_header_id": "header-categorical-exclusions-relating-to-maintenance-or-repair-actions-at-existing-facilities",
+        "source_exclusion_id": "55444edd-c3b2-5a12-b41e-e7d30f8c9c49",
+        "source_url": "https://www.ecfr.gov/current/title-39/part-775/appendix-Appendix%20B%20to%20Part%20775"
+      },
+      {
+        "display_title": "B3(f)",
+        "header": "39 CFR part 775, appendix B, B3(f)",
+        "intro_text": "Marked with an asterisk (*) in appendix B: a simple written record may be used instead of a Record of Environmental Consideration (39 CFR 775.4(e)(3)).",
+        "section_header": "Categorical Exclusions Relating to Maintenance or Repair Actions at Existing Facilities",
+        "section_header_id": "header-categorical-exclusions-relating-to-maintenance-or-repair-actions-at-existing-facilities",
+        "source_exclusion_id": "8ddcd239-ea72-5530-90d7-e62167c1eafe",
+        "source_url": "https://www.ecfr.gov/current/title-39/part-775/appendix-Appendix%20B%20to%20Part%20775"
+      },
+      {
+        "display_title": "B3(g)",
+        "header": "39 CFR part 775, appendix B, B3(g)",
+        "section_header": "Categorical Exclusions Relating to Maintenance or Repair Actions at Existing Facilities",
+        "section_header_id": "header-categorical-exclusions-relating-to-maintenance-or-repair-actions-at-existing-facilities",
+        "source_exclusion_id": "73f0cb32-853b-577f-b5fe-640ed9fa0225",
+        "source_url": "https://www.ecfr.gov/current/title-39/part-775/appendix-Appendix%20B%20to%20Part%20775"
+      },
+      {
+        "display_title": "B3(h)",
+        "header": "39 CFR part 775, appendix B, B3(h)",
+        "section_header": "Categorical Exclusions Relating to Maintenance or Repair Actions at Existing Facilities",
+        "section_header_id": "header-categorical-exclusions-relating-to-maintenance-or-repair-actions-at-existing-facilities",
+        "source_exclusion_id": "6e871318-4434-59ff-bdeb-caa1cc3ea452",
+        "source_url": "https://www.ecfr.gov/current/title-39/part-775/appendix-Appendix%20B%20to%20Part%20775"
+      },
+      {
+        "display_title": "B3(i)",
+        "header": "39 CFR part 775, appendix B, B3(i)",
+        "section_header": "Categorical Exclusions Relating to Maintenance or Repair Actions at Existing Facilities",
+        "section_header_id": "header-categorical-exclusions-relating-to-maintenance-or-repair-actions-at-existing-facilities",
+        "source_exclusion_id": "783a5b18-6b87-592a-bd5c-76bdb74f26b5",
+        "source_url": "https://www.ecfr.gov/current/title-39/part-775/appendix-Appendix%20B%20to%20Part%20775"
+      },
+      {
+        "display_title": "B4(a)",
+        "header": "39 CFR part 775, appendix B, B4(a)",
+        "section_header": "Categorical Exclusions Relating to Real Estate Actions",
+        "section_header_id": "header-categorical-exclusions-relating-to-real-estate-actions",
+        "source_exclusion_id": "2a46ae04-a94c-51d9-9d6a-aa35fb84512c",
+        "source_url": "https://www.ecfr.gov/current/title-39/part-775/appendix-Appendix%20B%20to%20Part%20775"
+      },
+      {
+        "display_title": "B4(b)",
+        "header": "39 CFR part 775, appendix B, B4(b)",
+        "intro_text": "Marked with an asterisk (*) in appendix B: a simple written record may be used instead of a Record of Environmental Consideration (39 CFR 775.4(e)(3)).",
+        "section_header": "Categorical Exclusions Relating to Real Estate Actions",
+        "section_header_id": "header-categorical-exclusions-relating-to-real-estate-actions",
+        "source_exclusion_id": "8cb39194-90f7-5d0a-aab2-12b5fbd28461",
+        "source_url": "https://www.ecfr.gov/current/title-39/part-775/appendix-Appendix%20B%20to%20Part%20775"
+      },
+      {
+        "display_title": "B4(c)",
+        "header": "39 CFR part 775, appendix B, B4(c)",
+        "section_header": "Categorical Exclusions Relating to Real Estate Actions",
+        "section_header_id": "header-categorical-exclusions-relating-to-real-estate-actions",
+        "source_exclusion_id": "a3b0aa06-e610-592f-9ce7-0154e528e435",
+        "source_url": "https://www.ecfr.gov/current/title-39/part-775/appendix-Appendix%20B%20to%20Part%20775"
+      },
+      {
+        "display_title": "B4(d)",
+        "header": "39 CFR part 775, appendix B, B4(d)",
+        "section_header": "Categorical Exclusions Relating to Real Estate Actions",
+        "section_header_id": "header-categorical-exclusions-relating-to-real-estate-actions",
+        "source_exclusion_id": "a6c3961e-129b-5349-a58f-f7fcd51f9f0b",
+        "source_url": "https://www.ecfr.gov/current/title-39/part-775/appendix-Appendix%20B%20to%20Part%20775"
+      },
+      {
+        "display_title": "B4(e)",
+        "header": "39 CFR part 775, appendix B, B4(e)",
+        "section_header": "Categorical Exclusions Relating to Real Estate Actions",
+        "section_header_id": "header-categorical-exclusions-relating-to-real-estate-actions",
+        "source_exclusion_id": "a7d34b53-4e84-56a5-af12-88f982104ca5",
+        "source_url": "https://www.ecfr.gov/current/title-39/part-775/appendix-Appendix%20B%20to%20Part%20775"
+      },
+      {
+        "display_title": "B4(f)",
+        "header": "39 CFR part 775, appendix B, B4(f)",
+        "section_header": "Categorical Exclusions Relating to Real Estate Actions",
+        "section_header_id": "header-categorical-exclusions-relating-to-real-estate-actions",
+        "source_exclusion_id": "bd850697-8b38-5f99-80b5-12be36337fd3",
+        "source_url": "https://www.ecfr.gov/current/title-39/part-775/appendix-Appendix%20B%20to%20Part%20775"
+      },
+      {
+        "display_title": "B4(g)",
+        "header": "39 CFR part 775, appendix B, B4(g)",
+        "section_header": "Categorical Exclusions Relating to Real Estate Actions",
+        "section_header_id": "header-categorical-exclusions-relating-to-real-estate-actions",
+        "source_exclusion_id": "8fa410c2-1aea-52d2-ba38-d03e513357ac",
+        "source_url": "https://www.ecfr.gov/current/title-39/part-775/appendix-Appendix%20B%20to%20Part%20775"
+      },
+      {
+        "display_title": "B4(h)",
+        "header": "39 CFR part 775, appendix B, B4(h)",
+        "section_header": "Categorical Exclusions Relating to Real Estate Actions",
+        "section_header_id": "header-categorical-exclusions-relating-to-real-estate-actions",
+        "source_exclusion_id": "86b68873-6895-5c48-adaa-5c505d76131e",
+        "source_url": "https://www.ecfr.gov/current/title-39/part-775/appendix-Appendix%20B%20to%20Part%20775"
+      },
+      {
+        "display_title": "B4(i)",
+        "header": "39 CFR part 775, appendix B, B4(i)",
+        "section_header": "Categorical Exclusions Relating to Real Estate Actions",
+        "section_header_id": "header-categorical-exclusions-relating-to-real-estate-actions",
+        "source_exclusion_id": "66723a63-edc3-5fe4-aaa7-6849782f5f30",
+        "source_url": "https://www.ecfr.gov/current/title-39/part-775/appendix-Appendix%20B%20to%20Part%20775"
+      },
+      {
+        "display_title": "B4(j)",
+        "header": "39 CFR part 775, appendix B, B4(j)",
+        "section_header": "Categorical Exclusions Relating to Real Estate Actions",
+        "section_header_id": "header-categorical-exclusions-relating-to-real-estate-actions",
+        "source_exclusion_id": "87b9092e-21a3-5985-83f2-be149f00a8d0",
+        "source_url": "https://www.ecfr.gov/current/title-39/part-775/appendix-Appendix%20B%20to%20Part%20775"
+      },
+      {
+        "display_title": "B4(k)",
+        "header": "39 CFR part 775, appendix B, B4(k)",
+        "section_header": "Categorical Exclusions Relating to Real Estate Actions",
+        "section_header_id": "header-categorical-exclusions-relating-to-real-estate-actions",
+        "source_exclusion_id": "c2c67e7b-4a5c-5771-a6d6-ecfcf7136a2d",
+        "source_url": "https://www.ecfr.gov/current/title-39/part-775/appendix-Appendix%20B%20to%20Part%20775"
+      },
+      {
+        "display_title": "B4(l)",
+        "header": "39 CFR part 775, appendix B, B4(l)",
+        "section_header": "Categorical Exclusions Relating to Real Estate Actions",
+        "section_header_id": "header-categorical-exclusions-relating-to-real-estate-actions",
+        "source_exclusion_id": "7a7b82e3-7584-56c1-b198-df609aca1095",
+        "source_url": "https://www.ecfr.gov/current/title-39/part-775/appendix-Appendix%20B%20to%20Part%20775"
+      },
+      {
+        "display_title": "B4(m)",
+        "header": "39 CFR part 775, appendix B, B4(m)",
+        "section_header": "Categorical Exclusions Relating to Real Estate Actions",
+        "section_header_id": "header-categorical-exclusions-relating-to-real-estate-actions",
+        "source_exclusion_id": "5db7f80c-8936-5d53-b958-ffea99573795",
+        "source_url": "https://www.ecfr.gov/current/title-39/part-775/appendix-Appendix%20B%20to%20Part%20775"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": [
+      {
+        "circumstance_text": "Extraordinary circumstances are those unique situations presented by specific proposals, such as scientific controversy about the environmental impacts of the proposal, uncertain effects or effects involving unique or unknown risks.",
+        "extraordinary_circumstance_id": "ec-usps-usps-5-1",
+        "references": [
+          {
+            "citation": "91 FR 60827 (Sept. 25, 2026), National Environmental Policy Act Implementing Procedures (interim final rule, effective Sept. 25, 2026; prints the USPS NEPA Standard Operating Procedures as an appendix to the preamble)",
+            "document_date": "2026-09-25",
+            "locator": "USPS NEPA Standard Operating Procedures, section 5.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19720/national-environmental-policy-act-implementing-procedures"
+          }
+        ],
+        "source_exclusion_id": "a07b5c87-9c7c-50bc-b9ba-7e2e4e39c3cb"
+      },
+      {
+        "circumstance_text": "Extraordinary circumstances are those unique situations presented by specific proposals, such as scientific controversy about the environmental impacts of the proposal, uncertain effects or effects involving unique or unknown risks.",
+        "extraordinary_circumstance_id": "ec-usps-usps-5-1",
+        "references": [
+          {
+            "citation": "91 FR 60827 (Sept. 25, 2026), National Environmental Policy Act Implementing Procedures (interim final rule, effective Sept. 25, 2026; prints the USPS NEPA Standard Operating Procedures as an appendix to the preamble)",
+            "document_date": "2026-09-25",
+            "locator": "USPS NEPA Standard Operating Procedures, section 5.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19720/national-environmental-policy-act-implementing-procedures"
+          }
+        ],
+        "source_exclusion_id": "9a058c03-d00a-5015-abcf-5c85e2b2b3b9"
+      },
+      {
+        "circumstance_text": "Extraordinary circumstances are those unique situations presented by specific proposals, such as scientific controversy about the environmental impacts of the proposal, uncertain effects or effects involving unique or unknown risks.",
+        "extraordinary_circumstance_id": "ec-usps-usps-5-1",
+        "references": [
+          {
+            "citation": "91 FR 60827 (Sept. 25, 2026), National Environmental Policy Act Implementing Procedures (interim final rule, effective Sept. 25, 2026; prints the USPS NEPA Standard Operating Procedures as an appendix to the preamble)",
+            "document_date": "2026-09-25",
+            "locator": "USPS NEPA Standard Operating Procedures, section 5.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19720/national-environmental-policy-act-implementing-procedures"
+          }
+        ],
+        "source_exclusion_id": "ea574f7c-2455-5548-a7dd-afb54317ba3a"
+      },
+      {
+        "circumstance_text": "Extraordinary circumstances are those unique situations presented by specific proposals, such as scientific controversy about the environmental impacts of the proposal, uncertain effects or effects involving unique or unknown risks.",
+        "extraordinary_circumstance_id": "ec-usps-usps-5-1",
+        "references": [
+          {
+            "citation": "91 FR 60827 (Sept. 25, 2026), National Environmental Policy Act Implementing Procedures (interim final rule, effective Sept. 25, 2026; prints the USPS NEPA Standard Operating Procedures as an appendix to the preamble)",
+            "document_date": "2026-09-25",
+            "locator": "USPS NEPA Standard Operating Procedures, section 5.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19720/national-environmental-policy-act-implementing-procedures"
+          }
+        ],
+        "source_exclusion_id": "a7f8eee2-b222-5c0c-ab25-64d034f2d714"
+      },
+      {
+        "circumstance_text": "Extraordinary circumstances are those unique situations presented by specific proposals, such as scientific controversy about the environmental impacts of the proposal, uncertain effects or effects involving unique or unknown risks.",
+        "extraordinary_circumstance_id": "ec-usps-usps-5-1",
+        "references": [
+          {
+            "citation": "91 FR 60827 (Sept. 25, 2026), National Environmental Policy Act Implementing Procedures (interim final rule, effective Sept. 25, 2026; prints the USPS NEPA Standard Operating Procedures as an appendix to the preamble)",
+            "document_date": "2026-09-25",
+            "locator": "USPS NEPA Standard Operating Procedures, section 5.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19720/national-environmental-policy-act-implementing-procedures"
+          }
+        ],
+        "source_exclusion_id": "63a67d1b-09cb-5a6b-b3e8-bb195c64b6c8"
+      },
+      {
+        "circumstance_text": "Extraordinary circumstances are those unique situations presented by specific proposals, such as scientific controversy about the environmental impacts of the proposal, uncertain effects or effects involving unique or unknown risks.",
+        "extraordinary_circumstance_id": "ec-usps-usps-5-1",
+        "references": [
+          {
+            "citation": "91 FR 60827 (Sept. 25, 2026), National Environmental Policy Act Implementing Procedures (interim final rule, effective Sept. 25, 2026; prints the USPS NEPA Standard Operating Procedures as an appendix to the preamble)",
+            "document_date": "2026-09-25",
+            "locator": "USPS NEPA Standard Operating Procedures, section 5.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19720/national-environmental-policy-act-implementing-procedures"
+          }
+        ],
+        "source_exclusion_id": "96d6303d-c221-517c-9292-87337d299265"
+      },
+      {
+        "circumstance_text": "Extraordinary circumstances are those unique situations presented by specific proposals, such as scientific controversy about the environmental impacts of the proposal, uncertain effects or effects involving unique or unknown risks.",
+        "extraordinary_circumstance_id": "ec-usps-usps-5-1",
+        "references": [
+          {
+            "citation": "91 FR 60827 (Sept. 25, 2026), National Environmental Policy Act Implementing Procedures (interim final rule, effective Sept. 25, 2026; prints the USPS NEPA Standard Operating Procedures as an appendix to the preamble)",
+            "document_date": "2026-09-25",
+            "locator": "USPS NEPA Standard Operating Procedures, section 5.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19720/national-environmental-policy-act-implementing-procedures"
+          }
+        ],
+        "source_exclusion_id": "c4ab30b6-320b-521f-a349-d71c09e5fccd"
+      },
+      {
+        "circumstance_text": "Extraordinary circumstances are those unique situations presented by specific proposals, such as scientific controversy about the environmental impacts of the proposal, uncertain effects or effects involving unique or unknown risks.",
+        "extraordinary_circumstance_id": "ec-usps-usps-5-1",
+        "references": [
+          {
+            "citation": "91 FR 60827 (Sept. 25, 2026), National Environmental Policy Act Implementing Procedures (interim final rule, effective Sept. 25, 2026; prints the USPS NEPA Standard Operating Procedures as an appendix to the preamble)",
+            "document_date": "2026-09-25",
+            "locator": "USPS NEPA Standard Operating Procedures, section 5.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19720/national-environmental-policy-act-implementing-procedures"
+          }
+        ],
+        "source_exclusion_id": "187af4f4-219d-5293-bd07-4d0adbe6e234"
+      },
+      {
+        "circumstance_text": "Extraordinary circumstances are those unique situations presented by specific proposals, such as scientific controversy about the environmental impacts of the proposal, uncertain effects or effects involving unique or unknown risks.",
+        "extraordinary_circumstance_id": "ec-usps-usps-5-1",
+        "references": [
+          {
+            "citation": "91 FR 60827 (Sept. 25, 2026), National Environmental Policy Act Implementing Procedures (interim final rule, effective Sept. 25, 2026; prints the USPS NEPA Standard Operating Procedures as an appendix to the preamble)",
+            "document_date": "2026-09-25",
+            "locator": "USPS NEPA Standard Operating Procedures, section 5.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19720/national-environmental-policy-act-implementing-procedures"
+          }
+        ],
+        "source_exclusion_id": "b2e8bd41-b435-5fdf-9975-dcb6fa0ba848"
+      },
+      {
+        "circumstance_text": "Extraordinary circumstances are those unique situations presented by specific proposals, such as scientific controversy about the environmental impacts of the proposal, uncertain effects or effects involving unique or unknown risks.",
+        "extraordinary_circumstance_id": "ec-usps-usps-5-1",
+        "references": [
+          {
+            "citation": "91 FR 60827 (Sept. 25, 2026), National Environmental Policy Act Implementing Procedures (interim final rule, effective Sept. 25, 2026; prints the USPS NEPA Standard Operating Procedures as an appendix to the preamble)",
+            "document_date": "2026-09-25",
+            "locator": "USPS NEPA Standard Operating Procedures, section 5.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19720/national-environmental-policy-act-implementing-procedures"
+          }
+        ],
+        "source_exclusion_id": "337d0b87-4cfa-5d5b-b021-3a3cd084f2eb"
+      },
+      {
+        "circumstance_text": "Extraordinary circumstances are those unique situations presented by specific proposals, such as scientific controversy about the environmental impacts of the proposal, uncertain effects or effects involving unique or unknown risks.",
+        "extraordinary_circumstance_id": "ec-usps-usps-5-1",
+        "references": [
+          {
+            "citation": "91 FR 60827 (Sept. 25, 2026), National Environmental Policy Act Implementing Procedures (interim final rule, effective Sept. 25, 2026; prints the USPS NEPA Standard Operating Procedures as an appendix to the preamble)",
+            "document_date": "2026-09-25",
+            "locator": "USPS NEPA Standard Operating Procedures, section 5.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19720/national-environmental-policy-act-implementing-procedures"
+          }
+        ],
+        "source_exclusion_id": "87ffd117-06db-5bed-9c84-e8c56d9361c5"
+      },
+      {
+        "circumstance_text": "Extraordinary circumstances are those unique situations presented by specific proposals, such as scientific controversy about the environmental impacts of the proposal, uncertain effects or effects involving unique or unknown risks.",
+        "extraordinary_circumstance_id": "ec-usps-usps-5-1",
+        "references": [
+          {
+            "citation": "91 FR 60827 (Sept. 25, 2026), National Environmental Policy Act Implementing Procedures (interim final rule, effective Sept. 25, 2026; prints the USPS NEPA Standard Operating Procedures as an appendix to the preamble)",
+            "document_date": "2026-09-25",
+            "locator": "USPS NEPA Standard Operating Procedures, section 5.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19720/national-environmental-policy-act-implementing-procedures"
+          }
+        ],
+        "source_exclusion_id": "36f23f6c-c6a8-58da-82b0-8d78e2b4b17d"
+      },
+      {
+        "circumstance_text": "Extraordinary circumstances are those unique situations presented by specific proposals, such as scientific controversy about the environmental impacts of the proposal, uncertain effects or effects involving unique or unknown risks.",
+        "extraordinary_circumstance_id": "ec-usps-usps-5-1",
+        "references": [
+          {
+            "citation": "91 FR 60827 (Sept. 25, 2026), National Environmental Policy Act Implementing Procedures (interim final rule, effective Sept. 25, 2026; prints the USPS NEPA Standard Operating Procedures as an appendix to the preamble)",
+            "document_date": "2026-09-25",
+            "locator": "USPS NEPA Standard Operating Procedures, section 5.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19720/national-environmental-policy-act-implementing-procedures"
+          }
+        ],
+        "source_exclusion_id": "d6b0cc85-0f22-5393-80f9-a47ce9494888"
+      },
+      {
+        "circumstance_text": "Extraordinary circumstances are those unique situations presented by specific proposals, such as scientific controversy about the environmental impacts of the proposal, uncertain effects or effects involving unique or unknown risks.",
+        "extraordinary_circumstance_id": "ec-usps-usps-5-1",
+        "references": [
+          {
+            "citation": "91 FR 60827 (Sept. 25, 2026), National Environmental Policy Act Implementing Procedures (interim final rule, effective Sept. 25, 2026; prints the USPS NEPA Standard Operating Procedures as an appendix to the preamble)",
+            "document_date": "2026-09-25",
+            "locator": "USPS NEPA Standard Operating Procedures, section 5.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19720/national-environmental-policy-act-implementing-procedures"
+          }
+        ],
+        "source_exclusion_id": "55444edd-c3b2-5a12-b41e-e7d30f8c9c49"
+      },
+      {
+        "circumstance_text": "Extraordinary circumstances are those unique situations presented by specific proposals, such as scientific controversy about the environmental impacts of the proposal, uncertain effects or effects involving unique or unknown risks.",
+        "extraordinary_circumstance_id": "ec-usps-usps-5-1",
+        "references": [
+          {
+            "citation": "91 FR 60827 (Sept. 25, 2026), National Environmental Policy Act Implementing Procedures (interim final rule, effective Sept. 25, 2026; prints the USPS NEPA Standard Operating Procedures as an appendix to the preamble)",
+            "document_date": "2026-09-25",
+            "locator": "USPS NEPA Standard Operating Procedures, section 5.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19720/national-environmental-policy-act-implementing-procedures"
+          }
+        ],
+        "source_exclusion_id": "8ddcd239-ea72-5530-90d7-e62167c1eafe"
+      },
+      {
+        "circumstance_text": "Extraordinary circumstances are those unique situations presented by specific proposals, such as scientific controversy about the environmental impacts of the proposal, uncertain effects or effects involving unique or unknown risks.",
+        "extraordinary_circumstance_id": "ec-usps-usps-5-1",
+        "references": [
+          {
+            "citation": "91 FR 60827 (Sept. 25, 2026), National Environmental Policy Act Implementing Procedures (interim final rule, effective Sept. 25, 2026; prints the USPS NEPA Standard Operating Procedures as an appendix to the preamble)",
+            "document_date": "2026-09-25",
+            "locator": "USPS NEPA Standard Operating Procedures, section 5.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19720/national-environmental-policy-act-implementing-procedures"
+          }
+        ],
+        "source_exclusion_id": "73f0cb32-853b-577f-b5fe-640ed9fa0225"
+      },
+      {
+        "circumstance_text": "Extraordinary circumstances are those unique situations presented by specific proposals, such as scientific controversy about the environmental impacts of the proposal, uncertain effects or effects involving unique or unknown risks.",
+        "extraordinary_circumstance_id": "ec-usps-usps-5-1",
+        "references": [
+          {
+            "citation": "91 FR 60827 (Sept. 25, 2026), National Environmental Policy Act Implementing Procedures (interim final rule, effective Sept. 25, 2026; prints the USPS NEPA Standard Operating Procedures as an appendix to the preamble)",
+            "document_date": "2026-09-25",
+            "locator": "USPS NEPA Standard Operating Procedures, section 5.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19720/national-environmental-policy-act-implementing-procedures"
+          }
+        ],
+        "source_exclusion_id": "6e871318-4434-59ff-bdeb-caa1cc3ea452"
+      },
+      {
+        "circumstance_text": "Extraordinary circumstances are those unique situations presented by specific proposals, such as scientific controversy about the environmental impacts of the proposal, uncertain effects or effects involving unique or unknown risks.",
+        "extraordinary_circumstance_id": "ec-usps-usps-5-1",
+        "references": [
+          {
+            "citation": "91 FR 60827 (Sept. 25, 2026), National Environmental Policy Act Implementing Procedures (interim final rule, effective Sept. 25, 2026; prints the USPS NEPA Standard Operating Procedures as an appendix to the preamble)",
+            "document_date": "2026-09-25",
+            "locator": "USPS NEPA Standard Operating Procedures, section 5.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19720/national-environmental-policy-act-implementing-procedures"
+          }
+        ],
+        "source_exclusion_id": "783a5b18-6b87-592a-bd5c-76bdb74f26b5"
+      },
+      {
+        "circumstance_text": "Extraordinary circumstances are those unique situations presented by specific proposals, such as scientific controversy about the environmental impacts of the proposal, uncertain effects or effects involving unique or unknown risks.",
+        "extraordinary_circumstance_id": "ec-usps-usps-5-1",
+        "references": [
+          {
+            "citation": "91 FR 60827 (Sept. 25, 2026), National Environmental Policy Act Implementing Procedures (interim final rule, effective Sept. 25, 2026; prints the USPS NEPA Standard Operating Procedures as an appendix to the preamble)",
+            "document_date": "2026-09-25",
+            "locator": "USPS NEPA Standard Operating Procedures, section 5.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19720/national-environmental-policy-act-implementing-procedures"
+          }
+        ],
+        "source_exclusion_id": "2a46ae04-a94c-51d9-9d6a-aa35fb84512c"
+      },
+      {
+        "circumstance_text": "Extraordinary circumstances are those unique situations presented by specific proposals, such as scientific controversy about the environmental impacts of the proposal, uncertain effects or effects involving unique or unknown risks.",
+        "extraordinary_circumstance_id": "ec-usps-usps-5-1",
+        "references": [
+          {
+            "citation": "91 FR 60827 (Sept. 25, 2026), National Environmental Policy Act Implementing Procedures (interim final rule, effective Sept. 25, 2026; prints the USPS NEPA Standard Operating Procedures as an appendix to the preamble)",
+            "document_date": "2026-09-25",
+            "locator": "USPS NEPA Standard Operating Procedures, section 5.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19720/national-environmental-policy-act-implementing-procedures"
+          }
+        ],
+        "source_exclusion_id": "8cb39194-90f7-5d0a-aab2-12b5fbd28461"
+      },
+      {
+        "circumstance_text": "Extraordinary circumstances are those unique situations presented by specific proposals, such as scientific controversy about the environmental impacts of the proposal, uncertain effects or effects involving unique or unknown risks.",
+        "extraordinary_circumstance_id": "ec-usps-usps-5-1",
+        "references": [
+          {
+            "citation": "91 FR 60827 (Sept. 25, 2026), National Environmental Policy Act Implementing Procedures (interim final rule, effective Sept. 25, 2026; prints the USPS NEPA Standard Operating Procedures as an appendix to the preamble)",
+            "document_date": "2026-09-25",
+            "locator": "USPS NEPA Standard Operating Procedures, section 5.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19720/national-environmental-policy-act-implementing-procedures"
+          }
+        ],
+        "source_exclusion_id": "a3b0aa06-e610-592f-9ce7-0154e528e435"
+      },
+      {
+        "circumstance_text": "Extraordinary circumstances are those unique situations presented by specific proposals, such as scientific controversy about the environmental impacts of the proposal, uncertain effects or effects involving unique or unknown risks.",
+        "extraordinary_circumstance_id": "ec-usps-usps-5-1",
+        "references": [
+          {
+            "citation": "91 FR 60827 (Sept. 25, 2026), National Environmental Policy Act Implementing Procedures (interim final rule, effective Sept. 25, 2026; prints the USPS NEPA Standard Operating Procedures as an appendix to the preamble)",
+            "document_date": "2026-09-25",
+            "locator": "USPS NEPA Standard Operating Procedures, section 5.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19720/national-environmental-policy-act-implementing-procedures"
+          }
+        ],
+        "source_exclusion_id": "a6c3961e-129b-5349-a58f-f7fcd51f9f0b"
+      },
+      {
+        "circumstance_text": "Extraordinary circumstances are those unique situations presented by specific proposals, such as scientific controversy about the environmental impacts of the proposal, uncertain effects or effects involving unique or unknown risks.",
+        "extraordinary_circumstance_id": "ec-usps-usps-5-1",
+        "references": [
+          {
+            "citation": "91 FR 60827 (Sept. 25, 2026), National Environmental Policy Act Implementing Procedures (interim final rule, effective Sept. 25, 2026; prints the USPS NEPA Standard Operating Procedures as an appendix to the preamble)",
+            "document_date": "2026-09-25",
+            "locator": "USPS NEPA Standard Operating Procedures, section 5.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19720/national-environmental-policy-act-implementing-procedures"
+          }
+        ],
+        "source_exclusion_id": "a7d34b53-4e84-56a5-af12-88f982104ca5"
+      },
+      {
+        "circumstance_text": "Extraordinary circumstances are those unique situations presented by specific proposals, such as scientific controversy about the environmental impacts of the proposal, uncertain effects or effects involving unique or unknown risks.",
+        "extraordinary_circumstance_id": "ec-usps-usps-5-1",
+        "references": [
+          {
+            "citation": "91 FR 60827 (Sept. 25, 2026), National Environmental Policy Act Implementing Procedures (interim final rule, effective Sept. 25, 2026; prints the USPS NEPA Standard Operating Procedures as an appendix to the preamble)",
+            "document_date": "2026-09-25",
+            "locator": "USPS NEPA Standard Operating Procedures, section 5.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19720/national-environmental-policy-act-implementing-procedures"
+          }
+        ],
+        "source_exclusion_id": "bd850697-8b38-5f99-80b5-12be36337fd3"
+      },
+      {
+        "circumstance_text": "Extraordinary circumstances are those unique situations presented by specific proposals, such as scientific controversy about the environmental impacts of the proposal, uncertain effects or effects involving unique or unknown risks.",
+        "extraordinary_circumstance_id": "ec-usps-usps-5-1",
+        "references": [
+          {
+            "citation": "91 FR 60827 (Sept. 25, 2026), National Environmental Policy Act Implementing Procedures (interim final rule, effective Sept. 25, 2026; prints the USPS NEPA Standard Operating Procedures as an appendix to the preamble)",
+            "document_date": "2026-09-25",
+            "locator": "USPS NEPA Standard Operating Procedures, section 5.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19720/national-environmental-policy-act-implementing-procedures"
+          }
+        ],
+        "source_exclusion_id": "8fa410c2-1aea-52d2-ba38-d03e513357ac"
+      },
+      {
+        "circumstance_text": "Extraordinary circumstances are those unique situations presented by specific proposals, such as scientific controversy about the environmental impacts of the proposal, uncertain effects or effects involving unique or unknown risks.",
+        "extraordinary_circumstance_id": "ec-usps-usps-5-1",
+        "references": [
+          {
+            "citation": "91 FR 60827 (Sept. 25, 2026), National Environmental Policy Act Implementing Procedures (interim final rule, effective Sept. 25, 2026; prints the USPS NEPA Standard Operating Procedures as an appendix to the preamble)",
+            "document_date": "2026-09-25",
+            "locator": "USPS NEPA Standard Operating Procedures, section 5.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19720/national-environmental-policy-act-implementing-procedures"
+          }
+        ],
+        "source_exclusion_id": "86b68873-6895-5c48-adaa-5c505d76131e"
+      },
+      {
+        "circumstance_text": "Extraordinary circumstances are those unique situations presented by specific proposals, such as scientific controversy about the environmental impacts of the proposal, uncertain effects or effects involving unique or unknown risks.",
+        "extraordinary_circumstance_id": "ec-usps-usps-5-1",
+        "references": [
+          {
+            "citation": "91 FR 60827 (Sept. 25, 2026), National Environmental Policy Act Implementing Procedures (interim final rule, effective Sept. 25, 2026; prints the USPS NEPA Standard Operating Procedures as an appendix to the preamble)",
+            "document_date": "2026-09-25",
+            "locator": "USPS NEPA Standard Operating Procedures, section 5.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19720/national-environmental-policy-act-implementing-procedures"
+          }
+        ],
+        "source_exclusion_id": "66723a63-edc3-5fe4-aaa7-6849782f5f30"
+      },
+      {
+        "circumstance_text": "Extraordinary circumstances are those unique situations presented by specific proposals, such as scientific controversy about the environmental impacts of the proposal, uncertain effects or effects involving unique or unknown risks.",
+        "extraordinary_circumstance_id": "ec-usps-usps-5-1",
+        "references": [
+          {
+            "citation": "91 FR 60827 (Sept. 25, 2026), National Environmental Policy Act Implementing Procedures (interim final rule, effective Sept. 25, 2026; prints the USPS NEPA Standard Operating Procedures as an appendix to the preamble)",
+            "document_date": "2026-09-25",
+            "locator": "USPS NEPA Standard Operating Procedures, section 5.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19720/national-environmental-policy-act-implementing-procedures"
+          }
+        ],
+        "source_exclusion_id": "87b9092e-21a3-5985-83f2-be149f00a8d0"
+      },
+      {
+        "circumstance_text": "Extraordinary circumstances are those unique situations presented by specific proposals, such as scientific controversy about the environmental impacts of the proposal, uncertain effects or effects involving unique or unknown risks.",
+        "extraordinary_circumstance_id": "ec-usps-usps-5-1",
+        "references": [
+          {
+            "citation": "91 FR 60827 (Sept. 25, 2026), National Environmental Policy Act Implementing Procedures (interim final rule, effective Sept. 25, 2026; prints the USPS NEPA Standard Operating Procedures as an appendix to the preamble)",
+            "document_date": "2026-09-25",
+            "locator": "USPS NEPA Standard Operating Procedures, section 5.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19720/national-environmental-policy-act-implementing-procedures"
+          }
+        ],
+        "source_exclusion_id": "c2c67e7b-4a5c-5771-a6d6-ecfcf7136a2d"
+      },
+      {
+        "circumstance_text": "Extraordinary circumstances are those unique situations presented by specific proposals, such as scientific controversy about the environmental impacts of the proposal, uncertain effects or effects involving unique or unknown risks.",
+        "extraordinary_circumstance_id": "ec-usps-usps-5-1",
+        "references": [
+          {
+            "citation": "91 FR 60827 (Sept. 25, 2026), National Environmental Policy Act Implementing Procedures (interim final rule, effective Sept. 25, 2026; prints the USPS NEPA Standard Operating Procedures as an appendix to the preamble)",
+            "document_date": "2026-09-25",
+            "locator": "USPS NEPA Standard Operating Procedures, section 5.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19720/national-environmental-policy-act-implementing-procedures"
+          }
+        ],
+        "source_exclusion_id": "7a7b82e3-7584-56c1-b198-df609aca1095"
+      },
+      {
+        "circumstance_text": "Extraordinary circumstances are those unique situations presented by specific proposals, such as scientific controversy about the environmental impacts of the proposal, uncertain effects or effects involving unique or unknown risks.",
+        "extraordinary_circumstance_id": "ec-usps-usps-5-1",
+        "references": [
+          {
+            "citation": "91 FR 60827 (Sept. 25, 2026), National Environmental Policy Act Implementing Procedures (interim final rule, effective Sept. 25, 2026; prints the USPS NEPA Standard Operating Procedures as an appendix to the preamble)",
+            "document_date": "2026-09-25",
+            "locator": "USPS NEPA Standard Operating Procedures, section 5.1",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.federalregister.gov/documents/2026/09/25/2026-19720/national-environmental-policy-act-implementing-procedures"
+          }
+        ],
+        "source_exclusion_id": "5db7f80c-8936-5d53-b958-ffea99573795"
+      }
+    ]
+  },
+  "published": {
+    "current_as_of": "2026-12-01",
+    "last_updated": "2026-09-25",
+    "version": "as of 2026-09-25"
+  },
+  "references": [
+    {
+      "citation": "39 CFR part 775 (National Environmental Policy Act Procedures), as revised at 91 FR 60827 (Sept. 25, 2026)",
+      "document_date": "2026-09-25",
+      "role": "basis",
+      "source_kind": "regulation",
+      "url": "https://www.ecfr.gov/current/title-39/chapter-I/subchapter-K/part-775"
+    }
+  ],
+  "schema_version": "1.2"
+}

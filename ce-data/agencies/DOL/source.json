@@ -1,0 +1,1090 @@
+{
+  "adopted_categorical_exclusions": [],
+  "agency": {
+    "abbreviation": "DOL",
+    "legal_reference": {
+      "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+      "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+    },
+    "name": "U.S. Department of Labor"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "U.S. Department of Labor categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "Promulgation, modification or revocation of any safety standard. Examples of these actions are: Machine guarding requirements, safety lines, warning signals, etc",
+        "citation": "29 CFR 11.10(a)(1)(i)",
+        "identity": {
+          "legacy_ids": [
+            "DOL---1-1"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.10(a)(1), table, item (i)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "256d4b76-68ff-5928-92d4-330906e96113",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Approval of petitions for variances from MSHA/OSHA safety standards or OSHA health standards",
+        "citation": "29 CFR 11.10(a)(1)(ii)",
+        "identity": {
+          "legacy_ids": [
+            "DOL---1-2"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.10(a)(1), table, item (ii)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "1fd69bfb-a5c1-55d7-8d3c-9c81827eb4d1",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Agency legislative requests for appropriations",
+        "citation": "29 CFR 11.10(a)(1)(iii)",
+        "identity": {
+          "legacy_ids": [
+            "DOL---1-3"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.10(a)(1), table, item (iii)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "47219b2f-7b1c-515a-ae18-b2b197b67e7f",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Recordkeeping and reporting requirements",
+        "citation": "29 CFR 11.10(a)(1)(iv)",
+        "identity": {
+          "legacy_ids": [
+            "DOL---1-4"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.10(a)(1), table, item (iv)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "58bcf2f8-3d3a-5b26-be0e-53095b29e974",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Routine agency personnel actions",
+        "citation": "29 CFR 11.10(a)(1)(v)",
+        "identity": {
+          "legacy_ids": [
+            "DOL---1-5"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.10(a)(1), table, item (v)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "3e31b1c4-264e-558c-ad0e-51fdb0ce5ecc",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Training of employers, employees, agency personnel and others in the recognition, avoidance or abatement of occupational hazards. Providing consultative services to industry",
+        "citation": "29 CFR 11.10(a)(1)(vi)",
+        "identity": {
+          "legacy_ids": [
+            "DOL---1-6"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.10(a)(1), table, item (vi)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "d33aab1a-1ac2-5eb0-8a81-519f4fb89936",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Enforcement proceedings",
+        "citation": "29 CFR 11.10(a)(1)(vii)",
+        "identity": {
+          "legacy_ids": [
+            "DOL---1-7"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.10(a)(1), table, item (vii)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "6ce033a5-21a0-5a92-a63e-fba9e22c55ad",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Equipment approvals",
+        "citation": "29 CFR 11.10(a)(1)(viii)",
+        "identity": {
+          "legacy_ids": [
+            "DOL---1-8"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.10(a)(1), table, item (viii)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "866f2c71-a95a-5d95-bc5e-c8b08f5a249e",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "State grants under Sec. 503 of the Federal Mine Safety and Health Act",
+        "citation": "29 CFR 11.10(a)(1)(ix)",
+        "identity": {
+          "legacy_ids": [
+            "DOL---1-9"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.10(a)(1), table, item (ix)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "dd2173ce-595f-5ae5-824d-eb0e2964e16d",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Certification or qualification proceedings",
+        "citation": "29 CFR 11.10(a)(1)(x)",
+        "identity": {
+          "legacy_ids": [
+            "DOL---1-10"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.10(a)(1), table, item (x)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "45d3648b-8ae1-5a76-a91b-851e38228435",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Office of Workforce Investment activities and related placement, counseling, recruitment, information, testing, certification and associated actions",
+        "citation": "29 CFR 11.10(c)(1)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.10(c)(1)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "ecf6e2ac-a0df-5476-a93b-93355e6381a1",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Apprenticeship activities and related certification and technical assistance actions",
+        "citation": "29 CFR 11.10(c)(2)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.10(c)(2)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "666bd7fa-6dde-534a-a52f-56d1534864df",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Training activities, other than Job Corps, including work experience, classroom training and public service employment",
+        "citation": "29 CFR 11.10(c)(3)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.10(c)(3)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "35953ca8-03f8-5888-8df5-2c5e2e096523",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Unemployment insurance, trade adjustment assistance, workers' compensation programs, retirement programs, employee protection programs, and related employees benefit programs or activities involving the replacement or regulation of employee wages",
+        "citation": "29 CFR 11.10(c)(4)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.10(c)(4)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "9a1a4753-d494-52ec-b17f-94441054001b",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Wage and hour programs to protect low-income workers, eliminate discriminatory employment practices, prevent curtailment of employment and earnings for certain groups of workers, minimize loss of income due to indebtedness, protect farm and migrant labor and related activities",
+        "citation": "29 CFR 11.10(c)(5)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.10(c)(5)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "0dc7b84d-b4a4-5fd2-b311-28b5d63653a4",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Contract compliance programs to ensure equal employment opportunity and related actions",
+        "citation": "29 CFR 11.10(c)(6)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.10(c)(6)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "0c4ac2a0-a254-51c6-8542-cd802c2bd0fb",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Labor-management relations activities and activities of labor organizations, employers and their officers or representatives",
+        "citation": "29 CFR 11.10(c)(7)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.10(c)(7)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "3d157a31-dbac-5a3b-b648-77f6644b09e0",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Research, evaluation, development and information collection projects related to any of the aforementioned activities",
+        "citation": "29 CFR 11.10(c)(8)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.10(c)(8)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "feb0d300-6630-565c-b7bd-fbd30cdd9664",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Labor statistics programs",
+        "citation": "29 CFR 11.10(c)(9)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.10(c)(9)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "5df0b807-7b3c-5ef6-b808-bb4af0d0628e",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Matters involving personnel policy, procurement policy, freedom of information and privacy policy, and related matters of Departmental management.",
+        "citation": "29 CFR 11.10(c)(10)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.10(c)(10)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "09308b34-44bb-58c1-95e5-29fbc45ffaed",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [],
+    "exclusion_details": [
+      {
+        "display_title": "(a)(1)(i)",
+        "header": "29 CFR 11.10(a)(1)(i)",
+        "intro_text": "Applies to actions of OSHA and MSHA. Reason for exclusion given in the table: Safety standards promote injury avoidance by means of mechanical applications or work practices, the effects of which do not impact on air, water or soil quality, plant or animal life, the use of land or other aspects of the human environment.",
+        "section_header": "OSHA/MSHA Categorical Exclusions",
+        "section_header_id": "header-osha-msha-categorical-exclusions",
+        "source_exclusion_id": "256d4b76-68ff-5928-92d4-330906e96113",
+        "source_url": "https://www.ecfr.gov/current/title-29/section-11.10"
+      },
+      {
+        "display_title": "(a)(1)(ii)",
+        "header": "29 CFR 11.10(a)(1)(ii)",
+        "intro_text": "Applies to actions of OSHA and MSHA. Reason for exclusion given in the table: Variances are taken from existing standards. Thus environmental documents, as appropriate, will already have been prepared. In terms of worker health and safety, any variance must be at least as effective as the original standard.",
+        "section_header": "OSHA/MSHA Categorical Exclusions",
+        "section_header_id": "header-osha-msha-categorical-exclusions",
+        "source_exclusion_id": "1fd69bfb-a5c1-55d7-8d3c-9c81827eb4d1",
+        "source_url": "https://www.ecfr.gov/current/title-29/section-11.10"
+      },
+      {
+        "display_title": "(a)(1)(iii)",
+        "header": "29 CFR 11.10(a)(1)(iii)",
+        "intro_text": "Applies to actions of OSHA and MSHA. Reason for exclusion given in the table: Exempted by 40 CFR 1508.17.",
+        "section_header": "OSHA/MSHA Categorical Exclusions",
+        "section_header_id": "header-osha-msha-categorical-exclusions",
+        "source_exclusion_id": "47219b2f-7b1c-515a-ae18-b2b197b67e7f",
+        "source_url": "https://www.ecfr.gov/current/title-29/section-11.10"
+      },
+      {
+        "display_title": "(a)(1)(iv)",
+        "header": "29 CFR 11.10(a)(1)(iv)",
+        "intro_text": "Applies to actions of OSHA and MSHA. Reason for exclusion given in the table: No possibility of significant environmental impact.",
+        "section_header": "OSHA/MSHA Categorical Exclusions",
+        "section_header_id": "header-osha-msha-categorical-exclusions",
+        "source_exclusion_id": "58bcf2f8-3d3a-5b26-be0e-53095b29e974",
+        "source_url": "https://www.ecfr.gov/current/title-29/section-11.10"
+      },
+      {
+        "display_title": "(a)(1)(v)",
+        "header": "29 CFR 11.10(a)(1)(v)",
+        "intro_text": "Applies to actions of OSHA and MSHA. Reason for exclusion given in the table: Such actions typically involve small numbers of individuals and have no possibility of significant environmental impact.",
+        "section_header": "OSHA/MSHA Categorical Exclusions",
+        "section_header_id": "header-osha-msha-categorical-exclusions",
+        "source_exclusion_id": "3e31b1c4-264e-558c-ad0e-51fdb0ce5ecc",
+        "source_url": "https://www.ecfr.gov/current/title-29/section-11.10"
+      },
+      {
+        "display_title": "(a)(1)(vi)",
+        "header": "29 CFR 11.10(a)(1)(vi)",
+        "intro_text": "Applies to actions of OSHA and MSHA. Reason for exclusion given in the table: These actions involve educational activities which have no possibility of significant environmental impact.",
+        "section_header": "OSHA/MSHA Categorical Exclusions",
+        "section_header_id": "header-osha-msha-categorical-exclusions",
+        "source_exclusion_id": "d33aab1a-1ac2-5eb0-8a81-519f4fb89936",
+        "source_url": "https://www.ecfr.gov/current/title-29/section-11.10"
+      },
+      {
+        "display_title": "(a)(1)(vii)",
+        "header": "29 CFR 11.10(a)(1)(vii)",
+        "intro_text": "Applies to actions of OSHA and MSHA. Reason for exclusion given in the table: Exempted by 40 CFR 1508.18.",
+        "section_header": "OSHA/MSHA Categorical Exclusions",
+        "section_header_id": "header-osha-msha-categorical-exclusions",
+        "source_exclusion_id": "6ce033a5-21a0-5a92-a63e-fba9e22c55ad",
+        "source_url": "https://www.ecfr.gov/current/title-29/section-11.10"
+      },
+      {
+        "display_title": "(a)(1)(viii)",
+        "header": "29 CFR 11.10(a)(1)(viii)",
+        "intro_text": "Applies to actions of OSHA and MSHA. Reason for exclusion given in the table: No possibility of significant environmental impact.",
+        "section_header": "OSHA/MSHA Categorical Exclusions",
+        "section_header_id": "header-osha-msha-categorical-exclusions",
+        "source_exclusion_id": "866f2c71-a95a-5d95-bc5e-c8b08f5a249e",
+        "source_url": "https://www.ecfr.gov/current/title-29/section-11.10"
+      },
+      {
+        "display_title": "(a)(1)(ix)",
+        "header": "29 CFR 11.10(a)(1)(ix)",
+        "intro_text": "Applies to actions of OSHA and MSHA. Reason for exclusion given in the table: These grants assist States in developing and implementing laws to improve mine safety and health and to promote coordination between State and Federal governments. They have no possibility of significant environmental impact.",
+        "section_header": "OSHA/MSHA Categorical Exclusions",
+        "section_header_id": "header-osha-msha-categorical-exclusions",
+        "source_exclusion_id": "dd2173ce-595f-5ae5-824d-eb0e2964e16d",
+        "source_url": "https://www.ecfr.gov/current/title-29/section-11.10"
+      },
+      {
+        "display_title": "(a)(1)(x)",
+        "header": "29 CFR 11.10(a)(1)(x)",
+        "intro_text": "Applies to actions of OSHA and MSHA. Reason for exclusion given in the table: No possibility of significant environmental impact.",
+        "section_header": "OSHA/MSHA Categorical Exclusions",
+        "section_header_id": "header-osha-msha-categorical-exclusions",
+        "source_exclusion_id": "45d3648b-8ae1-5a76-a91b-851e38228435",
+        "source_url": "https://www.ecfr.gov/current/title-29/section-11.10"
+      },
+      {
+        "display_title": "(c)(1)",
+        "header": "29 CFR 11.10(c)(1)",
+        "section_header": "Other Departmental actions",
+        "section_header_id": "header-other-departmental-actions",
+        "source_exclusion_id": "ecf6e2ac-a0df-5476-a93b-93355e6381a1",
+        "source_url": "https://www.ecfr.gov/current/title-29/section-11.10"
+      },
+      {
+        "display_title": "(c)(2)",
+        "header": "29 CFR 11.10(c)(2)",
+        "section_header": "Other Departmental actions",
+        "section_header_id": "header-other-departmental-actions",
+        "source_exclusion_id": "666bd7fa-6dde-534a-a52f-56d1534864df",
+        "source_url": "https://www.ecfr.gov/current/title-29/section-11.10"
+      },
+      {
+        "display_title": "(c)(3)",
+        "header": "29 CFR 11.10(c)(3)",
+        "section_header": "Other Departmental actions",
+        "section_header_id": "header-other-departmental-actions",
+        "source_exclusion_id": "35953ca8-03f8-5888-8df5-2c5e2e096523",
+        "source_url": "https://www.ecfr.gov/current/title-29/section-11.10"
+      },
+      {
+        "display_title": "(c)(4)",
+        "header": "29 CFR 11.10(c)(4)",
+        "section_header": "Other Departmental actions",
+        "section_header_id": "header-other-departmental-actions",
+        "source_exclusion_id": "9a1a4753-d494-52ec-b17f-94441054001b",
+        "source_url": "https://www.ecfr.gov/current/title-29/section-11.10"
+      },
+      {
+        "display_title": "(c)(5)",
+        "header": "29 CFR 11.10(c)(5)",
+        "section_header": "Other Departmental actions",
+        "section_header_id": "header-other-departmental-actions",
+        "source_exclusion_id": "0dc7b84d-b4a4-5fd2-b311-28b5d63653a4",
+        "source_url": "https://www.ecfr.gov/current/title-29/section-11.10"
+      },
+      {
+        "display_title": "(c)(6)",
+        "header": "29 CFR 11.10(c)(6)",
+        "section_header": "Other Departmental actions",
+        "section_header_id": "header-other-departmental-actions",
+        "source_exclusion_id": "0c4ac2a0-a254-51c6-8542-cd802c2bd0fb",
+        "source_url": "https://www.ecfr.gov/current/title-29/section-11.10"
+      },
+      {
+        "display_title": "(c)(7)",
+        "header": "29 CFR 11.10(c)(7)",
+        "section_header": "Other Departmental actions",
+        "section_header_id": "header-other-departmental-actions",
+        "source_exclusion_id": "3d157a31-dbac-5a3b-b648-77f6644b09e0",
+        "source_url": "https://www.ecfr.gov/current/title-29/section-11.10"
+      },
+      {
+        "display_title": "(c)(8)",
+        "header": "29 CFR 11.10(c)(8)",
+        "section_header": "Other Departmental actions",
+        "section_header_id": "header-other-departmental-actions",
+        "source_exclusion_id": "feb0d300-6630-565c-b7bd-fbd30cdd9664",
+        "source_url": "https://www.ecfr.gov/current/title-29/section-11.10"
+      },
+      {
+        "display_title": "(c)(9)",
+        "header": "29 CFR 11.10(c)(9)",
+        "section_header": "Other Departmental actions",
+        "section_header_id": "header-other-departmental-actions",
+        "source_exclusion_id": "5df0b807-7b3c-5ef6-b808-bb4af0d0628e",
+        "source_url": "https://www.ecfr.gov/current/title-29/section-11.10"
+      },
+      {
+        "display_title": "(c)(10)",
+        "header": "29 CFR 11.10(c)(10)",
+        "section_header": "Other Departmental actions",
+        "section_header_id": "header-other-departmental-actions",
+        "source_exclusion_id": "09308b34-44bb-58c1-95e5-29fbc45ffaed",
+        "source_url": "https://www.ecfr.gov/current/title-29/section-11.10"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": [
+      {
+        "circumstance_text": "Also, in extraordinary circumstances where a normally excluded action is found to have a potentially significant environmental effect, OSHA or MSHA shall prepare an environmental assessment and/or an environmental impact statement as required.",
+        "extraordinary_circumstance_id": "ec-dol-dol-osha-msha-11-10-a-1",
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.10(a)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "256d4b76-68ff-5928-92d4-330906e96113"
+      },
+      {
+        "circumstance_text": "If the type of action being considered is not categorically excluded, or is an extraordinary case of a normally excluded action which may have significant environmental impacts, development of the information needed to make an environmental assessment shall begin.",
+        "extraordinary_circumstance_id": "ec-dol-dol-osha-msha-11-11-a",
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.11(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "256d4b76-68ff-5928-92d4-330906e96113"
+      },
+      {
+        "circumstance_text": "Also, in extraordinary circumstances where a normally excluded action is found to have a potentially significant environmental effect, OSHA or MSHA shall prepare an environmental assessment and/or an environmental impact statement as required.",
+        "extraordinary_circumstance_id": "ec-dol-dol-osha-msha-11-10-a-1",
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.10(a)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "1fd69bfb-a5c1-55d7-8d3c-9c81827eb4d1"
+      },
+      {
+        "circumstance_text": "If the type of action being considered is not categorically excluded, or is an extraordinary case of a normally excluded action which may have significant environmental impacts, development of the information needed to make an environmental assessment shall begin.",
+        "extraordinary_circumstance_id": "ec-dol-dol-osha-msha-11-11-a",
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.11(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "1fd69bfb-a5c1-55d7-8d3c-9c81827eb4d1"
+      },
+      {
+        "circumstance_text": "Also, in extraordinary circumstances where a normally excluded action is found to have a potentially significant environmental effect, OSHA or MSHA shall prepare an environmental assessment and/or an environmental impact statement as required.",
+        "extraordinary_circumstance_id": "ec-dol-dol-osha-msha-11-10-a-1",
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.10(a)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "47219b2f-7b1c-515a-ae18-b2b197b67e7f"
+      },
+      {
+        "circumstance_text": "If the type of action being considered is not categorically excluded, or is an extraordinary case of a normally excluded action which may have significant environmental impacts, development of the information needed to make an environmental assessment shall begin.",
+        "extraordinary_circumstance_id": "ec-dol-dol-osha-msha-11-11-a",
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.11(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "47219b2f-7b1c-515a-ae18-b2b197b67e7f"
+      },
+      {
+        "circumstance_text": "Also, in extraordinary circumstances where a normally excluded action is found to have a potentially significant environmental effect, OSHA or MSHA shall prepare an environmental assessment and/or an environmental impact statement as required.",
+        "extraordinary_circumstance_id": "ec-dol-dol-osha-msha-11-10-a-1",
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.10(a)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "58bcf2f8-3d3a-5b26-be0e-53095b29e974"
+      },
+      {
+        "circumstance_text": "If the type of action being considered is not categorically excluded, or is an extraordinary case of a normally excluded action which may have significant environmental impacts, development of the information needed to make an environmental assessment shall begin.",
+        "extraordinary_circumstance_id": "ec-dol-dol-osha-msha-11-11-a",
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.11(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "58bcf2f8-3d3a-5b26-be0e-53095b29e974"
+      },
+      {
+        "circumstance_text": "Also, in extraordinary circumstances where a normally excluded action is found to have a potentially significant environmental effect, OSHA or MSHA shall prepare an environmental assessment and/or an environmental impact statement as required.",
+        "extraordinary_circumstance_id": "ec-dol-dol-osha-msha-11-10-a-1",
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.10(a)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "3e31b1c4-264e-558c-ad0e-51fdb0ce5ecc"
+      },
+      {
+        "circumstance_text": "If the type of action being considered is not categorically excluded, or is an extraordinary case of a normally excluded action which may have significant environmental impacts, development of the information needed to make an environmental assessment shall begin.",
+        "extraordinary_circumstance_id": "ec-dol-dol-osha-msha-11-11-a",
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.11(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "3e31b1c4-264e-558c-ad0e-51fdb0ce5ecc"
+      },
+      {
+        "circumstance_text": "Also, in extraordinary circumstances where a normally excluded action is found to have a potentially significant environmental effect, OSHA or MSHA shall prepare an environmental assessment and/or an environmental impact statement as required.",
+        "extraordinary_circumstance_id": "ec-dol-dol-osha-msha-11-10-a-1",
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.10(a)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "d33aab1a-1ac2-5eb0-8a81-519f4fb89936"
+      },
+      {
+        "circumstance_text": "If the type of action being considered is not categorically excluded, or is an extraordinary case of a normally excluded action which may have significant environmental impacts, development of the information needed to make an environmental assessment shall begin.",
+        "extraordinary_circumstance_id": "ec-dol-dol-osha-msha-11-11-a",
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.11(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "d33aab1a-1ac2-5eb0-8a81-519f4fb89936"
+      },
+      {
+        "circumstance_text": "Also, in extraordinary circumstances where a normally excluded action is found to have a potentially significant environmental effect, OSHA or MSHA shall prepare an environmental assessment and/or an environmental impact statement as required.",
+        "extraordinary_circumstance_id": "ec-dol-dol-osha-msha-11-10-a-1",
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.10(a)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "6ce033a5-21a0-5a92-a63e-fba9e22c55ad"
+      },
+      {
+        "circumstance_text": "If the type of action being considered is not categorically excluded, or is an extraordinary case of a normally excluded action which may have significant environmental impacts, development of the information needed to make an environmental assessment shall begin.",
+        "extraordinary_circumstance_id": "ec-dol-dol-osha-msha-11-11-a",
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.11(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "6ce033a5-21a0-5a92-a63e-fba9e22c55ad"
+      },
+      {
+        "circumstance_text": "Also, in extraordinary circumstances where a normally excluded action is found to have a potentially significant environmental effect, OSHA or MSHA shall prepare an environmental assessment and/or an environmental impact statement as required.",
+        "extraordinary_circumstance_id": "ec-dol-dol-osha-msha-11-10-a-1",
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.10(a)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "866f2c71-a95a-5d95-bc5e-c8b08f5a249e"
+      },
+      {
+        "circumstance_text": "If the type of action being considered is not categorically excluded, or is an extraordinary case of a normally excluded action which may have significant environmental impacts, development of the information needed to make an environmental assessment shall begin.",
+        "extraordinary_circumstance_id": "ec-dol-dol-osha-msha-11-11-a",
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.11(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "866f2c71-a95a-5d95-bc5e-c8b08f5a249e"
+      },
+      {
+        "circumstance_text": "Also, in extraordinary circumstances where a normally excluded action is found to have a potentially significant environmental effect, OSHA or MSHA shall prepare an environmental assessment and/or an environmental impact statement as required.",
+        "extraordinary_circumstance_id": "ec-dol-dol-osha-msha-11-10-a-1",
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.10(a)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "dd2173ce-595f-5ae5-824d-eb0e2964e16d"
+      },
+      {
+        "circumstance_text": "If the type of action being considered is not categorically excluded, or is an extraordinary case of a normally excluded action which may have significant environmental impacts, development of the information needed to make an environmental assessment shall begin.",
+        "extraordinary_circumstance_id": "ec-dol-dol-osha-msha-11-11-a",
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.11(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "dd2173ce-595f-5ae5-824d-eb0e2964e16d"
+      },
+      {
+        "circumstance_text": "Also, in extraordinary circumstances where a normally excluded action is found to have a potentially significant environmental effect, OSHA or MSHA shall prepare an environmental assessment and/or an environmental impact statement as required.",
+        "extraordinary_circumstance_id": "ec-dol-dol-osha-msha-11-10-a-1",
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.10(a)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "45d3648b-8ae1-5a76-a91b-851e38228435"
+      },
+      {
+        "circumstance_text": "If the type of action being considered is not categorically excluded, or is an extraordinary case of a normally excluded action which may have significant environmental impacts, development of the information needed to make an environmental assessment shall begin.",
+        "extraordinary_circumstance_id": "ec-dol-dol-osha-msha-11-11-a",
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.11(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "45d3648b-8ae1-5a76-a91b-851e38228435"
+      },
+      {
+        "circumstance_text": "If the type of action being considered is not categorically excluded, or is an extraordinary case of a normally excluded action which may have significant environmental impacts, development of the information needed to make an environmental assessment shall begin.",
+        "extraordinary_circumstance_id": "ec-dol-dol-other-11-11-a",
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.11(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "ecf6e2ac-a0df-5476-a93b-93355e6381a1"
+      },
+      {
+        "circumstance_text": "If the type of action being considered is not categorically excluded, or is an extraordinary case of a normally excluded action which may have significant environmental impacts, development of the information needed to make an environmental assessment shall begin.",
+        "extraordinary_circumstance_id": "ec-dol-dol-other-11-11-a",
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.11(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "666bd7fa-6dde-534a-a52f-56d1534864df"
+      },
+      {
+        "circumstance_text": "If the type of action being considered is not categorically excluded, or is an extraordinary case of a normally excluded action which may have significant environmental impacts, development of the information needed to make an environmental assessment shall begin.",
+        "extraordinary_circumstance_id": "ec-dol-dol-other-11-11-a",
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.11(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "35953ca8-03f8-5888-8df5-2c5e2e096523"
+      },
+      {
+        "circumstance_text": "If the type of action being considered is not categorically excluded, or is an extraordinary case of a normally excluded action which may have significant environmental impacts, development of the information needed to make an environmental assessment shall begin.",
+        "extraordinary_circumstance_id": "ec-dol-dol-other-11-11-a",
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.11(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "9a1a4753-d494-52ec-b17f-94441054001b"
+      },
+      {
+        "circumstance_text": "If the type of action being considered is not categorically excluded, or is an extraordinary case of a normally excluded action which may have significant environmental impacts, development of the information needed to make an environmental assessment shall begin.",
+        "extraordinary_circumstance_id": "ec-dol-dol-other-11-11-a",
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.11(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "0dc7b84d-b4a4-5fd2-b311-28b5d63653a4"
+      },
+      {
+        "circumstance_text": "If the type of action being considered is not categorically excluded, or is an extraordinary case of a normally excluded action which may have significant environmental impacts, development of the information needed to make an environmental assessment shall begin.",
+        "extraordinary_circumstance_id": "ec-dol-dol-other-11-11-a",
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.11(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "0c4ac2a0-a254-51c6-8542-cd802c2bd0fb"
+      },
+      {
+        "circumstance_text": "If the type of action being considered is not categorically excluded, or is an extraordinary case of a normally excluded action which may have significant environmental impacts, development of the information needed to make an environmental assessment shall begin.",
+        "extraordinary_circumstance_id": "ec-dol-dol-other-11-11-a",
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.11(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "3d157a31-dbac-5a3b-b648-77f6644b09e0"
+      },
+      {
+        "circumstance_text": "If the type of action being considered is not categorically excluded, or is an extraordinary case of a normally excluded action which may have significant environmental impacts, development of the information needed to make an environmental assessment shall begin.",
+        "extraordinary_circumstance_id": "ec-dol-dol-other-11-11-a",
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.11(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "feb0d300-6630-565c-b7bd-fbd30cdd9664"
+      },
+      {
+        "circumstance_text": "If the type of action being considered is not categorically excluded, or is an extraordinary case of a normally excluded action which may have significant environmental impacts, development of the information needed to make an environmental assessment shall begin.",
+        "extraordinary_circumstance_id": "ec-dol-dol-other-11-11-a",
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.11(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "5df0b807-7b3c-5ef6-b808-bb4af0d0628e"
+      },
+      {
+        "circumstance_text": "If the type of action being considered is not categorically excluded, or is an extraordinary case of a normally excluded action which may have significant environmental impacts, development of the information needed to make an environmental assessment shall begin.",
+        "extraordinary_circumstance_id": "ec-dol-dol-other-11-11-a",
+        "references": [
+          {
+            "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+            "document_date": "2026-11-27",
+            "locator": "29 CFR 11.11(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+          }
+        ],
+        "source_exclusion_id": "09308b34-44bb-58c1-95e5-29fbc45ffaed"
+      }
+    ]
+  },
+  "published": {
+    "current_as_of": "2026-12-01",
+    "last_updated": "2007-07-09",
+    "version": "as of 2007-07-09"
+  },
+  "references": [
+    {
+      "citation": "29 CFR part 11, Department of Labor National Environmental Policy Act (NEPA) Compliance Procedures",
+      "document_date": "2026-11-27",
+      "role": "basis",
+      "source_kind": "regulation",
+      "url": "https://www.ecfr.gov/current/title-29/subtitle-A/part-11"
+    }
+  ],
+  "schema_version": "1.2"
+}

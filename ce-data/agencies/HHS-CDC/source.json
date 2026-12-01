@@ -1,0 +1,1148 @@
+{
+  "adopted_categorical_exclusions": [],
+  "agency": {
+    "abbreviation": "HHS-CDC",
+    "legal_reference": {
+      "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+      "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+    },
+    "name": "Centers for Disease Control and Prevention"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "Centers for Disease Control and Prevention categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "When a law grants an exception.",
+        "citation": "48 FR 9374 (March 4, 1983), Categorical Exclusions, A.1",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Categorical Exclusions, A.1",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "source_exclusion_id": "7e725e4f-b975-5d99-b208-72907607df83",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "When the courts have found that an action does not require an environmental review.",
+        "citation": "48 FR 9374 (March 4, 1983), Categorical Exclusions, A.2",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Categorical Exclusions, A.2",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "source_exclusion_id": "09564d67-5f21-5ccb-90d9-d03e9a663871",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "When an action implements activities outside the territorial jurisdiction of the United States and such activities are excluded from review by Executive Order 12114.",
+        "citation": "48 FR 9374 (March 4, 1983), Categorical Exclusions, A.3",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Categorical Exclusions, A.3",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "source_exclusion_id": "2e42fc3c-a05f-5121-8653-2864bdc68192",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Routine adminstrative and management support, including legal counsel, public affairs, program evaluation, monitoring, and individual personnel actions. Typical actions include:\na. Program planning and development, program management, program evaluation, and budgeting.\nb. Legal and legislative review/ support.\nc. Communications and correspondence control.\nd. Processing of individual personnel actions including travel.\ne. Procurement of office supplies and equipment.\nf. Extension/renewal of existing leases.\ng. Other similar administrative support actions.",
+        "citation": "48 FR 9374 (March 4, 1983), Categorical Exclusions, B.1",
+        "identity": {
+          "legacy_ids": [
+            "CDC---1-1"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Categorical Exclusions, B.1",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "source_exclusion_id": "9478bdfe-17a3-5c4a-8608-4a1282482a94",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Appellate reviews (when CDC was a plaintiff in the lower court decision).",
+        "citation": "48 FR 9374 (March 4, 1983), Categorical Exclusions, B.2",
+        "identity": {
+          "legacy_ids": [
+            "CDC---1-2"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Categorical Exclusions, B.2",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "source_exclusion_id": "e3a510af-6192-5233-9a1e-2a1509830447",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Data processing and systems analysis. Typical actions include:\na. Updating of existing data bases.\nb. Printing and distributing reports, studies, guidelines, and other health related technical material.\nc. Developing new/redesigning existing data systems to meet specific program needs.\nd. Acquisition, development, and implementation of ADP systems.",
+        "citation": "48 FR 9374 (March 4, 1983), Categorical Exclusions, B.3",
+        "identity": {
+          "legacy_ids": [
+            "CDC---1-3"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Categorical Exclusions, B.3",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "source_exclusion_id": "1c9ad6fa-3545-56c2-95a5-cc39cdf1ecc4",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "The awarding of funds through grants and cooperative agreements for training, research, investigations, and technical assistance. Typical actions include:\na. Occupational safety and health reserach and training.\nb. Childhood immunization.\nc. Veneral disease control, research, demonstration, and public information and education.\nd. Health programs for refugees under the Immunization and Nationality Act.\ne. State-based diabetes control or other programs.\nf. Preventive health and health services block grants.\ng. Investigations and technical assistance.",
+        "citation": "48 FR 9374 (March 4, 1983), Categorical Exclusions, B.4",
+        "identity": {
+          "legacy_ids": [
+            "CDC---1-4"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Categorical Exclusions, B.4",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "source_exclusion_id": "6e56245c-089e-531b-b9c9-082f2e740b1b",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Actions associated with the conduct of liaison functions with other government and nongovernmental entities. CDC is represented on a wide range of groups such as:\na. Intergovernmental task forces.\nb. Ad hoc committees.\nc. Workgroups.\nd. National code setting organizations.\ne. International committees.\nf. Interdepartmental groups.",
+        "citation": "48 FR 9374 (March 4, 1983), Categorical Exclusions, B.5",
+        "identity": {
+          "legacy_ids": [
+            "CDC---1-5"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Categorical Exclusions, B.5",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "source_exclusion_id": "1e44b8e9-5484-50c5-b2fb-603bf93cefb1",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Actions related to routine maintenance, repair, or replacement of equipment or structural components (doors, windows, roof, etc.) of CDC controlled facilities and improvements to those facilities. (Note: This exclusion does not apply to facilities listed or eligible for listing on National Register of Historic Places.)",
+        "citation": "48 FR 9374 (March 4, 1983), Categorical Exclusions, B.6",
+        "identity": {
+          "legacy_ids": [
+            "CDC---1-6"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Categorical Exclusions, B.6",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "source_exclusion_id": "41915cc9-67a2-59ef-88fb-41ff712a8f0b",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Actions associated with data collection, storage, and dissemination. These actions typically involve:\na. Surveillance of health, population, and other indices and analysis for program management and budget justification purposes.\nb. Identification and definition of preventable health problems including conducting research and demonstrations.\nc. Surveillance of diseases through epidemiologic, laboratory, and field investigations and data collection, analysis, and distribution.\nd. Planning, developing, and producing the Morbidity and Mortality Weekly Report and various other surveillance reports.",
+        "citation": "48 FR 9374 (March 4, 1983), Categorical Exclusions, B.7",
+        "identity": {
+          "legacy_ids": [
+            "CDC---1-7"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Categorical Exclusions, B.7",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "source_exclusion_id": "0bcacd60-a4b5-5b27-8802-5af328c38c80",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Technical assistance by CDC program personnel. These actions typically consist of:\na. Technical assistance to other Federal agencies, other HHS components, State and local governments, universities, nonprofit organizations, foreign governments, and international organizations.\nb. The assignment of CDC personnel to Federal, State, and local governmental agencies, universities, nonprofit organizations, foreign governments, and international organizations for technical assistance.",
+        "citation": "48 FR 9374 (March 4, 1983), Categorical Exclusions, B.8",
+        "identity": {
+          "legacy_ids": [
+            "CDC---1-8"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Categorical Exclusions, B.8",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "source_exclusion_id": "1131406b-52aa-5651-aa30-dca394828565",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Actions related to the adoption of regulations and guidelines pertaining to the above activities (except technical assistance and those resulting in population changes).",
+        "citation": "48 FR 9374 (March 4, 1983), Categorical Exclusions, B.9",
+        "identity": {
+          "legacy_ids": [
+            "CDC---1-9"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Categorical Exclusions, B.9",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "source_exclusion_id": "a659958c-2055-5215-9ffd-aec7bc23f7bd",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Direct delivery of medical, laboratory, or'other related health services by CDC staff or by contract providers.",
+        "citation": "48 FR 9374 (March 4, 1983), Categorical Exclusions, C.1",
+        "identity": {
+          "legacy_ids": [
+            "CDC---2-10"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Categorical Exclusions, C.1",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "source_exclusion_id": "1770b596-3cb1-5d62-b71b-cfc1f4166e9e",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Utilization of health professionals or paraprofessionals to supplement existing manpower resources in medically underserved areas or during health emergencies.",
+        "citation": "48 FR 9374 (March 4, 1983), Categorical Exclusions, C.2",
+        "identity": {
+          "legacy_ids": [
+            "CDC---2-11"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Categorical Exclusions, C.2",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "source_exclusion_id": "c4a3d684-f419-59b8-9822-f73b1971656f",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Application of pesticides which are not classified for restricted use under provisions of the Federal Insecticide, Fungicide, and Rodenticide Act when used for routine pest control purposes.",
+        "citation": "48 FR 9374 (March 4, 1983), Categorical Exclusions, C.3",
+        "identity": {
+          "legacy_ids": [
+            "CDC---2-12"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Categorical Exclusions, C.3",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "source_exclusion_id": "eec8bf6a-2b20-53b7-8503-1f0cee238789",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Relocation of employees into existing owned or office space currently leased within the same metropolitan area.",
+        "citation": "48 FR 9374 (March 4, 1983), Categorical Exclusions, C.4",
+        "identity": {
+          "legacy_ids": [
+            "CDC---2-13"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Categorical Exclusions, C.4",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "source_exclusion_id": "4792f2c1-6835-5750-992b-829c3b305390",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Actions associated with the construction of 10,000 square feet or less of occupiable space are excluded except when such construction impacts properties: (a) listed or eligible for listing on the National Register of Historic Places; (b) with possible archeological, prehistoric, or scientific importance; and/or (c) located where natural asset review is mandated (see GAM Section 30-50).",
+        "citation": "48 FR 9374 (March 4, 1983), Categorical Exclusions, D.1",
+        "identity": {
+          "legacy_ids": [
+            "CDC---3-14"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Categorical Exclusions, D.1",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "source_exclusion_id": "834c9b68-f0f2-50ae-9769-3ec42aba3b79",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Program actions with similar or related actions subject to previous environmental review if the effects of the action have been determined environmentally insignificant and the historic/natural asset implications are the same as for the action(s) previously reviewed.",
+        "citation": "48 FR 9374 (March 4, 1983), Categorical Exclusions, D.2",
+        "identity": {
+          "legacy_ids": [
+            "CDC---3-15"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Categorical Exclusions, D.2",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "source_exclusion_id": "20b94c81-b121-5986-bf92-86f724289054",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [
+      {
+        "condition_id": "hhs-condition-69cac49b8724",
+        "condition_text": "These exclusions will apply unless the responsible program official determines that sufficient evidence exists to establish that the proposed action may have a significant environmental effect.",
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Supplementary Information",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "7e725e4f-b975-5d99-b208-72907607df83"
+      },
+      {
+        "condition_id": "hhs-condition-69cac49b8724",
+        "condition_text": "These exclusions will apply unless the responsible program official determines that sufficient evidence exists to establish that the proposed action may have a significant environmental effect.",
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Supplementary Information",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "09564d67-5f21-5ccb-90d9-d03e9a663871"
+      },
+      {
+        "condition_id": "hhs-condition-69cac49b8724",
+        "condition_text": "These exclusions will apply unless the responsible program official determines that sufficient evidence exists to establish that the proposed action may have a significant environmental effect.",
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Supplementary Information",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "2e42fc3c-a05f-5121-8653-2864bdc68192"
+      },
+      {
+        "condition_id": "hhs-condition-69cac49b8724",
+        "condition_text": "These exclusions will apply unless the responsible program official determines that sufficient evidence exists to establish that the proposed action may have a significant environmental effect.",
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Supplementary Information",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "9478bdfe-17a3-5c4a-8608-4a1282482a94"
+      },
+      {
+        "condition_id": "hhs-condition-69cac49b8724",
+        "condition_text": "These exclusions will apply unless the responsible program official determines that sufficient evidence exists to establish that the proposed action may have a significant environmental effect.",
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Supplementary Information",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "e3a510af-6192-5233-9a1e-2a1509830447"
+      },
+      {
+        "condition_id": "hhs-condition-69cac49b8724",
+        "condition_text": "These exclusions will apply unless the responsible program official determines that sufficient evidence exists to establish that the proposed action may have a significant environmental effect.",
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Supplementary Information",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "1c9ad6fa-3545-56c2-95a5-cc39cdf1ecc4"
+      },
+      {
+        "condition_id": "hhs-condition-69cac49b8724",
+        "condition_text": "These exclusions will apply unless the responsible program official determines that sufficient evidence exists to establish that the proposed action may have a significant environmental effect.",
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Supplementary Information",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "6e56245c-089e-531b-b9c9-082f2e740b1b"
+      },
+      {
+        "condition_id": "hhs-condition-69cac49b8724",
+        "condition_text": "These exclusions will apply unless the responsible program official determines that sufficient evidence exists to establish that the proposed action may have a significant environmental effect.",
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Supplementary Information",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "1e44b8e9-5484-50c5-b2fb-603bf93cefb1"
+      },
+      {
+        "condition_id": "hhs-condition-69cac49b8724",
+        "condition_text": "These exclusions will apply unless the responsible program official determines that sufficient evidence exists to establish that the proposed action may have a significant environmental effect.",
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Supplementary Information",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "41915cc9-67a2-59ef-88fb-41ff712a8f0b"
+      },
+      {
+        "condition_id": "hhs-condition-69cac49b8724",
+        "condition_text": "These exclusions will apply unless the responsible program official determines that sufficient evidence exists to establish that the proposed action may have a significant environmental effect.",
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Supplementary Information",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "0bcacd60-a4b5-5b27-8802-5af328c38c80"
+      },
+      {
+        "condition_id": "hhs-condition-69cac49b8724",
+        "condition_text": "These exclusions will apply unless the responsible program official determines that sufficient evidence exists to establish that the proposed action may have a significant environmental effect.",
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Supplementary Information",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "1131406b-52aa-5651-aa30-dca394828565"
+      },
+      {
+        "condition_id": "hhs-condition-69cac49b8724",
+        "condition_text": "These exclusions will apply unless the responsible program official determines that sufficient evidence exists to establish that the proposed action may have a significant environmental effect.",
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Supplementary Information",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "a659958c-2055-5215-9ffd-aec7bc23f7bd"
+      },
+      {
+        "condition_id": "hhs-condition-69cac49b8724",
+        "condition_text": "These exclusions will apply unless the responsible program official determines that sufficient evidence exists to establish that the proposed action may have a significant environmental effect.",
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Supplementary Information",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "1770b596-3cb1-5d62-b71b-cfc1f4166e9e"
+      },
+      {
+        "condition_id": "hhs-condition-69cac49b8724",
+        "condition_text": "These exclusions will apply unless the responsible program official determines that sufficient evidence exists to establish that the proposed action may have a significant environmental effect.",
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Supplementary Information",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "c4a3d684-f419-59b8-9822-f73b1971656f"
+      },
+      {
+        "condition_id": "hhs-condition-69cac49b8724",
+        "condition_text": "These exclusions will apply unless the responsible program official determines that sufficient evidence exists to establish that the proposed action may have a significant environmental effect.",
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Supplementary Information",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "eec8bf6a-2b20-53b7-8503-1f0cee238789"
+      },
+      {
+        "condition_id": "hhs-condition-69cac49b8724",
+        "condition_text": "These exclusions will apply unless the responsible program official determines that sufficient evidence exists to establish that the proposed action may have a significant environmental effect.",
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Supplementary Information",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "4792f2c1-6835-5750-992b-829c3b305390"
+      },
+      {
+        "condition_id": "hhs-condition-69cac49b8724",
+        "condition_text": "These exclusions will apply unless the responsible program official determines that sufficient evidence exists to establish that the proposed action may have a significant environmental effect.",
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Supplementary Information",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "834c9b68-f0f2-50ae-9769-3ec42aba3b79"
+      },
+      {
+        "condition_id": "hhs-condition-69cac49b8724",
+        "condition_text": "These exclusions will apply unless the responsible program official determines that sufficient evidence exists to establish that the proposed action may have a significant environmental effect.",
+        "references": [
+          {
+            "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+            "document_date": "1983-03-04",
+            "locator": "Supplementary Information",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "20b94c81-b121-5986-bf92-86f724289054"
+      }
+    ],
+    "exclusion_details": [
+      {
+        "display_title": "A.1",
+        "header": "48 FR 9374 (March 4, 1983), Categorical Exclusions, A.1",
+        "section_header": "A. The following CDC program actions are excluded from environmental review requirements under provisions of the HHS GAM Section 30-20-40-B -l",
+        "section_header_id": "header-a-the-following-cdc-program-actions-are-excluded-from-environmental-review-requirements-under-provisions-of-the-hhs-gam-section-30-20-40-b-l",
+        "source_exclusion_id": "7e725e4f-b975-5d99-b208-72907607df83",
+        "source_url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+      },
+      {
+        "display_title": "A.2",
+        "header": "48 FR 9374 (March 4, 1983), Categorical Exclusions, A.2",
+        "section_header": "A. The following CDC program actions are excluded from environmental review requirements under provisions of the HHS GAM Section 30-20-40-B -l",
+        "section_header_id": "header-a-the-following-cdc-program-actions-are-excluded-from-environmental-review-requirements-under-provisions-of-the-hhs-gam-section-30-20-40-b-l",
+        "source_exclusion_id": "09564d67-5f21-5ccb-90d9-d03e9a663871",
+        "source_url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+      },
+      {
+        "display_title": "A.3",
+        "header": "48 FR 9374 (March 4, 1983), Categorical Exclusions, A.3",
+        "section_header": "A. The following CDC program actions are excluded from environmental review requirements under provisions of the HHS GAM Section 30-20-40-B -l",
+        "section_header_id": "header-a-the-following-cdc-program-actions-are-excluded-from-environmental-review-requirements-under-provisions-of-the-hhs-gam-section-30-20-40-b-l",
+        "source_exclusion_id": "2e42fc3c-a05f-5121-8653-2864bdc68192",
+        "source_url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+      },
+      {
+        "display_title": "B.1",
+        "header": "48 FR 9374 (March 4, 1983), Categorical Exclusions, B.1",
+        "section_header": "B. The Following CDC program actions are excluded from environmental review requiremets based on their functional nature as described in HHS GAM Section 30-2040-B-2",
+        "section_header_id": "header-b-the-following-cdc-program-actions-are-excluded-from-environmental-review-requiremets-based-on-their-functional-nature-as-described-in-hhs-gam-section-30-2040-b-2",
+        "source_exclusion_id": "9478bdfe-17a3-5c4a-8608-4a1282482a94",
+        "source_url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+      },
+      {
+        "display_title": "B.2",
+        "header": "48 FR 9374 (March 4, 1983), Categorical Exclusions, B.2",
+        "section_header": "B. The Following CDC program actions are excluded from environmental review requiremets based on their functional nature as described in HHS GAM Section 30-2040-B-2",
+        "section_header_id": "header-b-the-following-cdc-program-actions-are-excluded-from-environmental-review-requiremets-based-on-their-functional-nature-as-described-in-hhs-gam-section-30-2040-b-2",
+        "source_exclusion_id": "e3a510af-6192-5233-9a1e-2a1509830447",
+        "source_url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+      },
+      {
+        "display_title": "B.3",
+        "header": "48 FR 9374 (March 4, 1983), Categorical Exclusions, B.3",
+        "section_header": "B. The Following CDC program actions are excluded from environmental review requiremets based on their functional nature as described in HHS GAM Section 30-2040-B-2",
+        "section_header_id": "header-b-the-following-cdc-program-actions-are-excluded-from-environmental-review-requiremets-based-on-their-functional-nature-as-described-in-hhs-gam-section-30-2040-b-2",
+        "source_exclusion_id": "1c9ad6fa-3545-56c2-95a5-cc39cdf1ecc4",
+        "source_url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+      },
+      {
+        "display_title": "B.4",
+        "header": "48 FR 9374 (March 4, 1983), Categorical Exclusions, B.4",
+        "section_header": "B. The Following CDC program actions are excluded from environmental review requiremets based on their functional nature as described in HHS GAM Section 30-2040-B-2",
+        "section_header_id": "header-b-the-following-cdc-program-actions-are-excluded-from-environmental-review-requiremets-based-on-their-functional-nature-as-described-in-hhs-gam-section-30-2040-b-2",
+        "source_exclusion_id": "6e56245c-089e-531b-b9c9-082f2e740b1b",
+        "source_url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+      },
+      {
+        "display_title": "B.5",
+        "header": "48 FR 9374 (March 4, 1983), Categorical Exclusions, B.5",
+        "section_header": "B. The Following CDC program actions are excluded from environmental review requiremets based on their functional nature as described in HHS GAM Section 30-2040-B-2",
+        "section_header_id": "header-b-the-following-cdc-program-actions-are-excluded-from-environmental-review-requiremets-based-on-their-functional-nature-as-described-in-hhs-gam-section-30-2040-b-2",
+        "source_exclusion_id": "1e44b8e9-5484-50c5-b2fb-603bf93cefb1",
+        "source_url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+      },
+      {
+        "display_title": "B.6",
+        "header": "48 FR 9374 (March 4, 1983), Categorical Exclusions, B.6",
+        "section_header": "B. The Following CDC program actions are excluded from environmental review requiremets based on their functional nature as described in HHS GAM Section 30-2040-B-2",
+        "section_header_id": "header-b-the-following-cdc-program-actions-are-excluded-from-environmental-review-requiremets-based-on-their-functional-nature-as-described-in-hhs-gam-section-30-2040-b-2",
+        "source_exclusion_id": "41915cc9-67a2-59ef-88fb-41ff712a8f0b",
+        "source_url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+      },
+      {
+        "display_title": "B.7",
+        "header": "48 FR 9374 (March 4, 1983), Categorical Exclusions, B.7",
+        "section_header": "B. The Following CDC program actions are excluded from environmental review requiremets based on their functional nature as described in HHS GAM Section 30-2040-B-2",
+        "section_header_id": "header-b-the-following-cdc-program-actions-are-excluded-from-environmental-review-requiremets-based-on-their-functional-nature-as-described-in-hhs-gam-section-30-2040-b-2",
+        "source_exclusion_id": "0bcacd60-a4b5-5b27-8802-5af328c38c80",
+        "source_url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+      },
+      {
+        "display_title": "B.8",
+        "header": "48 FR 9374 (March 4, 1983), Categorical Exclusions, B.8",
+        "section_header": "B. The Following CDC program actions are excluded from environmental review requiremets based on their functional nature as described in HHS GAM Section 30-2040-B-2",
+        "section_header_id": "header-b-the-following-cdc-program-actions-are-excluded-from-environmental-review-requiremets-based-on-their-functional-nature-as-described-in-hhs-gam-section-30-2040-b-2",
+        "source_exclusion_id": "1131406b-52aa-5651-aa30-dca394828565",
+        "source_url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+      },
+      {
+        "display_title": "B.9",
+        "header": "48 FR 9374 (March 4, 1983), Categorical Exclusions, B.9",
+        "section_header": "B. The Following CDC program actions are excluded from environmental review requiremets based on their functional nature as described in HHS GAM Section 30-2040-B-2",
+        "section_header_id": "header-b-the-following-cdc-program-actions-are-excluded-from-environmental-review-requiremets-based-on-their-functional-nature-as-described-in-hhs-gam-section-30-2040-b-2",
+        "source_exclusion_id": "a659958c-2055-5215-9ffd-aec7bc23f7bd",
+        "source_url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+      },
+      {
+        "display_title": "C.1",
+        "header": "48 FR 9374 (March 4, 1983), Categorical Exclusions, C.1",
+        "section_header": "C. The following CDC program actions are excluded from environmental review requirements under provisions of HHS GAM Section 30-20-40 based on the determination that they will not normally: (a) significantly affect the human environment (as defined in NEPA), or (b) affect an asset (as defined in the related acts) regardless of location or magnitude",
+        "section_header_id": "header-c-the-following-cdc-program-actions-are-excluded-from-environmental-review-requirements-under-provisions-of-hhs-gam-section-30-20-40-based-on-the-determination-that-they-will-not-normally-a-significantly-affect-the-human-environment-as-defined-in-nepa-or-b-affect-an-asset-as-defined-in-the-related-acts-regardless-of-location-or-magnitude",
+        "source_exclusion_id": "1770b596-3cb1-5d62-b71b-cfc1f4166e9e",
+        "source_url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+      },
+      {
+        "display_title": "C.2",
+        "header": "48 FR 9374 (March 4, 1983), Categorical Exclusions, C.2",
+        "section_header": "C. The following CDC program actions are excluded from environmental review requirements under provisions of HHS GAM Section 30-20-40 based on the determination that they will not normally: (a) significantly affect the human environment (as defined in NEPA), or (b) affect an asset (as defined in the related acts) regardless of location or magnitude",
+        "section_header_id": "header-c-the-following-cdc-program-actions-are-excluded-from-environmental-review-requirements-under-provisions-of-hhs-gam-section-30-20-40-based-on-the-determination-that-they-will-not-normally-a-significantly-affect-the-human-environment-as-defined-in-nepa-or-b-affect-an-asset-as-defined-in-the-related-acts-regardless-of-location-or-magnitude",
+        "source_exclusion_id": "c4a3d684-f419-59b8-9822-f73b1971656f",
+        "source_url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+      },
+      {
+        "display_title": "C.3",
+        "header": "48 FR 9374 (March 4, 1983), Categorical Exclusions, C.3",
+        "section_header": "C. The following CDC program actions are excluded from environmental review requirements under provisions of HHS GAM Section 30-20-40 based on the determination that they will not normally: (a) significantly affect the human environment (as defined in NEPA), or (b) affect an asset (as defined in the related acts) regardless of location or magnitude",
+        "section_header_id": "header-c-the-following-cdc-program-actions-are-excluded-from-environmental-review-requirements-under-provisions-of-hhs-gam-section-30-20-40-based-on-the-determination-that-they-will-not-normally-a-significantly-affect-the-human-environment-as-defined-in-nepa-or-b-affect-an-asset-as-defined-in-the-related-acts-regardless-of-location-or-magnitude",
+        "source_exclusion_id": "eec8bf6a-2b20-53b7-8503-1f0cee238789",
+        "source_url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+      },
+      {
+        "display_title": "C.4",
+        "header": "48 FR 9374 (March 4, 1983), Categorical Exclusions, C.4",
+        "section_header": "C. The following CDC program actions are excluded from environmental review requirements under provisions of HHS GAM Section 30-20-40 based on the determination that they will not normally: (a) significantly affect the human environment (as defined in NEPA), or (b) affect an asset (as defined in the related acts) regardless of location or magnitude",
+        "section_header_id": "header-c-the-following-cdc-program-actions-are-excluded-from-environmental-review-requirements-under-provisions-of-hhs-gam-section-30-20-40-based-on-the-determination-that-they-will-not-normally-a-significantly-affect-the-human-environment-as-defined-in-nepa-or-b-affect-an-asset-as-defined-in-the-related-acts-regardless-of-location-or-magnitude",
+        "source_exclusion_id": "4792f2c1-6835-5750-992b-829c3b305390",
+        "source_url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+      },
+      {
+        "display_title": "D.1",
+        "header": "48 FR 9374 (March 4, 1983), Categorical Exclusions, D.1",
+        "section_header": "D. The following CDC program actions are partially excluded from environmental review requirements under provisions of HHS GAM Section 30-20-40 based on the determination that they may cause a significant environmental effect or impact an asset at some but not all locations and/or levels of magnitude or they may have an effect/impact associated with some but not all environmental and related acts",
+        "section_header_id": "header-d-the-following-cdc-program-actions-are-partially-excluded-from-environmental-review-requirements-under-provisions-of-hhs-gam-section-30-20-40-based-on-the-determination-that-they-may-cause-a-significant-environmental-effect-or-impact-an-asset-at-some-but-not-all-locations-and-or-levels-of-magnitude-or-they-may-have-an-effect-impact-associated-with-some-but-not-all-environmental-and-related-acts",
+        "source_exclusion_id": "834c9b68-f0f2-50ae-9769-3ec42aba3b79",
+        "source_url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+      },
+      {
+        "display_title": "D.2",
+        "header": "48 FR 9374 (March 4, 1983), Categorical Exclusions, D.2",
+        "section_header": "D. The following CDC program actions are partially excluded from environmental review requirements under provisions of HHS GAM Section 30-20-40 based on the determination that they may cause a significant environmental effect or impact an asset at some but not all locations and/or levels of magnitude or they may have an effect/impact associated with some but not all environmental and related acts",
+        "section_header_id": "header-d-the-following-cdc-program-actions-are-partially-excluded-from-environmental-review-requirements-under-provisions-of-hhs-gam-section-30-20-40-based-on-the-determination-that-they-may-cause-a-significant-environmental-effect-or-impact-an-asset-at-some-but-not-all-locations-and-or-levels-of-magnitude-or-they-may-have-an-effect-impact-associated-with-some-but-not-all-environmental-and-related-acts",
+        "source_exclusion_id": "20b94c81-b121-5986-bf92-86f724289054",
+        "source_url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": [
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "7e725e4f-b975-5d99-b208-72907607df83"
+      },
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "09564d67-5f21-5ccb-90d9-d03e9a663871"
+      },
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "2e42fc3c-a05f-5121-8653-2864bdc68192"
+      },
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "9478bdfe-17a3-5c4a-8608-4a1282482a94"
+      },
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "e3a510af-6192-5233-9a1e-2a1509830447"
+      },
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "1c9ad6fa-3545-56c2-95a5-cc39cdf1ecc4"
+      },
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "6e56245c-089e-531b-b9c9-082f2e740b1b"
+      },
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "1e44b8e9-5484-50c5-b2fb-603bf93cefb1"
+      },
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "41915cc9-67a2-59ef-88fb-41ff712a8f0b"
+      },
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "0bcacd60-a4b5-5b27-8802-5af328c38c80"
+      },
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "1131406b-52aa-5651-aa30-dca394828565"
+      },
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "a659958c-2055-5215-9ffd-aec7bc23f7bd"
+      },
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "1770b596-3cb1-5d62-b71b-cfc1f4166e9e"
+      },
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "c4a3d684-f419-59b8-9822-f73b1971656f"
+      },
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "eec8bf6a-2b20-53b7-8503-1f0cee238789"
+      },
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "4792f2c1-6835-5750-992b-829c3b305390"
+      },
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "834c9b68-f0f2-50ae-9769-3ec42aba3b79"
+      },
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "20b94c81-b121-5986-bf92-86f724289054"
+      }
+    ]
+  },
+  "published": {
+    "current_as_of": "2026-12-01",
+    "last_updated": "1983-03-04",
+    "version": "as of 1983-03-04"
+  },
+  "references": [
+    {
+      "citation": "48 FR 9374 (March 4, 1983), Centers for Disease Control, National Environmental Policy Act (NEPA), Review of Program Actions (FR Doc. 83-5648)",
+      "document_date": "1983-03-04",
+      "role": "basis",
+      "source_kind": "implementing_procedures",
+      "url": "https://archives.federalregister.gov/issue_slice/1983/3/4/9373-9375.pdf#page=2"
+    }
+  ],
+  "schema_version": "1.2"
+}

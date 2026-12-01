@@ -1,0 +1,99 @@
+{
+  "adopted_categorical_exclusions": [],
+  "agency": {
+    "abbreviation": "NSF",
+    "legal_reference": {
+      "citation": "45 CFR part 640, Compliance with the National Environmental Policy Act (45 FR 40, Jan. 2, 1980, as amended)",
+      "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-VI/part-640"
+    },
+    "name": "U.S. National Science Foundation"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "U.S. National Science Foundation categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "Most NSF awards support individual scientific research projects and are not “major Federal actions significantly affecting the quality of the human environment” except in the sense that the long term effect of the accumulation of human knowledge is likely to affect the quality of the human environment. However, such long term effects are basically speculative and unknowable in advance; thus they normally do not provide a sufficient basis for classifying research as subject to NEPA (See 40 CFR 1508.8) and are categorically excluded from an environmental assessment. Nevertheless, in some cases the actual procedures used in carrying out the research may have potential environmental effects, particularly where the project requires construction of facilities or major disturbance of the local environment brought about by blasting, drilling, excavating, or other means. Accordingly, except as provided in paragraph (c) of this section, the following types of activities require at least an environmental assessment:\n(1) Cases where developmental efforts are supported, if the project supports the transition of a particular technology from the development stage to large-scale commercial utilization.\n(2) Any project supporting construction, other than interior remodelling.\n(3) Cases where field work affecting the natural environment will be conducted.\n(4) Any project that will involve drilling of the earth, excavation, explosives, weather modification, or other techniques that may alter a local environment.\n(5) Any project that provides for the testing and release of biological-control agents for purposes of ecosystem manipulation and assessment of short- and long-term effects of major ecosystem perturbation.",
+        "citation": "45 CFR 640.3(b)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "45 CFR part 640, Compliance with the National Environmental Policy Act (45 FR 40, Jan. 2, 1980, as amended)",
+            "document_date": "1980-01-02",
+            "locator": "§ 640.3(b)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-VI/part-640"
+          }
+        ],
+        "source_exclusion_id": "904b33a9-051e-541d-94ac-c4f19d8f73e5",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [
+      {
+        "condition_id": "nsf-condition-7f7d5f869fd1",
+        "condition_text": "Directorates having divisions or programs with a substantial number of projects that fall within categories (3), (4), and (5) in (b) of this section, are authorized to issue supplemental guidelines to Division Directors and Program Officers establishing subcategories of research methodologies or techniques for which environmental assessments need not be prepared. For example, if a program regularly supports research that involves noninvasive techniques or nonharmful invasive techniques (such as taking water or soil samples, or collecting non-protected species of flora and fauna) the directorate may determine that field projects otherwise coming under paragraph (b)(3) of this section which involve only the use of such techniques do not require an environmental assessment. However, any such guidelines must be submitted to the Chairman for approval.",
+        "references": [
+          {
+            "citation": "45 CFR part 640, Compliance with the National Environmental Policy Act (45 FR 40, Jan. 2, 1980, as amended)",
+            "document_date": "1980-01-02",
+            "locator": "45 CFR 640.3(c)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-VI/part-640"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "904b33a9-051e-541d-94ac-c4f19d8f73e5"
+      }
+    ],
+    "exclusion_details": [
+      {
+        "display_title": "(b)",
+        "header": "45 CFR 640.3(b)",
+        "intro_text": "NSF's single CE covers NSF awards generally; paragraphs (1)-(5) list the kinds of projects that are not excluded and normally need an environmental assessment.",
+        "source_exclusion_id": "904b33a9-051e-541d-94ac-c4f19d8f73e5",
+        "source_url": "https://www.ecfr.gov/current/title-45/section-640.3#p-640.3(b)"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": [
+      {
+        "circumstance_text": "The word “normally” is stressed; there may be individual cases in which specific factors require contrary action. NSF directorates and offices are responsible for identifying situations in which an environmental assessment or an EIS should be prepared even if not normally required by paragraph (b) of this paragraph.",
+        "extraordinary_circumstance_id": "ec-nsf-nsf-a",
+        "references": [
+          {
+            "citation": "45 CFR part 640, Compliance with the National Environmental Policy Act (45 FR 40, Jan. 2, 1980, as amended)",
+            "document_date": "1980-01-02",
+            "locator": "45 CFR 640.3(a), last two sentences",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-VI/part-640"
+          }
+        ],
+        "source_exclusion_id": "904b33a9-051e-541d-94ac-c4f19d8f73e5"
+      }
+    ]
+  },
+  "published": {
+    "current_as_of": "2026-12-01",
+    "last_updated": "1980-01-02",
+    "version": "as of 1980-01-02"
+  },
+  "references": [
+    {
+      "citation": "45 CFR part 640, Compliance with the National Environmental Policy Act (45 FR 40, Jan. 2, 1980, as amended)",
+      "document_date": "1980-01-02",
+      "role": "basis",
+      "source_kind": "regulation",
+      "url": "https://www.ecfr.gov/current/title-45/subtitle-B/chapter-VI/part-640"
+    }
+  ],
+  "schema_version": "1.2"
+}

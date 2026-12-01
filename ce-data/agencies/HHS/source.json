@@ -1,0 +1,1133 @@
+{
+  "adopted_categorical_exclusions": [],
+  "agency": {
+    "abbreviation": "HHS",
+    "legal_reference": {
+      "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+      "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+    },
+    "name": "U.S. Department of Health and Human Services"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "U.S. Department of Health and Human Services categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "When a law or regulation grants an exception, unless precluded by an OPDIV/STAFFDIV regulation;",
+        "citation": "HHS General Administration Manual, Part 30, section 30-20-40(B)(1)(a)",
+        "identity": {
+          "legacy_ids": [
+            "HHS---2-1"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "30-20-40(B)(1)(a)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "0a45cda8-4e6d-5425-8d12-722ab2183409",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "When the courts have found that the action does not require environmental review; and",
+        "citation": "HHS General Administration Manual, Part 30, section 30-20-40(B)(1)(b)",
+        "identity": {
+          "legacy_ids": [
+            "HHS---2-2"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "30-20-40(B)(1)(b)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "1d69f230-6e3a-54e6-87e2-62280e97ed52",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "When an action implements actions outside the territorial jurisdiction of the United States and such actions are excluded from review by Executive Order 12114.",
+        "citation": "HHS General Administration Manual, Part 30, section 30-20-40(B)(1)(c)",
+        "identity": {
+          "legacy_ids": [
+            "HHS---2-3"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "30-20-40(B)(1)(c)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "459153aa-b0a4-5e32-bdd2-bbd6eaac24dd",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Routine administrative and management support, including legal counsel, public affairs, program evaluation, monitoring and individual personnel actions;",
+        "citation": "HHS General Administration Manual, Part 30, section 30-20-40(B)(2)(a)",
+        "identity": {
+          "legacy_ids": [
+            "HHS---3-4"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "30-20-40(B)(2)(a)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "4b542619-9336-5ece-a6f3-05777318f07a",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Appellate reviews when HHS was the plaintiff in the lower court decision (e.g., a case involving failure by a nursing home to comply with fire and safety regulations);",
+        "citation": "HHS General Administration Manual, Part 30, section 30-20-40(B)(2)(b)",
+        "identity": {
+          "legacy_ids": [
+            "HHS---3-5"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "30-20-40(B)(2)(b)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "26ace799-4fd0-59e5-92a2-3e01c6315467",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Information technology management;",
+        "citation": "HHS General Administration Manual, Part 30, section 30-20-40(B)(2)(c)",
+        "identity": {
+          "legacy_ids": [
+            "HHS---3-6"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "30-20-40(B)(2)(c)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "25bbab91-c154-5a96-a6c2-dd09fe8d1c78",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Education and training grants and contracts (e.g., grants for remedial training programs or teacher training) except projects involving construction, renovation, or changes in land use;",
+        "citation": "HHS General Administration Manual, Part 30, section 30-20-40(B)(2)(d)",
+        "identity": {
+          "legacy_ids": [
+            "HHS---3-7"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "30-20-40(B)(2)(d)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "fc6ca1b7-1dab-5d84-92b2-50a2c536adee",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Grants for administrative overhead support (e.g., regional health or income maintenance program administration);",
+        "citation": "HHS General Administration Manual, Part 30, section 30-20-40(B)(2)(e)",
+        "identity": {
+          "legacy_ids": [
+            "HHS---3-8"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "30-20-40(B)(2)(e)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "9f012bb7-6b86-5baa-9d3c-55fd9c13d16c",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Grants for social services (e.g., support for Head Start, senior citizen programs or drug treatment programs) except projects involving construction, renovation, or changes in land use;",
+        "citation": "HHS General Administration Manual, Part 30, section 30-20-40(B)(2)(f)",
+        "identity": {
+          "legacy_ids": [
+            "HHS---3-9"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "30-20-40(B)(2)(f)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "d31476b9-e57b-5b0a-b3ef-ef9bab93eeb5",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Liaison functions (e.g., serving on task forces, ad hoc committees or representing HHS interests in specific functional areas in relationship with other governmental and non-governmental entities);",
+        "citation": "HHS General Administration Manual, Part 30, section 30-20-40(B)(2)(g)",
+        "identity": {
+          "legacy_ids": [
+            "HHS---3-10"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "30-20-40(B)(2)(g)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "21310a17-955b-5b68-81b4-ae3ceb369a52",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Maintenance (e.g., undertaking repairs necessary to ensure the functioning of an existing facility), except for properties on or eligible for listing on the National Register of Historic Places;",
+        "citation": "HHS General Administration Manual, Part 30, section 30-20-40(B)(2)(h)",
+        "identity": {
+          "legacy_ids": [
+            "HHS---3-11"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "30-20-40(B)(2)(h)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "9f679994-62a1-5210-98cc-1c886ec5a5b2",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Statistics and information collection and dissemination (e.g., collection of health and demographic data and publication of compilations and summaries);",
+        "citation": "HHS General Administration Manual, Part 30, section 30-20-40(B)(2)(i)",
+        "identity": {
+          "legacy_ids": [
+            "HHS---3-12"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "30-20-40(B)(2)(i)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "4c6a00a5-1104-5b92-885a-e5ee5a156166",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Technical assistance by HHS program personnel (e.g.,, providing assistance in methods for reducing error rates in State public assistance programs or in determining the cause of a disease outbreak); and",
+        "citation": "HHS General Administration Manual, Part 30, section 30-20-40(B)(2)(j)",
+        "identity": {
+          "legacy_ids": [
+            "HHS---3-13"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "30-20-40(B)(2)(j)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "4d582434-b9b6-558b-93d3-f5e2303f5918",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Adoption of regulations and guidelines pertaining to the above activities (except technical assistance and those resulting in population changes).",
+        "citation": "HHS General Administration Manual, Part 30, section 30-20-40(B)(2)(k)",
+        "identity": {
+          "legacy_ids": [
+            "HHS---3-14"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "30-20-40(B)(2)(k)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "670dd5c5-e211-5446-913c-026d6f94081d",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [
+      {
+        "condition_id": "hhs-condition-ddcb71e27aa2",
+        "condition_text": "All categorical exclusions in this Part may be applied by any organizational element of HHS.",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(2)",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "0a45cda8-4e6d-5425-8d12-722ab2183409"
+      },
+      {
+        "condition_id": "hhs-condition-97b64d9107f3",
+        "condition_text": "A class of actions includes activities foreseeably necessary to proposals encompassed within the class of actions (such as associated transportation activities and award of implementing grants and contracts).",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(3)",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "0a45cda8-4e6d-5425-8d12-722ab2183409"
+      },
+      {
+        "condition_id": "hhs-condition-ddcb71e27aa2",
+        "condition_text": "All categorical exclusions in this Part may be applied by any organizational element of HHS.",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(2)",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "1d69f230-6e3a-54e6-87e2-62280e97ed52"
+      },
+      {
+        "condition_id": "hhs-condition-97b64d9107f3",
+        "condition_text": "A class of actions includes activities foreseeably necessary to proposals encompassed within the class of actions (such as associated transportation activities and award of implementing grants and contracts).",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(3)",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "1d69f230-6e3a-54e6-87e2-62280e97ed52"
+      },
+      {
+        "condition_id": "hhs-condition-ddcb71e27aa2",
+        "condition_text": "All categorical exclusions in this Part may be applied by any organizational element of HHS.",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(2)",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "459153aa-b0a4-5e32-bdd2-bbd6eaac24dd"
+      },
+      {
+        "condition_id": "hhs-condition-97b64d9107f3",
+        "condition_text": "A class of actions includes activities foreseeably necessary to proposals encompassed within the class of actions (such as associated transportation activities and award of implementing grants and contracts).",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(3)",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "459153aa-b0a4-5e32-bdd2-bbd6eaac24dd"
+      },
+      {
+        "condition_id": "hhs-condition-ddcb71e27aa2",
+        "condition_text": "All categorical exclusions in this Part may be applied by any organizational element of HHS.",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(2)",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "4b542619-9336-5ece-a6f3-05777318f07a"
+      },
+      {
+        "condition_id": "hhs-condition-97b64d9107f3",
+        "condition_text": "A class of actions includes activities foreseeably necessary to proposals encompassed within the class of actions (such as associated transportation activities and award of implementing grants and contracts).",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(3)",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "4b542619-9336-5ece-a6f3-05777318f07a"
+      },
+      {
+        "condition_id": "hhs-condition-ddcb71e27aa2",
+        "condition_text": "All categorical exclusions in this Part may be applied by any organizational element of HHS.",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(2)",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "26ace799-4fd0-59e5-92a2-3e01c6315467"
+      },
+      {
+        "condition_id": "hhs-condition-97b64d9107f3",
+        "condition_text": "A class of actions includes activities foreseeably necessary to proposals encompassed within the class of actions (such as associated transportation activities and award of implementing grants and contracts).",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(3)",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "26ace799-4fd0-59e5-92a2-3e01c6315467"
+      },
+      {
+        "condition_id": "hhs-condition-ddcb71e27aa2",
+        "condition_text": "All categorical exclusions in this Part may be applied by any organizational element of HHS.",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(2)",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "25bbab91-c154-5a96-a6c2-dd09fe8d1c78"
+      },
+      {
+        "condition_id": "hhs-condition-97b64d9107f3",
+        "condition_text": "A class of actions includes activities foreseeably necessary to proposals encompassed within the class of actions (such as associated transportation activities and award of implementing grants and contracts).",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(3)",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "25bbab91-c154-5a96-a6c2-dd09fe8d1c78"
+      },
+      {
+        "condition_id": "hhs-condition-ddcb71e27aa2",
+        "condition_text": "All categorical exclusions in this Part may be applied by any organizational element of HHS.",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(2)",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "fc6ca1b7-1dab-5d84-92b2-50a2c536adee"
+      },
+      {
+        "condition_id": "hhs-condition-97b64d9107f3",
+        "condition_text": "A class of actions includes activities foreseeably necessary to proposals encompassed within the class of actions (such as associated transportation activities and award of implementing grants and contracts).",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(3)",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "fc6ca1b7-1dab-5d84-92b2-50a2c536adee"
+      },
+      {
+        "condition_id": "hhs-condition-ddcb71e27aa2",
+        "condition_text": "All categorical exclusions in this Part may be applied by any organizational element of HHS.",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(2)",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "9f012bb7-6b86-5baa-9d3c-55fd9c13d16c"
+      },
+      {
+        "condition_id": "hhs-condition-97b64d9107f3",
+        "condition_text": "A class of actions includes activities foreseeably necessary to proposals encompassed within the class of actions (such as associated transportation activities and award of implementing grants and contracts).",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(3)",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "9f012bb7-6b86-5baa-9d3c-55fd9c13d16c"
+      },
+      {
+        "condition_id": "hhs-condition-ddcb71e27aa2",
+        "condition_text": "All categorical exclusions in this Part may be applied by any organizational element of HHS.",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(2)",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "d31476b9-e57b-5b0a-b3ef-ef9bab93eeb5"
+      },
+      {
+        "condition_id": "hhs-condition-97b64d9107f3",
+        "condition_text": "A class of actions includes activities foreseeably necessary to proposals encompassed within the class of actions (such as associated transportation activities and award of implementing grants and contracts).",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(3)",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "d31476b9-e57b-5b0a-b3ef-ef9bab93eeb5"
+      },
+      {
+        "condition_id": "hhs-condition-ddcb71e27aa2",
+        "condition_text": "All categorical exclusions in this Part may be applied by any organizational element of HHS.",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(2)",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "21310a17-955b-5b68-81b4-ae3ceb369a52"
+      },
+      {
+        "condition_id": "hhs-condition-97b64d9107f3",
+        "condition_text": "A class of actions includes activities foreseeably necessary to proposals encompassed within the class of actions (such as associated transportation activities and award of implementing grants and contracts).",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(3)",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "21310a17-955b-5b68-81b4-ae3ceb369a52"
+      },
+      {
+        "condition_id": "hhs-condition-ddcb71e27aa2",
+        "condition_text": "All categorical exclusions in this Part may be applied by any organizational element of HHS.",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(2)",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "9f679994-62a1-5210-98cc-1c886ec5a5b2"
+      },
+      {
+        "condition_id": "hhs-condition-97b64d9107f3",
+        "condition_text": "A class of actions includes activities foreseeably necessary to proposals encompassed within the class of actions (such as associated transportation activities and award of implementing grants and contracts).",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(3)",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "9f679994-62a1-5210-98cc-1c886ec5a5b2"
+      },
+      {
+        "condition_id": "hhs-condition-ddcb71e27aa2",
+        "condition_text": "All categorical exclusions in this Part may be applied by any organizational element of HHS.",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(2)",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "4c6a00a5-1104-5b92-885a-e5ee5a156166"
+      },
+      {
+        "condition_id": "hhs-condition-97b64d9107f3",
+        "condition_text": "A class of actions includes activities foreseeably necessary to proposals encompassed within the class of actions (such as associated transportation activities and award of implementing grants and contracts).",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(3)",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "4c6a00a5-1104-5b92-885a-e5ee5a156166"
+      },
+      {
+        "condition_id": "hhs-condition-ddcb71e27aa2",
+        "condition_text": "All categorical exclusions in this Part may be applied by any organizational element of HHS.",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(2)",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "4d582434-b9b6-558b-93d3-f5e2303f5918"
+      },
+      {
+        "condition_id": "hhs-condition-97b64d9107f3",
+        "condition_text": "A class of actions includes activities foreseeably necessary to proposals encompassed within the class of actions (such as associated transportation activities and award of implementing grants and contracts).",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(3)",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "4d582434-b9b6-558b-93d3-f5e2303f5918"
+      },
+      {
+        "condition_id": "hhs-condition-ddcb71e27aa2",
+        "condition_text": "All categorical exclusions in this Part may be applied by any organizational element of HHS.",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(2)",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "670dd5c5-e211-5446-913c-026d6f94081d"
+      },
+      {
+        "condition_id": "hhs-condition-97b64d9107f3",
+        "condition_text": "A class of actions includes activities foreseeably necessary to proposals encompassed within the class of actions (such as associated transportation activities and award of implementing grants and contracts).",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(3)",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "670dd5c5-e211-5446-913c-026d6f94081d"
+      }
+    ],
+    "exclusion_details": [
+      {
+        "display_title": "30-20-40(B)(1)(a)",
+        "header": "HHS General Administration Manual, Part 30, section 30-20-40(B)(1)(a)",
+        "section_header": "Category No. 1 -- General Exclusions",
+        "section_header_id": "header-category-no-1-general-exclusions",
+        "source_exclusion_id": "0a45cda8-4e6d-5425-8d12-722ab2183409",
+        "source_url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html#30-20-40"
+      },
+      {
+        "display_title": "30-20-40(B)(1)(b)",
+        "header": "HHS General Administration Manual, Part 30, section 30-20-40(B)(1)(b)",
+        "section_header": "Category No. 1 -- General Exclusions",
+        "section_header_id": "header-category-no-1-general-exclusions",
+        "source_exclusion_id": "1d69f230-6e3a-54e6-87e2-62280e97ed52",
+        "source_url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html#30-20-40"
+      },
+      {
+        "display_title": "30-20-40(B)(1)(c)",
+        "header": "HHS General Administration Manual, Part 30, section 30-20-40(B)(1)(c)",
+        "section_header": "Category No. 1 -- General Exclusions",
+        "section_header_id": "header-category-no-1-general-exclusions",
+        "source_exclusion_id": "459153aa-b0a4-5e32-bdd2-bbd6eaac24dd",
+        "source_url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html#30-20-40"
+      },
+      {
+        "display_title": "30-20-40(B)(2)(a)",
+        "header": "HHS General Administration Manual, Part 30, section 30-20-40(B)(2)(a)",
+        "section_header": "Category No. 2 -- Functional Exclusions",
+        "section_header_id": "header-category-no-2-functional-exclusions",
+        "source_exclusion_id": "4b542619-9336-5ece-a6f3-05777318f07a",
+        "source_url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html#30-20-40"
+      },
+      {
+        "display_title": "30-20-40(B)(2)(b)",
+        "header": "HHS General Administration Manual, Part 30, section 30-20-40(B)(2)(b)",
+        "section_header": "Category No. 2 -- Functional Exclusions",
+        "section_header_id": "header-category-no-2-functional-exclusions",
+        "source_exclusion_id": "26ace799-4fd0-59e5-92a2-3e01c6315467",
+        "source_url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html#30-20-40"
+      },
+      {
+        "display_title": "30-20-40(B)(2)(c)",
+        "header": "HHS General Administration Manual, Part 30, section 30-20-40(B)(2)(c)",
+        "section_header": "Category No. 2 -- Functional Exclusions",
+        "section_header_id": "header-category-no-2-functional-exclusions",
+        "source_exclusion_id": "25bbab91-c154-5a96-a6c2-dd09fe8d1c78",
+        "source_url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html#30-20-40"
+      },
+      {
+        "display_title": "30-20-40(B)(2)(d)",
+        "header": "HHS General Administration Manual, Part 30, section 30-20-40(B)(2)(d)",
+        "section_header": "Category No. 2 -- Functional Exclusions",
+        "section_header_id": "header-category-no-2-functional-exclusions",
+        "source_exclusion_id": "fc6ca1b7-1dab-5d84-92b2-50a2c536adee",
+        "source_url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html#30-20-40"
+      },
+      {
+        "display_title": "30-20-40(B)(2)(e)",
+        "header": "HHS General Administration Manual, Part 30, section 30-20-40(B)(2)(e)",
+        "section_header": "Category No. 2 -- Functional Exclusions",
+        "section_header_id": "header-category-no-2-functional-exclusions",
+        "source_exclusion_id": "9f012bb7-6b86-5baa-9d3c-55fd9c13d16c",
+        "source_url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html#30-20-40"
+      },
+      {
+        "display_title": "30-20-40(B)(2)(f)",
+        "header": "HHS General Administration Manual, Part 30, section 30-20-40(B)(2)(f)",
+        "section_header": "Category No. 2 -- Functional Exclusions",
+        "section_header_id": "header-category-no-2-functional-exclusions",
+        "source_exclusion_id": "d31476b9-e57b-5b0a-b3ef-ef9bab93eeb5",
+        "source_url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html#30-20-40"
+      },
+      {
+        "display_title": "30-20-40(B)(2)(g)",
+        "header": "HHS General Administration Manual, Part 30, section 30-20-40(B)(2)(g)",
+        "section_header": "Category No. 2 -- Functional Exclusions",
+        "section_header_id": "header-category-no-2-functional-exclusions",
+        "source_exclusion_id": "21310a17-955b-5b68-81b4-ae3ceb369a52",
+        "source_url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html#30-20-40"
+      },
+      {
+        "display_title": "30-20-40(B)(2)(h)",
+        "header": "HHS General Administration Manual, Part 30, section 30-20-40(B)(2)(h)",
+        "section_header": "Category No. 2 -- Functional Exclusions",
+        "section_header_id": "header-category-no-2-functional-exclusions",
+        "source_exclusion_id": "9f679994-62a1-5210-98cc-1c886ec5a5b2",
+        "source_url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html#30-20-40"
+      },
+      {
+        "display_title": "30-20-40(B)(2)(i)",
+        "header": "HHS General Administration Manual, Part 30, section 30-20-40(B)(2)(i)",
+        "section_header": "Category No. 2 -- Functional Exclusions",
+        "section_header_id": "header-category-no-2-functional-exclusions",
+        "source_exclusion_id": "4c6a00a5-1104-5b92-885a-e5ee5a156166",
+        "source_url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html#30-20-40"
+      },
+      {
+        "display_title": "30-20-40(B)(2)(j)",
+        "header": "HHS General Administration Manual, Part 30, section 30-20-40(B)(2)(j)",
+        "section_header": "Category No. 2 -- Functional Exclusions",
+        "section_header_id": "header-category-no-2-functional-exclusions",
+        "source_exclusion_id": "4d582434-b9b6-558b-93d3-f5e2303f5918",
+        "source_url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html#30-20-40"
+      },
+      {
+        "display_title": "30-20-40(B)(2)(k)",
+        "header": "HHS General Administration Manual, Part 30, section 30-20-40(B)(2)(k)",
+        "section_header": "Category No. 2 -- Functional Exclusions",
+        "section_header_id": "header-category-no-2-functional-exclusions",
+        "source_exclusion_id": "670dd5c5-e211-5446-913c-026d6f94081d",
+        "source_url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html#30-20-40"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": [
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "0a45cda8-4e6d-5425-8d12-722ab2183409"
+      },
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "1d69f230-6e3a-54e6-87e2-62280e97ed52"
+      },
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "459153aa-b0a4-5e32-bdd2-bbd6eaac24dd"
+      },
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "4b542619-9336-5ece-a6f3-05777318f07a"
+      },
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "26ace799-4fd0-59e5-92a2-3e01c6315467"
+      },
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "25bbab91-c154-5a96-a6c2-dd09fe8d1c78"
+      },
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "fc6ca1b7-1dab-5d84-92b2-50a2c536adee"
+      },
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "9f012bb7-6b86-5baa-9d3c-55fd9c13d16c"
+      },
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "d31476b9-e57b-5b0a-b3ef-ef9bab93eeb5"
+      },
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "21310a17-955b-5b68-81b4-ae3ceb369a52"
+      },
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "9f679994-62a1-5210-98cc-1c886ec5a5b2"
+      },
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "4c6a00a5-1104-5b92-885a-e5ee5a156166"
+      },
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "4d582434-b9b6-558b-93d3-f5e2303f5918"
+      },
+      {
+        "circumstance_text": "Absence of Extraordinary Circumstances. There are no extraordinary circumstances related to the proposal that may affect the significance of the environmental effects of the proposal. Extraordinary circumstances are unique situations presented by specific proposals, such as scientific controversy about the environmental effects of the proposal; uncertain effects or effects involving unique or unknown risks; or unresolved conflicts concerning alternate uses of available resources within the meaning of section 102(2)(E) of NEPA; and where it is reasonable to anticipate a cumulatively significant impact on the environment. See 40 CFR 1508.27 for examples.",
+        "extraordinary_circumstance_id": "ec-hhs-hhs-30-20-40-a-1-b",
+        "references": [
+          {
+            "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+            "document_date": "2000-02-25",
+            "locator": "GAM 30-20-40(A)(1)(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+          }
+        ],
+        "source_exclusion_id": "670dd5c5-e211-5446-913c-026d6f94081d"
+      }
+    ]
+  },
+  "published": {
+    "current_as_of": "2026-12-01",
+    "last_updated": "2000-02-25",
+    "version": "as of 2000-02-25"
+  },
+  "references": [
+    {
+      "citation": "HHS General Administration Manual, Part 30, Environmental Protection, Chapter 30-20, Administrative Requirements (as of February 25, 2000)",
+      "document_date": "2000-02-25",
+      "role": "basis",
+      "source_kind": "implementing_procedures",
+      "url": "https://www.hhs.gov/about/hhs-manuals/gam-part-30/302000/index.html"
+    }
+  ],
+  "schema_version": "1.2"
+}

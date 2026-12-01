@@ -1,0 +1,270 @@
+{
+  "adopted_categorical_exclusions": [],
+  "agency": {
+    "abbreviation": "DOJ-DEA",
+    "legal_reference": {
+      "citation": "28 CFR part 61, Procedures for Implementing the National Environmental Policy Act, with appendices A-F",
+      "url": "https://www.ecfr.gov/current/title-28/chapter-I/part-61"
+    },
+    "name": "Drug Enforcement Administration"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "Drug Enforcement Administration categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "Scheduling of drugs as controlled substances",
+        "citation": "28 CFR part 61, appendix B, section 2(a), column (2), item 1",
+        "identity": {
+          "legacy_ids": [
+            "DEA---1-1"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "28 CFR part 61, Procedures for Implementing the National Environmental Policy Act, with appendices A-F",
+            "document_date": "2026-11-27",
+            "locator": "Appendix B, section 2(a), column (2), item 1",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-28/chapter-I/part-61"
+          }
+        ],
+        "source_exclusion_id": "9aca9fde-c213-50aa-bd49-9e958573a913",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Establishing quotas for controlled substances",
+        "citation": "28 CFR part 61, appendix B, section 2(a), column (2), item 2",
+        "identity": {
+          "legacy_ids": [
+            "DEA---1-2"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "28 CFR part 61, Procedures for Implementing the National Environmental Policy Act, with appendices A-F",
+            "document_date": "2026-11-27",
+            "locator": "Appendix B, section 2(a), column (2), item 2",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-28/chapter-I/part-61"
+          }
+        ],
+        "source_exclusion_id": "70c8e36f-77ab-559a-9971-64d47a0d5093",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Registration of persons authorized to handle controlled substances",
+        "citation": "28 CFR part 61, appendix B, section 2(a), column (2), item 3",
+        "identity": {
+          "legacy_ids": [
+            "DEA---1-3"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "28 CFR part 61, Procedures for Implementing the National Environmental Policy Act, with appendices A-F",
+            "document_date": "2026-11-27",
+            "locator": "Appendix B, section 2(a), column (2), item 3",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-28/chapter-I/part-61"
+          }
+        ],
+        "source_exclusion_id": "5d9b21ab-9bd5-532d-a683-6c9a34307b6e",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Storage and destruction of controlled substances",
+        "citation": "28 CFR part 61, appendix B, section 2(a), column (2), item 4",
+        "identity": {
+          "legacy_ids": [
+            "DEA---1-4"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "28 CFR part 61, Procedures for Implementing the National Environmental Policy Act, with appendices A-F",
+            "document_date": "2026-11-27",
+            "locator": "Appendix B, section 2(a), column (2), item 4",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-28/chapter-I/part-61"
+          }
+        ],
+        "source_exclusion_id": "9244b83b-64f3-5a55-81b9-7e137350e9ff",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Manual eradication of plant species from which controlled substances may be extracted",
+        "citation": "28 CFR part 61, appendix B, section 2(a), column (2), item 5",
+        "identity": {
+          "legacy_ids": [
+            "DEA---1-5"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "28 CFR part 61, Procedures for Implementing the National Environmental Policy Act, with appendices A-F",
+            "document_date": "2026-11-27",
+            "locator": "Appendix B, section 2(a), column (2), item 5",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-28/chapter-I/part-61"
+          }
+        ],
+        "source_exclusion_id": "a69deee8-fd4f-58bd-a60d-9a5893a3c2db",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [],
+    "exclusion_details": [
+      {
+        "header": "28 CFR part 61, appendix B, section 2(a), column (2), item 1",
+        "intro_text": "The source lists this action in an unnumbered table column; the item number in the citation is its position in that column.",
+        "section_header": "(2) Actions normally not requiring environmental assessments or EIS (Categorical exclusions)",
+        "section_header_id": "header-2-actions-normally-not-requiring-environmental-assessments-or-eis-categorical-exclusions",
+        "source_exclusion_id": "9aca9fde-c213-50aa-bd49-9e958573a913",
+        "source_url": "https://www.ecfr.gov/current/title-28/chapter-I/part-61/appendix-Appendix%20B%20to%20Part%2061"
+      },
+      {
+        "header": "28 CFR part 61, appendix B, section 2(a), column (2), item 2",
+        "intro_text": "The source lists this action in an unnumbered table column; the item number in the citation is its position in that column.",
+        "section_header": "(2) Actions normally not requiring environmental assessments or EIS (Categorical exclusions)",
+        "section_header_id": "header-2-actions-normally-not-requiring-environmental-assessments-or-eis-categorical-exclusions",
+        "source_exclusion_id": "70c8e36f-77ab-559a-9971-64d47a0d5093",
+        "source_url": "https://www.ecfr.gov/current/title-28/chapter-I/part-61/appendix-Appendix%20B%20to%20Part%2061"
+      },
+      {
+        "header": "28 CFR part 61, appendix B, section 2(a), column (2), item 3",
+        "intro_text": "The source lists this action in an unnumbered table column; the item number in the citation is its position in that column.",
+        "section_header": "(2) Actions normally not requiring environmental assessments or EIS (Categorical exclusions)",
+        "section_header_id": "header-2-actions-normally-not-requiring-environmental-assessments-or-eis-categorical-exclusions",
+        "source_exclusion_id": "5d9b21ab-9bd5-532d-a683-6c9a34307b6e",
+        "source_url": "https://www.ecfr.gov/current/title-28/chapter-I/part-61/appendix-Appendix%20B%20to%20Part%2061"
+      },
+      {
+        "header": "28 CFR part 61, appendix B, section 2(a), column (2), item 4",
+        "intro_text": "The source lists this action in an unnumbered table column; the item number in the citation is its position in that column.",
+        "section_header": "(2) Actions normally not requiring environmental assessments or EIS (Categorical exclusions)",
+        "section_header_id": "header-2-actions-normally-not-requiring-environmental-assessments-or-eis-categorical-exclusions",
+        "source_exclusion_id": "9244b83b-64f3-5a55-81b9-7e137350e9ff",
+        "source_url": "https://www.ecfr.gov/current/title-28/chapter-I/part-61/appendix-Appendix%20B%20to%20Part%2061"
+      },
+      {
+        "header": "28 CFR part 61, appendix B, section 2(a), column (2), item 5",
+        "intro_text": "The source lists this action in an unnumbered table column; the item number in the citation is its position in that column.",
+        "section_header": "(2) Actions normally not requiring environmental assessments or EIS (Categorical exclusions)",
+        "section_header_id": "header-2-actions-normally-not-requiring-environmental-assessments-or-eis-categorical-exclusions",
+        "source_exclusion_id": "a69deee8-fd4f-58bd-a60d-9a5893a3c2db",
+        "source_url": "https://www.ecfr.gov/current/title-28/chapter-I/part-61/appendix-Appendix%20B%20to%20Part%2061"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": [
+      {
+        "circumstance_text": "(c) The DEA shall independently determine whether an EIS or an environmental assessment is required where:\n(2) For actions which are covered, the presence of extraordinary circumstances indicates that some other level of environmental review may be appropriate.",
+        "extraordinary_circumstance_id": "ec-doj-doj-dea-2-c-2",
+        "references": [
+          {
+            "citation": "28 CFR part 61, Procedures for Implementing the National Environmental Policy Act, with appendices A-F",
+            "document_date": "2026-11-27",
+            "locator": "Appendix B, section 2(c)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-28/chapter-I/part-61"
+          }
+        ],
+        "source_exclusion_id": "9aca9fde-c213-50aa-bd49-9e958573a913"
+      },
+      {
+        "circumstance_text": "(c) The DEA shall independently determine whether an EIS or an environmental assessment is required where:\n(2) For actions which are covered, the presence of extraordinary circumstances indicates that some other level of environmental review may be appropriate.",
+        "extraordinary_circumstance_id": "ec-doj-doj-dea-2-c-2",
+        "references": [
+          {
+            "citation": "28 CFR part 61, Procedures for Implementing the National Environmental Policy Act, with appendices A-F",
+            "document_date": "2026-11-27",
+            "locator": "Appendix B, section 2(c)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-28/chapter-I/part-61"
+          }
+        ],
+        "source_exclusion_id": "70c8e36f-77ab-559a-9971-64d47a0d5093"
+      },
+      {
+        "circumstance_text": "(c) The DEA shall independently determine whether an EIS or an environmental assessment is required where:\n(2) For actions which are covered, the presence of extraordinary circumstances indicates that some other level of environmental review may be appropriate.",
+        "extraordinary_circumstance_id": "ec-doj-doj-dea-2-c-2",
+        "references": [
+          {
+            "citation": "28 CFR part 61, Procedures for Implementing the National Environmental Policy Act, with appendices A-F",
+            "document_date": "2026-11-27",
+            "locator": "Appendix B, section 2(c)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-28/chapter-I/part-61"
+          }
+        ],
+        "source_exclusion_id": "5d9b21ab-9bd5-532d-a683-6c9a34307b6e"
+      },
+      {
+        "circumstance_text": "(c) The DEA shall independently determine whether an EIS or an environmental assessment is required where:\n(2) For actions which are covered, the presence of extraordinary circumstances indicates that some other level of environmental review may be appropriate.",
+        "extraordinary_circumstance_id": "ec-doj-doj-dea-2-c-2",
+        "references": [
+          {
+            "citation": "28 CFR part 61, Procedures for Implementing the National Environmental Policy Act, with appendices A-F",
+            "document_date": "2026-11-27",
+            "locator": "Appendix B, section 2(c)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-28/chapter-I/part-61"
+          }
+        ],
+        "source_exclusion_id": "9244b83b-64f3-5a55-81b9-7e137350e9ff"
+      },
+      {
+        "circumstance_text": "(c) The DEA shall independently determine whether an EIS or an environmental assessment is required where:\n(2) For actions which are covered, the presence of extraordinary circumstances indicates that some other level of environmental review may be appropriate.",
+        "extraordinary_circumstance_id": "ec-doj-doj-dea-2-c-2",
+        "references": [
+          {
+            "citation": "28 CFR part 61, Procedures for Implementing the National Environmental Policy Act, with appendices A-F",
+            "document_date": "2026-11-27",
+            "locator": "Appendix B, section 2(c)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-28/chapter-I/part-61"
+          }
+        ],
+        "source_exclusion_id": "a69deee8-fd4f-58bd-a60d-9a5893a3c2db"
+      }
+    ]
+  },
+  "published": {
+    "current_as_of": "2026-12-01",
+    "last_updated": "1981-01-26",
+    "version": "as of 1981-01-26"
+  },
+  "references": [
+    {
+      "citation": "28 CFR part 61, Procedures for Implementing the National Environmental Policy Act, with appendices A-F",
+      "document_date": "2026-11-27",
+      "role": "basis",
+      "source_kind": "regulation",
+      "url": "https://www.ecfr.gov/current/title-28/chapter-I/part-61"
+    }
+  ],
+  "schema_version": "1.2"
+}

@@ -1,0 +1,2766 @@
+{
+  "agency": {
+    "abbreviation": "DOI-USGS",
+    "legal_reference": {
+      "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+      "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+    },
+    "name": "U.S. Geological Survey"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "DOI NEPA Handbook (516 DM 1) Appendix 2: U.S. Geological Survey",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "Topographic, land use and land cover, geological, mineralogic, resources evaluation, and hydrologic mapping activities, including aerial topographic surveying, photography, and geophysical surveying.",
+        "citation": "DOI NEPA Handbook, Appendix 2, 9.5(A)",
+        "identity": {
+          "legacy_ids": [
+            "USGS---1-1"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2, 9.5(A)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "source_exclusion_id": "353121fe-90df-563e-9fd8-3a0a478c9e18",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Collection of data and samples for geologic, paleontologic, hydrologic, mineralogic, geochemical and surface or subsurface geophysical investigations, and resource evaluation, including contracts therefor.",
+        "citation": "DOI NEPA Handbook, Appendix 2, 9.5(B)",
+        "identity": {
+          "legacy_ids": [
+            "USGS---1-2"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2, 9.5(B)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "source_exclusion_id": "5aa01ae3-d176-559e-b4ad-58c5b1251be1",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Acquisition of existing geological, hydrological or geophysical data from private exploration ventures.",
+        "citation": "DOI NEPA Handbook, Appendix 2, 9.5(C)",
+        "identity": {
+          "legacy_ids": [
+            "USGS---1-3"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2, 9.5(C)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "source_exclusion_id": "d589de38-6fe0-5070-bc0a-4aabba03b39f",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Well logging, aquifer response testing, digital modeling, inventory of existing wells and water supplies, water-sample collection.",
+        "citation": "DOI NEPA Handbook, Appendix 2, 9.5(D)",
+        "identity": {
+          "legacy_ids": [
+            "USGS---1-4"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2, 9.5(D)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "source_exclusion_id": "21d9baf6-89ba-5c13-ad67-4ba5eee1105b",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Operation, construction, installation, and removal – including restoration of sites to the pre-structure condition or equivalent of the surrounding environment – of hydrologic and water quality monitoring structures and equipment including but not limited to weirs, cableways, stream-gaging stations, groundwater wells, and meteorologic structures.",
+        "citation": "DOI NEPA Handbook, Appendix 2, 9.5(E)",
+        "identity": {
+          "legacy_ids": [
+            "USGS---1-5"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2, 9.5(E)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "source_exclusion_id": "12d1ba3a-f643-5a01-ae84-1ed6788b5547",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Routine exploratory or observation groundwater well drilling operations that do not\nrequire a special access road, and that use portable tanks to recycle and remove drilling mud, and create no significant surface disturbance.",
+        "citation": "DOI NEPA Handbook, Appendix 2, 9.5(F)",
+        "identity": {
+          "legacy_ids": [
+            "USGS---1-6"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2, 9.5(F)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "source_exclusion_id": "8a14a091-390d-5329-954d-7ecfb9126ea1",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Test or exploration drilling and downhole testing, including contracts therefor.",
+        "citation": "DOI NEPA Handbook, Appendix 2, 9.5(G)",
+        "identity": {
+          "legacy_ids": [
+            "USGS---1-7"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2, 9.5(G)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "source_exclusion_id": "6af2074d-a28b-559e-95ab-6d509d1718c5",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Establishment of survey marks, placement and operation of field instruments, and installation of any research/monitoring devices.",
+        "citation": "DOI NEPA Handbook, Appendix 2, 9.5(H)",
+        "identity": {
+          "legacy_ids": [
+            "USGS---1-8"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2, 9.5(H)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "source_exclusion_id": "b2de1442-c77f-5c35-94e5-0a65d5a467eb",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Digging and subsequent site restoration of exploratory trenches not to exceed one acre of surface disturbance.",
+        "citation": "DOI NEPA Handbook, Appendix 2, 9.5(I)",
+        "identity": {
+          "legacy_ids": [
+            "USGS---1-9"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2, 9.5(I)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "source_exclusion_id": "b02af904-2999-5e3e-a73e-3cdb2bb52278",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Establishment of seasonal and temporary field camps.",
+        "citation": "DOI NEPA Handbook, Appendix 2, 9.5(J)",
+        "identity": {
+          "legacy_ids": [
+            "USGS---1-10"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2, 9.5(J)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "source_exclusion_id": "31f690bd-68de-528f-a43e-a2f008dc05ab",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Off-road travel to drilling, data collection, or observation sites that do not impact ecologically sensitive areas such as wilderness areas, wetlands, or areas of critical habitat for listed endangered or threatened species.",
+        "citation": "DOI NEPA Handbook, Appendix 2, 9.5(K)",
+        "identity": {
+          "legacy_ids": [
+            "USGS---1-11"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2, 9.5(K)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "source_exclusion_id": "ef2b00b3-8d5f-5da5-8c84-32175f0ce4b7",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Hydraulic fracturing of rock formations for the singular purpose of in situ stress measurements.",
+        "citation": "DOI NEPA Handbook, Appendix 2, 9.5(L)",
+        "identity": {
+          "legacy_ids": [
+            "USGS---1-12"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2, 9.5(L)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "source_exclusion_id": "114f22c1-5655-5a02-b7b2-3706210406ac",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Reports to surface management agencies, or any state, territorial, tribal, commonwealth, or Federal agencies concerning mineral and water resources appraisals.",
+        "citation": "DOI NEPA Handbook, Appendix 2, 9.5(M)",
+        "identity": {
+          "legacy_ids": [
+            "USGS---1-13"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2, 9.5(M)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "source_exclusion_id": "ebf068b4-94b4-52f0-942e-6e57e4502313",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Other actions where USGS has concurrence or co-approval with another Department bureau and the action is a categorical exclusion for that bureau.",
+        "citation": "DOI NEPA Handbook, Appendix 2, 9.5(N)",
+        "identity": {
+          "legacy_ids": [
+            "USGS---1-14"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2, 9.5(N)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "source_exclusion_id": "53672c15-c178-500f-b4e6-b7b7d6c2e271",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Minor, routine, or preventive maintenance activities at USGS facilities and lands, and geological, hydrological, or geophysical data collection stations; and",
+        "citation": "DOI NEPA Handbook, Appendix 2, 9.5(O)",
+        "identity": {
+          "legacy_ids": [
+            "USGS---1-15"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2, 9.5(O)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "source_exclusion_id": "b7e7bf1d-2b4b-52ff-9201-2473ff3fade6",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Minor activities required to gain or prepare access to sites selected for completion of exploration drilling operations or construction of stations for hydrologic, geologic, or geophysical data collection.",
+        "citation": "DOI NEPA Handbook, Appendix 2, 9.5(P)",
+        "identity": {
+          "legacy_ids": [
+            "USGS---1-16"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2, 9.5(P)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "source_exclusion_id": "284081ae-a224-5176-8b4a-4c20c013e3aa",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [
+      {
+        "condition_id": "doi-condition-20e28f275bde",
+        "condition_text": "When multiple categorical exclusions are combined to cover a single proposed action, that use must be documented, including a finding that none of the elements of the proposed action would result in significant impacts (DOI NEPA Handbook, Appendix 1 § 2).",
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 1, 2",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "353121fe-90df-563e-9fd8-3a0a478c9e18"
+      },
+      {
+        "condition_id": "doi-condition-20e28f275bde",
+        "condition_text": "When multiple categorical exclusions are combined to cover a single proposed action, that use must be documented, including a finding that none of the elements of the proposed action would result in significant impacts (DOI NEPA Handbook, Appendix 1 § 2).",
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 1, 2",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "5aa01ae3-d176-559e-b4ad-58c5b1251be1"
+      },
+      {
+        "condition_id": "doi-condition-20e28f275bde",
+        "condition_text": "When multiple categorical exclusions are combined to cover a single proposed action, that use must be documented, including a finding that none of the elements of the proposed action would result in significant impacts (DOI NEPA Handbook, Appendix 1 § 2).",
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 1, 2",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "d589de38-6fe0-5070-bc0a-4aabba03b39f"
+      },
+      {
+        "condition_id": "doi-condition-20e28f275bde",
+        "condition_text": "When multiple categorical exclusions are combined to cover a single proposed action, that use must be documented, including a finding that none of the elements of the proposed action would result in significant impacts (DOI NEPA Handbook, Appendix 1 § 2).",
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 1, 2",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "21d9baf6-89ba-5c13-ad67-4ba5eee1105b"
+      },
+      {
+        "condition_id": "doi-condition-20e28f275bde",
+        "condition_text": "When multiple categorical exclusions are combined to cover a single proposed action, that use must be documented, including a finding that none of the elements of the proposed action would result in significant impacts (DOI NEPA Handbook, Appendix 1 § 2).",
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 1, 2",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "12d1ba3a-f643-5a01-ae84-1ed6788b5547"
+      },
+      {
+        "condition_id": "doi-condition-20e28f275bde",
+        "condition_text": "When multiple categorical exclusions are combined to cover a single proposed action, that use must be documented, including a finding that none of the elements of the proposed action would result in significant impacts (DOI NEPA Handbook, Appendix 1 § 2).",
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 1, 2",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "8a14a091-390d-5329-954d-7ecfb9126ea1"
+      },
+      {
+        "condition_id": "doi-condition-20e28f275bde",
+        "condition_text": "When multiple categorical exclusions are combined to cover a single proposed action, that use must be documented, including a finding that none of the elements of the proposed action would result in significant impacts (DOI NEPA Handbook, Appendix 1 § 2).",
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 1, 2",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "6af2074d-a28b-559e-95ab-6d509d1718c5"
+      },
+      {
+        "condition_id": "doi-condition-20e28f275bde",
+        "condition_text": "When multiple categorical exclusions are combined to cover a single proposed action, that use must be documented, including a finding that none of the elements of the proposed action would result in significant impacts (DOI NEPA Handbook, Appendix 1 § 2).",
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 1, 2",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "b2de1442-c77f-5c35-94e5-0a65d5a467eb"
+      },
+      {
+        "condition_id": "doi-condition-20e28f275bde",
+        "condition_text": "When multiple categorical exclusions are combined to cover a single proposed action, that use must be documented, including a finding that none of the elements of the proposed action would result in significant impacts (DOI NEPA Handbook, Appendix 1 § 2).",
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 1, 2",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "b02af904-2999-5e3e-a73e-3cdb2bb52278"
+      },
+      {
+        "condition_id": "doi-condition-20e28f275bde",
+        "condition_text": "When multiple categorical exclusions are combined to cover a single proposed action, that use must be documented, including a finding that none of the elements of the proposed action would result in significant impacts (DOI NEPA Handbook, Appendix 1 § 2).",
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 1, 2",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "31f690bd-68de-528f-a43e-a2f008dc05ab"
+      },
+      {
+        "condition_id": "doi-condition-20e28f275bde",
+        "condition_text": "When multiple categorical exclusions are combined to cover a single proposed action, that use must be documented, including a finding that none of the elements of the proposed action would result in significant impacts (DOI NEPA Handbook, Appendix 1 § 2).",
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 1, 2",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "ef2b00b3-8d5f-5da5-8c84-32175f0ce4b7"
+      },
+      {
+        "condition_id": "doi-condition-20e28f275bde",
+        "condition_text": "When multiple categorical exclusions are combined to cover a single proposed action, that use must be documented, including a finding that none of the elements of the proposed action would result in significant impacts (DOI NEPA Handbook, Appendix 1 § 2).",
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 1, 2",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "114f22c1-5655-5a02-b7b2-3706210406ac"
+      },
+      {
+        "condition_id": "doi-condition-20e28f275bde",
+        "condition_text": "When multiple categorical exclusions are combined to cover a single proposed action, that use must be documented, including a finding that none of the elements of the proposed action would result in significant impacts (DOI NEPA Handbook, Appendix 1 § 2).",
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 1, 2",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "ebf068b4-94b4-52f0-942e-6e57e4502313"
+      },
+      {
+        "condition_id": "doi-condition-20e28f275bde",
+        "condition_text": "When multiple categorical exclusions are combined to cover a single proposed action, that use must be documented, including a finding that none of the elements of the proposed action would result in significant impacts (DOI NEPA Handbook, Appendix 1 § 2).",
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 1, 2",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "53672c15-c178-500f-b4e6-b7b7d6c2e271"
+      },
+      {
+        "condition_id": "doi-condition-20e28f275bde",
+        "condition_text": "When multiple categorical exclusions are combined to cover a single proposed action, that use must be documented, including a finding that none of the elements of the proposed action would result in significant impacts (DOI NEPA Handbook, Appendix 1 § 2).",
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 1, 2",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "b7e7bf1d-2b4b-52ff-9201-2473ff3fade6"
+      },
+      {
+        "condition_id": "doi-condition-20e28f275bde",
+        "condition_text": "When multiple categorical exclusions are combined to cover a single proposed action, that use must be documented, including a finding that none of the elements of the proposed action would result in significant impacts (DOI NEPA Handbook, Appendix 1 § 2).",
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 1, 2",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "284081ae-a224-5176-8b4a-4c20c013e3aa"
+      }
+    ],
+    "exclusion_details": [
+      {
+        "header": "DOI NEPA Handbook, Appendix 2, 9.5(A)",
+        "section_header": "U.S. Geological Survey",
+        "section_header_id": "header-u-s-geological-survey",
+        "source_exclusion_id": "353121fe-90df-563e-9fd8-3a0a478c9e18",
+        "source_url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+      },
+      {
+        "header": "DOI NEPA Handbook, Appendix 2, 9.5(B)",
+        "intro_text": "BLM adopted this CE prior to the 2025 DOI NEPA Procedures. See 90 FR 42432.",
+        "section_header": "U.S. Geological Survey",
+        "section_header_id": "header-u-s-geological-survey",
+        "source_exclusion_id": "5aa01ae3-d176-559e-b4ad-58c5b1251be1",
+        "source_url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+      },
+      {
+        "header": "DOI NEPA Handbook, Appendix 2, 9.5(C)",
+        "section_header": "U.S. Geological Survey",
+        "section_header_id": "header-u-s-geological-survey",
+        "source_exclusion_id": "d589de38-6fe0-5070-bc0a-4aabba03b39f",
+        "source_url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+      },
+      {
+        "header": "DOI NEPA Handbook, Appendix 2, 9.5(D)",
+        "section_header": "U.S. Geological Survey",
+        "section_header_id": "header-u-s-geological-survey",
+        "source_exclusion_id": "21d9baf6-89ba-5c13-ad67-4ba5eee1105b",
+        "source_url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+      },
+      {
+        "header": "DOI NEPA Handbook, Appendix 2, 9.5(E)",
+        "section_header": "U.S. Geological Survey",
+        "section_header_id": "header-u-s-geological-survey",
+        "source_exclusion_id": "12d1ba3a-f643-5a01-ae84-1ed6788b5547",
+        "source_url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+      },
+      {
+        "header": "DOI NEPA Handbook, Appendix 2, 9.5(F)",
+        "intro_text": "BLM adopted this CE prior to the 2025 DOI NEPA Procedures. See 90 FR 42432.",
+        "section_header": "U.S. Geological Survey",
+        "section_header_id": "header-u-s-geological-survey",
+        "source_exclusion_id": "8a14a091-390d-5329-954d-7ecfb9126ea1",
+        "source_url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+      },
+      {
+        "header": "DOI NEPA Handbook, Appendix 2, 9.5(G)",
+        "intro_text": "BLM adopted this CE prior to the 2025 DOI NEPA Regulations Procedures. See 90 FR 42432.",
+        "section_header": "U.S. Geological Survey",
+        "section_header_id": "header-u-s-geological-survey",
+        "source_exclusion_id": "6af2074d-a28b-559e-95ab-6d509d1718c5",
+        "source_url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+      },
+      {
+        "header": "DOI NEPA Handbook, Appendix 2, 9.5(H)",
+        "intro_text": "NPS adopted this CE prior to the 2025 DOI NEPA Regulations Procedures. See 90 FR 24644.",
+        "section_header": "U.S. Geological Survey",
+        "section_header_id": "header-u-s-geological-survey",
+        "source_exclusion_id": "b2de1442-c77f-5c35-94e5-0a65d5a467eb",
+        "source_url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+      },
+      {
+        "header": "DOI NEPA Handbook, Appendix 2, 9.5(I)",
+        "intro_text": "BLM adopted this CE prior to the 2025 DOI NEPA Regulations Procedures. See 90 FR 42432.",
+        "section_header": "U.S. Geological Survey",
+        "section_header_id": "header-u-s-geological-survey",
+        "source_exclusion_id": "b02af904-2999-5e3e-a73e-3cdb2bb52278",
+        "source_url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+      },
+      {
+        "header": "DOI NEPA Handbook, Appendix 2, 9.5(J)",
+        "section_header": "U.S. Geological Survey",
+        "section_header_id": "header-u-s-geological-survey",
+        "source_exclusion_id": "31f690bd-68de-528f-a43e-a2f008dc05ab",
+        "source_url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+      },
+      {
+        "header": "DOI NEPA Handbook, Appendix 2, 9.5(K)",
+        "intro_text": "BLM adopted this CE prior to the 2025 DOI NEPA Regulations Procedures. See 90 FR 42432.",
+        "section_header": "U.S. Geological Survey",
+        "section_header_id": "header-u-s-geological-survey",
+        "source_exclusion_id": "ef2b00b3-8d5f-5da5-8c84-32175f0ce4b7",
+        "source_url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+      },
+      {
+        "header": "DOI NEPA Handbook, Appendix 2, 9.5(L)",
+        "section_header": "U.S. Geological Survey",
+        "section_header_id": "header-u-s-geological-survey",
+        "source_exclusion_id": "114f22c1-5655-5a02-b7b2-3706210406ac",
+        "source_url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+      },
+      {
+        "header": "DOI NEPA Handbook, Appendix 2, 9.5(M)",
+        "section_header": "U.S. Geological Survey",
+        "section_header_id": "header-u-s-geological-survey",
+        "source_exclusion_id": "ebf068b4-94b4-52f0-942e-6e57e4502313",
+        "source_url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+      },
+      {
+        "header": "DOI NEPA Handbook, Appendix 2, 9.5(N)",
+        "section_header": "U.S. Geological Survey",
+        "section_header_id": "header-u-s-geological-survey",
+        "source_exclusion_id": "53672c15-c178-500f-b4e6-b7b7d6c2e271",
+        "source_url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+      },
+      {
+        "header": "DOI NEPA Handbook, Appendix 2, 9.5(O)",
+        "section_header": "U.S. Geological Survey",
+        "section_header_id": "header-u-s-geological-survey",
+        "source_exclusion_id": "b7e7bf1d-2b4b-52ff-9201-2473ff3fade6",
+        "source_url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+      },
+      {
+        "header": "DOI NEPA Handbook, Appendix 2, 9.5(P)",
+        "intro_text": "BLM adopted this CE prior to the 2025 DOI NEPA Procedures. See 90 FR 42432.",
+        "section_header": "U.S. Geological Survey",
+        "section_header_id": "header-u-s-geological-survey",
+        "source_exclusion_id": "284081ae-a224-5176-8b4a-4c20c013e3aa",
+        "source_url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": [
+      {
+        "circumstance_text": "(a) Have significant impacts on public health or safety.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-a",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "353121fe-90df-563e-9fd8-3a0a478c9e18"
+      },
+      {
+        "circumstance_text": "(b) Have significant impacts on such natural resources and unique geographic characteristics as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; wetlands; floodplains; national monuments; migratory birds; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-b",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "353121fe-90df-563e-9fd8-3a0a478c9e18"
+      },
+      {
+        "circumstance_text": "(c) Have highly uncertain and potentially significant environmental effects or involve unique or unknown environmental risks.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-c",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(c)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "353121fe-90df-563e-9fd8-3a0a478c9e18"
+      },
+      {
+        "circumstance_text": "(d) Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-d",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "353121fe-90df-563e-9fd8-3a0a478c9e18"
+      },
+      {
+        "circumstance_text": "(e) Have a direct relationship to other actions that implicate potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-e",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(e)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "353121fe-90df-563e-9fd8-3a0a478c9e18"
+      },
+      {
+        "circumstance_text": "(f) Have significant impacts on properties listed, or eligible for listing, on the National Register of Historic Places as determined by the bureau.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-f",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(f)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "353121fe-90df-563e-9fd8-3a0a478c9e18"
+      },
+      {
+        "circumstance_text": "(g) Have significant impacts on species listed, or proposed to be listed, on the List of Endangered or Threatened Species or have significant impacts on designated Critical Habitat for these species.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-g",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(g)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "353121fe-90df-563e-9fd8-3a0a478c9e18"
+      },
+      {
+        "circumstance_text": "(h) Significantly limit access to and ceremonial use of Indian sacred sites on Federal lands by Indian religious practitioners or significantly adversely affect the physical integrity of such sacred sites.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-h",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(h)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "353121fe-90df-563e-9fd8-3a0a478c9e18"
+      },
+      {
+        "circumstance_text": "(i) Contribute to potentially significant effects resulting from the introduction, continued existence, or spread of noxious weeds or non-native invasive species known to occur in the area or from other actions that promote the introduction, growth, or expansion of the range of such species (Federal Noxious Weed Control Act).",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-i",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "353121fe-90df-563e-9fd8-3a0a478c9e18"
+      },
+      {
+        "circumstance_text": "(a) Have significant impacts on public health or safety.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-a",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "5aa01ae3-d176-559e-b4ad-58c5b1251be1"
+      },
+      {
+        "circumstance_text": "(b) Have significant impacts on such natural resources and unique geographic characteristics as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; wetlands; floodplains; national monuments; migratory birds; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-b",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "5aa01ae3-d176-559e-b4ad-58c5b1251be1"
+      },
+      {
+        "circumstance_text": "(c) Have highly uncertain and potentially significant environmental effects or involve unique or unknown environmental risks.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-c",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(c)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "5aa01ae3-d176-559e-b4ad-58c5b1251be1"
+      },
+      {
+        "circumstance_text": "(d) Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-d",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "5aa01ae3-d176-559e-b4ad-58c5b1251be1"
+      },
+      {
+        "circumstance_text": "(e) Have a direct relationship to other actions that implicate potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-e",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(e)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "5aa01ae3-d176-559e-b4ad-58c5b1251be1"
+      },
+      {
+        "circumstance_text": "(f) Have significant impacts on properties listed, or eligible for listing, on the National Register of Historic Places as determined by the bureau.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-f",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(f)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "5aa01ae3-d176-559e-b4ad-58c5b1251be1"
+      },
+      {
+        "circumstance_text": "(g) Have significant impacts on species listed, or proposed to be listed, on the List of Endangered or Threatened Species or have significant impacts on designated Critical Habitat for these species.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-g",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(g)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "5aa01ae3-d176-559e-b4ad-58c5b1251be1"
+      },
+      {
+        "circumstance_text": "(h) Significantly limit access to and ceremonial use of Indian sacred sites on Federal lands by Indian religious practitioners or significantly adversely affect the physical integrity of such sacred sites.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-h",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(h)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "5aa01ae3-d176-559e-b4ad-58c5b1251be1"
+      },
+      {
+        "circumstance_text": "(i) Contribute to potentially significant effects resulting from the introduction, continued existence, or spread of noxious weeds or non-native invasive species known to occur in the area or from other actions that promote the introduction, growth, or expansion of the range of such species (Federal Noxious Weed Control Act).",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-i",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "5aa01ae3-d176-559e-b4ad-58c5b1251be1"
+      },
+      {
+        "circumstance_text": "(a) Have significant impacts on public health or safety.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-a",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "d589de38-6fe0-5070-bc0a-4aabba03b39f"
+      },
+      {
+        "circumstance_text": "(b) Have significant impacts on such natural resources and unique geographic characteristics as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; wetlands; floodplains; national monuments; migratory birds; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-b",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "d589de38-6fe0-5070-bc0a-4aabba03b39f"
+      },
+      {
+        "circumstance_text": "(c) Have highly uncertain and potentially significant environmental effects or involve unique or unknown environmental risks.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-c",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(c)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "d589de38-6fe0-5070-bc0a-4aabba03b39f"
+      },
+      {
+        "circumstance_text": "(d) Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-d",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "d589de38-6fe0-5070-bc0a-4aabba03b39f"
+      },
+      {
+        "circumstance_text": "(e) Have a direct relationship to other actions that implicate potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-e",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(e)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "d589de38-6fe0-5070-bc0a-4aabba03b39f"
+      },
+      {
+        "circumstance_text": "(f) Have significant impacts on properties listed, or eligible for listing, on the National Register of Historic Places as determined by the bureau.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-f",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(f)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "d589de38-6fe0-5070-bc0a-4aabba03b39f"
+      },
+      {
+        "circumstance_text": "(g) Have significant impacts on species listed, or proposed to be listed, on the List of Endangered or Threatened Species or have significant impacts on designated Critical Habitat for these species.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-g",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(g)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "d589de38-6fe0-5070-bc0a-4aabba03b39f"
+      },
+      {
+        "circumstance_text": "(h) Significantly limit access to and ceremonial use of Indian sacred sites on Federal lands by Indian religious practitioners or significantly adversely affect the physical integrity of such sacred sites.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-h",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(h)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "d589de38-6fe0-5070-bc0a-4aabba03b39f"
+      },
+      {
+        "circumstance_text": "(i) Contribute to potentially significant effects resulting from the introduction, continued existence, or spread of noxious weeds or non-native invasive species known to occur in the area or from other actions that promote the introduction, growth, or expansion of the range of such species (Federal Noxious Weed Control Act).",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-i",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "d589de38-6fe0-5070-bc0a-4aabba03b39f"
+      },
+      {
+        "circumstance_text": "(a) Have significant impacts on public health or safety.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-a",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "21d9baf6-89ba-5c13-ad67-4ba5eee1105b"
+      },
+      {
+        "circumstance_text": "(b) Have significant impacts on such natural resources and unique geographic characteristics as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; wetlands; floodplains; national monuments; migratory birds; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-b",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "21d9baf6-89ba-5c13-ad67-4ba5eee1105b"
+      },
+      {
+        "circumstance_text": "(c) Have highly uncertain and potentially significant environmental effects or involve unique or unknown environmental risks.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-c",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(c)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "21d9baf6-89ba-5c13-ad67-4ba5eee1105b"
+      },
+      {
+        "circumstance_text": "(d) Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-d",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "21d9baf6-89ba-5c13-ad67-4ba5eee1105b"
+      },
+      {
+        "circumstance_text": "(e) Have a direct relationship to other actions that implicate potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-e",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(e)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "21d9baf6-89ba-5c13-ad67-4ba5eee1105b"
+      },
+      {
+        "circumstance_text": "(f) Have significant impacts on properties listed, or eligible for listing, on the National Register of Historic Places as determined by the bureau.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-f",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(f)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "21d9baf6-89ba-5c13-ad67-4ba5eee1105b"
+      },
+      {
+        "circumstance_text": "(g) Have significant impacts on species listed, or proposed to be listed, on the List of Endangered or Threatened Species or have significant impacts on designated Critical Habitat for these species.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-g",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(g)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "21d9baf6-89ba-5c13-ad67-4ba5eee1105b"
+      },
+      {
+        "circumstance_text": "(h) Significantly limit access to and ceremonial use of Indian sacred sites on Federal lands by Indian religious practitioners or significantly adversely affect the physical integrity of such sacred sites.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-h",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(h)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "21d9baf6-89ba-5c13-ad67-4ba5eee1105b"
+      },
+      {
+        "circumstance_text": "(i) Contribute to potentially significant effects resulting from the introduction, continued existence, or spread of noxious weeds or non-native invasive species known to occur in the area or from other actions that promote the introduction, growth, or expansion of the range of such species (Federal Noxious Weed Control Act).",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-i",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "21d9baf6-89ba-5c13-ad67-4ba5eee1105b"
+      },
+      {
+        "circumstance_text": "(a) Have significant impacts on public health or safety.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-a",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "12d1ba3a-f643-5a01-ae84-1ed6788b5547"
+      },
+      {
+        "circumstance_text": "(b) Have significant impacts on such natural resources and unique geographic characteristics as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; wetlands; floodplains; national monuments; migratory birds; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-b",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "12d1ba3a-f643-5a01-ae84-1ed6788b5547"
+      },
+      {
+        "circumstance_text": "(c) Have highly uncertain and potentially significant environmental effects or involve unique or unknown environmental risks.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-c",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(c)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "12d1ba3a-f643-5a01-ae84-1ed6788b5547"
+      },
+      {
+        "circumstance_text": "(d) Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-d",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "12d1ba3a-f643-5a01-ae84-1ed6788b5547"
+      },
+      {
+        "circumstance_text": "(e) Have a direct relationship to other actions that implicate potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-e",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(e)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "12d1ba3a-f643-5a01-ae84-1ed6788b5547"
+      },
+      {
+        "circumstance_text": "(f) Have significant impacts on properties listed, or eligible for listing, on the National Register of Historic Places as determined by the bureau.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-f",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(f)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "12d1ba3a-f643-5a01-ae84-1ed6788b5547"
+      },
+      {
+        "circumstance_text": "(g) Have significant impacts on species listed, or proposed to be listed, on the List of Endangered or Threatened Species or have significant impacts on designated Critical Habitat for these species.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-g",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(g)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "12d1ba3a-f643-5a01-ae84-1ed6788b5547"
+      },
+      {
+        "circumstance_text": "(h) Significantly limit access to and ceremonial use of Indian sacred sites on Federal lands by Indian religious practitioners or significantly adversely affect the physical integrity of such sacred sites.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-h",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(h)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "12d1ba3a-f643-5a01-ae84-1ed6788b5547"
+      },
+      {
+        "circumstance_text": "(i) Contribute to potentially significant effects resulting from the introduction, continued existence, or spread of noxious weeds or non-native invasive species known to occur in the area or from other actions that promote the introduction, growth, or expansion of the range of such species (Federal Noxious Weed Control Act).",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-i",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "12d1ba3a-f643-5a01-ae84-1ed6788b5547"
+      },
+      {
+        "circumstance_text": "(a) Have significant impacts on public health or safety.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-a",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "8a14a091-390d-5329-954d-7ecfb9126ea1"
+      },
+      {
+        "circumstance_text": "(b) Have significant impacts on such natural resources and unique geographic characteristics as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; wetlands; floodplains; national monuments; migratory birds; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-b",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "8a14a091-390d-5329-954d-7ecfb9126ea1"
+      },
+      {
+        "circumstance_text": "(c) Have highly uncertain and potentially significant environmental effects or involve unique or unknown environmental risks.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-c",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(c)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "8a14a091-390d-5329-954d-7ecfb9126ea1"
+      },
+      {
+        "circumstance_text": "(d) Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-d",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "8a14a091-390d-5329-954d-7ecfb9126ea1"
+      },
+      {
+        "circumstance_text": "(e) Have a direct relationship to other actions that implicate potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-e",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(e)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "8a14a091-390d-5329-954d-7ecfb9126ea1"
+      },
+      {
+        "circumstance_text": "(f) Have significant impacts on properties listed, or eligible for listing, on the National Register of Historic Places as determined by the bureau.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-f",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(f)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "8a14a091-390d-5329-954d-7ecfb9126ea1"
+      },
+      {
+        "circumstance_text": "(g) Have significant impacts on species listed, or proposed to be listed, on the List of Endangered or Threatened Species or have significant impacts on designated Critical Habitat for these species.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-g",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(g)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "8a14a091-390d-5329-954d-7ecfb9126ea1"
+      },
+      {
+        "circumstance_text": "(h) Significantly limit access to and ceremonial use of Indian sacred sites on Federal lands by Indian religious practitioners or significantly adversely affect the physical integrity of such sacred sites.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-h",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(h)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "8a14a091-390d-5329-954d-7ecfb9126ea1"
+      },
+      {
+        "circumstance_text": "(i) Contribute to potentially significant effects resulting from the introduction, continued existence, or spread of noxious weeds or non-native invasive species known to occur in the area or from other actions that promote the introduction, growth, or expansion of the range of such species (Federal Noxious Weed Control Act).",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-i",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "8a14a091-390d-5329-954d-7ecfb9126ea1"
+      },
+      {
+        "circumstance_text": "(a) Have significant impacts on public health or safety.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-a",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "6af2074d-a28b-559e-95ab-6d509d1718c5"
+      },
+      {
+        "circumstance_text": "(b) Have significant impacts on such natural resources and unique geographic characteristics as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; wetlands; floodplains; national monuments; migratory birds; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-b",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "6af2074d-a28b-559e-95ab-6d509d1718c5"
+      },
+      {
+        "circumstance_text": "(c) Have highly uncertain and potentially significant environmental effects or involve unique or unknown environmental risks.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-c",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(c)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "6af2074d-a28b-559e-95ab-6d509d1718c5"
+      },
+      {
+        "circumstance_text": "(d) Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-d",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "6af2074d-a28b-559e-95ab-6d509d1718c5"
+      },
+      {
+        "circumstance_text": "(e) Have a direct relationship to other actions that implicate potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-e",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(e)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "6af2074d-a28b-559e-95ab-6d509d1718c5"
+      },
+      {
+        "circumstance_text": "(f) Have significant impacts on properties listed, or eligible for listing, on the National Register of Historic Places as determined by the bureau.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-f",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(f)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "6af2074d-a28b-559e-95ab-6d509d1718c5"
+      },
+      {
+        "circumstance_text": "(g) Have significant impacts on species listed, or proposed to be listed, on the List of Endangered or Threatened Species or have significant impacts on designated Critical Habitat for these species.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-g",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(g)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "6af2074d-a28b-559e-95ab-6d509d1718c5"
+      },
+      {
+        "circumstance_text": "(h) Significantly limit access to and ceremonial use of Indian sacred sites on Federal lands by Indian religious practitioners or significantly adversely affect the physical integrity of such sacred sites.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-h",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(h)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "6af2074d-a28b-559e-95ab-6d509d1718c5"
+      },
+      {
+        "circumstance_text": "(i) Contribute to potentially significant effects resulting from the introduction, continued existence, or spread of noxious weeds or non-native invasive species known to occur in the area or from other actions that promote the introduction, growth, or expansion of the range of such species (Federal Noxious Weed Control Act).",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-i",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "6af2074d-a28b-559e-95ab-6d509d1718c5"
+      },
+      {
+        "circumstance_text": "(a) Have significant impacts on public health or safety.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-a",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "b2de1442-c77f-5c35-94e5-0a65d5a467eb"
+      },
+      {
+        "circumstance_text": "(b) Have significant impacts on such natural resources and unique geographic characteristics as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; wetlands; floodplains; national monuments; migratory birds; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-b",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "b2de1442-c77f-5c35-94e5-0a65d5a467eb"
+      },
+      {
+        "circumstance_text": "(c) Have highly uncertain and potentially significant environmental effects or involve unique or unknown environmental risks.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-c",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(c)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "b2de1442-c77f-5c35-94e5-0a65d5a467eb"
+      },
+      {
+        "circumstance_text": "(d) Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-d",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "b2de1442-c77f-5c35-94e5-0a65d5a467eb"
+      },
+      {
+        "circumstance_text": "(e) Have a direct relationship to other actions that implicate potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-e",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(e)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "b2de1442-c77f-5c35-94e5-0a65d5a467eb"
+      },
+      {
+        "circumstance_text": "(f) Have significant impacts on properties listed, or eligible for listing, on the National Register of Historic Places as determined by the bureau.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-f",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(f)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "b2de1442-c77f-5c35-94e5-0a65d5a467eb"
+      },
+      {
+        "circumstance_text": "(g) Have significant impacts on species listed, or proposed to be listed, on the List of Endangered or Threatened Species or have significant impacts on designated Critical Habitat for these species.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-g",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(g)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "b2de1442-c77f-5c35-94e5-0a65d5a467eb"
+      },
+      {
+        "circumstance_text": "(h) Significantly limit access to and ceremonial use of Indian sacred sites on Federal lands by Indian religious practitioners or significantly adversely affect the physical integrity of such sacred sites.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-h",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(h)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "b2de1442-c77f-5c35-94e5-0a65d5a467eb"
+      },
+      {
+        "circumstance_text": "(i) Contribute to potentially significant effects resulting from the introduction, continued existence, or spread of noxious weeds or non-native invasive species known to occur in the area or from other actions that promote the introduction, growth, or expansion of the range of such species (Federal Noxious Weed Control Act).",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-i",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "b2de1442-c77f-5c35-94e5-0a65d5a467eb"
+      },
+      {
+        "circumstance_text": "(a) Have significant impacts on public health or safety.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-a",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "b02af904-2999-5e3e-a73e-3cdb2bb52278"
+      },
+      {
+        "circumstance_text": "(b) Have significant impacts on such natural resources and unique geographic characteristics as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; wetlands; floodplains; national monuments; migratory birds; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-b",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "b02af904-2999-5e3e-a73e-3cdb2bb52278"
+      },
+      {
+        "circumstance_text": "(c) Have highly uncertain and potentially significant environmental effects or involve unique or unknown environmental risks.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-c",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(c)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "b02af904-2999-5e3e-a73e-3cdb2bb52278"
+      },
+      {
+        "circumstance_text": "(d) Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-d",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "b02af904-2999-5e3e-a73e-3cdb2bb52278"
+      },
+      {
+        "circumstance_text": "(e) Have a direct relationship to other actions that implicate potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-e",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(e)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "b02af904-2999-5e3e-a73e-3cdb2bb52278"
+      },
+      {
+        "circumstance_text": "(f) Have significant impacts on properties listed, or eligible for listing, on the National Register of Historic Places as determined by the bureau.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-f",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(f)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "b02af904-2999-5e3e-a73e-3cdb2bb52278"
+      },
+      {
+        "circumstance_text": "(g) Have significant impacts on species listed, or proposed to be listed, on the List of Endangered or Threatened Species or have significant impacts on designated Critical Habitat for these species.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-g",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(g)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "b02af904-2999-5e3e-a73e-3cdb2bb52278"
+      },
+      {
+        "circumstance_text": "(h) Significantly limit access to and ceremonial use of Indian sacred sites on Federal lands by Indian religious practitioners or significantly adversely affect the physical integrity of such sacred sites.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-h",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(h)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "b02af904-2999-5e3e-a73e-3cdb2bb52278"
+      },
+      {
+        "circumstance_text": "(i) Contribute to potentially significant effects resulting from the introduction, continued existence, or spread of noxious weeds or non-native invasive species known to occur in the area or from other actions that promote the introduction, growth, or expansion of the range of such species (Federal Noxious Weed Control Act).",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-i",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "b02af904-2999-5e3e-a73e-3cdb2bb52278"
+      },
+      {
+        "circumstance_text": "(a) Have significant impacts on public health or safety.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-a",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "31f690bd-68de-528f-a43e-a2f008dc05ab"
+      },
+      {
+        "circumstance_text": "(b) Have significant impacts on such natural resources and unique geographic characteristics as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; wetlands; floodplains; national monuments; migratory birds; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-b",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "31f690bd-68de-528f-a43e-a2f008dc05ab"
+      },
+      {
+        "circumstance_text": "(c) Have highly uncertain and potentially significant environmental effects or involve unique or unknown environmental risks.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-c",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(c)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "31f690bd-68de-528f-a43e-a2f008dc05ab"
+      },
+      {
+        "circumstance_text": "(d) Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-d",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "31f690bd-68de-528f-a43e-a2f008dc05ab"
+      },
+      {
+        "circumstance_text": "(e) Have a direct relationship to other actions that implicate potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-e",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(e)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "31f690bd-68de-528f-a43e-a2f008dc05ab"
+      },
+      {
+        "circumstance_text": "(f) Have significant impacts on properties listed, or eligible for listing, on the National Register of Historic Places as determined by the bureau.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-f",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(f)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "31f690bd-68de-528f-a43e-a2f008dc05ab"
+      },
+      {
+        "circumstance_text": "(g) Have significant impacts on species listed, or proposed to be listed, on the List of Endangered or Threatened Species or have significant impacts on designated Critical Habitat for these species.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-g",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(g)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "31f690bd-68de-528f-a43e-a2f008dc05ab"
+      },
+      {
+        "circumstance_text": "(h) Significantly limit access to and ceremonial use of Indian sacred sites on Federal lands by Indian religious practitioners or significantly adversely affect the physical integrity of such sacred sites.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-h",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(h)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "31f690bd-68de-528f-a43e-a2f008dc05ab"
+      },
+      {
+        "circumstance_text": "(i) Contribute to potentially significant effects resulting from the introduction, continued existence, or spread of noxious weeds or non-native invasive species known to occur in the area or from other actions that promote the introduction, growth, or expansion of the range of such species (Federal Noxious Weed Control Act).",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-i",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "31f690bd-68de-528f-a43e-a2f008dc05ab"
+      },
+      {
+        "circumstance_text": "(a) Have significant impacts on public health or safety.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-a",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "ef2b00b3-8d5f-5da5-8c84-32175f0ce4b7"
+      },
+      {
+        "circumstance_text": "(b) Have significant impacts on such natural resources and unique geographic characteristics as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; wetlands; floodplains; national monuments; migratory birds; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-b",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "ef2b00b3-8d5f-5da5-8c84-32175f0ce4b7"
+      },
+      {
+        "circumstance_text": "(c) Have highly uncertain and potentially significant environmental effects or involve unique or unknown environmental risks.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-c",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(c)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "ef2b00b3-8d5f-5da5-8c84-32175f0ce4b7"
+      },
+      {
+        "circumstance_text": "(d) Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-d",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "ef2b00b3-8d5f-5da5-8c84-32175f0ce4b7"
+      },
+      {
+        "circumstance_text": "(e) Have a direct relationship to other actions that implicate potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-e",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(e)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "ef2b00b3-8d5f-5da5-8c84-32175f0ce4b7"
+      },
+      {
+        "circumstance_text": "(f) Have significant impacts on properties listed, or eligible for listing, on the National Register of Historic Places as determined by the bureau.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-f",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(f)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "ef2b00b3-8d5f-5da5-8c84-32175f0ce4b7"
+      },
+      {
+        "circumstance_text": "(g) Have significant impacts on species listed, or proposed to be listed, on the List of Endangered or Threatened Species or have significant impacts on designated Critical Habitat for these species.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-g",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(g)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "ef2b00b3-8d5f-5da5-8c84-32175f0ce4b7"
+      },
+      {
+        "circumstance_text": "(h) Significantly limit access to and ceremonial use of Indian sacred sites on Federal lands by Indian religious practitioners or significantly adversely affect the physical integrity of such sacred sites.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-h",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(h)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "ef2b00b3-8d5f-5da5-8c84-32175f0ce4b7"
+      },
+      {
+        "circumstance_text": "(i) Contribute to potentially significant effects resulting from the introduction, continued existence, or spread of noxious weeds or non-native invasive species known to occur in the area or from other actions that promote the introduction, growth, or expansion of the range of such species (Federal Noxious Weed Control Act).",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-i",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "ef2b00b3-8d5f-5da5-8c84-32175f0ce4b7"
+      },
+      {
+        "circumstance_text": "(a) Have significant impacts on public health or safety.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-a",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "114f22c1-5655-5a02-b7b2-3706210406ac"
+      },
+      {
+        "circumstance_text": "(b) Have significant impacts on such natural resources and unique geographic characteristics as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; wetlands; floodplains; national monuments; migratory birds; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-b",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "114f22c1-5655-5a02-b7b2-3706210406ac"
+      },
+      {
+        "circumstance_text": "(c) Have highly uncertain and potentially significant environmental effects or involve unique or unknown environmental risks.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-c",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(c)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "114f22c1-5655-5a02-b7b2-3706210406ac"
+      },
+      {
+        "circumstance_text": "(d) Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-d",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "114f22c1-5655-5a02-b7b2-3706210406ac"
+      },
+      {
+        "circumstance_text": "(e) Have a direct relationship to other actions that implicate potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-e",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(e)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "114f22c1-5655-5a02-b7b2-3706210406ac"
+      },
+      {
+        "circumstance_text": "(f) Have significant impacts on properties listed, or eligible for listing, on the National Register of Historic Places as determined by the bureau.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-f",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(f)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "114f22c1-5655-5a02-b7b2-3706210406ac"
+      },
+      {
+        "circumstance_text": "(g) Have significant impacts on species listed, or proposed to be listed, on the List of Endangered or Threatened Species or have significant impacts on designated Critical Habitat for these species.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-g",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(g)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "114f22c1-5655-5a02-b7b2-3706210406ac"
+      },
+      {
+        "circumstance_text": "(h) Significantly limit access to and ceremonial use of Indian sacred sites on Federal lands by Indian religious practitioners or significantly adversely affect the physical integrity of such sacred sites.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-h",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(h)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "114f22c1-5655-5a02-b7b2-3706210406ac"
+      },
+      {
+        "circumstance_text": "(i) Contribute to potentially significant effects resulting from the introduction, continued existence, or spread of noxious weeds or non-native invasive species known to occur in the area or from other actions that promote the introduction, growth, or expansion of the range of such species (Federal Noxious Weed Control Act).",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-i",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "114f22c1-5655-5a02-b7b2-3706210406ac"
+      },
+      {
+        "circumstance_text": "(a) Have significant impacts on public health or safety.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-a",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "ebf068b4-94b4-52f0-942e-6e57e4502313"
+      },
+      {
+        "circumstance_text": "(b) Have significant impacts on such natural resources and unique geographic characteristics as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; wetlands; floodplains; national monuments; migratory birds; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-b",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "ebf068b4-94b4-52f0-942e-6e57e4502313"
+      },
+      {
+        "circumstance_text": "(c) Have highly uncertain and potentially significant environmental effects or involve unique or unknown environmental risks.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-c",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(c)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "ebf068b4-94b4-52f0-942e-6e57e4502313"
+      },
+      {
+        "circumstance_text": "(d) Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-d",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "ebf068b4-94b4-52f0-942e-6e57e4502313"
+      },
+      {
+        "circumstance_text": "(e) Have a direct relationship to other actions that implicate potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-e",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(e)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "ebf068b4-94b4-52f0-942e-6e57e4502313"
+      },
+      {
+        "circumstance_text": "(f) Have significant impacts on properties listed, or eligible for listing, on the National Register of Historic Places as determined by the bureau.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-f",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(f)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "ebf068b4-94b4-52f0-942e-6e57e4502313"
+      },
+      {
+        "circumstance_text": "(g) Have significant impacts on species listed, or proposed to be listed, on the List of Endangered or Threatened Species or have significant impacts on designated Critical Habitat for these species.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-g",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(g)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "ebf068b4-94b4-52f0-942e-6e57e4502313"
+      },
+      {
+        "circumstance_text": "(h) Significantly limit access to and ceremonial use of Indian sacred sites on Federal lands by Indian religious practitioners or significantly adversely affect the physical integrity of such sacred sites.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-h",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(h)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "ebf068b4-94b4-52f0-942e-6e57e4502313"
+      },
+      {
+        "circumstance_text": "(i) Contribute to potentially significant effects resulting from the introduction, continued existence, or spread of noxious weeds or non-native invasive species known to occur in the area or from other actions that promote the introduction, growth, or expansion of the range of such species (Federal Noxious Weed Control Act).",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-i",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "ebf068b4-94b4-52f0-942e-6e57e4502313"
+      },
+      {
+        "circumstance_text": "(a) Have significant impacts on public health or safety.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-a",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "53672c15-c178-500f-b4e6-b7b7d6c2e271"
+      },
+      {
+        "circumstance_text": "(b) Have significant impacts on such natural resources and unique geographic characteristics as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; wetlands; floodplains; national monuments; migratory birds; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-b",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "53672c15-c178-500f-b4e6-b7b7d6c2e271"
+      },
+      {
+        "circumstance_text": "(c) Have highly uncertain and potentially significant environmental effects or involve unique or unknown environmental risks.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-c",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(c)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "53672c15-c178-500f-b4e6-b7b7d6c2e271"
+      },
+      {
+        "circumstance_text": "(d) Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-d",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "53672c15-c178-500f-b4e6-b7b7d6c2e271"
+      },
+      {
+        "circumstance_text": "(e) Have a direct relationship to other actions that implicate potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-e",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(e)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "53672c15-c178-500f-b4e6-b7b7d6c2e271"
+      },
+      {
+        "circumstance_text": "(f) Have significant impacts on properties listed, or eligible for listing, on the National Register of Historic Places as determined by the bureau.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-f",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(f)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "53672c15-c178-500f-b4e6-b7b7d6c2e271"
+      },
+      {
+        "circumstance_text": "(g) Have significant impacts on species listed, or proposed to be listed, on the List of Endangered or Threatened Species or have significant impacts on designated Critical Habitat for these species.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-g",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(g)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "53672c15-c178-500f-b4e6-b7b7d6c2e271"
+      },
+      {
+        "circumstance_text": "(h) Significantly limit access to and ceremonial use of Indian sacred sites on Federal lands by Indian religious practitioners or significantly adversely affect the physical integrity of such sacred sites.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-h",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(h)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "53672c15-c178-500f-b4e6-b7b7d6c2e271"
+      },
+      {
+        "circumstance_text": "(i) Contribute to potentially significant effects resulting from the introduction, continued existence, or spread of noxious weeds or non-native invasive species known to occur in the area or from other actions that promote the introduction, growth, or expansion of the range of such species (Federal Noxious Weed Control Act).",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-i",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "53672c15-c178-500f-b4e6-b7b7d6c2e271"
+      },
+      {
+        "circumstance_text": "(a) Have significant impacts on public health or safety.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-a",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "b7e7bf1d-2b4b-52ff-9201-2473ff3fade6"
+      },
+      {
+        "circumstance_text": "(b) Have significant impacts on such natural resources and unique geographic characteristics as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; wetlands; floodplains; national monuments; migratory birds; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-b",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "b7e7bf1d-2b4b-52ff-9201-2473ff3fade6"
+      },
+      {
+        "circumstance_text": "(c) Have highly uncertain and potentially significant environmental effects or involve unique or unknown environmental risks.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-c",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(c)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "b7e7bf1d-2b4b-52ff-9201-2473ff3fade6"
+      },
+      {
+        "circumstance_text": "(d) Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-d",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "b7e7bf1d-2b4b-52ff-9201-2473ff3fade6"
+      },
+      {
+        "circumstance_text": "(e) Have a direct relationship to other actions that implicate potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-e",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(e)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "b7e7bf1d-2b4b-52ff-9201-2473ff3fade6"
+      },
+      {
+        "circumstance_text": "(f) Have significant impacts on properties listed, or eligible for listing, on the National Register of Historic Places as determined by the bureau.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-f",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(f)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "b7e7bf1d-2b4b-52ff-9201-2473ff3fade6"
+      },
+      {
+        "circumstance_text": "(g) Have significant impacts on species listed, or proposed to be listed, on the List of Endangered or Threatened Species or have significant impacts on designated Critical Habitat for these species.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-g",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(g)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "b7e7bf1d-2b4b-52ff-9201-2473ff3fade6"
+      },
+      {
+        "circumstance_text": "(h) Significantly limit access to and ceremonial use of Indian sacred sites on Federal lands by Indian religious practitioners or significantly adversely affect the physical integrity of such sacred sites.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-h",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(h)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "b7e7bf1d-2b4b-52ff-9201-2473ff3fade6"
+      },
+      {
+        "circumstance_text": "(i) Contribute to potentially significant effects resulting from the introduction, continued existence, or spread of noxious weeds or non-native invasive species known to occur in the area or from other actions that promote the introduction, growth, or expansion of the range of such species (Federal Noxious Weed Control Act).",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-i",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "b7e7bf1d-2b4b-52ff-9201-2473ff3fade6"
+      },
+      {
+        "circumstance_text": "(a) Have significant impacts on public health or safety.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-a",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "284081ae-a224-5176-8b4a-4c20c013e3aa"
+      },
+      {
+        "circumstance_text": "(b) Have significant impacts on such natural resources and unique geographic characteristics as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; wetlands; floodplains; national monuments; migratory birds; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-b",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "284081ae-a224-5176-8b4a-4c20c013e3aa"
+      },
+      {
+        "circumstance_text": "(c) Have highly uncertain and potentially significant environmental effects or involve unique or unknown environmental risks.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-c",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(c)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "284081ae-a224-5176-8b4a-4c20c013e3aa"
+      },
+      {
+        "circumstance_text": "(d) Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-d",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "284081ae-a224-5176-8b4a-4c20c013e3aa"
+      },
+      {
+        "circumstance_text": "(e) Have a direct relationship to other actions that implicate potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-e",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(e)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "284081ae-a224-5176-8b4a-4c20c013e3aa"
+      },
+      {
+        "circumstance_text": "(f) Have significant impacts on properties listed, or eligible for listing, on the National Register of Historic Places as determined by the bureau.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-f",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(f)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "284081ae-a224-5176-8b4a-4c20c013e3aa"
+      },
+      {
+        "circumstance_text": "(g) Have significant impacts on species listed, or proposed to be listed, on the List of Endangered or Threatened Species or have significant impacts on designated Critical Habitat for these species.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-g",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(g)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "284081ae-a224-5176-8b4a-4c20c013e3aa"
+      },
+      {
+        "circumstance_text": "(h) Significantly limit access to and ceremonial use of Indian sacred sites on Federal lands by Indian religious practitioners or significantly adversely affect the physical integrity of such sacred sites.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-h",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(h)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "284081ae-a224-5176-8b4a-4c20c013e3aa"
+      },
+      {
+        "circumstance_text": "(i) Contribute to potentially significant effects resulting from the introduction, continued existence, or spread of noxious weeds or non-native invasive species known to occur in the area or from other actions that promote the introduction, growth, or expansion of the range of such species (Federal Noxious Weed Control Act).",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-i",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "284081ae-a224-5176-8b4a-4c20c013e3aa"
+      }
+    ]
+  },
+  "published": {
+    "current_as_of": "2026-11-04",
+    "last_updated": "2026-02-23",
+    "version": "2026-02"
+  },
+  "references": [
+    {
+      "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+      "role": "basis",
+      "source_kind": "implementing_procedures",
+      "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+    }
+  ],
+  "schema_version": "1.2"
+}

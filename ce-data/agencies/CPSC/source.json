@@ -1,0 +1,348 @@
+{
+  "adopted_categorical_exclusions": [],
+  "agency": {
+    "abbreviation": "CPSC",
+    "legal_reference": {
+      "citation": "16 CFR part 1021, Environmental Review (45 FR 69434, Oct. 21, 1980)",
+      "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-A/part-1021"
+    },
+    "name": "U.S. Consumer Product Safety Commission"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "U.S. Consumer Product Safety Commission categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "Rules or safety standards to provide design or performance requirements for products, or revision, amendment, or revocation of such standards.",
+        "citation": "16 CFR 1021.5(c)(1)",
+        "identity": {
+          "legacy_ids": [
+            "CPSC---1-1"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "16 CFR part 1021, Environmental Review (45 FR 69434, Oct. 21, 1980)",
+            "document_date": "1980-10-21",
+            "locator": "§ 1021.5(c)(1)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-A/part-1021"
+          }
+        ],
+        "source_exclusion_id": "dad1e97a-af48-5ed8-9d54-3bf6461fa723",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Product certification or labeling rules.",
+        "citation": "16 CFR 1021.5(c)(2)",
+        "identity": {
+          "legacy_ids": [
+            "CPSC---1-2"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "16 CFR part 1021, Environmental Review (45 FR 69434, Oct. 21, 1980)",
+            "document_date": "1980-10-21",
+            "locator": "§ 1021.5(c)(2)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-A/part-1021"
+          }
+        ],
+        "source_exclusion_id": "34cf281d-c44c-5843-81c6-14fe5e323778",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Rules requiring poison prevention packaging of products or exempting products from poison prevention packaging rules.",
+        "citation": "16 CFR 1021.5(c)(3)",
+        "identity": {
+          "legacy_ids": [
+            "CPSC---1-3"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "16 CFR part 1021, Environmental Review (45 FR 69434, Oct. 21, 1980)",
+            "document_date": "1980-10-21",
+            "locator": "§ 1021.5(c)(3)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-A/part-1021"
+          }
+        ],
+        "source_exclusion_id": "6238b1db-1531-5238-a6c4-4689444f2f96",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Administrative proceedings to require individual manufacturers to give notice of and/or to correct, repair, replace, or refund the purchase price of banned or hazardous products. Other administrative adjudications which are primarily law enforcement proceedings.",
+        "citation": "16 CFR 1021.5(c)(4)",
+        "identity": {
+          "legacy_ids": [
+            "CPSC---1-4"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "16 CFR part 1021, Environmental Review (45 FR 69434, Oct. 21, 1980)",
+            "document_date": "1980-10-21",
+            "locator": "§ 1021.5(c)(4)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-A/part-1021"
+          }
+        ],
+        "source_exclusion_id": "0b48e90c-4bad-5b28-9dc1-7279bbe3d6f9",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Recommendations or reports to Congress on proposed legislation to amend, delete or add procedural provisions to existing CPSC statutory authority.",
+        "citation": "16 CFR 1021.5(c)(5)",
+        "identity": {
+          "legacy_ids": [
+            "CPSC---1-5"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "16 CFR part 1021, Environmental Review (45 FR 69434, Oct. 21, 1980)",
+            "document_date": "1980-10-21",
+            "locator": "§ 1021.5(c)(5)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-A/part-1021"
+          }
+        ],
+        "source_exclusion_id": "dea77396-fc13-5ca4-ab3f-72ccb83db897",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Decisions on petitions for rulemaking.",
+        "citation": "16 CFR 1021.5(c)(6)",
+        "identity": {
+          "legacy_ids": [
+            "CPSC---1-6"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "16 CFR part 1021, Environmental Review (45 FR 69434, Oct. 21, 1980)",
+            "document_date": "1980-10-21",
+            "locator": "§ 1021.5(c)(6)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-A/part-1021"
+          }
+        ],
+        "source_exclusion_id": "646902df-6462-51f3-8a14-e7eda436a4ea",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Issuance of subpoenas, general orders, and special orders.",
+        "citation": "16 CFR 1021.5(c)(7)",
+        "identity": {
+          "legacy_ids": [
+            "CPSC---1-7"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "16 CFR part 1021, Environmental Review (45 FR 69434, Oct. 21, 1980)",
+            "document_date": "1980-10-21",
+            "locator": "§ 1021.5(c)(7)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-A/part-1021"
+          }
+        ],
+        "source_exclusion_id": "e6fe4b8a-7d9f-5499-a1a4-242e4893dbf0",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [],
+    "exclusion_details": [
+      {
+        "display_title": "(c)(1)",
+        "header": "16 CFR 1021.5(c)(1)",
+        "source_exclusion_id": "dad1e97a-af48-5ed8-9d54-3bf6461fa723",
+        "source_url": "https://www.ecfr.gov/current/title-16/section-1021.5#p-1021.5(c)(1)"
+      },
+      {
+        "display_title": "(c)(2)",
+        "header": "16 CFR 1021.5(c)(2)",
+        "source_exclusion_id": "34cf281d-c44c-5843-81c6-14fe5e323778",
+        "source_url": "https://www.ecfr.gov/current/title-16/section-1021.5#p-1021.5(c)(2)"
+      },
+      {
+        "display_title": "(c)(3)",
+        "header": "16 CFR 1021.5(c)(3)",
+        "source_exclusion_id": "6238b1db-1531-5238-a6c4-4689444f2f96",
+        "source_url": "https://www.ecfr.gov/current/title-16/section-1021.5#p-1021.5(c)(3)"
+      },
+      {
+        "display_title": "(c)(4)",
+        "header": "16 CFR 1021.5(c)(4)",
+        "source_exclusion_id": "0b48e90c-4bad-5b28-9dc1-7279bbe3d6f9",
+        "source_url": "https://www.ecfr.gov/current/title-16/section-1021.5#p-1021.5(c)(4)"
+      },
+      {
+        "display_title": "(c)(5)",
+        "header": "16 CFR 1021.5(c)(5)",
+        "source_exclusion_id": "dea77396-fc13-5ca4-ab3f-72ccb83db897",
+        "source_url": "https://www.ecfr.gov/current/title-16/section-1021.5#p-1021.5(c)(5)"
+      },
+      {
+        "display_title": "(c)(6)",
+        "header": "16 CFR 1021.5(c)(6)",
+        "source_exclusion_id": "646902df-6462-51f3-8a14-e7eda436a4ea",
+        "source_url": "https://www.ecfr.gov/current/title-16/section-1021.5#p-1021.5(c)(6)"
+      },
+      {
+        "display_title": "(c)(7)",
+        "header": "16 CFR 1021.5(c)(7)",
+        "source_exclusion_id": "e6fe4b8a-7d9f-5499-a1a4-242e4893dbf0",
+        "source_url": "https://www.ecfr.gov/current/title-16/section-1021.5#p-1021.5(c)(7)"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": [
+      {
+        "circumstance_text": "In exceptional circumstances, actions within category in paragraph (c) of this section (“categorical exclusions”) may produce effects on the human environment. Upon a determination by the Executive Director that a normally excluded proposed action may have such an effect, an environmental assessment and a finding of no significant impact or an environmental impact statement shall be prepared.",
+        "extraordinary_circumstance_id": "ec-cpsc-cpsc-d",
+        "references": [
+          {
+            "citation": "16 CFR part 1021, Environmental Review (45 FR 69434, Oct. 21, 1980)",
+            "document_date": "1980-10-21",
+            "locator": "16 CFR 1021.5(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-A/part-1021"
+          }
+        ],
+        "source_exclusion_id": "dad1e97a-af48-5ed8-9d54-3bf6461fa723"
+      },
+      {
+        "circumstance_text": "In exceptional circumstances, actions within category in paragraph (c) of this section (“categorical exclusions”) may produce effects on the human environment. Upon a determination by the Executive Director that a normally excluded proposed action may have such an effect, an environmental assessment and a finding of no significant impact or an environmental impact statement shall be prepared.",
+        "extraordinary_circumstance_id": "ec-cpsc-cpsc-d",
+        "references": [
+          {
+            "citation": "16 CFR part 1021, Environmental Review (45 FR 69434, Oct. 21, 1980)",
+            "document_date": "1980-10-21",
+            "locator": "16 CFR 1021.5(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-A/part-1021"
+          }
+        ],
+        "source_exclusion_id": "34cf281d-c44c-5843-81c6-14fe5e323778"
+      },
+      {
+        "circumstance_text": "In exceptional circumstances, actions within category in paragraph (c) of this section (“categorical exclusions”) may produce effects on the human environment. Upon a determination by the Executive Director that a normally excluded proposed action may have such an effect, an environmental assessment and a finding of no significant impact or an environmental impact statement shall be prepared.",
+        "extraordinary_circumstance_id": "ec-cpsc-cpsc-d",
+        "references": [
+          {
+            "citation": "16 CFR part 1021, Environmental Review (45 FR 69434, Oct. 21, 1980)",
+            "document_date": "1980-10-21",
+            "locator": "16 CFR 1021.5(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-A/part-1021"
+          }
+        ],
+        "source_exclusion_id": "6238b1db-1531-5238-a6c4-4689444f2f96"
+      },
+      {
+        "circumstance_text": "In exceptional circumstances, actions within category in paragraph (c) of this section (“categorical exclusions”) may produce effects on the human environment. Upon a determination by the Executive Director that a normally excluded proposed action may have such an effect, an environmental assessment and a finding of no significant impact or an environmental impact statement shall be prepared.",
+        "extraordinary_circumstance_id": "ec-cpsc-cpsc-d",
+        "references": [
+          {
+            "citation": "16 CFR part 1021, Environmental Review (45 FR 69434, Oct. 21, 1980)",
+            "document_date": "1980-10-21",
+            "locator": "16 CFR 1021.5(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-A/part-1021"
+          }
+        ],
+        "source_exclusion_id": "0b48e90c-4bad-5b28-9dc1-7279bbe3d6f9"
+      },
+      {
+        "circumstance_text": "In exceptional circumstances, actions within category in paragraph (c) of this section (“categorical exclusions”) may produce effects on the human environment. Upon a determination by the Executive Director that a normally excluded proposed action may have such an effect, an environmental assessment and a finding of no significant impact or an environmental impact statement shall be prepared.",
+        "extraordinary_circumstance_id": "ec-cpsc-cpsc-d",
+        "references": [
+          {
+            "citation": "16 CFR part 1021, Environmental Review (45 FR 69434, Oct. 21, 1980)",
+            "document_date": "1980-10-21",
+            "locator": "16 CFR 1021.5(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-A/part-1021"
+          }
+        ],
+        "source_exclusion_id": "dea77396-fc13-5ca4-ab3f-72ccb83db897"
+      },
+      {
+        "circumstance_text": "In exceptional circumstances, actions within category in paragraph (c) of this section (“categorical exclusions”) may produce effects on the human environment. Upon a determination by the Executive Director that a normally excluded proposed action may have such an effect, an environmental assessment and a finding of no significant impact or an environmental impact statement shall be prepared.",
+        "extraordinary_circumstance_id": "ec-cpsc-cpsc-d",
+        "references": [
+          {
+            "citation": "16 CFR part 1021, Environmental Review (45 FR 69434, Oct. 21, 1980)",
+            "document_date": "1980-10-21",
+            "locator": "16 CFR 1021.5(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-A/part-1021"
+          }
+        ],
+        "source_exclusion_id": "646902df-6462-51f3-8a14-e7eda436a4ea"
+      },
+      {
+        "circumstance_text": "In exceptional circumstances, actions within category in paragraph (c) of this section (“categorical exclusions”) may produce effects on the human environment. Upon a determination by the Executive Director that a normally excluded proposed action may have such an effect, an environmental assessment and a finding of no significant impact or an environmental impact statement shall be prepared.",
+        "extraordinary_circumstance_id": "ec-cpsc-cpsc-d",
+        "references": [
+          {
+            "citation": "16 CFR part 1021, Environmental Review (45 FR 69434, Oct. 21, 1980)",
+            "document_date": "1980-10-21",
+            "locator": "16 CFR 1021.5(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-A/part-1021"
+          }
+        ],
+        "source_exclusion_id": "e6fe4b8a-7d9f-5499-a1a4-242e4893dbf0"
+      }
+    ]
+  },
+  "published": {
+    "current_as_of": "2026-12-01",
+    "last_updated": "1980-10-21",
+    "version": "as of 1980-10-21"
+  },
+  "references": [
+    {
+      "citation": "16 CFR part 1021, Environmental Review (45 FR 69434, Oct. 21, 1980)",
+      "document_date": "1980-10-21",
+      "role": "basis",
+      "source_kind": "regulation",
+      "url": "https://www.ecfr.gov/current/title-16/chapter-II/subchapter-A/part-1021"
+    }
+  ],
+  "schema_version": "1.2"
+}
