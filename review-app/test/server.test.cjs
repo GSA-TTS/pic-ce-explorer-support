@@ -16,7 +16,7 @@ test('local API: shared review, atomic validation, exports, concurrency, undo an
   const originalDigest = digest();
   let child, session;
   async function launch() {
-    child = spawn(process.execPath, ['server.cjs'], { cwd: root, env: { ...process.env, REVIEW_DATA_DIR: data, REVIEW_PORT: '0' }, stdio: ['ignore', 'pipe', 'pipe'] });
+    child = spawn(process.execPath, ['server.cjs'], { cwd: root, env: { ...process.env, REVIEW_DATA_DIR: data, REVIEW_PORT: '0', REVIEW_AGENCIES: 'doe,epa' }, stdio: ['ignore', 'pipe', 'pipe'] });
     let output = ''; child.stdout.on('data', b => output += b); child.stderr.on('data', b => output += b);
     for (let i = 0; i < 100; i++) {
       if (child.exitCode !== null) throw new Error(output);

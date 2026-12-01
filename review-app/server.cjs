@@ -33,7 +33,9 @@ const handle = createRouter({ hosting, entries, port: () => PORT });
 let queue = Promise.resolve();
 
 async function start() {
-  for (const { workspace } of entries.values()) await workspace.start();
+  // Each agency's file is checked before the app listens. Four at a time keeps startup short.
+  const waiting = [...entries.values()];
+  await Promise.all(Array.from({ length: 4 }, async () => { for (let next; (next = waiting.shift());) await next.workspace.start(); }));
   const server = http.createServer((req, res) => { queue = queue.then(() => handle(req, res)).catch(() => { if (!res.headersSent) json(res, 500, { error: 'Review request failed' }); }); });
   server.requestTimeout = 15000;
   server.headersTimeout = 10000;

@@ -14,6 +14,8 @@ test('hosted review fails closed without a strong agency password or HTTPS origi
   assert.throws(() => configuration({ REVIEW_HOSTED: 'true', REVIEW_PASSWORD_DOE: 'x'.repeat(19) }, agencies), /REVIEW_PASSWORD_<AGENCY>/);
   assert.throws(() => configuration({ REVIEW_HOSTED: 'true', REVIEW_PASSWORD_DOE: strong, REVIEW_PUBLIC_ORIGIN: 'http://review.example' }, agencies), /HTTPS/);
   assert.equal(configuration({}, agencies).bind, '127.0.0.1');
+  assert.deepEqual(configuration({ REVIEW_AGENCIES: ' DOE ' }, agencies).agencies.map(a => a.code), ['doe']);
+  assert.throws(() => configuration({ REVIEW_AGENCIES: 'doe,nope' }, agencies), /Unknown agency in REVIEW_AGENCIES: nope/);
   assert.equal(configuration({ REVIEW_HOSTED: 'true', REVIEW_PASSWORD_DOE: strong }, agencies).bind, '0.0.0.0');
 });
 
