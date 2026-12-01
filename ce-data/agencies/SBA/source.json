@@ -1,0 +1,656 @@
+{
+  "adopted_categorical_exclusions": [],
+  "agency": {
+    "abbreviation": "SBA",
+    "legal_reference": {
+      "citation": "SBA Standard Operating Procedure 90 57, National Environmental Policy Act (effective Feb. 1, 1980)",
+      "url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+    },
+    "name": "U.S. Small Business Administration"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "U.S. Small Business Administration categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "Agency administrative action such as personnel actions.\nShould these actions constitute the movement of large groups of people or the construction of building space, an assessment may have to be prepared.",
+        "citation": "SBA SOP 90 57, paragraph 7.a",
+        "identity": {
+          "legacy_ids": [
+            "SBA---1-1"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "SBA Standard Operating Procedure 90 57, National Environmental Policy Act (effective Feb. 1, 1980)",
+            "document_date": "1980-02-01",
+            "locator": "Paragraph 7.a",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+          }
+        ],
+        "source_exclusion_id": "62163842-10a6-5707-a20f-522f0440e743",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Legislative Reports.\nIn those cases where legislation is being enacted on SBA programs and could potentially have a significant environmental effect, an assessment may have to be prepared if the SBA report recommends legislation.",
+        "citation": "SBA SOP 90 57, paragraph 7.b",
+        "identity": {
+          "legacy_ids": [
+            "SBA---1-2"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "SBA Standard Operating Procedure 90 57, National Environmental Policy Act (effective Feb. 1, 1980)",
+            "document_date": "1980-02-01",
+            "locator": "Paragraph 7.b",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+          }
+        ],
+        "source_exclusion_id": "c1b6cc1b-e5c9-5db0-8ab5-b119060c8b46",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Promulgation of rules, regulations, procedures, or interpretations.\nIn those cases where the new or changed rules, regulations. procedures or interpretations deal with construction projects or land purchases of a value greater than $300, 000, then an assessment may have to be prepared.",
+        "citation": "SBA SOP 90 57, paragraph 7.c",
+        "identity": {
+          "legacy_ids": [
+            "SBA---1-3"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "SBA Standard Operating Procedure 90 57, National Environmental Policy Act (effective Feb. 1, 1980)",
+            "document_date": "1980-02-01",
+            "locator": "Paragraph 7.c",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+          }
+        ],
+        "source_exclusion_id": "51b2c427-6d4e-5918-90d8-1716fc50c3a4",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Procurement Assistance Actions.\nNo environmental assessments are necessary in the Agency's activities to assure that small business receives its share of existing procurements of other Agencies.",
+        "citation": "SBA SOP 90 57, paragraph 7.d",
+        "identity": {
+          "legacy_ids": [
+            "SBA---1-4"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "SBA Standard Operating Procedure 90 57, National Environmental Policy Act (effective Feb. 1, 1980)",
+            "document_date": "1980-02-01",
+            "locator": "Paragraph 7.d",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+          }
+        ],
+        "source_exclusion_id": "6c8099f1-40dc-580e-979c-9861c841c840",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Management and technical assistance actions.\nIn those cases where management or technical assistance is being provided in support of a construction project in the developmental stage (either funded through the SBA or another government Agency) the SBA may be required to participate in support of a lead agency in the preparation of an environmental assessment.",
+        "citation": "SBA SOP 90 57, paragraph 7.e",
+        "identity": {
+          "legacy_ids": [
+            "SBA---1-5"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "SBA Standard Operating Procedure 90 57, National Environmental Policy Act (effective Feb. 1, 1980)",
+            "document_date": "1980-02-01",
+            "locator": "Paragraph 7.e",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+          }
+        ],
+        "source_exclusion_id": "58dc4bae-a034-5724-8fa7-b86278fa076a",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Small Business Investment Company Program Actions.\nIn those cases where the SBA is approving an SBIC action of financing construction of facilities or purchase of land, then the SBA may be required to prepare an environmental assessment.",
+        "citation": "SBA SOP 90 57, paragraph 7.f",
+        "identity": {
+          "legacy_ids": [
+            "SBA---1-6"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "SBA Standard Operating Procedure 90 57, National Environmental Policy Act (effective Feb. 1, 1980)",
+            "document_date": "1980-02-01",
+            "locator": "Paragraph 7.f",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+          }
+        ],
+        "source_exclusion_id": "f9598ec6-f854-5016-9012-9a55850ab191",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Physical Disaster Loans and guarantees.\nIn those cases where the SBA may be providing funds in excess of $300, 000 to businesses or individuals to restore their property to its original state and restoration work may potentially have significant environmental effects, the district director may require the preparation of an environmental assessment.",
+        "citation": "SBA SOP 90 57, paragraph 7.g",
+        "identity": {
+          "legacy_ids": [
+            "SBA---1-7"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "SBA Standard Operating Procedure 90 57, National Environmental Policy Act (effective Feb. 1, 1980)",
+            "document_date": "1980-02-01",
+            "locator": "Paragraph 7.g",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+          }
+        ],
+        "source_exclusion_id": "79c42e31-380b-53b4-bf70-f73f2f2d84e2",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Business Loans and guarantees (including EOL loans, HAL, Energy, and disaster loans for economic injury).\nIn those cases where loan proceeds for:\n(1) Construction and/or purchase of land exceeds $300, 000 or\n(2) the loan is in response to a government regulation which pertains to the environmental impact of the business operation.\nAn environmental assessment may be required.",
+        "citation": "SBA SOP 90 57, paragraph 7.h",
+        "identity": {
+          "legacy_ids": [
+            "SBA---1-8"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "SBA Standard Operating Procedure 90 57, National Environmental Policy Act (effective Feb. 1, 1980)",
+            "document_date": "1980-02-01",
+            "locator": "Paragraph 7.h",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+          }
+        ],
+        "source_exclusion_id": "68a221a5-3d80-55c2-be3a-4407638d44e5",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Surety Bond Guarantees.\nSince the SBA becomes involved with the guaranteeing of a small, business' ability to satisfy an existing contract, no environmental assessments are necessary. In those cases where the SBA does become involved in the development of a construction project under the Surety Bond Guaranty Program, then the SBA will support an environmental evaluation.",
+        "citation": "SBA SOP 90 57, paragraph 7.i",
+        "identity": {
+          "legacy_ids": [
+            "SBA---1-9"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "SBA Standard Operating Procedure 90 57, National Environmental Policy Act (effective Feb. 1, 1980)",
+            "document_date": "1980-02-01",
+            "locator": "Paragraph 7.i",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+          }
+        ],
+        "source_exclusion_id": "f99d1ed0-a211-5082-bf6c-15439ca5e5c5",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Pollution Control Financing Guaranty Program actions.\nIn these cases where an individual business is being financed in excess of $500, 000, an environmental assessment may be required.",
+        "citation": "SBA SOP 90 57, paragraph 7.j",
+        "identity": {
+          "legacy_ids": [
+            "SBA---1-10"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "SBA Standard Operating Procedure 90 57, National Environmental Policy Act (effective Feb. 1, 1980)",
+            "document_date": "1980-02-01",
+            "locator": "Paragraph 7.j",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+          }
+        ],
+        "source_exclusion_id": "486ad774-f67d-5828-a85b-09ffed400101",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Local and Community Development loan and guarantee actions.\nIn those cases where the loan is being utilized for construction in excess of $300,000, then an environmental assessment may be required.",
+        "citation": "SBA SOP 90 57, paragraph 7.k",
+        "identity": {
+          "legacy_ids": [
+            "SBA---1-11"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "SBA Standard Operating Procedure 90 57, National Environmental Policy Act (effective Feb. 1, 1980)",
+            "document_date": "1980-02-01",
+            "locator": "Paragraph 7.k",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+          }
+        ],
+        "source_exclusion_id": "5ae5ff04-4ef3-54d8-9ac8-cc0ecba2c032",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Portfolio Management and Review actions.\nNo assessments will be required.",
+        "citation": "SBA SOP 90 57, paragraph 7.l",
+        "identity": {
+          "legacy_ids": [
+            "SBA---1-12"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "SBA Standard Operating Procedure 90 57, National Environmental Policy Act (effective Feb. 1, 1980)",
+            "document_date": "1980-02-01",
+            "locator": "Paragraph 7.l",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+          }
+        ],
+        "source_exclusion_id": "d2558c83-56ef-59d2-8786-2f17666bef8b",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Advocacy Program actions.\nNo assessments will be required.",
+        "citation": "SBA SOP 90 57, paragraph 7.m",
+        "identity": {
+          "legacy_ids": [
+            "SBA---1-13"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "SBA Standard Operating Procedure 90 57, National Environmental Policy Act (effective Feb. 1, 1980)",
+            "document_date": "1980-02-01",
+            "locator": "Paragraph 7.m",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+          }
+        ],
+        "source_exclusion_id": "0c605229-789c-5a80-9d78-5fec78bc79bc",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Property Sales or Lease Assistance actions.\nHowever, in cases of construction exceeding $300,000 an environmental assessment may be required.",
+        "citation": "SBA SOP 90 57, paragraph 7.n",
+        "identity": {
+          "legacy_ids": [
+            "SBA---1-14"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "SBA Standard Operating Procedure 90 57, National Environmental Policy Act (effective Feb. 1, 1980)",
+            "document_date": "1980-02-01",
+            "locator": "Paragraph 7.n",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+          }
+        ],
+        "source_exclusion_id": "0ef981c4-88dc-55ed-92d4-3f659459ace6",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [],
+    "exclusion_details": [
+      {
+        "display_title": "7.a",
+        "header": "SBA SOP 90 57, paragraph 7.a",
+        "source_exclusion_id": "62163842-10a6-5707-a20f-522f0440e743",
+        "source_url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+      },
+      {
+        "display_title": "7.b",
+        "header": "SBA SOP 90 57, paragraph 7.b",
+        "source_exclusion_id": "c1b6cc1b-e5c9-5db0-8ab5-b119060c8b46",
+        "source_url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+      },
+      {
+        "display_title": "7.c",
+        "header": "SBA SOP 90 57, paragraph 7.c",
+        "source_exclusion_id": "51b2c427-6d4e-5918-90d8-1716fc50c3a4",
+        "source_url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+      },
+      {
+        "display_title": "7.d",
+        "header": "SBA SOP 90 57, paragraph 7.d",
+        "source_exclusion_id": "6c8099f1-40dc-580e-979c-9861c841c840",
+        "source_url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+      },
+      {
+        "display_title": "7.e",
+        "header": "SBA SOP 90 57, paragraph 7.e",
+        "source_exclusion_id": "58dc4bae-a034-5724-8fa7-b86278fa076a",
+        "source_url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+      },
+      {
+        "display_title": "7.f",
+        "header": "SBA SOP 90 57, paragraph 7.f",
+        "source_exclusion_id": "f9598ec6-f854-5016-9012-9a55850ab191",
+        "source_url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+      },
+      {
+        "display_title": "7.g",
+        "header": "SBA SOP 90 57, paragraph 7.g",
+        "source_exclusion_id": "79c42e31-380b-53b4-bf70-f73f2f2d84e2",
+        "source_url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+      },
+      {
+        "display_title": "7.h",
+        "header": "SBA SOP 90 57, paragraph 7.h",
+        "source_exclusion_id": "68a221a5-3d80-55c2-be3a-4407638d44e5",
+        "source_url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+      },
+      {
+        "display_title": "7.i",
+        "header": "SBA SOP 90 57, paragraph 7.i",
+        "source_exclusion_id": "f99d1ed0-a211-5082-bf6c-15439ca5e5c5",
+        "source_url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+      },
+      {
+        "display_title": "7.j",
+        "header": "SBA SOP 90 57, paragraph 7.j",
+        "source_exclusion_id": "486ad774-f67d-5828-a85b-09ffed400101",
+        "source_url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+      },
+      {
+        "display_title": "7.k",
+        "header": "SBA SOP 90 57, paragraph 7.k",
+        "source_exclusion_id": "5ae5ff04-4ef3-54d8-9ac8-cc0ecba2c032",
+        "source_url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+      },
+      {
+        "display_title": "7.l",
+        "header": "SBA SOP 90 57, paragraph 7.l",
+        "source_exclusion_id": "d2558c83-56ef-59d2-8786-2f17666bef8b",
+        "source_url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+      },
+      {
+        "display_title": "7.m",
+        "header": "SBA SOP 90 57, paragraph 7.m",
+        "source_exclusion_id": "0c605229-789c-5a80-9d78-5fec78bc79bc",
+        "source_url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+      },
+      {
+        "display_title": "7.n",
+        "header": "SBA SOP 90 57, paragraph 7.n",
+        "source_exclusion_id": "0ef981c4-88dc-55ed-92d4-3f659459ace6",
+        "source_url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": [
+      {
+        "circumstance_text": "It should be noted that the district director at the field level and the designated SBA official at the Central Office level can make the determination that a significant environmental impact exists when a case appears sufficiently likely to warrant an assessment. These determinations should be based on the official's evaluation of the specific circumstances in each situation and must be documented as to the factors causing such determination.",
+        "extraordinary_circumstance_id": "ec-sba-sba-7",
+        "references": [
+          {
+            "citation": "SBA Standard Operating Procedure 90 57, National Environmental Policy Act (effective Feb. 1, 1980)",
+            "document_date": "1980-02-01",
+            "locator": "Paragraph 7, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+          }
+        ],
+        "source_exclusion_id": "62163842-10a6-5707-a20f-522f0440e743"
+      },
+      {
+        "circumstance_text": "It should be noted that the district director at the field level and the designated SBA official at the Central Office level can make the determination that a significant environmental impact exists when a case appears sufficiently likely to warrant an assessment. These determinations should be based on the official's evaluation of the specific circumstances in each situation and must be documented as to the factors causing such determination.",
+        "extraordinary_circumstance_id": "ec-sba-sba-7",
+        "references": [
+          {
+            "citation": "SBA Standard Operating Procedure 90 57, National Environmental Policy Act (effective Feb. 1, 1980)",
+            "document_date": "1980-02-01",
+            "locator": "Paragraph 7, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+          }
+        ],
+        "source_exclusion_id": "c1b6cc1b-e5c9-5db0-8ab5-b119060c8b46"
+      },
+      {
+        "circumstance_text": "It should be noted that the district director at the field level and the designated SBA official at the Central Office level can make the determination that a significant environmental impact exists when a case appears sufficiently likely to warrant an assessment. These determinations should be based on the official's evaluation of the specific circumstances in each situation and must be documented as to the factors causing such determination.",
+        "extraordinary_circumstance_id": "ec-sba-sba-7",
+        "references": [
+          {
+            "citation": "SBA Standard Operating Procedure 90 57, National Environmental Policy Act (effective Feb. 1, 1980)",
+            "document_date": "1980-02-01",
+            "locator": "Paragraph 7, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+          }
+        ],
+        "source_exclusion_id": "51b2c427-6d4e-5918-90d8-1716fc50c3a4"
+      },
+      {
+        "circumstance_text": "It should be noted that the district director at the field level and the designated SBA official at the Central Office level can make the determination that a significant environmental impact exists when a case appears sufficiently likely to warrant an assessment. These determinations should be based on the official's evaluation of the specific circumstances in each situation and must be documented as to the factors causing such determination.",
+        "extraordinary_circumstance_id": "ec-sba-sba-7",
+        "references": [
+          {
+            "citation": "SBA Standard Operating Procedure 90 57, National Environmental Policy Act (effective Feb. 1, 1980)",
+            "document_date": "1980-02-01",
+            "locator": "Paragraph 7, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+          }
+        ],
+        "source_exclusion_id": "6c8099f1-40dc-580e-979c-9861c841c840"
+      },
+      {
+        "circumstance_text": "It should be noted that the district director at the field level and the designated SBA official at the Central Office level can make the determination that a significant environmental impact exists when a case appears sufficiently likely to warrant an assessment. These determinations should be based on the official's evaluation of the specific circumstances in each situation and must be documented as to the factors causing such determination.",
+        "extraordinary_circumstance_id": "ec-sba-sba-7",
+        "references": [
+          {
+            "citation": "SBA Standard Operating Procedure 90 57, National Environmental Policy Act (effective Feb. 1, 1980)",
+            "document_date": "1980-02-01",
+            "locator": "Paragraph 7, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+          }
+        ],
+        "source_exclusion_id": "58dc4bae-a034-5724-8fa7-b86278fa076a"
+      },
+      {
+        "circumstance_text": "It should be noted that the district director at the field level and the designated SBA official at the Central Office level can make the determination that a significant environmental impact exists when a case appears sufficiently likely to warrant an assessment. These determinations should be based on the official's evaluation of the specific circumstances in each situation and must be documented as to the factors causing such determination.",
+        "extraordinary_circumstance_id": "ec-sba-sba-7",
+        "references": [
+          {
+            "citation": "SBA Standard Operating Procedure 90 57, National Environmental Policy Act (effective Feb. 1, 1980)",
+            "document_date": "1980-02-01",
+            "locator": "Paragraph 7, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+          }
+        ],
+        "source_exclusion_id": "f9598ec6-f854-5016-9012-9a55850ab191"
+      },
+      {
+        "circumstance_text": "It should be noted that the district director at the field level and the designated SBA official at the Central Office level can make the determination that a significant environmental impact exists when a case appears sufficiently likely to warrant an assessment. These determinations should be based on the official's evaluation of the specific circumstances in each situation and must be documented as to the factors causing such determination.",
+        "extraordinary_circumstance_id": "ec-sba-sba-7",
+        "references": [
+          {
+            "citation": "SBA Standard Operating Procedure 90 57, National Environmental Policy Act (effective Feb. 1, 1980)",
+            "document_date": "1980-02-01",
+            "locator": "Paragraph 7, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+          }
+        ],
+        "source_exclusion_id": "79c42e31-380b-53b4-bf70-f73f2f2d84e2"
+      },
+      {
+        "circumstance_text": "It should be noted that the district director at the field level and the designated SBA official at the Central Office level can make the determination that a significant environmental impact exists when a case appears sufficiently likely to warrant an assessment. These determinations should be based on the official's evaluation of the specific circumstances in each situation and must be documented as to the factors causing such determination.",
+        "extraordinary_circumstance_id": "ec-sba-sba-7",
+        "references": [
+          {
+            "citation": "SBA Standard Operating Procedure 90 57, National Environmental Policy Act (effective Feb. 1, 1980)",
+            "document_date": "1980-02-01",
+            "locator": "Paragraph 7, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+          }
+        ],
+        "source_exclusion_id": "68a221a5-3d80-55c2-be3a-4407638d44e5"
+      },
+      {
+        "circumstance_text": "It should be noted that the district director at the field level and the designated SBA official at the Central Office level can make the determination that a significant environmental impact exists when a case appears sufficiently likely to warrant an assessment. These determinations should be based on the official's evaluation of the specific circumstances in each situation and must be documented as to the factors causing such determination.",
+        "extraordinary_circumstance_id": "ec-sba-sba-7",
+        "references": [
+          {
+            "citation": "SBA Standard Operating Procedure 90 57, National Environmental Policy Act (effective Feb. 1, 1980)",
+            "document_date": "1980-02-01",
+            "locator": "Paragraph 7, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+          }
+        ],
+        "source_exclusion_id": "f99d1ed0-a211-5082-bf6c-15439ca5e5c5"
+      },
+      {
+        "circumstance_text": "It should be noted that the district director at the field level and the designated SBA official at the Central Office level can make the determination that a significant environmental impact exists when a case appears sufficiently likely to warrant an assessment. These determinations should be based on the official's evaluation of the specific circumstances in each situation and must be documented as to the factors causing such determination.",
+        "extraordinary_circumstance_id": "ec-sba-sba-7",
+        "references": [
+          {
+            "citation": "SBA Standard Operating Procedure 90 57, National Environmental Policy Act (effective Feb. 1, 1980)",
+            "document_date": "1980-02-01",
+            "locator": "Paragraph 7, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+          }
+        ],
+        "source_exclusion_id": "486ad774-f67d-5828-a85b-09ffed400101"
+      },
+      {
+        "circumstance_text": "It should be noted that the district director at the field level and the designated SBA official at the Central Office level can make the determination that a significant environmental impact exists when a case appears sufficiently likely to warrant an assessment. These determinations should be based on the official's evaluation of the specific circumstances in each situation and must be documented as to the factors causing such determination.",
+        "extraordinary_circumstance_id": "ec-sba-sba-7",
+        "references": [
+          {
+            "citation": "SBA Standard Operating Procedure 90 57, National Environmental Policy Act (effective Feb. 1, 1980)",
+            "document_date": "1980-02-01",
+            "locator": "Paragraph 7, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+          }
+        ],
+        "source_exclusion_id": "5ae5ff04-4ef3-54d8-9ac8-cc0ecba2c032"
+      },
+      {
+        "circumstance_text": "It should be noted that the district director at the field level and the designated SBA official at the Central Office level can make the determination that a significant environmental impact exists when a case appears sufficiently likely to warrant an assessment. These determinations should be based on the official's evaluation of the specific circumstances in each situation and must be documented as to the factors causing such determination.",
+        "extraordinary_circumstance_id": "ec-sba-sba-7",
+        "references": [
+          {
+            "citation": "SBA Standard Operating Procedure 90 57, National Environmental Policy Act (effective Feb. 1, 1980)",
+            "document_date": "1980-02-01",
+            "locator": "Paragraph 7, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+          }
+        ],
+        "source_exclusion_id": "d2558c83-56ef-59d2-8786-2f17666bef8b"
+      },
+      {
+        "circumstance_text": "It should be noted that the district director at the field level and the designated SBA official at the Central Office level can make the determination that a significant environmental impact exists when a case appears sufficiently likely to warrant an assessment. These determinations should be based on the official's evaluation of the specific circumstances in each situation and must be documented as to the factors causing such determination.",
+        "extraordinary_circumstance_id": "ec-sba-sba-7",
+        "references": [
+          {
+            "citation": "SBA Standard Operating Procedure 90 57, National Environmental Policy Act (effective Feb. 1, 1980)",
+            "document_date": "1980-02-01",
+            "locator": "Paragraph 7, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+          }
+        ],
+        "source_exclusion_id": "0c605229-789c-5a80-9d78-5fec78bc79bc"
+      },
+      {
+        "circumstance_text": "It should be noted that the district director at the field level and the designated SBA official at the Central Office level can make the determination that a significant environmental impact exists when a case appears sufficiently likely to warrant an assessment. These determinations should be based on the official's evaluation of the specific circumstances in each situation and must be documented as to the factors causing such determination.",
+        "extraordinary_circumstance_id": "ec-sba-sba-7",
+        "references": [
+          {
+            "citation": "SBA Standard Operating Procedure 90 57, National Environmental Policy Act (effective Feb. 1, 1980)",
+            "document_date": "1980-02-01",
+            "locator": "Paragraph 7, introductory text",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+          }
+        ],
+        "source_exclusion_id": "0ef981c4-88dc-55ed-92d4-3f659459ace6"
+      }
+    ]
+  },
+  "published": {
+    "current_as_of": "2026-12-01",
+    "last_updated": "1980-02-01",
+    "version": "as of 1980-02-01"
+  },
+  "references": [
+    {
+      "citation": "SBA Standard Operating Procedure 90 57, National Environmental Policy Act (effective Feb. 1, 1980)",
+      "document_date": "1980-02-01",
+      "role": "basis",
+      "source_kind": "implementing_procedures",
+      "url": "https://legacy.sba.gov/sites/default/files/files/sop9057_0_1.pdf"
+    }
+  ],
+  "schema_version": "1.2"
+}

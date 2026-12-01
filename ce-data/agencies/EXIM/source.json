@@ -1,0 +1,1277 @@
+{
+  "adopted_categorical_exclusions": [
+    {
+      "adopted_from_agency": "U.S. Department of Energy",
+      "adopted_from_agency_abbreviation": "DOE",
+      "adopted_from_citation": "10 CFR part 1021, subpart D, appendix B, B1.31 (as cited in the adoption notice)",
+      "adopted_from_locator": "B1.31",
+      "adopted_from_source_exclusion_id": "f4128fce-f80f-5afa-849a-f1fe282b527d",
+      "adopted_text": "Installation or relocation and operation of machinery and equipment (including, but not limited to, laboratory equipment, electronic hardware, manufacturing machinery, maintenance equipment, and health and safety equipment), provided that uses of the installed or relocated items are consistent with the general missions of the receiving structure. Covered actions include modifications to an existing building, within or contiguous to a previously disturbed or developed area that are necessary for equipment installation and relocation. Such modifications would not appreciably increase the footprint or height of the existing building or have the potential to cause significant changes to the type and magnitude of environmental impacts.",
+      "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2023-11-09",
+      "adoption_notice_url": "https://www.federalregister.gov/documents/2023/11/09/2023-24777/adoption-of-department-of-energy-categorical-exclusion-under-the-national-environmental-policy-act",
+      "adoption_scope": "full",
+      "notes": "DOE title: Installation or relocation of machinery and equipment. EXIM's stated use (88 FR 77313): EXIM intends to apply this categorical exclusion to loans, loan guarantees, and insurance transactions. The scope of projects would be akin to projects from the Department of Energy's Loans Program Office to which DOE has applied the categorical exclusion. These include purchase and installation of equipment in buildings, modifications to buildings in or contiguous to previously disturbed areas, such as a renovation of existing office, manufacturing, or lab space. In principle such transactions would be similar to EXIM's export finance transactions deemed a category C under its Environmental and Social Due Diligence Procedures and Guidelines.",
+      "references": [
+        {
+          "citation": "88 FR 77313 (Adoption of Department of Energy Categorical Exclusion Under the National Environmental Policy Act)",
+          "document_date": "2023-11-09",
+          "role": "adoption",
+          "source_kind": "adoption_notice",
+          "url": "https://www.federalregister.gov/documents/2023/11/09/2023-24777/adoption-of-department-of-energy-categorical-exclusion-under-the-national-environmental-policy-act"
+        }
+      ],
+      "source_exclusion_id": "0d666421-6d0e-52e2-ae14-4c5d730abc47"
+    },
+    {
+      "adopted_from_agency": "U.S. Department of Energy",
+      "adopted_from_agency_abbreviation": "DOE",
+      "adopted_from_citation": "10 CFR part 1021, subpart D, appendix A, A9 (as cited in the adoption notice)",
+      "adopted_from_locator": "A9",
+      "adopted_from_source_exclusion_id": "990c4079-2626-59d2-b6d5-71d2d02f4819",
+      "adopted_text": "Information gathering (including, but not limited to, literature surveys, inventories, site visits, and audits), data analysis (including, but not limited to, computer modeling), document preparation (including, but not limited to, conceptual design, feasibility studies, and analytical energy supply and demand studies), and information dissemination (including, but not limited to, document publication and distribution, and classroom training and informational programs), but not including site characterization or environmental monitoring. (See also B3.1 of appendix B to this subpart.)",
+      "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2024-12-17",
+      "adoption_notice_url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental",
+      "adoption_scope": "full",
+      "notes": "DOE title: Information Gathering, Analysis, and Dissemination. EXIM's stated use (89 FR 102141): EXIM intends to apply these categorical exclusions to loans, loan guarantees, and insurance transactions. The scope of projects would be akin to projects from the Department of Energy's Loans Program Office to which DOE has applied these categorical exclusions. These include limited construction, full disposal of buildings, desk work for feasibility studies, soil testing, etc. In principle, such transactions would be similar to those EXIM's export finance transactions deemed a category C under its environmental and social procedures and guidelines.",
+      "references": [
+        {
+          "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+          "document_date": "2024-12-17",
+          "role": "adoption",
+          "source_kind": "adoption_notice",
+          "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+        }
+      ],
+      "source_exclusion_id": "227e19a8-30a6-5504-ba2a-b9d232e6486c"
+    },
+    {
+      "adopted_from_agency": "U.S. Department of Energy",
+      "adopted_from_agency_abbreviation": "DOE",
+      "adopted_from_citation": "10 CFR part 1021, subpart D, appendix B, B1.15 (as cited in the adoption notice)",
+      "adopted_from_locator": "B1.15",
+      "adopted_from_source_exclusion_id": "9bd363bb-8e72-5bd4-8559-c4590953d127",
+      "adopted_text": "Siting, construction or modification, and operation of support buildings and support structures (including, but not limited to, trailers and prefabricated and modular buildings) within or contiguous to an already developed area (where active utilities and currently used roads are readily accessible). Covered support buildings and structures include, but are not limited to, those for office purposes; parking; cafeteria services; education and training; visitor reception; computer and data processing services; health services or recreation activities; routine maintenance activities; storage of supplies and equipment for administrative services and routine maintenance activities; security (such as security posts); fire protection; small-scale fabrication (such as machine shop activities), assembly, and testing of non-nuclear equipment or components; and similar support purposes, but exclude facilities for nuclear weapons activities and waste storage activities, such as activities covered in B1.10, B1.29, B1.35, B2.6, B6.2, B6.4, B6.5, B6.6, and B6.10 of this appendix.",
+      "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2024-12-17",
+      "adoption_notice_url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental",
+      "adoption_scope": "full",
+      "notes": "DOE title: Supporting Buildings. EXIM's stated use (89 FR 102141): EXIM intends to apply these categorical exclusions to loans, loan guarantees, and insurance transactions. The scope of projects would be akin to projects from the Department of Energy's Loans Program Office to which DOE has applied these categorical exclusions. These include limited construction, full disposal of buildings, desk work for feasibility studies, soil testing, etc. In principle, such transactions would be similar to those EXIM's export finance transactions deemed a category C under its environmental and social procedures and guidelines.",
+      "references": [
+        {
+          "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+          "document_date": "2024-12-17",
+          "role": "adoption",
+          "source_kind": "adoption_notice",
+          "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+        }
+      ],
+      "source_exclusion_id": "d9f8ef70-3476-50c5-928c-a82b1ab106f2"
+    },
+    {
+      "adopted_from_agency": "U.S. Department of Energy",
+      "adopted_from_agency_abbreviation": "DOE",
+      "adopted_from_citation": "10 CFR part 1021, subpart D, appendix B, B1.23 (as cited in the adoption notice)",
+      "adopted_from_locator": "B1.23",
+      "adopted_from_source_exclusion_id": "b41f9931-1500-554c-97cd-8c0c2c0f9912",
+      "adopted_text": "Demolition and subsequent disposal of buildings, equipment, and support structures (including, but not limited to, smoke stacks and parking lot surfaces), provided that there would be no potential for release of substances at a level, or in a form, that could pose a threat to public health or the environment.",
+      "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2024-12-17",
+      "adoption_notice_url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental",
+      "adoption_scope": "full",
+      "notes": "DOE title: Demolition and Disposal of Buildings. EXIM's stated use (89 FR 102141): EXIM intends to apply these categorical exclusions to loans, loan guarantees, and insurance transactions. The scope of projects would be akin to projects from the Department of Energy's Loans Program Office to which DOE has applied these categorical exclusions. These include limited construction, full disposal of buildings, desk work for feasibility studies, soil testing, etc. In principle, such transactions would be similar to those EXIM's export finance transactions deemed a category C under its environmental and social procedures and guidelines.",
+      "references": [
+        {
+          "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+          "document_date": "2024-12-17",
+          "role": "adoption",
+          "source_kind": "adoption_notice",
+          "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+        }
+      ],
+      "source_exclusion_id": "73dbd44a-e3d5-593a-b12c-3966a71a9156"
+    },
+    {
+      "adopted_from_agency": "U.S. Department of Energy",
+      "adopted_from_agency_abbreviation": "DOE",
+      "adopted_from_citation": "10 CFR part 1021, subpart D, appendix B, B2.1 (as cited in the adoption notice)",
+      "adopted_from_locator": "B2.1",
+      "adopted_from_source_exclusion_id": "11e49d43-3758-5559-bd7a-28e9376bd295",
+      "adopted_text": "Modifications within or contiguous to an existing structure, in a previously disturbed or developed area, to enhance workplace habitability (including, but not limited to, installation or improvements to lighting, radiation shielding, or heating/ventilating/air conditioning and its instrumentation, and noise reduction).",
+      "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2024-12-17",
+      "adoption_notice_url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental",
+      "adoption_scope": "full",
+      "notes": "DOE title: Workplace Enhancements. EXIM's stated use (89 FR 102141): EXIM intends to apply these categorical exclusions to loans, loan guarantees, and insurance transactions. The scope of projects would be akin to projects from the Department of Energy's Loans Program Office to which DOE has applied these categorical exclusions. These include limited construction, full disposal of buildings, desk work for feasibility studies, soil testing, etc. In principle, such transactions would be similar to those EXIM's export finance transactions deemed a category C under its environmental and social procedures and guidelines.",
+      "references": [
+        {
+          "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+          "document_date": "2024-12-17",
+          "role": "adoption",
+          "source_kind": "adoption_notice",
+          "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+        }
+      ],
+      "source_exclusion_id": "b8c792e8-ea7c-5308-8ac5-4fecc9ede002"
+    },
+    {
+      "adopted_from_agency": "U.S. Department of Energy",
+      "adopted_from_agency_abbreviation": "DOE",
+      "adopted_from_citation": "10 CFR part 1021, subpart D, appendix B, B2.2 (as cited in the adoption notice)",
+      "adopted_from_locator": "B2.2",
+      "adopted_from_source_exclusion_id": "d85a70d8-bb44-5350-9591-6c73e094d055",
+      "adopted_text": "Installation of, or improvements to, building and equipment instrumentation (including, but not limited to, remote control panels, remote monitoring capability, alarm and surveillance systems, control systems to provide automatic shutdown, fire detection and protection systems, water consumption monitors and flow control systems, announcement and emergency warning systems, criticality and radiation monitors and alarms, and safeguards and security equipment).",
+      "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2024-12-17",
+      "adoption_notice_url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental",
+      "adoption_scope": "full",
+      "notes": "DOE title: Building and Equipment Instrumentation. EXIM's stated use (89 FR 102141): EXIM intends to apply these categorical exclusions to loans, loan guarantees, and insurance transactions. The scope of projects would be akin to projects from the Department of Energy's Loans Program Office to which DOE has applied these categorical exclusions. These include limited construction, full disposal of buildings, desk work for feasibility studies, soil testing, etc. In principle, such transactions would be similar to those EXIM's export finance transactions deemed a category C under its environmental and social procedures and guidelines.",
+      "references": [
+        {
+          "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+          "document_date": "2024-12-17",
+          "role": "adoption",
+          "source_kind": "adoption_notice",
+          "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+        }
+      ],
+      "source_exclusion_id": "736c0a2e-e19f-5d84-8058-67c3e9e5db3e"
+    },
+    {
+      "adopted_from_agency": "U.S. Department of Energy",
+      "adopted_from_agency_abbreviation": "DOE",
+      "adopted_from_citation": "10 CFR part 1021, subpart D, appendix B, B3.1 (as cited in the adoption notice)",
+      "adopted_from_locator": "B3.1",
+      "adopted_from_source_exclusion_id": "d2cb0c15-9705-5275-b05b-7e0aa358857c",
+      "adopted_text": "Site characterization and environmental monitoring (including, but not limited to, siting, construction, modification, operation, and dismantlement and removal or otherwise proper closure (such as of a well) of characterization and monitoring devices, and siting, construction, and associated operation of a small-scale laboratory building or renovation of a room in an existing building for sample analysis). Such activities would be designed in conformance with applicable requirements and use best management practices to limit the potential effects of any resultant ground disturbance. Covered activities include, but are not limited to, site characterization and environmental monitoring under CERCLA and RCRA. (This class of actions excludes activities in aquatic environments. See B3.16 of this appendix for such activities.) Specific activities include, but are not limited to:\n(a) Geological, geophysical (such as gravity, magnetic, electrical, seismic, radar, and temperature gradient), geochemical, and engineering surveys and mapping, and the establishment of survey marks. Seismic techniques would not include large-scale reflection or refraction testing;\n(b) Installation and operation of field instruments (such as stream-gauging stations or flow-measuring devices, telemetry systems, geochemical monitoring tools, and geophysical exploration tools);\n(c) Drilling of wells for sampling or monitoring of groundwater or the vadose (unsaturated) zone, well logging, and installation of water-level recording devices in wells;\n(d) Aquifer and underground reservoir response testing;\n(e) Installation and operation of ambient air monitoring equipment;\n(f) Sampling and characterization of water, soil, rock, or contaminants (such as drilling using truck- or mobile-scale equipment, and modification, use, and plugging of boreholes); 5\n(g) Sampling and characterization of water effluents, air emissions, or solid waste streams;\n(h) Installation and operation of meteorological towers and associated activities (such as assessment of potential wind energy resources);\n(i) Sampling of flora or fauna; and\n(j) Archeological, historic, and cultural resource identification in compliance with 36 CFR part 800 and 43 CFR part 7.",
+      "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2024-12-17",
+      "adoption_notice_url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental",
+      "adoption_scope": "full",
+      "notes": "DOE title: Site Characterization and Environmental Monitoring. EXIM's stated use (89 FR 102141): EXIM intends to apply these categorical exclusions to loans, loan guarantees, and insurance transactions. The scope of projects would be akin to projects from the Department of Energy's Loans Program Office to which DOE has applied these categorical exclusions. These include limited construction, full disposal of buildings, desk work for feasibility studies, soil testing, etc. In principle, such transactions would be similar to those EXIM's export finance transactions deemed a category C under its environmental and social procedures and guidelines.",
+      "references": [
+        {
+          "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+          "document_date": "2024-12-17",
+          "role": "adoption",
+          "source_kind": "adoption_notice",
+          "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+        }
+      ],
+      "source_exclusion_id": "58ddfde8-1ed9-563b-9712-92e00335443e"
+    },
+    {
+      "adopted_from_agency": "Tennessee Valley Authority",
+      "adopted_from_agency_abbreviation": "TVA",
+      "adopted_from_citation": "18 CFR part 1318, subpart C, appendix A, CE 49",
+      "adopted_from_locator": "49",
+      "adopted_from_source_exclusion_id": "607a858a-16bb-5ae0-b502-1e9342c94399",
+      "adopted_text": "Financial assistance including, but not limited to, approving and administering grants, loans and rebates for the renovation or minor upgrading of existing facilities, established or developing industrial parks, or existing infrastructure; the extension of infrastructure; geotechnical boring; and construction of commercial and light industrial buildings. Generally, such assistance supports actions that physically disturb no more than 10 acres of land not previously disturbed by human activity or no more than 25 acres of land so disturbed.",
+      "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-05-21",
+      "adoption_notice_url": "https://www.federalregister.gov/documents/2025/05/21/2025-09062/adoption-of-categorical-exclusions-from-the-tennessee-valley-authority-under-the-national",
+      "adoption_scope": "full",
+      "notes": "EXIM's stated use (90 FR 21772): EXIM intends to apply these categorical exclusions to loans, loan guarantees, and insurance transactions. The scope of projects would be akin to projects to which the Tennessee Valley Authority has applied these categorical exclusions. These include limited construction, full disposal of buildings, desk work for feasibility studies, soil testing, etc. In principle, such transactions would be similar and comparable to those EXIM's export finance transactions deemed a category C under its environmental and social procedures and guidelines.",
+      "references": [
+        {
+          "citation": "90 FR 21772 (Adoption of Categorical Exclusions from the Tennessee Valley Authority Under the National Environmental Policy Act)",
+          "document_date": "2025-05-21",
+          "role": "adoption",
+          "source_kind": "adoption_notice",
+          "url": "https://www.federalregister.gov/documents/2025/05/21/2025-09062/adoption-of-categorical-exclusions-from-the-tennessee-valley-authority-under-the-national"
+        }
+      ],
+      "source_exclusion_id": "829143c3-5171-50c9-bcf0-cdab0fd35281"
+    },
+    {
+      "adopted_from_agency": "Tennessee Valley Authority",
+      "adopted_from_agency_abbreviation": "TVA",
+      "adopted_from_citation": "18 CFR part 1318, subpart C, appendix A, CE 50",
+      "adopted_from_locator": "50",
+      "adopted_from_source_exclusion_id": "edcac2a1-b205-5fda-ad13-618991871d2c",
+      "adopted_text": "Financial assistance for the following actions: Approving and administering grants, loans and rebates for continued operations or purchase of existing facilities and infrastructure for uses substantially the same as the current use; purchasing, installing, and replacing equipment or machinery at existing facilities; and completing engineering designs, architectural drawings, surveys, and site assessments (except when tree clearing, geotechnical boring, or other land disturbance would occur).",
+      "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-05-21",
+      "adoption_notice_url": "https://www.federalregister.gov/documents/2025/05/21/2025-09062/adoption-of-categorical-exclusions-from-the-tennessee-valley-authority-under-the-national",
+      "adoption_scope": "full",
+      "notes": "EXIM's stated use (90 FR 21772): EXIM intends to apply these categorical exclusions to loans, loan guarantees, and insurance transactions. The scope of projects would be akin to projects to which the Tennessee Valley Authority has applied these categorical exclusions. These include limited construction, full disposal of buildings, desk work for feasibility studies, soil testing, etc. In principle, such transactions would be similar and comparable to those EXIM's export finance transactions deemed a category C under its environmental and social procedures and guidelines.",
+      "references": [
+        {
+          "citation": "90 FR 21772 (Adoption of Categorical Exclusions from the Tennessee Valley Authority Under the National Environmental Policy Act)",
+          "document_date": "2025-05-21",
+          "role": "adoption",
+          "source_kind": "adoption_notice",
+          "url": "https://www.federalregister.gov/documents/2025/05/21/2025-09062/adoption-of-categorical-exclusions-from-the-tennessee-valley-authority-under-the-national"
+        }
+      ],
+      "source_exclusion_id": "08c3e071-5453-5b40-b4ee-050d249b407b"
+    }
+  ],
+  "agency": {
+    "abbreviation": "EXIM",
+    "legal_reference": {
+      "citation": "12 CFR part 408 (Export-Import Bank, Procedures for Compliance with the National Environmental Policy Act), 44 FR 50811, Aug. 30, 1979; eCFR as of 2026-11-27",
+      "url": "https://www.ecfr.gov/current/title-12/chapter-IV/part-408"
+    },
+    "name": "Export-Import Bank of the United States"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "Export-Import Bank of the United States categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "Applications for Eximbank financing in the form of insurance or guarantees.",
+        "citation": "12 CFR 408.6(a), Actions normally not requiring assessments or EIS's",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "12 CFR part 408 (Export-Import Bank, Procedures for Compliance with the National Environmental Policy Act), 44 FR 50811, Aug. 30, 1979; eCFR as of 2026-11-27",
+            "document_date": "1979-08-30",
+            "locator": "12 CFR 408.6(a), table, third column",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-12/chapter-IV/part-408"
+          }
+        ],
+        "source_exclusion_id": "a07aeefd-b1bd-565c-b2e8-b2fab80a4292",
+        "status": "active"
+      },
+      {
+        "adopted": true,
+        "ce_core": "Installation or relocation and operation of machinery and equipment (including, but not limited to, laboratory equipment, electronic hardware, manufacturing machinery, maintenance equipment, and health and safety equipment), provided that uses of the installed or relocated items are consistent with the general missions of the receiving structure. Covered actions include modifications to an existing building, within or contiguous to a previously disturbed or developed area that are necessary for equipment installation and relocation. Such modifications would not appreciably increase the footprint or height of the existing building or have the potential to cause significant changes to the type and magnitude of environmental impacts.",
+        "citation": "EXIM adoption of DOE CE B1.31",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "88 FR 77313 (Adoption of Department of Energy Categorical Exclusion Under the National Environmental Policy Act)",
+            "document_date": "2023-11-09",
+            "role": "adoption",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2023/11/09/2023-24777/adoption-of-department-of-energy-categorical-exclusion-under-the-national-environmental-policy-act"
+          }
+        ],
+        "source_exclusion_id": "0d666421-6d0e-52e2-ae14-4c5d730abc47",
+        "status": "active"
+      },
+      {
+        "adopted": true,
+        "ce_core": "Information gathering (including, but not limited to, literature surveys, inventories, site visits, and audits), data analysis (including, but not limited to, computer modeling), document preparation (including, but not limited to, conceptual design, feasibility studies, and analytical energy supply and demand studies), and information dissemination (including, but not limited to, document publication and distribution, and classroom training and informational programs), but not including site characterization or environmental monitoring. (See also B3.1 of appendix B to this subpart.)",
+        "citation": "EXIM adoption of DOE CE A9",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "role": "adoption",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "227e19a8-30a6-5504-ba2a-b9d232e6486c",
+        "status": "active"
+      },
+      {
+        "adopted": true,
+        "ce_core": "Siting, construction or modification, and operation of support buildings and support structures (including, but not limited to, trailers and prefabricated and modular buildings) within or contiguous to an already developed area (where active utilities and currently used roads are readily accessible). Covered support buildings and structures include, but are not limited to, those for office purposes; parking; cafeteria services; education and training; visitor reception; computer and data processing services; health services or recreation activities; routine maintenance activities; storage of supplies and equipment for administrative services and routine maintenance activities; security (such as security posts); fire protection; small-scale fabrication (such as machine shop activities), assembly, and testing of non-nuclear equipment or components; and similar support purposes, but exclude facilities for nuclear weapons activities and waste storage activities, such as activities covered in B1.10, B1.29, B1.35, B2.6, B6.2, B6.4, B6.5, B6.6, and B6.10 of this appendix.",
+        "citation": "EXIM adoption of DOE CE B1.15",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "role": "adoption",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "d9f8ef70-3476-50c5-928c-a82b1ab106f2",
+        "status": "active"
+      },
+      {
+        "adopted": true,
+        "ce_core": "Demolition and subsequent disposal of buildings, equipment, and support structures (including, but not limited to, smoke stacks and parking lot surfaces), provided that there would be no potential for release of substances at a level, or in a form, that could pose a threat to public health or the environment.",
+        "citation": "EXIM adoption of DOE CE B1.23",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "role": "adoption",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "73dbd44a-e3d5-593a-b12c-3966a71a9156",
+        "status": "active"
+      },
+      {
+        "adopted": true,
+        "ce_core": "Modifications within or contiguous to an existing structure, in a previously disturbed or developed area, to enhance workplace habitability (including, but not limited to, installation or improvements to lighting, radiation shielding, or heating/ventilating/air conditioning and its instrumentation, and noise reduction).",
+        "citation": "EXIM adoption of DOE CE B2.1",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "role": "adoption",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "b8c792e8-ea7c-5308-8ac5-4fecc9ede002",
+        "status": "active"
+      },
+      {
+        "adopted": true,
+        "ce_core": "Installation of, or improvements to, building and equipment instrumentation (including, but not limited to, remote control panels, remote monitoring capability, alarm and surveillance systems, control systems to provide automatic shutdown, fire detection and protection systems, water consumption monitors and flow control systems, announcement and emergency warning systems, criticality and radiation monitors and alarms, and safeguards and security equipment).",
+        "citation": "EXIM adoption of DOE CE B2.2",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "role": "adoption",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "736c0a2e-e19f-5d84-8058-67c3e9e5db3e",
+        "status": "active"
+      },
+      {
+        "adopted": true,
+        "ce_core": "Site characterization and environmental monitoring (including, but not limited to, siting, construction, modification, operation, and dismantlement and removal or otherwise proper closure (such as of a well) of characterization and monitoring devices, and siting, construction, and associated operation of a small-scale laboratory building or renovation of a room in an existing building for sample analysis). Such activities would be designed in conformance with applicable requirements and use best management practices to limit the potential effects of any resultant ground disturbance. Covered activities include, but are not limited to, site characterization and environmental monitoring under CERCLA and RCRA. (This class of actions excludes activities in aquatic environments. See B3.16 of this appendix for such activities.) Specific activities include, but are not limited to:\n(a) Geological, geophysical (such as gravity, magnetic, electrical, seismic, radar, and temperature gradient), geochemical, and engineering surveys and mapping, and the establishment of survey marks. Seismic techniques would not include large-scale reflection or refraction testing;\n(b) Installation and operation of field instruments (such as stream-gauging stations or flow-measuring devices, telemetry systems, geochemical monitoring tools, and geophysical exploration tools);\n(c) Drilling of wells for sampling or monitoring of groundwater or the vadose (unsaturated) zone, well logging, and installation of water-level recording devices in wells;\n(d) Aquifer and underground reservoir response testing;\n(e) Installation and operation of ambient air monitoring equipment;\n(f) Sampling and characterization of water, soil, rock, or contaminants (such as drilling using truck- or mobile-scale equipment, and modification, use, and plugging of boreholes); 5\n(g) Sampling and characterization of water effluents, air emissions, or solid waste streams;\n(h) Installation and operation of meteorological towers and associated activities (such as assessment of potential wind energy resources);\n(i) Sampling of flora or fauna; and\n(j) Archeological, historic, and cultural resource identification in compliance with 36 CFR part 800 and 43 CFR part 7.",
+        "citation": "EXIM adoption of DOE CE B3.1",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "role": "adoption",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "58ddfde8-1ed9-563b-9712-92e00335443e",
+        "status": "active"
+      },
+      {
+        "adopted": true,
+        "ce_core": "Financial assistance including, but not limited to, approving and administering grants, loans and rebates for the renovation or minor upgrading of existing facilities, established or developing industrial parks, or existing infrastructure; the extension of infrastructure; geotechnical boring; and construction of commercial and light industrial buildings. Generally, such assistance supports actions that physically disturb no more than 10 acres of land not previously disturbed by human activity or no more than 25 acres of land so disturbed.",
+        "citation": "EXIM adoption of TVA CE 49",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "90 FR 21772 (Adoption of Categorical Exclusions from the Tennessee Valley Authority Under the National Environmental Policy Act)",
+            "document_date": "2025-05-21",
+            "role": "adoption",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2025/05/21/2025-09062/adoption-of-categorical-exclusions-from-the-tennessee-valley-authority-under-the-national"
+          }
+        ],
+        "source_exclusion_id": "829143c3-5171-50c9-bcf0-cdab0fd35281",
+        "status": "active"
+      },
+      {
+        "adopted": true,
+        "ce_core": "Financial assistance for the following actions: Approving and administering grants, loans and rebates for continued operations or purchase of existing facilities and infrastructure for uses substantially the same as the current use; purchasing, installing, and replacing equipment or machinery at existing facilities; and completing engineering designs, architectural drawings, surveys, and site assessments (except when tree clearing, geotechnical boring, or other land disturbance would occur).",
+        "citation": "EXIM adoption of TVA CE 50",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "90 FR 21772 (Adoption of Categorical Exclusions from the Tennessee Valley Authority Under the National Environmental Policy Act)",
+            "document_date": "2025-05-21",
+            "role": "adoption",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2025/05/21/2025-09062/adoption-of-categorical-exclusions-from-the-tennessee-valley-authority-under-the-national"
+          }
+        ],
+        "source_exclusion_id": "08c3e071-5453-5b40-b4ee-050d249b407b",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [
+      {
+        "condition_id": "exim-condition-7c1c6f3d54d4",
+        "condition_text": "Historically, virtually all financing provided by Eximbank has been in aid of U.S. exports which involve no effects on the quality of the environment within the United States, its territories or possessions. Eximbank has separate procedures for conducting environmental reviews where such reviews are required by E.O. 12114 (January 4, 1979) because of potential effects on the environment of global commons areas or on the environment of foreign nations. The procedures set forth in this part apply to the relatively rare cases where Eximbank financing of U.S. exports may affect environmental quality in the United States, its territories or possessions.",
+        "references": [
+          {
+            "citation": "12 CFR part 408 (Export-Import Bank, Procedures for Compliance with the National Environmental Policy Act), 44 FR 50811, Aug. 30, 1979; eCFR as of 2026-11-27",
+            "document_date": "1979-08-30",
+            "locator": "12 CFR 408.3",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-12/chapter-IV/part-408"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "a07aeefd-b1bd-565c-b2e8-b2fab80a4292"
+      }
+    ],
+    "exclusion_details": [
+      {
+        "header": "12 CFR 408.6(a), Actions normally not requiring assessments or EIS's",
+        "intro_text": "The regulation lists this as a typical class of action normally not requiring an environmental assessment or EIS; it does not use the words “categorical exclusion”.",
+        "section_header": "Actions normally not requiring assessments or EIS's",
+        "section_header_id": "header-actions-normally-not-requiring-assessments-or-eis-s",
+        "source_exclusion_id": "a07aeefd-b1bd-565c-b2e8-b2fab80a4292",
+        "source_url": "https://www.ecfr.gov/current/title-12/section-408.6"
+      },
+      {
+        "header": "EXIM adoption of DOE CE B1.31 — Adopted from U.S. Department of Energy",
+        "intro_text": "DOE title: Installation or relocation of machinery and equipment. EXIM's stated use (88 FR 77313): EXIM intends to apply this categorical exclusion to loans, loan guarantees, and insurance transactions. The scope of projects would be akin to projects from the Department of Energy's Loans Program Office to which DOE has applied the categorical exclusion. These include purchase and installation of equipment in buildings, modifications to buildings in or contiguous to previously disturbed areas, such as a renovation of existing office, manufacturing, or lab space. In principle such transactions would be similar to EXIM's export finance transactions deemed a category C under its Environmental and Social Due Diligence Procedures and Guidelines.",
+        "section_header": "Adopted from other agencies: U.S. Department of Energy",
+        "section_header_id": "header-adopted-from-other-agencies-u-s-department-of-energy",
+        "source_exclusion_id": "0d666421-6d0e-52e2-ae14-4c5d730abc47",
+        "source_url": "https://www.federalregister.gov/documents/2023/11/09/2023-24777/adoption-of-department-of-energy-categorical-exclusion-under-the-national-environmental-policy-act"
+      },
+      {
+        "header": "EXIM adoption of DOE CE A9 — Adopted from U.S. Department of Energy",
+        "intro_text": "DOE title: Information Gathering, Analysis, and Dissemination. EXIM's stated use (89 FR 102141): EXIM intends to apply these categorical exclusions to loans, loan guarantees, and insurance transactions. The scope of projects would be akin to projects from the Department of Energy's Loans Program Office to which DOE has applied these categorical exclusions. These include limited construction, full disposal of buildings, desk work for feasibility studies, soil testing, etc. In principle, such transactions would be similar to those EXIM's export finance transactions deemed a category C under its environmental and social procedures and guidelines.",
+        "section_header": "Adopted from other agencies: U.S. Department of Energy",
+        "section_header_id": "header-adopted-from-other-agencies-u-s-department-of-energy",
+        "source_exclusion_id": "227e19a8-30a6-5504-ba2a-b9d232e6486c",
+        "source_url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+      },
+      {
+        "header": "EXIM adoption of DOE CE B1.15 — Adopted from U.S. Department of Energy",
+        "intro_text": "DOE title: Supporting Buildings. EXIM's stated use (89 FR 102141): EXIM intends to apply these categorical exclusions to loans, loan guarantees, and insurance transactions. The scope of projects would be akin to projects from the Department of Energy's Loans Program Office to which DOE has applied these categorical exclusions. These include limited construction, full disposal of buildings, desk work for feasibility studies, soil testing, etc. In principle, such transactions would be similar to those EXIM's export finance transactions deemed a category C under its environmental and social procedures and guidelines.",
+        "section_header": "Adopted from other agencies: U.S. Department of Energy",
+        "section_header_id": "header-adopted-from-other-agencies-u-s-department-of-energy",
+        "source_exclusion_id": "d9f8ef70-3476-50c5-928c-a82b1ab106f2",
+        "source_url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+      },
+      {
+        "header": "EXIM adoption of DOE CE B1.23 — Adopted from U.S. Department of Energy",
+        "intro_text": "DOE title: Demolition and Disposal of Buildings. EXIM's stated use (89 FR 102141): EXIM intends to apply these categorical exclusions to loans, loan guarantees, and insurance transactions. The scope of projects would be akin to projects from the Department of Energy's Loans Program Office to which DOE has applied these categorical exclusions. These include limited construction, full disposal of buildings, desk work for feasibility studies, soil testing, etc. In principle, such transactions would be similar to those EXIM's export finance transactions deemed a category C under its environmental and social procedures and guidelines.",
+        "section_header": "Adopted from other agencies: U.S. Department of Energy",
+        "section_header_id": "header-adopted-from-other-agencies-u-s-department-of-energy",
+        "source_exclusion_id": "73dbd44a-e3d5-593a-b12c-3966a71a9156",
+        "source_url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+      },
+      {
+        "header": "EXIM adoption of DOE CE B2.1 — Adopted from U.S. Department of Energy",
+        "intro_text": "DOE title: Workplace Enhancements. EXIM's stated use (89 FR 102141): EXIM intends to apply these categorical exclusions to loans, loan guarantees, and insurance transactions. The scope of projects would be akin to projects from the Department of Energy's Loans Program Office to which DOE has applied these categorical exclusions. These include limited construction, full disposal of buildings, desk work for feasibility studies, soil testing, etc. In principle, such transactions would be similar to those EXIM's export finance transactions deemed a category C under its environmental and social procedures and guidelines.",
+        "section_header": "Adopted from other agencies: U.S. Department of Energy",
+        "section_header_id": "header-adopted-from-other-agencies-u-s-department-of-energy",
+        "source_exclusion_id": "b8c792e8-ea7c-5308-8ac5-4fecc9ede002",
+        "source_url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+      },
+      {
+        "header": "EXIM adoption of DOE CE B2.2 — Adopted from U.S. Department of Energy",
+        "intro_text": "DOE title: Building and Equipment Instrumentation. EXIM's stated use (89 FR 102141): EXIM intends to apply these categorical exclusions to loans, loan guarantees, and insurance transactions. The scope of projects would be akin to projects from the Department of Energy's Loans Program Office to which DOE has applied these categorical exclusions. These include limited construction, full disposal of buildings, desk work for feasibility studies, soil testing, etc. In principle, such transactions would be similar to those EXIM's export finance transactions deemed a category C under its environmental and social procedures and guidelines.",
+        "section_header": "Adopted from other agencies: U.S. Department of Energy",
+        "section_header_id": "header-adopted-from-other-agencies-u-s-department-of-energy",
+        "source_exclusion_id": "736c0a2e-e19f-5d84-8058-67c3e9e5db3e",
+        "source_url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+      },
+      {
+        "header": "EXIM adoption of DOE CE B3.1 — Adopted from U.S. Department of Energy",
+        "intro_text": "DOE title: Site Characterization and Environmental Monitoring. EXIM's stated use (89 FR 102141): EXIM intends to apply these categorical exclusions to loans, loan guarantees, and insurance transactions. The scope of projects would be akin to projects from the Department of Energy's Loans Program Office to which DOE has applied these categorical exclusions. These include limited construction, full disposal of buildings, desk work for feasibility studies, soil testing, etc. In principle, such transactions would be similar to those EXIM's export finance transactions deemed a category C under its environmental and social procedures and guidelines.",
+        "section_header": "Adopted from other agencies: U.S. Department of Energy",
+        "section_header_id": "header-adopted-from-other-agencies-u-s-department-of-energy",
+        "source_exclusion_id": "58ddfde8-1ed9-563b-9712-92e00335443e",
+        "source_url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+      },
+      {
+        "header": "EXIM adoption of TVA CE 49 — Adopted from Tennessee Valley Authority",
+        "intro_text": "EXIM's stated use (90 FR 21772): EXIM intends to apply these categorical exclusions to loans, loan guarantees, and insurance transactions. The scope of projects would be akin to projects to which the Tennessee Valley Authority has applied these categorical exclusions. These include limited construction, full disposal of buildings, desk work for feasibility studies, soil testing, etc. In principle, such transactions would be similar and comparable to those EXIM's export finance transactions deemed a category C under its environmental and social procedures and guidelines.",
+        "section_header": "Adopted from other agencies: Tennessee Valley Authority",
+        "section_header_id": "header-adopted-from-other-agencies-tennessee-valley-authority",
+        "source_exclusion_id": "829143c3-5171-50c9-bcf0-cdab0fd35281",
+        "source_url": "https://www.federalregister.gov/documents/2025/05/21/2025-09062/adoption-of-categorical-exclusions-from-the-tennessee-valley-authority-under-the-national"
+      },
+      {
+        "header": "EXIM adoption of TVA CE 50 — Adopted from Tennessee Valley Authority",
+        "intro_text": "EXIM's stated use (90 FR 21772): EXIM intends to apply these categorical exclusions to loans, loan guarantees, and insurance transactions. The scope of projects would be akin to projects to which the Tennessee Valley Authority has applied these categorical exclusions. These include limited construction, full disposal of buildings, desk work for feasibility studies, soil testing, etc. In principle, such transactions would be similar and comparable to those EXIM's export finance transactions deemed a category C under its environmental and social procedures and guidelines.",
+        "section_header": "Adopted from other agencies: Tennessee Valley Authority",
+        "section_header_id": "header-adopted-from-other-agencies-tennessee-valley-authority",
+        "source_exclusion_id": "08c3e071-5453-5b40-b4ee-050d249b407b",
+        "source_url": "https://www.federalregister.gov/documents/2025/05/21/2025-09062/adoption-of-categorical-exclusions-from-the-tennessee-valley-authority-under-the-national"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": [
+      {
+        "circumstance_text": "(b) Eximbank will independently determine whether an EIS or an environmental assessment is required where:\n(2) For actions which are covered, the presence of extraordinary circumstances indicates that some other level of environmental review may be appropriate.",
+        "extraordinary_circumstance_id": "ec-exim-exim-b2",
+        "references": [
+          {
+            "citation": "12 CFR part 408 (Export-Import Bank, Procedures for Compliance with the National Environmental Policy Act), 44 FR 50811, Aug. 30, 1979; eCFR as of 2026-11-27",
+            "document_date": "1979-08-30",
+            "locator": "12 CFR 408.6(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-12/chapter-IV/part-408"
+          }
+        ],
+        "source_exclusion_id": "a07aeefd-b1bd-565c-b2e8-b2fab80a4292"
+      },
+      {
+        "circumstance_text": "Threaten a violation of applicable statutory, regulatory, or permit requirements for environment, safety, and health, or similar requirements or Executive Orders;",
+        "extraordinary_circumstance_id": "ec-exim-doe-2023-1",
+        "references": [
+          {
+            "citation": "88 FR 77313 (Adoption of Department of Energy Categorical Exclusion Under the National Environmental Policy Act)",
+            "document_date": "2023-11-09",
+            "locator": "Part II, DOE integral element (1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2023/11/09/2023-24777/adoption-of-department-of-energy-categorical-exclusion-under-the-national-environmental-policy-act"
+          }
+        ],
+        "source_exclusion_id": "0d666421-6d0e-52e2-ae14-4c5d730abc47"
+      },
+      {
+        "circumstance_text": "Require siting and construction or major expansion of waste storage, disposal, recovery, or treatment facilities (including incinerators), but the proposal may include categorically excluded waste storage, disposal, recovery, or treatment actions or facilities;",
+        "extraordinary_circumstance_id": "ec-exim-doe-2023-2",
+        "references": [
+          {
+            "citation": "88 FR 77313 (Adoption of Department of Energy Categorical Exclusion Under the National Environmental Policy Act)",
+            "document_date": "2023-11-09",
+            "locator": "Part II, DOE integral element (2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2023/11/09/2023-24777/adoption-of-department-of-energy-categorical-exclusion-under-the-national-environmental-policy-act"
+          }
+        ],
+        "source_exclusion_id": "0d666421-6d0e-52e2-ae14-4c5d730abc47"
+      },
+      {
+        "circumstance_text": "Disturb hazardous substances, pollutants, contaminants, or CERCLA-excluded petroleum and natural gas products that preexist in the environment such that there would be uncontrolled or unpermitted releases;",
+        "extraordinary_circumstance_id": "ec-exim-doe-2023-3",
+        "references": [
+          {
+            "citation": "88 FR 77313 (Adoption of Department of Energy Categorical Exclusion Under the National Environmental Policy Act)",
+            "document_date": "2023-11-09",
+            "locator": "Part II, DOE integral element (3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2023/11/09/2023-24777/adoption-of-department-of-energy-categorical-exclusion-under-the-national-environmental-policy-act"
+          }
+        ],
+        "source_exclusion_id": "0d666421-6d0e-52e2-ae14-4c5d730abc47"
+      },
+      {
+        "circumstance_text": "Have the potential to cause significant impacts on environmentally sensitive resources. An environmentally sensitive resource is typically a resource that has been identified as needing protection through Executive Order, statute, or regulation by Federal, state, or local government, or a federally recognized Indian tribe. An action may be categorically excluded if, although sensitive resources are present, the action would not have the potential to cause significant impacts on those resources (such as construction of a building with its foundation well above a sole-source aquifer or upland surface soil removal on a site that has wetlands). Environmentally sensitive resources include, but are not limited to:\n(i) Property (such as sites, buildings, structures, and objects) of historic, archeological, or architectural significance designated by a Federal, state, or local government, federally recognized Indian tribe, or Native Hawaiian organization, or property determined to be eligible for listing on the National Register of Historic Places;\n(ii) Federally listed threatened or endangered species or their habitat (including critical habitat) or Federally-proposed or candidate species or their habitat (Endangered Species Act); state-listed or state-proposed endangered or threatened species or their habitat; Federally-protected marine mammals and Essential Fish Habitat (Marine Mammal Protection Act; Magnuson-Stevens Fishery Conservation and Management Act); and otherwise Federally-protected species (such as the Bald and Golden Eagle Protection Act or the Migratory Bird Treaty Act);\n(iii) Floodplains and wetlands;\n(iv) Areas having a special designation such as Federally- and state-designated wilderness areas, national parks, national monuments, national natural landmarks, wild and scenic rivers, state and Federal wildlife refuges, scenic areas (such as National Scenic and Historic Trails or National Scenic Areas), and marine sanctuaries;\n(v) Prime or unique farmland, or other farmland of statewide or local importance, as defined at 7 CFR 658.2(a), “Farmland Protection Policy Act: Definitions,” or its successor;\n(vi) Special sources of water (such as sole-source aquifers, wellhead protection areas, and other water sources that are vital in a region); and\n(vii) Tundra, coral reefs, or rain forests; or",
+        "extraordinary_circumstance_id": "ec-exim-doe-2023-4",
+        "references": [
+          {
+            "citation": "88 FR 77313 (Adoption of Department of Energy Categorical Exclusion Under the National Environmental Policy Act)",
+            "document_date": "2023-11-09",
+            "locator": "Part II, DOE integral element (4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2023/11/09/2023-24777/adoption-of-department-of-energy-categorical-exclusion-under-the-national-environmental-policy-act"
+          }
+        ],
+        "source_exclusion_id": "0d666421-6d0e-52e2-ae14-4c5d730abc47"
+      },
+      {
+        "circumstance_text": "Involve genetically engineered organisms, synthetic biology, governmentally designated noxious weeds, or invasive species, unless the proposed activity would be contained or confined in a manner designed and operated to prevent unauthorized release into the environment and conducted in accordance with applicable requirements, such as those of the Department of Agriculture, the Environmental Protection Agency, and the National Institutes of Health.",
+        "extraordinary_circumstance_id": "ec-exim-doe-2023-5",
+        "references": [
+          {
+            "citation": "88 FR 77313 (Adoption of Department of Energy Categorical Exclusion Under the National Environmental Policy Act)",
+            "document_date": "2023-11-09",
+            "locator": "Part II, DOE integral element (5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2023/11/09/2023-24777/adoption-of-department-of-energy-categorical-exclusion-under-the-national-environmental-policy-act"
+          }
+        ],
+        "source_exclusion_id": "0d666421-6d0e-52e2-ae14-4c5d730abc47"
+      },
+      {
+        "circumstance_text": "Threaten a violation of applicable statutory, regulatory, or permit requirements for environment, safety, and health, or similar requirements of the Department of Energy or Executive Orders;",
+        "extraordinary_circumstance_id": "ec-exim-doe-2024-1",
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "locator": "Part II, DOE integral element (1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "227e19a8-30a6-5504-ba2a-b9d232e6486c"
+      },
+      {
+        "circumstance_text": "Require siting and construction or major expansion of waste storage, disposal, recovery, or treatment facilities (including incinerators), but the proposal may include categorically excluded waste storage, disposal, recovery, or treatment actions or facilities;",
+        "extraordinary_circumstance_id": "ec-exim-doe-2024-2",
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "locator": "Part II, DOE integral element (2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "227e19a8-30a6-5504-ba2a-b9d232e6486c"
+      },
+      {
+        "circumstance_text": "Disturb hazardous substances, pollutants, contaminants, or Comprehensive Environmental Response, Compensation and Liability Act-excluded petroleum and natural gas products that preexist in the environment such that there would be uncontrolled or unpermitted releases;",
+        "extraordinary_circumstance_id": "ec-exim-doe-2024-3",
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "locator": "Part II, DOE integral element (3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "227e19a8-30a6-5504-ba2a-b9d232e6486c"
+      },
+      {
+        "circumstance_text": "Have the potential to cause significant impacts on environmentally sensitive resources. An environmentally sensitive resource is typically a resource that has been identified as needing protection through Executive Order, statute, or regulation by Federal, State, or local government, or a Federally recognized Indian Tribe. An action may be categorically excluded if, although sensitive resources are present, the action would not have the potential to cause significant impacts on those resources (such as construction of a building with its foundation well above a sole-source aquifer or upland surface soil removal on a site that has wetlands). Environmentally sensitive resources include, but are not limited to:\n(i) Property (such as sites, buildings, structures, and objects) of historic, archeological, or architectural significance designated by a Federal, State, or local government, federally recognized Indian Tribe, or Native Hawaiian organization; or property determined to be eligible for listing on the National Register of Historic Places;\n(ii) Federally listed threatened or endangered species or their habitat (including critical habitat) or federally proposed or candidate species or their habitat (Endangered Species Act); state-listed or state-proposed endangered or threatened species or their habitat; Federally protected marine mammals and Essential Fish Habitat (Marine Mammal Protection Act; Magnuson-Stevens Fishery Conservation and Management Act); and otherwise Federally protected species (such as the Bald and Golden Eagle Protection Act or the Migratory Bird Treaty Act);\n(iii) Floodplains and wetlands (as defined in 10 CFR 1022.4, “Compliance with Floodplain and Wetland Environmental Review Requirements: Definitions,” or its successor);\n(iv) Areas having a special designation such as Federally and State-designated wilderness areas, national parks, national monuments, national natural landmarks, wild and scenic rivers, State and Federal wildlife refuges, scenic areas (such as National Scenic and Historic Trails or National Scenic Areas), and marine sanctuaries;\n(v) Prime or unique farmland, or other farmland of statewide or local importance, as defined at 7 CFR 658.2(a), “Farmland Protection Policy Act: Definitions,” or its successor;\n(vi) Special sources of water (such as sole-source aquifers, wellhead protection areas, and other water sources that are vital in a region); and\n(vii) Tundra, coral reefs, or rain forests; or",
+        "extraordinary_circumstance_id": "ec-exim-doe-2024-4",
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "locator": "Part II, DOE integral element (4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "227e19a8-30a6-5504-ba2a-b9d232e6486c"
+      },
+      {
+        "circumstance_text": "Involve genetically engineered organisms, synthetic biology, governmentally designated noxious weeds, or invasive species, unless the proposed activity would be contained or confined in a manner designed and operated to prevent unauthorized release into the environment and conducted in accordance with applicable requirements, such as those of the Department of Agriculture, the Environmental Protection Agency, and the National Institutes of Health.",
+        "extraordinary_circumstance_id": "ec-exim-doe-2024-5",
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "locator": "Part II, DOE integral element (5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "227e19a8-30a6-5504-ba2a-b9d232e6486c"
+      },
+      {
+        "circumstance_text": "Threaten a violation of applicable statutory, regulatory, or permit requirements for environment, safety, and health, or similar requirements of the Department of Energy or Executive Orders;",
+        "extraordinary_circumstance_id": "ec-exim-doe-2024-1",
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "locator": "Part II, DOE integral element (1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "d9f8ef70-3476-50c5-928c-a82b1ab106f2"
+      },
+      {
+        "circumstance_text": "Require siting and construction or major expansion of waste storage, disposal, recovery, or treatment facilities (including incinerators), but the proposal may include categorically excluded waste storage, disposal, recovery, or treatment actions or facilities;",
+        "extraordinary_circumstance_id": "ec-exim-doe-2024-2",
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "locator": "Part II, DOE integral element (2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "d9f8ef70-3476-50c5-928c-a82b1ab106f2"
+      },
+      {
+        "circumstance_text": "Disturb hazardous substances, pollutants, contaminants, or Comprehensive Environmental Response, Compensation and Liability Act-excluded petroleum and natural gas products that preexist in the environment such that there would be uncontrolled or unpermitted releases;",
+        "extraordinary_circumstance_id": "ec-exim-doe-2024-3",
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "locator": "Part II, DOE integral element (3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "d9f8ef70-3476-50c5-928c-a82b1ab106f2"
+      },
+      {
+        "circumstance_text": "Have the potential to cause significant impacts on environmentally sensitive resources. An environmentally sensitive resource is typically a resource that has been identified as needing protection through Executive Order, statute, or regulation by Federal, State, or local government, or a Federally recognized Indian Tribe. An action may be categorically excluded if, although sensitive resources are present, the action would not have the potential to cause significant impacts on those resources (such as construction of a building with its foundation well above a sole-source aquifer or upland surface soil removal on a site that has wetlands). Environmentally sensitive resources include, but are not limited to:\n(i) Property (such as sites, buildings, structures, and objects) of historic, archeological, or architectural significance designated by a Federal, State, or local government, federally recognized Indian Tribe, or Native Hawaiian organization; or property determined to be eligible for listing on the National Register of Historic Places;\n(ii) Federally listed threatened or endangered species or their habitat (including critical habitat) or federally proposed or candidate species or their habitat (Endangered Species Act); state-listed or state-proposed endangered or threatened species or their habitat; Federally protected marine mammals and Essential Fish Habitat (Marine Mammal Protection Act; Magnuson-Stevens Fishery Conservation and Management Act); and otherwise Federally protected species (such as the Bald and Golden Eagle Protection Act or the Migratory Bird Treaty Act);\n(iii) Floodplains and wetlands (as defined in 10 CFR 1022.4, “Compliance with Floodplain and Wetland Environmental Review Requirements: Definitions,” or its successor);\n(iv) Areas having a special designation such as Federally and State-designated wilderness areas, national parks, national monuments, national natural landmarks, wild and scenic rivers, State and Federal wildlife refuges, scenic areas (such as National Scenic and Historic Trails or National Scenic Areas), and marine sanctuaries;\n(v) Prime or unique farmland, or other farmland of statewide or local importance, as defined at 7 CFR 658.2(a), “Farmland Protection Policy Act: Definitions,” or its successor;\n(vi) Special sources of water (such as sole-source aquifers, wellhead protection areas, and other water sources that are vital in a region); and\n(vii) Tundra, coral reefs, or rain forests; or",
+        "extraordinary_circumstance_id": "ec-exim-doe-2024-4",
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "locator": "Part II, DOE integral element (4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "d9f8ef70-3476-50c5-928c-a82b1ab106f2"
+      },
+      {
+        "circumstance_text": "Involve genetically engineered organisms, synthetic biology, governmentally designated noxious weeds, or invasive species, unless the proposed activity would be contained or confined in a manner designed and operated to prevent unauthorized release into the environment and conducted in accordance with applicable requirements, such as those of the Department of Agriculture, the Environmental Protection Agency, and the National Institutes of Health.",
+        "extraordinary_circumstance_id": "ec-exim-doe-2024-5",
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "locator": "Part II, DOE integral element (5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "d9f8ef70-3476-50c5-928c-a82b1ab106f2"
+      },
+      {
+        "circumstance_text": "Threaten a violation of applicable statutory, regulatory, or permit requirements for environment, safety, and health, or similar requirements of the Department of Energy or Executive Orders;",
+        "extraordinary_circumstance_id": "ec-exim-doe-2024-1",
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "locator": "Part II, DOE integral element (1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "73dbd44a-e3d5-593a-b12c-3966a71a9156"
+      },
+      {
+        "circumstance_text": "Require siting and construction or major expansion of waste storage, disposal, recovery, or treatment facilities (including incinerators), but the proposal may include categorically excluded waste storage, disposal, recovery, or treatment actions or facilities;",
+        "extraordinary_circumstance_id": "ec-exim-doe-2024-2",
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "locator": "Part II, DOE integral element (2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "73dbd44a-e3d5-593a-b12c-3966a71a9156"
+      },
+      {
+        "circumstance_text": "Disturb hazardous substances, pollutants, contaminants, or Comprehensive Environmental Response, Compensation and Liability Act-excluded petroleum and natural gas products that preexist in the environment such that there would be uncontrolled or unpermitted releases;",
+        "extraordinary_circumstance_id": "ec-exim-doe-2024-3",
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "locator": "Part II, DOE integral element (3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "73dbd44a-e3d5-593a-b12c-3966a71a9156"
+      },
+      {
+        "circumstance_text": "Have the potential to cause significant impacts on environmentally sensitive resources. An environmentally sensitive resource is typically a resource that has been identified as needing protection through Executive Order, statute, or regulation by Federal, State, or local government, or a Federally recognized Indian Tribe. An action may be categorically excluded if, although sensitive resources are present, the action would not have the potential to cause significant impacts on those resources (such as construction of a building with its foundation well above a sole-source aquifer or upland surface soil removal on a site that has wetlands). Environmentally sensitive resources include, but are not limited to:\n(i) Property (such as sites, buildings, structures, and objects) of historic, archeological, or architectural significance designated by a Federal, State, or local government, federally recognized Indian Tribe, or Native Hawaiian organization; or property determined to be eligible for listing on the National Register of Historic Places;\n(ii) Federally listed threatened or endangered species or their habitat (including critical habitat) or federally proposed or candidate species or their habitat (Endangered Species Act); state-listed or state-proposed endangered or threatened species or their habitat; Federally protected marine mammals and Essential Fish Habitat (Marine Mammal Protection Act; Magnuson-Stevens Fishery Conservation and Management Act); and otherwise Federally protected species (such as the Bald and Golden Eagle Protection Act or the Migratory Bird Treaty Act);\n(iii) Floodplains and wetlands (as defined in 10 CFR 1022.4, “Compliance with Floodplain and Wetland Environmental Review Requirements: Definitions,” or its successor);\n(iv) Areas having a special designation such as Federally and State-designated wilderness areas, national parks, national monuments, national natural landmarks, wild and scenic rivers, State and Federal wildlife refuges, scenic areas (such as National Scenic and Historic Trails or National Scenic Areas), and marine sanctuaries;\n(v) Prime or unique farmland, or other farmland of statewide or local importance, as defined at 7 CFR 658.2(a), “Farmland Protection Policy Act: Definitions,” or its successor;\n(vi) Special sources of water (such as sole-source aquifers, wellhead protection areas, and other water sources that are vital in a region); and\n(vii) Tundra, coral reefs, or rain forests; or",
+        "extraordinary_circumstance_id": "ec-exim-doe-2024-4",
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "locator": "Part II, DOE integral element (4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "73dbd44a-e3d5-593a-b12c-3966a71a9156"
+      },
+      {
+        "circumstance_text": "Involve genetically engineered organisms, synthetic biology, governmentally designated noxious weeds, or invasive species, unless the proposed activity would be contained or confined in a manner designed and operated to prevent unauthorized release into the environment and conducted in accordance with applicable requirements, such as those of the Department of Agriculture, the Environmental Protection Agency, and the National Institutes of Health.",
+        "extraordinary_circumstance_id": "ec-exim-doe-2024-5",
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "locator": "Part II, DOE integral element (5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "73dbd44a-e3d5-593a-b12c-3966a71a9156"
+      },
+      {
+        "circumstance_text": "Threaten a violation of applicable statutory, regulatory, or permit requirements for environment, safety, and health, or similar requirements of the Department of Energy or Executive Orders;",
+        "extraordinary_circumstance_id": "ec-exim-doe-2024-1",
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "locator": "Part II, DOE integral element (1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "b8c792e8-ea7c-5308-8ac5-4fecc9ede002"
+      },
+      {
+        "circumstance_text": "Require siting and construction or major expansion of waste storage, disposal, recovery, or treatment facilities (including incinerators), but the proposal may include categorically excluded waste storage, disposal, recovery, or treatment actions or facilities;",
+        "extraordinary_circumstance_id": "ec-exim-doe-2024-2",
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "locator": "Part II, DOE integral element (2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "b8c792e8-ea7c-5308-8ac5-4fecc9ede002"
+      },
+      {
+        "circumstance_text": "Disturb hazardous substances, pollutants, contaminants, or Comprehensive Environmental Response, Compensation and Liability Act-excluded petroleum and natural gas products that preexist in the environment such that there would be uncontrolled or unpermitted releases;",
+        "extraordinary_circumstance_id": "ec-exim-doe-2024-3",
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "locator": "Part II, DOE integral element (3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "b8c792e8-ea7c-5308-8ac5-4fecc9ede002"
+      },
+      {
+        "circumstance_text": "Have the potential to cause significant impacts on environmentally sensitive resources. An environmentally sensitive resource is typically a resource that has been identified as needing protection through Executive Order, statute, or regulation by Federal, State, or local government, or a Federally recognized Indian Tribe. An action may be categorically excluded if, although sensitive resources are present, the action would not have the potential to cause significant impacts on those resources (such as construction of a building with its foundation well above a sole-source aquifer or upland surface soil removal on a site that has wetlands). Environmentally sensitive resources include, but are not limited to:\n(i) Property (such as sites, buildings, structures, and objects) of historic, archeological, or architectural significance designated by a Federal, State, or local government, federally recognized Indian Tribe, or Native Hawaiian organization; or property determined to be eligible for listing on the National Register of Historic Places;\n(ii) Federally listed threatened or endangered species or their habitat (including critical habitat) or federally proposed or candidate species or their habitat (Endangered Species Act); state-listed or state-proposed endangered or threatened species or their habitat; Federally protected marine mammals and Essential Fish Habitat (Marine Mammal Protection Act; Magnuson-Stevens Fishery Conservation and Management Act); and otherwise Federally protected species (such as the Bald and Golden Eagle Protection Act or the Migratory Bird Treaty Act);\n(iii) Floodplains and wetlands (as defined in 10 CFR 1022.4, “Compliance with Floodplain and Wetland Environmental Review Requirements: Definitions,” or its successor);\n(iv) Areas having a special designation such as Federally and State-designated wilderness areas, national parks, national monuments, national natural landmarks, wild and scenic rivers, State and Federal wildlife refuges, scenic areas (such as National Scenic and Historic Trails or National Scenic Areas), and marine sanctuaries;\n(v) Prime or unique farmland, or other farmland of statewide or local importance, as defined at 7 CFR 658.2(a), “Farmland Protection Policy Act: Definitions,” or its successor;\n(vi) Special sources of water (such as sole-source aquifers, wellhead protection areas, and other water sources that are vital in a region); and\n(vii) Tundra, coral reefs, or rain forests; or",
+        "extraordinary_circumstance_id": "ec-exim-doe-2024-4",
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "locator": "Part II, DOE integral element (4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "b8c792e8-ea7c-5308-8ac5-4fecc9ede002"
+      },
+      {
+        "circumstance_text": "Involve genetically engineered organisms, synthetic biology, governmentally designated noxious weeds, or invasive species, unless the proposed activity would be contained or confined in a manner designed and operated to prevent unauthorized release into the environment and conducted in accordance with applicable requirements, such as those of the Department of Agriculture, the Environmental Protection Agency, and the National Institutes of Health.",
+        "extraordinary_circumstance_id": "ec-exim-doe-2024-5",
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "locator": "Part II, DOE integral element (5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "b8c792e8-ea7c-5308-8ac5-4fecc9ede002"
+      },
+      {
+        "circumstance_text": "Threaten a violation of applicable statutory, regulatory, or permit requirements for environment, safety, and health, or similar requirements of the Department of Energy or Executive Orders;",
+        "extraordinary_circumstance_id": "ec-exim-doe-2024-1",
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "locator": "Part II, DOE integral element (1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "736c0a2e-e19f-5d84-8058-67c3e9e5db3e"
+      },
+      {
+        "circumstance_text": "Require siting and construction or major expansion of waste storage, disposal, recovery, or treatment facilities (including incinerators), but the proposal may include categorically excluded waste storage, disposal, recovery, or treatment actions or facilities;",
+        "extraordinary_circumstance_id": "ec-exim-doe-2024-2",
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "locator": "Part II, DOE integral element (2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "736c0a2e-e19f-5d84-8058-67c3e9e5db3e"
+      },
+      {
+        "circumstance_text": "Disturb hazardous substances, pollutants, contaminants, or Comprehensive Environmental Response, Compensation and Liability Act-excluded petroleum and natural gas products that preexist in the environment such that there would be uncontrolled or unpermitted releases;",
+        "extraordinary_circumstance_id": "ec-exim-doe-2024-3",
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "locator": "Part II, DOE integral element (3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "736c0a2e-e19f-5d84-8058-67c3e9e5db3e"
+      },
+      {
+        "circumstance_text": "Have the potential to cause significant impacts on environmentally sensitive resources. An environmentally sensitive resource is typically a resource that has been identified as needing protection through Executive Order, statute, or regulation by Federal, State, or local government, or a Federally recognized Indian Tribe. An action may be categorically excluded if, although sensitive resources are present, the action would not have the potential to cause significant impacts on those resources (such as construction of a building with its foundation well above a sole-source aquifer or upland surface soil removal on a site that has wetlands). Environmentally sensitive resources include, but are not limited to:\n(i) Property (such as sites, buildings, structures, and objects) of historic, archeological, or architectural significance designated by a Federal, State, or local government, federally recognized Indian Tribe, or Native Hawaiian organization; or property determined to be eligible for listing on the National Register of Historic Places;\n(ii) Federally listed threatened or endangered species or their habitat (including critical habitat) or federally proposed or candidate species or their habitat (Endangered Species Act); state-listed or state-proposed endangered or threatened species or their habitat; Federally protected marine mammals and Essential Fish Habitat (Marine Mammal Protection Act; Magnuson-Stevens Fishery Conservation and Management Act); and otherwise Federally protected species (such as the Bald and Golden Eagle Protection Act or the Migratory Bird Treaty Act);\n(iii) Floodplains and wetlands (as defined in 10 CFR 1022.4, “Compliance with Floodplain and Wetland Environmental Review Requirements: Definitions,” or its successor);\n(iv) Areas having a special designation such as Federally and State-designated wilderness areas, national parks, national monuments, national natural landmarks, wild and scenic rivers, State and Federal wildlife refuges, scenic areas (such as National Scenic and Historic Trails or National Scenic Areas), and marine sanctuaries;\n(v) Prime or unique farmland, or other farmland of statewide or local importance, as defined at 7 CFR 658.2(a), “Farmland Protection Policy Act: Definitions,” or its successor;\n(vi) Special sources of water (such as sole-source aquifers, wellhead protection areas, and other water sources that are vital in a region); and\n(vii) Tundra, coral reefs, or rain forests; or",
+        "extraordinary_circumstance_id": "ec-exim-doe-2024-4",
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "locator": "Part II, DOE integral element (4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "736c0a2e-e19f-5d84-8058-67c3e9e5db3e"
+      },
+      {
+        "circumstance_text": "Involve genetically engineered organisms, synthetic biology, governmentally designated noxious weeds, or invasive species, unless the proposed activity would be contained or confined in a manner designed and operated to prevent unauthorized release into the environment and conducted in accordance with applicable requirements, such as those of the Department of Agriculture, the Environmental Protection Agency, and the National Institutes of Health.",
+        "extraordinary_circumstance_id": "ec-exim-doe-2024-5",
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "locator": "Part II, DOE integral element (5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "736c0a2e-e19f-5d84-8058-67c3e9e5db3e"
+      },
+      {
+        "circumstance_text": "Threaten a violation of applicable statutory, regulatory, or permit requirements for environment, safety, and health, or similar requirements of the Department of Energy or Executive Orders;",
+        "extraordinary_circumstance_id": "ec-exim-doe-2024-1",
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "locator": "Part II, DOE integral element (1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "58ddfde8-1ed9-563b-9712-92e00335443e"
+      },
+      {
+        "circumstance_text": "Require siting and construction or major expansion of waste storage, disposal, recovery, or treatment facilities (including incinerators), but the proposal may include categorically excluded waste storage, disposal, recovery, or treatment actions or facilities;",
+        "extraordinary_circumstance_id": "ec-exim-doe-2024-2",
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "locator": "Part II, DOE integral element (2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "58ddfde8-1ed9-563b-9712-92e00335443e"
+      },
+      {
+        "circumstance_text": "Disturb hazardous substances, pollutants, contaminants, or Comprehensive Environmental Response, Compensation and Liability Act-excluded petroleum and natural gas products that preexist in the environment such that there would be uncontrolled or unpermitted releases;",
+        "extraordinary_circumstance_id": "ec-exim-doe-2024-3",
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "locator": "Part II, DOE integral element (3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "58ddfde8-1ed9-563b-9712-92e00335443e"
+      },
+      {
+        "circumstance_text": "Have the potential to cause significant impacts on environmentally sensitive resources. An environmentally sensitive resource is typically a resource that has been identified as needing protection through Executive Order, statute, or regulation by Federal, State, or local government, or a Federally recognized Indian Tribe. An action may be categorically excluded if, although sensitive resources are present, the action would not have the potential to cause significant impacts on those resources (such as construction of a building with its foundation well above a sole-source aquifer or upland surface soil removal on a site that has wetlands). Environmentally sensitive resources include, but are not limited to:\n(i) Property (such as sites, buildings, structures, and objects) of historic, archeological, or architectural significance designated by a Federal, State, or local government, federally recognized Indian Tribe, or Native Hawaiian organization; or property determined to be eligible for listing on the National Register of Historic Places;\n(ii) Federally listed threatened or endangered species or their habitat (including critical habitat) or federally proposed or candidate species or their habitat (Endangered Species Act); state-listed or state-proposed endangered or threatened species or their habitat; Federally protected marine mammals and Essential Fish Habitat (Marine Mammal Protection Act; Magnuson-Stevens Fishery Conservation and Management Act); and otherwise Federally protected species (such as the Bald and Golden Eagle Protection Act or the Migratory Bird Treaty Act);\n(iii) Floodplains and wetlands (as defined in 10 CFR 1022.4, “Compliance with Floodplain and Wetland Environmental Review Requirements: Definitions,” or its successor);\n(iv) Areas having a special designation such as Federally and State-designated wilderness areas, national parks, national monuments, national natural landmarks, wild and scenic rivers, State and Federal wildlife refuges, scenic areas (such as National Scenic and Historic Trails or National Scenic Areas), and marine sanctuaries;\n(v) Prime or unique farmland, or other farmland of statewide or local importance, as defined at 7 CFR 658.2(a), “Farmland Protection Policy Act: Definitions,” or its successor;\n(vi) Special sources of water (such as sole-source aquifers, wellhead protection areas, and other water sources that are vital in a region); and\n(vii) Tundra, coral reefs, or rain forests; or",
+        "extraordinary_circumstance_id": "ec-exim-doe-2024-4",
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "locator": "Part II, DOE integral element (4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "58ddfde8-1ed9-563b-9712-92e00335443e"
+      },
+      {
+        "circumstance_text": "Involve genetically engineered organisms, synthetic biology, governmentally designated noxious weeds, or invasive species, unless the proposed activity would be contained or confined in a manner designed and operated to prevent unauthorized release into the environment and conducted in accordance with applicable requirements, such as those of the Department of Agriculture, the Environmental Protection Agency, and the National Institutes of Health.",
+        "extraordinary_circumstance_id": "ec-exim-doe-2024-5",
+        "references": [
+          {
+            "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+            "document_date": "2024-12-17",
+            "locator": "Part II, DOE integral element (5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+          }
+        ],
+        "source_exclusion_id": "58ddfde8-1ed9-563b-9712-92e00335443e"
+      },
+      {
+        "circumstance_text": "The Tennessee Valley Authority CEs also include extraordinary circumstances that should require special factors to review the application of CEs under 18 CFR 1318.201. These extraordinary circumstances include if the action is or may be highly controversial or has the potential to significantly impact environmental resources, including the following resources:",
+        "extraordinary_circumstance_id": "ec-exim-tva-intro",
+        "references": [
+          {
+            "citation": "90 FR 21772 (Adoption of Categorical Exclusions from the Tennessee Valley Authority Under the National Environmental Policy Act)",
+            "document_date": "2025-05-21",
+            "locator": "Part II, describing 18 CFR 1318.201",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2025/05/21/2025-09062/adoption-of-categorical-exclusions-from-the-tennessee-valley-authority-under-the-national"
+          }
+        ],
+        "source_exclusion_id": "829143c3-5171-50c9-bcf0-cdab0fd35281"
+      },
+      {
+        "circumstance_text": "Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species,",
+        "extraordinary_circumstance_id": "ec-exim-tva-i",
+        "references": [
+          {
+            "citation": "90 FR 21772 (Adoption of Categorical Exclusions from the Tennessee Valley Authority Under the National Environmental Policy Act)",
+            "document_date": "2025-05-21",
+            "locator": "Part II, item (i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2025/05/21/2025-09062/adoption-of-categorical-exclusions-from-the-tennessee-valley-authority-under-the-national"
+          }
+        ],
+        "source_exclusion_id": "829143c3-5171-50c9-bcf0-cdab0fd35281"
+      },
+      {
+        "circumstance_text": "Wetlands or floodplains,",
+        "extraordinary_circumstance_id": "ec-exim-tva-ii",
+        "references": [
+          {
+            "citation": "90 FR 21772 (Adoption of Categorical Exclusions from the Tennessee Valley Authority Under the National Environmental Policy Act)",
+            "document_date": "2025-05-21",
+            "locator": "Part II, item (ii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2025/05/21/2025-09062/adoption-of-categorical-exclusions-from-the-tennessee-valley-authority-under-the-national"
+          }
+        ],
+        "source_exclusion_id": "829143c3-5171-50c9-bcf0-cdab0fd35281"
+      },
+      {
+        "circumstance_text": "Cultural or historical resources,",
+        "extraordinary_circumstance_id": "ec-exim-tva-iii",
+        "references": [
+          {
+            "citation": "90 FR 21772 (Adoption of Categorical Exclusions from the Tennessee Valley Authority Under the National Environmental Policy Act)",
+            "document_date": "2025-05-21",
+            "locator": "Part II, item (iii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2025/05/21/2025-09062/adoption-of-categorical-exclusions-from-the-tennessee-valley-authority-under-the-national"
+          }
+        ],
+        "source_exclusion_id": "829143c3-5171-50c9-bcf0-cdab0fd35281"
+      },
+      {
+        "circumstance_text": "Areas having special designation or recognition such as wild and scenic rivers, parklands, or wilderness areas, and",
+        "extraordinary_circumstance_id": "ec-exim-tva-iv",
+        "references": [
+          {
+            "citation": "90 FR 21772 (Adoption of Categorical Exclusions from the Tennessee Valley Authority Under the National Environmental Policy Act)",
+            "document_date": "2025-05-21",
+            "locator": "Part II, item (iv)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2025/05/21/2025-09062/adoption-of-categorical-exclusions-from-the-tennessee-valley-authority-under-the-national"
+          }
+        ],
+        "source_exclusion_id": "829143c3-5171-50c9-bcf0-cdab0fd35281"
+      },
+      {
+        "circumstance_text": "Important farmland.",
+        "extraordinary_circumstance_id": "ec-exim-tva-v",
+        "references": [
+          {
+            "citation": "90 FR 21772 (Adoption of Categorical Exclusions from the Tennessee Valley Authority Under the National Environmental Policy Act)",
+            "document_date": "2025-05-21",
+            "locator": "Part II, item (v)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2025/05/21/2025-09062/adoption-of-categorical-exclusions-from-the-tennessee-valley-authority-under-the-national"
+          }
+        ],
+        "source_exclusion_id": "829143c3-5171-50c9-bcf0-cdab0fd35281"
+      },
+      {
+        "circumstance_text": "The Tennessee Valley Authority CEs also include extraordinary circumstances that should require special factors to review the application of CEs under 18 CFR 1318.201. These extraordinary circumstances include if the action is or may be highly controversial or has the potential to significantly impact environmental resources, including the following resources:",
+        "extraordinary_circumstance_id": "ec-exim-tva-intro",
+        "references": [
+          {
+            "citation": "90 FR 21772 (Adoption of Categorical Exclusions from the Tennessee Valley Authority Under the National Environmental Policy Act)",
+            "document_date": "2025-05-21",
+            "locator": "Part II, describing 18 CFR 1318.201",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2025/05/21/2025-09062/adoption-of-categorical-exclusions-from-the-tennessee-valley-authority-under-the-national"
+          }
+        ],
+        "source_exclusion_id": "08c3e071-5453-5b40-b4ee-050d249b407b"
+      },
+      {
+        "circumstance_text": "Species listed or proposed to be listed under the Endangered Species Act, or the proposed or designated Critical Habitat for these species,",
+        "extraordinary_circumstance_id": "ec-exim-tva-i",
+        "references": [
+          {
+            "citation": "90 FR 21772 (Adoption of Categorical Exclusions from the Tennessee Valley Authority Under the National Environmental Policy Act)",
+            "document_date": "2025-05-21",
+            "locator": "Part II, item (i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2025/05/21/2025-09062/adoption-of-categorical-exclusions-from-the-tennessee-valley-authority-under-the-national"
+          }
+        ],
+        "source_exclusion_id": "08c3e071-5453-5b40-b4ee-050d249b407b"
+      },
+      {
+        "circumstance_text": "Wetlands or floodplains,",
+        "extraordinary_circumstance_id": "ec-exim-tva-ii",
+        "references": [
+          {
+            "citation": "90 FR 21772 (Adoption of Categorical Exclusions from the Tennessee Valley Authority Under the National Environmental Policy Act)",
+            "document_date": "2025-05-21",
+            "locator": "Part II, item (ii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2025/05/21/2025-09062/adoption-of-categorical-exclusions-from-the-tennessee-valley-authority-under-the-national"
+          }
+        ],
+        "source_exclusion_id": "08c3e071-5453-5b40-b4ee-050d249b407b"
+      },
+      {
+        "circumstance_text": "Cultural or historical resources,",
+        "extraordinary_circumstance_id": "ec-exim-tva-iii",
+        "references": [
+          {
+            "citation": "90 FR 21772 (Adoption of Categorical Exclusions from the Tennessee Valley Authority Under the National Environmental Policy Act)",
+            "document_date": "2025-05-21",
+            "locator": "Part II, item (iii)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2025/05/21/2025-09062/adoption-of-categorical-exclusions-from-the-tennessee-valley-authority-under-the-national"
+          }
+        ],
+        "source_exclusion_id": "08c3e071-5453-5b40-b4ee-050d249b407b"
+      },
+      {
+        "circumstance_text": "Areas having special designation or recognition such as wild and scenic rivers, parklands, or wilderness areas, and",
+        "extraordinary_circumstance_id": "ec-exim-tva-iv",
+        "references": [
+          {
+            "citation": "90 FR 21772 (Adoption of Categorical Exclusions from the Tennessee Valley Authority Under the National Environmental Policy Act)",
+            "document_date": "2025-05-21",
+            "locator": "Part II, item (iv)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2025/05/21/2025-09062/adoption-of-categorical-exclusions-from-the-tennessee-valley-authority-under-the-national"
+          }
+        ],
+        "source_exclusion_id": "08c3e071-5453-5b40-b4ee-050d249b407b"
+      },
+      {
+        "circumstance_text": "Important farmland.",
+        "extraordinary_circumstance_id": "ec-exim-tva-v",
+        "references": [
+          {
+            "citation": "90 FR 21772 (Adoption of Categorical Exclusions from the Tennessee Valley Authority Under the National Environmental Policy Act)",
+            "document_date": "2025-05-21",
+            "locator": "Part II, item (v)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2025/05/21/2025-09062/adoption-of-categorical-exclusions-from-the-tennessee-valley-authority-under-the-national"
+          }
+        ],
+        "source_exclusion_id": "08c3e071-5453-5b40-b4ee-050d249b407b"
+      }
+    ]
+  },
+  "published": {
+    "current_as_of": "2026-12-01",
+    "last_updated": "2025-05-21",
+    "version": "as of 2025-05-21"
+  },
+  "references": [
+    {
+      "citation": "12 CFR part 408 (Export-Import Bank, Procedures for Compliance with the National Environmental Policy Act), 44 FR 50811, Aug. 30, 1979; eCFR as of 2026-11-27",
+      "document_date": "1979-08-30",
+      "role": "basis",
+      "source_kind": "regulation",
+      "url": "https://www.ecfr.gov/current/title-12/chapter-IV/part-408"
+    },
+    {
+      "citation": "88 FR 77313 (Adoption of Department of Energy Categorical Exclusion Under the National Environmental Policy Act)",
+      "document_date": "2023-11-09",
+      "role": "adoption",
+      "source_kind": "adoption_notice",
+      "url": "https://www.federalregister.gov/documents/2023/11/09/2023-24777/adoption-of-department-of-energy-categorical-exclusion-under-the-national-environmental-policy-act"
+    },
+    {
+      "citation": "89 FR 102141 (Adoption of Categorical Exclusions from the Department of Energy Under the National Environmental Policy Act)",
+      "document_date": "2024-12-17",
+      "role": "adoption",
+      "source_kind": "adoption_notice",
+      "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29608/adoption-of-categorical-exclusions-from-the-department-of-energy-under-the-national-environmental"
+    },
+    {
+      "citation": "90 FR 21772 (Adoption of Categorical Exclusions from the Tennessee Valley Authority Under the National Environmental Policy Act)",
+      "document_date": "2025-05-21",
+      "role": "adoption",
+      "source_kind": "adoption_notice",
+      "url": "https://www.federalregister.gov/documents/2025/05/21/2025-09062/adoption-of-categorical-exclusions-from-the-tennessee-valley-authority-under-the-national"
+    }
+  ],
+  "schema_version": "1.2"
+}

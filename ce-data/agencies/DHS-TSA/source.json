@@ -1,0 +1,402 @@
+{
+  "adopted_categorical_exclusions": [],
+  "agency": {
+    "abbreviation": "DHS-TSA",
+    "legal_reference": {
+      "citation": "DHS Instruction Manual 023-01-001-01, Revision 01, Implementation of the National Environmental Policy Act (NEPA), with the administrative revisions to Appendix A, Table 1 of October 13, 2017 (82 FR 47761)",
+      "url": "https://web.archive.org/web/20250201132259/https://www.dhs.gov/sites/default/files/publications/DHS_Instruction%20Manual%20023-01-001-01%20Rev%2001_508%20Admin%20Rev.pdf"
+    },
+    "name": "Transportation Security Administration"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "Transportation Security Administration categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "Approval or disapproval of security plans required under legislative or regulatory mandates unless such plans would have a significant effect on the environment.",
+        "citation": "DHS Instruction Manual 023-01-001-01, Revision 01, Appendix A, Table 1, H1",
+        "identity": {
+          "legacy_ids": [
+            "TSA---1-1"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DHS Instruction Manual 023-01-001-01, Revision 01, Implementation of the National Environmental Policy Act (NEPA), with the administrative revisions to Appendix A, Table 1 of October 13, 2017 (82 FR 47761)",
+            "document_date": "2017-10-13",
+            "locator": "Appendix A, Table 1, H1",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://web.archive.org/web/20250201132259/https://www.dhs.gov/sites/default/files/publications/DHS_Instruction%20Manual%20023-01-001-01%20Rev%2001_508%20Admin%20Rev.pdf"
+          }
+        ],
+        "source_exclusion_id": "062cdecf-03f1-5340-b59a-cee85dea5367",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Issuance or revocation of certificates or other approvals, including but not limited to:\n(a) Airmen certificates,\n(b) Security procedures at general aviation airports, and\n(c) Airport security plans.",
+        "citation": "DHS Instruction Manual 023-01-001-01, Revision 01, Appendix A, Table 1, H2",
+        "identity": {
+          "legacy_ids": [
+            "TSA---1-2"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "DHS Instruction Manual 023-01-001-01, Revision 01, Implementation of the National Environmental Policy Act (NEPA), with the administrative revisions to Appendix A, Table 1 of October 13, 2017 (82 FR 47761)",
+            "document_date": "2017-10-13",
+            "locator": "Appendix A, Table 1, H2",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://web.archive.org/web/20250201132259/https://www.dhs.gov/sites/default/files/publications/DHS_Instruction%20Manual%20023-01-001-01%20Rev%2001_508%20Admin%20Rev.pdf"
+          }
+        ],
+        "source_exclusion_id": "ed103752-b383-5e41-926c-64ac22fe00cc",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [],
+    "exclusion_details": [
+      {
+        "display_title": "H1",
+        "header": "DHS Instruction Manual 023-01-001-01, Revision 01, Appendix A, Table 1, H1",
+        "section_header": "UNIQUE CATEGORICAL EXCLUSIONS FOR THE TRANSPORTATION SECURITY ADMINISTRATION (TSA)",
+        "section_header_id": "header-unique-categorical-exclusions-for-the-transportation-security-administration-tsa",
+        "source_exclusion_id": "062cdecf-03f1-5340-b59a-cee85dea5367",
+        "source_url": "https://web.archive.org/web/20250201132259/https://www.dhs.gov/sites/default/files/publications/DHS_Instruction%20Manual%20023-01-001-01%20Rev%2001_508%20Admin%20Rev.pdf"
+      },
+      {
+        "display_title": "H2",
+        "header": "DHS Instruction Manual 023-01-001-01, Revision 01, Appendix A, Table 1, H2",
+        "section_header": "UNIQUE CATEGORICAL EXCLUSIONS FOR THE TRANSPORTATION SECURITY ADMINISTRATION (TSA)",
+        "section_header_id": "header-unique-categorical-exclusions-for-the-transportation-security-administration-tsa",
+        "source_exclusion_id": "ed103752-b383-5e41-926c-64ac22fe00cc",
+        "source_url": "https://web.archive.org/web/20250201132259/https://www.dhs.gov/sites/default/files/publications/DHS_Instruction%20Manual%20023-01-001-01%20Rev%2001_508%20Admin%20Rev.pdf"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": [
+      {
+        "circumstance_text": "A potentially significant effect on public health or safety.",
+        "extraordinary_circumstance_id": "ec-dhs-dhs-i",
+        "references": [
+          {
+            "citation": "DHS Instruction Manual 023-01-001-01, Revision 01, Implementation of the National Environmental Policy Act (NEPA), with the administrative revisions to Appendix A, Table 1 of October 13, 2017 (82 FR 47761)",
+            "document_date": "2017-10-13",
+            "locator": "Section V.B(2)(c)i",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://web.archive.org/web/20250201132259/https://www.dhs.gov/sites/default/files/publications/DHS_Instruction%20Manual%20023-01-001-01%20Rev%2001_508%20Admin%20Rev.pdf"
+          }
+        ],
+        "source_exclusion_id": "062cdecf-03f1-5340-b59a-cee85dea5367"
+      },
+      {
+        "circumstance_text": "A potentially significant effect on species or habitats protected by the ESA, Marine Mammal Protection Act, Migratory Bird Treaty Act, Magnuson-Stevens Fishery Conservation and Management Act, or other law protecting a species or habitat.",
+        "extraordinary_circumstance_id": "ec-dhs-dhs-ii",
+        "references": [
+          {
+            "citation": "DHS Instruction Manual 023-01-001-01, Revision 01, Implementation of the National Environmental Policy Act (NEPA), with the administrative revisions to Appendix A, Table 1 of October 13, 2017 (82 FR 47761)",
+            "document_date": "2017-10-13",
+            "locator": "Section V.B(2)(c)ii",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://web.archive.org/web/20250201132259/https://www.dhs.gov/sites/default/files/publications/DHS_Instruction%20Manual%20023-01-001-01%20Rev%2001_508%20Admin%20Rev.pdf"
+          }
+        ],
+        "source_exclusion_id": "062cdecf-03f1-5340-b59a-cee85dea5367"
+      },
+      {
+        "circumstance_text": "A potentially significant effect on historic properties (e.g., districts, sites, buildings, structures, or objects) that are listed in or eligible for listing in the National Register of Historic Places, affects traditional cultural properties or sacred sites, or leads to the loss or destruction of a significant scientific, cultural, or historical resource.",
+        "extraordinary_circumstance_id": "ec-dhs-dhs-iii",
+        "references": [
+          {
+            "citation": "DHS Instruction Manual 023-01-001-01, Revision 01, Implementation of the National Environmental Policy Act (NEPA), with the administrative revisions to Appendix A, Table 1 of October 13, 2017 (82 FR 47761)",
+            "document_date": "2017-10-13",
+            "locator": "Section V.B(2)(c)iii",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://web.archive.org/web/20250201132259/https://www.dhs.gov/sites/default/files/publications/DHS_Instruction%20Manual%20023-01-001-01%20Rev%2001_508%20Admin%20Rev.pdf"
+          }
+        ],
+        "source_exclusion_id": "062cdecf-03f1-5340-b59a-cee85dea5367"
+      },
+      {
+        "circumstance_text": "A potentially significant effect on an environmentally sensitive area.",
+        "extraordinary_circumstance_id": "ec-dhs-dhs-iv",
+        "references": [
+          {
+            "citation": "DHS Instruction Manual 023-01-001-01, Revision 01, Implementation of the National Environmental Policy Act (NEPA), with the administrative revisions to Appendix A, Table 1 of October 13, 2017 (82 FR 47761)",
+            "document_date": "2017-10-13",
+            "locator": "Section V.B(2)(c)iv",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://web.archive.org/web/20250201132259/https://www.dhs.gov/sites/default/files/publications/DHS_Instruction%20Manual%20023-01-001-01%20Rev%2001_508%20Admin%20Rev.pdf"
+          }
+        ],
+        "source_exclusion_id": "062cdecf-03f1-5340-b59a-cee85dea5367"
+      },
+      {
+        "circumstance_text": "A potential or threatened violation of a Federal, State, or local law or requirement imposed to protect the environment. Some examples of other requirements to consider are: a local noise control ordinance; the requirement to conform to an applicable State Implementation Plan for air quality standards; Federal, Tribal, State, or local requirements to control hazardous or toxic substances; and environmental permits.",
+        "extraordinary_circumstance_id": "ec-dhs-dhs-v",
+        "references": [
+          {
+            "citation": "DHS Instruction Manual 023-01-001-01, Revision 01, Implementation of the National Environmental Policy Act (NEPA), with the administrative revisions to Appendix A, Table 1 of October 13, 2017 (82 FR 47761)",
+            "document_date": "2017-10-13",
+            "locator": "Section V.B(2)(c)v",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://web.archive.org/web/20250201132259/https://www.dhs.gov/sites/default/files/publications/DHS_Instruction%20Manual%20023-01-001-01%20Rev%2001_508%20Admin%20Rev.pdf"
+          }
+        ],
+        "source_exclusion_id": "062cdecf-03f1-5340-b59a-cee85dea5367"
+      },
+      {
+        "circumstance_text": "An effect on the quality of the human environment that is likely to be highly controversial in terms of scientific validity, likely to be highly uncertain, or likely to involve unique or unknown environmental risks. This also includes effects that may result from the use of new technology or unproven technology. Controversy over, including public opposition to, a proposed action absent any demonstrable potential for significant environmental impacts does not itself constitute an extraordinary circumstance.",
+        "extraordinary_circumstance_id": "ec-dhs-dhs-vi",
+        "references": [
+          {
+            "citation": "DHS Instruction Manual 023-01-001-01, Revision 01, Implementation of the National Environmental Policy Act (NEPA), with the administrative revisions to Appendix A, Table 1 of October 13, 2017 (82 FR 47761)",
+            "document_date": "2017-10-13",
+            "locator": "Section V.B(2)(c)vi",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://web.archive.org/web/20250201132259/https://www.dhs.gov/sites/default/files/publications/DHS_Instruction%20Manual%20023-01-001-01%20Rev%2001_508%20Admin%20Rev.pdf"
+          }
+        ],
+        "source_exclusion_id": "062cdecf-03f1-5340-b59a-cee85dea5367"
+      },
+      {
+        "circumstance_text": "Extent to which a precedent is established for future actions with significant effects.",
+        "extraordinary_circumstance_id": "ec-dhs-dhs-vii",
+        "references": [
+          {
+            "citation": "DHS Instruction Manual 023-01-001-01, Revision 01, Implementation of the National Environmental Policy Act (NEPA), with the administrative revisions to Appendix A, Table 1 of October 13, 2017 (82 FR 47761)",
+            "document_date": "2017-10-13",
+            "locator": "Section V.B(2)(c)vii",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://web.archive.org/web/20250201132259/https://www.dhs.gov/sites/default/files/publications/DHS_Instruction%20Manual%20023-01-001-01%20Rev%2001_508%20Admin%20Rev.pdf"
+          }
+        ],
+        "source_exclusion_id": "062cdecf-03f1-5340-b59a-cee85dea5367"
+      },
+      {
+        "circumstance_text": "Significantly greater scope or size than normally experienced for this particular category of action.",
+        "extraordinary_circumstance_id": "ec-dhs-dhs-viii",
+        "references": [
+          {
+            "citation": "DHS Instruction Manual 023-01-001-01, Revision 01, Implementation of the National Environmental Policy Act (NEPA), with the administrative revisions to Appendix A, Table 1 of October 13, 2017 (82 FR 47761)",
+            "document_date": "2017-10-13",
+            "locator": "Section V.B(2)(c)viii",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://web.archive.org/web/20250201132259/https://www.dhs.gov/sites/default/files/publications/DHS_Instruction%20Manual%20023-01-001-01%20Rev%2001_508%20Admin%20Rev.pdf"
+          }
+        ],
+        "source_exclusion_id": "062cdecf-03f1-5340-b59a-cee85dea5367"
+      },
+      {
+        "circumstance_text": "Potential for significant degradation of already existing poor environmental conditions. Also, initiation of a potentially significant environmental degrading influence, activity, or effect in areas not already significantly modified from their natural condition.",
+        "extraordinary_circumstance_id": "ec-dhs-dhs-ix",
+        "references": [
+          {
+            "citation": "DHS Instruction Manual 023-01-001-01, Revision 01, Implementation of the National Environmental Policy Act (NEPA), with the administrative revisions to Appendix A, Table 1 of October 13, 2017 (82 FR 47761)",
+            "document_date": "2017-10-13",
+            "locator": "Section V.B(2)(c)ix",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://web.archive.org/web/20250201132259/https://www.dhs.gov/sites/default/files/publications/DHS_Instruction%20Manual%20023-01-001-01%20Rev%2001_508%20Admin%20Rev.pdf"
+          }
+        ],
+        "source_exclusion_id": "062cdecf-03f1-5340-b59a-cee85dea5367"
+      },
+      {
+        "circumstance_text": "Whether the action is related to other actions with individually insignificant, but cumulatively significant impacts.",
+        "extraordinary_circumstance_id": "ec-dhs-dhs-x",
+        "references": [
+          {
+            "citation": "DHS Instruction Manual 023-01-001-01, Revision 01, Implementation of the National Environmental Policy Act (NEPA), with the administrative revisions to Appendix A, Table 1 of October 13, 2017 (82 FR 47761)",
+            "document_date": "2017-10-13",
+            "locator": "Section V.B(2)(c)x",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://web.archive.org/web/20250201132259/https://www.dhs.gov/sites/default/files/publications/DHS_Instruction%20Manual%20023-01-001-01%20Rev%2001_508%20Admin%20Rev.pdf"
+          }
+        ],
+        "source_exclusion_id": "062cdecf-03f1-5340-b59a-cee85dea5367"
+      },
+      {
+        "circumstance_text": "A potentially significant effect on public health or safety.",
+        "extraordinary_circumstance_id": "ec-dhs-dhs-i",
+        "references": [
+          {
+            "citation": "DHS Instruction Manual 023-01-001-01, Revision 01, Implementation of the National Environmental Policy Act (NEPA), with the administrative revisions to Appendix A, Table 1 of October 13, 2017 (82 FR 47761)",
+            "document_date": "2017-10-13",
+            "locator": "Section V.B(2)(c)i",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://web.archive.org/web/20250201132259/https://www.dhs.gov/sites/default/files/publications/DHS_Instruction%20Manual%20023-01-001-01%20Rev%2001_508%20Admin%20Rev.pdf"
+          }
+        ],
+        "source_exclusion_id": "ed103752-b383-5e41-926c-64ac22fe00cc"
+      },
+      {
+        "circumstance_text": "A potentially significant effect on species or habitats protected by the ESA, Marine Mammal Protection Act, Migratory Bird Treaty Act, Magnuson-Stevens Fishery Conservation and Management Act, or other law protecting a species or habitat.",
+        "extraordinary_circumstance_id": "ec-dhs-dhs-ii",
+        "references": [
+          {
+            "citation": "DHS Instruction Manual 023-01-001-01, Revision 01, Implementation of the National Environmental Policy Act (NEPA), with the administrative revisions to Appendix A, Table 1 of October 13, 2017 (82 FR 47761)",
+            "document_date": "2017-10-13",
+            "locator": "Section V.B(2)(c)ii",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://web.archive.org/web/20250201132259/https://www.dhs.gov/sites/default/files/publications/DHS_Instruction%20Manual%20023-01-001-01%20Rev%2001_508%20Admin%20Rev.pdf"
+          }
+        ],
+        "source_exclusion_id": "ed103752-b383-5e41-926c-64ac22fe00cc"
+      },
+      {
+        "circumstance_text": "A potentially significant effect on historic properties (e.g., districts, sites, buildings, structures, or objects) that are listed in or eligible for listing in the National Register of Historic Places, affects traditional cultural properties or sacred sites, or leads to the loss or destruction of a significant scientific, cultural, or historical resource.",
+        "extraordinary_circumstance_id": "ec-dhs-dhs-iii",
+        "references": [
+          {
+            "citation": "DHS Instruction Manual 023-01-001-01, Revision 01, Implementation of the National Environmental Policy Act (NEPA), with the administrative revisions to Appendix A, Table 1 of October 13, 2017 (82 FR 47761)",
+            "document_date": "2017-10-13",
+            "locator": "Section V.B(2)(c)iii",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://web.archive.org/web/20250201132259/https://www.dhs.gov/sites/default/files/publications/DHS_Instruction%20Manual%20023-01-001-01%20Rev%2001_508%20Admin%20Rev.pdf"
+          }
+        ],
+        "source_exclusion_id": "ed103752-b383-5e41-926c-64ac22fe00cc"
+      },
+      {
+        "circumstance_text": "A potentially significant effect on an environmentally sensitive area.",
+        "extraordinary_circumstance_id": "ec-dhs-dhs-iv",
+        "references": [
+          {
+            "citation": "DHS Instruction Manual 023-01-001-01, Revision 01, Implementation of the National Environmental Policy Act (NEPA), with the administrative revisions to Appendix A, Table 1 of October 13, 2017 (82 FR 47761)",
+            "document_date": "2017-10-13",
+            "locator": "Section V.B(2)(c)iv",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://web.archive.org/web/20250201132259/https://www.dhs.gov/sites/default/files/publications/DHS_Instruction%20Manual%20023-01-001-01%20Rev%2001_508%20Admin%20Rev.pdf"
+          }
+        ],
+        "source_exclusion_id": "ed103752-b383-5e41-926c-64ac22fe00cc"
+      },
+      {
+        "circumstance_text": "A potential or threatened violation of a Federal, State, or local law or requirement imposed to protect the environment. Some examples of other requirements to consider are: a local noise control ordinance; the requirement to conform to an applicable State Implementation Plan for air quality standards; Federal, Tribal, State, or local requirements to control hazardous or toxic substances; and environmental permits.",
+        "extraordinary_circumstance_id": "ec-dhs-dhs-v",
+        "references": [
+          {
+            "citation": "DHS Instruction Manual 023-01-001-01, Revision 01, Implementation of the National Environmental Policy Act (NEPA), with the administrative revisions to Appendix A, Table 1 of October 13, 2017 (82 FR 47761)",
+            "document_date": "2017-10-13",
+            "locator": "Section V.B(2)(c)v",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://web.archive.org/web/20250201132259/https://www.dhs.gov/sites/default/files/publications/DHS_Instruction%20Manual%20023-01-001-01%20Rev%2001_508%20Admin%20Rev.pdf"
+          }
+        ],
+        "source_exclusion_id": "ed103752-b383-5e41-926c-64ac22fe00cc"
+      },
+      {
+        "circumstance_text": "An effect on the quality of the human environment that is likely to be highly controversial in terms of scientific validity, likely to be highly uncertain, or likely to involve unique or unknown environmental risks. This also includes effects that may result from the use of new technology or unproven technology. Controversy over, including public opposition to, a proposed action absent any demonstrable potential for significant environmental impacts does not itself constitute an extraordinary circumstance.",
+        "extraordinary_circumstance_id": "ec-dhs-dhs-vi",
+        "references": [
+          {
+            "citation": "DHS Instruction Manual 023-01-001-01, Revision 01, Implementation of the National Environmental Policy Act (NEPA), with the administrative revisions to Appendix A, Table 1 of October 13, 2017 (82 FR 47761)",
+            "document_date": "2017-10-13",
+            "locator": "Section V.B(2)(c)vi",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://web.archive.org/web/20250201132259/https://www.dhs.gov/sites/default/files/publications/DHS_Instruction%20Manual%20023-01-001-01%20Rev%2001_508%20Admin%20Rev.pdf"
+          }
+        ],
+        "source_exclusion_id": "ed103752-b383-5e41-926c-64ac22fe00cc"
+      },
+      {
+        "circumstance_text": "Extent to which a precedent is established for future actions with significant effects.",
+        "extraordinary_circumstance_id": "ec-dhs-dhs-vii",
+        "references": [
+          {
+            "citation": "DHS Instruction Manual 023-01-001-01, Revision 01, Implementation of the National Environmental Policy Act (NEPA), with the administrative revisions to Appendix A, Table 1 of October 13, 2017 (82 FR 47761)",
+            "document_date": "2017-10-13",
+            "locator": "Section V.B(2)(c)vii",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://web.archive.org/web/20250201132259/https://www.dhs.gov/sites/default/files/publications/DHS_Instruction%20Manual%20023-01-001-01%20Rev%2001_508%20Admin%20Rev.pdf"
+          }
+        ],
+        "source_exclusion_id": "ed103752-b383-5e41-926c-64ac22fe00cc"
+      },
+      {
+        "circumstance_text": "Significantly greater scope or size than normally experienced for this particular category of action.",
+        "extraordinary_circumstance_id": "ec-dhs-dhs-viii",
+        "references": [
+          {
+            "citation": "DHS Instruction Manual 023-01-001-01, Revision 01, Implementation of the National Environmental Policy Act (NEPA), with the administrative revisions to Appendix A, Table 1 of October 13, 2017 (82 FR 47761)",
+            "document_date": "2017-10-13",
+            "locator": "Section V.B(2)(c)viii",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://web.archive.org/web/20250201132259/https://www.dhs.gov/sites/default/files/publications/DHS_Instruction%20Manual%20023-01-001-01%20Rev%2001_508%20Admin%20Rev.pdf"
+          }
+        ],
+        "source_exclusion_id": "ed103752-b383-5e41-926c-64ac22fe00cc"
+      },
+      {
+        "circumstance_text": "Potential for significant degradation of already existing poor environmental conditions. Also, initiation of a potentially significant environmental degrading influence, activity, or effect in areas not already significantly modified from their natural condition.",
+        "extraordinary_circumstance_id": "ec-dhs-dhs-ix",
+        "references": [
+          {
+            "citation": "DHS Instruction Manual 023-01-001-01, Revision 01, Implementation of the National Environmental Policy Act (NEPA), with the administrative revisions to Appendix A, Table 1 of October 13, 2017 (82 FR 47761)",
+            "document_date": "2017-10-13",
+            "locator": "Section V.B(2)(c)ix",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://web.archive.org/web/20250201132259/https://www.dhs.gov/sites/default/files/publications/DHS_Instruction%20Manual%20023-01-001-01%20Rev%2001_508%20Admin%20Rev.pdf"
+          }
+        ],
+        "source_exclusion_id": "ed103752-b383-5e41-926c-64ac22fe00cc"
+      },
+      {
+        "circumstance_text": "Whether the action is related to other actions with individually insignificant, but cumulatively significant impacts.",
+        "extraordinary_circumstance_id": "ec-dhs-dhs-x",
+        "references": [
+          {
+            "citation": "DHS Instruction Manual 023-01-001-01, Revision 01, Implementation of the National Environmental Policy Act (NEPA), with the administrative revisions to Appendix A, Table 1 of October 13, 2017 (82 FR 47761)",
+            "document_date": "2017-10-13",
+            "locator": "Section V.B(2)(c)x",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://web.archive.org/web/20250201132259/https://www.dhs.gov/sites/default/files/publications/DHS_Instruction%20Manual%20023-01-001-01%20Rev%2001_508%20Admin%20Rev.pdf"
+          }
+        ],
+        "source_exclusion_id": "ed103752-b383-5e41-926c-64ac22fe00cc"
+      }
+    ]
+  },
+  "published": {
+    "current_as_of": "2026-12-01",
+    "last_updated": "2017-10-13",
+    "version": "as of 2017-10-13"
+  },
+  "references": [
+    {
+      "citation": "DHS Instruction Manual 023-01-001-01, Revision 01, Implementation of the National Environmental Policy Act (NEPA), with the administrative revisions to Appendix A, Table 1 of October 13, 2017 (82 FR 47761)",
+      "document_date": "2017-10-13",
+      "role": "basis",
+      "source_kind": "implementing_procedures",
+      "url": "https://web.archive.org/web/20250201132259/https://www.dhs.gov/sites/default/files/publications/DHS_Instruction%20Manual%20023-01-001-01%20Rev%2001_508%20Admin%20Rev.pdf"
+    }
+  ],
+  "schema_version": "1.2"
+}

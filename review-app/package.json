@@ -1,0 +1,14 @@
+{
+  "name": "ce-content-review",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Review and edit agency categorical exclusion files, previewed with the CE Explorer page template",
+  "license": "CC0-1.0",
+  "scripts": {
+    "start": "node server.cjs",
+    "test": "node --test test/*.test.cjs",
+    "package": "node package-for-cloudgov.cjs"
+  },
+  "engines": { "node": ">=22" },
+  "dependencies": { "js-yaml": "4.3.2", "liquidjs": "10.30.0", "pg": "8.18.0" }
+}

@@ -1,0 +1,2351 @@
+{
+  "adopted_categorical_exclusions": [],
+  "agency": {
+    "abbreviation": "DOT-FRA",
+    "legal_reference": {
+      "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+      "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+    },
+    "name": "Federal Railroad Administration"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "Federal Railroad Administration categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "Administrative procurements (e.g., for general supplies) and contracts for personal services, and training.",
+        "citation": "23 CFR 771.116(c)(1)",
+        "identity": {
+          "legacy_ids": [
+            "FRA---1-1"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "§ 771.116(c)(1)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "89be4bc7-ee83-5d80-99c0-4a9870e22d36",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Personnel actions.",
+        "citation": "23 CFR 771.116(c)(2)",
+        "identity": {
+          "legacy_ids": [
+            "FRA---1-2"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "§ 771.116(c)(2)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "8d98a03b-7a00-5136-8da7-3858d6ca6391",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Planning or design activities that do not commit to a particular course of action affecting the environment.",
+        "citation": "23 CFR 771.116(c)(3)",
+        "identity": {
+          "legacy_ids": [
+            "FRA---1-3"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "§ 771.116(c)(3)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "7e2b74de-e298-5a9b-b3db-4befd08ffb81",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Localized geotechnical and other investigations to provide information for preliminary design and for environmental analyses and permitting purposes, such as drilling test bores for soil sampling; archeological investigations for archeology resources assessment or similar survey; and wetland surveys.",
+        "citation": "23 CFR 771.116(c)(4)",
+        "identity": {
+          "legacy_ids": [
+            "FRA---1-4"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "§ 771.116(c)(4)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "99d33e57-9c5d-594c-ae24-ed586e512b8f",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Internal orders, policies, and procedures not required to be published in the Federal Register under the Administrative Procedure Act, 5 U.S.C. 552(a)(1).",
+        "citation": "23 CFR 771.116(c)(5)",
+        "identity": {
+          "legacy_ids": [
+            "FRA---1-5"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "§ 771.116(c)(5)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "b8ed1dac-cdf3-54bb-ac2e-49d6a6885621",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Rulemakings issued under section 17 of the Noise Control Act of 1972, 42 U.S.C. 4916.",
+        "citation": "23 CFR 771.116(c)(6)",
+        "identity": {
+          "legacy_ids": [
+            "FRA---1-6"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "§ 771.116(c)(6)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "515a4e9c-590a-5a8b-8412-876705da208c",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Financial assistance to an applicant where the financial assistance funds an activity already completed, such as refinancing outstanding debt.",
+        "citation": "23 CFR 771.116(c)(7)",
+        "identity": {
+          "legacy_ids": [
+            "FRA---1-7"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "§ 771.116(c)(7)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "fbe5b7c1-2dcb-5356-821f-e643fa558064",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Hearings, meetings, or public affairs activities.",
+        "citation": "23 CFR 771.116(c)(8)",
+        "identity": {
+          "legacy_ids": [
+            "FRA---1-8"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "§ 771.116(c)(8)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "11c25c49-1c08-554b-9152-0338a2277346",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Maintenance or repair of existing railroad facilities, where such activities do not change the existing character of the facility, including equipment; track and bridge structures; electrification, communication, signaling, or security facilities; stations; tunnels; maintenance-of-way and maintenance-of-equipment bases.",
+        "citation": "23 CFR 771.116(c)(9)",
+        "identity": {
+          "legacy_ids": [
+            "FRA---1-9"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "§ 771.116(c)(9)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "432a29f6-b51f-534f-82d9-8352c8281f7e",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Emergency repair or replacement, including reconstruction, restoration, or retrofitting, of an essential rail facility damaged by the occurrence of a natural disaster or catastrophic failure. Such repair or replacement may include upgrades to meet existing codes and standards as well as upgrades warranted to address conditions that have changed since the rail facility's original construction.",
+        "citation": "23 CFR 771.116(c)(10)",
+        "identity": {
+          "legacy_ids": [
+            "FRA---1-10"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "§ 771.116(c)(10)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "4c580277-3377-5bd6-8eea-90cd1b869a59",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Operating assistance to a railroad to continue existing service or to increase service to meet demand, where the assistance will not significantly alter the traffic density characteristics of existing rail service.",
+        "citation": "23 CFR 771.116(c)(11)",
+        "identity": {
+          "legacy_ids": [
+            "FRA---1-11"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "§ 771.116(c)(11)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "a60cb108-1bf6-5d6c-aec6-1dbbd3831c41",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Minor rail line additions, including construction of side tracks, passing tracks, crossovers, short connections between existing rail lines, and new tracks within existing rail yards or right-of-way, provided such additions are not inconsistent with existing zoning, do not involve acquisition of a significant amount of right-of-way, and do not significantly alter the traffic density characteristics of the existing rail lines or rail facilities.",
+        "citation": "23 CFR 771.116(c)(12)",
+        "identity": {
+          "legacy_ids": [
+            "FRA---1-12"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "§ 771.116(c)(12)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "f4448096-afb6-5bfa-9b8b-55a0fc5cc0aa",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Acquisition or transfer of real property or existing railroad facilities, including track and bridge structures; electrification, communication, signaling or security facilities; stations; and maintenance of way and maintenance of equipment bases or the right to use such real property and railroad facilities, for the purpose of conducting operations of a nature and at a level of use similar to those presently or previously existing on the subject properties or facilities.",
+        "citation": "23 CFR 771.116(c)(13)",
+        "identity": {
+          "legacy_ids": [
+            "FRA---1-13"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "§ 771.116(c)(13)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "d93d1cef-89f6-508a-a970-ceb95a8a676a",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Research, development, or demonstration activities on existing railroad lines or facilities, such as advances in signal communication or train control systems, equipment, or track, provided such activities do not require the acquisition of a significant amount of right-of-way and do not significantly alter the traffic density characteristics of the existing rail line or facility.",
+        "citation": "23 CFR 771.116(c)(14)",
+        "identity": {
+          "legacy_ids": [
+            "FRA---1-14"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "§ 771.116(c)(14)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "54549cf4-564e-5b08-aa24-89aaf43097bc",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Promulgation of rules, the issuance of policy statements, the waiver or modification of existing regulatory requirements, or discretionary approvals that do not result in significantly increased emissions of air or water pollutants or noise.",
+        "citation": "23 CFR 771.116(c)(15)",
+        "identity": {
+          "legacy_ids": [
+            "FRA---1-15"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "§ 771.116(c)(15)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "8b4727d7-db33-59c7-9ac4-febf653b91c6",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Alterations to existing facilities, locomotives, stations, and rail cars in order to make them accessible for the elderly and persons with disabilities, such as modifying doorways, adding or modifying lifts, constructing access ramps and railings, modifying restrooms, and constructing accessible platforms.",
+        "citation": "23 CFR 771.116(c)(16)",
+        "identity": {
+          "legacy_ids": [
+            "FRA---1-16"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "§ 771.116(c)(16)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "c82d86a1-11e1-54b8-b6bb-e5d060701d4d",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "The rehabilitation, reconstruction or replacement of bridges, the rehabilitation or maintenance of the rail elements of docks or piers for the purposes of intermodal transfers, and the construction of bridges, culverts, or grade separation projects are predominantly within existing right-of-way and that do not involve extensive in-water construction activities, such as projects replacing bridge components including stringers, caps, piles, or decks, the construction of roadway overpasses to replace at-grade crossings, construction or reconstruction of approaches or embankments to bridges, or construction or replacement of short span bridges.",
+        "citation": "23 CFR 771.116(c)(17)",
+        "identity": {
+          "legacy_ids": [
+            "FRA---1-17"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "§ 771.116(c)(17)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "1e8fd923-4f69-5e16-9d85-3fb09fb26ccf",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Acquisition (including purchase or lease), rehabilitation, transfer, or maintenance of vehicles or equipment, including locomotives, passenger coachers, freight cars, trainsets, and construction, maintenance or inspection equipment, that does not significantly alter the traffic density characteristics of an existing rail line.",
+        "citation": "23 CFR 771.116(c)(18)",
+        "identity": {
+          "legacy_ids": [
+            "FRA---1-18"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "§ 771.116(c)(18)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "f22badc7-b1e4-5efa-bf86-1f66ca4d929e",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Installation, repair and replacement of equipment and small structures designed to promote transportation safety, security, accessibility, communication or operational efficiency that take place predominantly within the existing right-of-way and do not result in a major change in traffic density on the existing rail line or facility, such as the installation, repair or replacement of surface treatments or pavement markings, small passenger shelters, passenger amenities, benches, signage, sidewalks or trails, equipment enclosures, and fencing, railroad warning devices, train control systems, signalization, electric traction equipment and structures, electronics, photonics, and communications systems and equipment, equipment mounts, towers and structures, information processing equipment, and security equipment, including surveillance and detection cameras.",
+        "citation": "23 CFR 771.116(c)(19)",
+        "identity": {
+          "legacy_ids": [
+            "FRA---1-19"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "§ 771.116(c)(19)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "96211399-4628-5e9b-acac-c355495305c4",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Environmental restoration, remediation, pollution prevention, and mitigation activities conducted in conformance with applicable laws, regulations and permit requirements, including activities such as noise mitigation, landscaping, natural resource management activities, replacement or improvement to storm water oil/water separators, installation of pollution containment systems, slope stabilization, and contaminated soil removal or remediation activities.",
+        "citation": "23 CFR 771.116(c)(20)",
+        "identity": {
+          "legacy_ids": [
+            "FRA---1-20"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "§ 771.116(c)(20)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "1933ff3b-822f-5cef-959d-4699166bba6f",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Assembly or construction of facilities or stations that are consistent with existing land use and zoning requirements, do not result in a major change in traffic density on existing rail or highway facilities, and result in approximately less than ten acres of surface disturbance, such as storage and maintenance facilities, freight or passenger loading and unloading facilities or stations, parking facilities, passenger platforms, canopies, shelters, pedestrian overpasses or underpasses, paving, or landscaping.",
+        "citation": "23 CFR 771.116(c)(21)",
+        "identity": {
+          "legacy_ids": [
+            "FRA---1-21"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "§ 771.116(c)(21)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "0d6a719b-23c0-58f4-a0da-713d1e7201ca",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Track and track structure maintenance and improvements when carried out predominantly within the existing right-of-way that do not cause a substantial increase in rail traffic beyond existing or historic levels, such as stabilizing embankments, installing or reinstalling track, re-grading, replacing rail, ties, slabs and ballast, installing, maintaining, or restoring drainage ditches, cleaning ballast, constructing minor curve realignments, improving or replacing interlockings, and the installation or maintenance of ancillary equipment.",
+        "citation": "23 CFR 771.116(c)(22)",
+        "identity": {
+          "legacy_ids": [
+            "FRA---1-22"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "§ 771.116(c)(22)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "88b5b7a4-ceda-5a84-bd6e-f90e413f8e75",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [
+      {
+        "condition_id": "dot-condition-dc29d182d48e",
+        "condition_text": "Actions that FRA determines fall within the following categories of FRA CEs and that meet the criteria for CEs in paragraph (a) of this section may be designated as CEs only after FRA approval. FRA may request the applicant or project sponsor submit documentation to demonstrate that the specific conditions or criteria for these CEs are satisfied and significant environmental effects will not result.",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(c)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "89be4bc7-ee83-5d80-99c0-4a9870e22d36"
+      },
+      {
+        "condition_id": "dot-condition-dc29d182d48e",
+        "condition_text": "Actions that FRA determines fall within the following categories of FRA CEs and that meet the criteria for CEs in paragraph (a) of this section may be designated as CEs only after FRA approval. FRA may request the applicant or project sponsor submit documentation to demonstrate that the specific conditions or criteria for these CEs are satisfied and significant environmental effects will not result.",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(c)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "8d98a03b-7a00-5136-8da7-3858d6ca6391"
+      },
+      {
+        "condition_id": "dot-condition-dc29d182d48e",
+        "condition_text": "Actions that FRA determines fall within the following categories of FRA CEs and that meet the criteria for CEs in paragraph (a) of this section may be designated as CEs only after FRA approval. FRA may request the applicant or project sponsor submit documentation to demonstrate that the specific conditions or criteria for these CEs are satisfied and significant environmental effects will not result.",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(c)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "7e2b74de-e298-5a9b-b3db-4befd08ffb81"
+      },
+      {
+        "condition_id": "dot-condition-dc29d182d48e",
+        "condition_text": "Actions that FRA determines fall within the following categories of FRA CEs and that meet the criteria for CEs in paragraph (a) of this section may be designated as CEs only after FRA approval. FRA may request the applicant or project sponsor submit documentation to demonstrate that the specific conditions or criteria for these CEs are satisfied and significant environmental effects will not result.",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(c)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "99d33e57-9c5d-594c-ae24-ed586e512b8f"
+      },
+      {
+        "condition_id": "dot-condition-dc29d182d48e",
+        "condition_text": "Actions that FRA determines fall within the following categories of FRA CEs and that meet the criteria for CEs in paragraph (a) of this section may be designated as CEs only after FRA approval. FRA may request the applicant or project sponsor submit documentation to demonstrate that the specific conditions or criteria for these CEs are satisfied and significant environmental effects will not result.",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(c)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "b8ed1dac-cdf3-54bb-ac2e-49d6a6885621"
+      },
+      {
+        "condition_id": "dot-condition-dc29d182d48e",
+        "condition_text": "Actions that FRA determines fall within the following categories of FRA CEs and that meet the criteria for CEs in paragraph (a) of this section may be designated as CEs only after FRA approval. FRA may request the applicant or project sponsor submit documentation to demonstrate that the specific conditions or criteria for these CEs are satisfied and significant environmental effects will not result.",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(c)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "515a4e9c-590a-5a8b-8412-876705da208c"
+      },
+      {
+        "condition_id": "dot-condition-dc29d182d48e",
+        "condition_text": "Actions that FRA determines fall within the following categories of FRA CEs and that meet the criteria for CEs in paragraph (a) of this section may be designated as CEs only after FRA approval. FRA may request the applicant or project sponsor submit documentation to demonstrate that the specific conditions or criteria for these CEs are satisfied and significant environmental effects will not result.",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(c)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "fbe5b7c1-2dcb-5356-821f-e643fa558064"
+      },
+      {
+        "condition_id": "dot-condition-dc29d182d48e",
+        "condition_text": "Actions that FRA determines fall within the following categories of FRA CEs and that meet the criteria for CEs in paragraph (a) of this section may be designated as CEs only after FRA approval. FRA may request the applicant or project sponsor submit documentation to demonstrate that the specific conditions or criteria for these CEs are satisfied and significant environmental effects will not result.",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(c)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "11c25c49-1c08-554b-9152-0338a2277346"
+      },
+      {
+        "condition_id": "dot-condition-dc29d182d48e",
+        "condition_text": "Actions that FRA determines fall within the following categories of FRA CEs and that meet the criteria for CEs in paragraph (a) of this section may be designated as CEs only after FRA approval. FRA may request the applicant or project sponsor submit documentation to demonstrate that the specific conditions or criteria for these CEs are satisfied and significant environmental effects will not result.",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(c)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "432a29f6-b51f-534f-82d9-8352c8281f7e"
+      },
+      {
+        "condition_id": "dot-condition-dc29d182d48e",
+        "condition_text": "Actions that FRA determines fall within the following categories of FRA CEs and that meet the criteria for CEs in paragraph (a) of this section may be designated as CEs only after FRA approval. FRA may request the applicant or project sponsor submit documentation to demonstrate that the specific conditions or criteria for these CEs are satisfied and significant environmental effects will not result.",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(c)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "4c580277-3377-5bd6-8eea-90cd1b869a59"
+      },
+      {
+        "condition_id": "dot-condition-dc29d182d48e",
+        "condition_text": "Actions that FRA determines fall within the following categories of FRA CEs and that meet the criteria for CEs in paragraph (a) of this section may be designated as CEs only after FRA approval. FRA may request the applicant or project sponsor submit documentation to demonstrate that the specific conditions or criteria for these CEs are satisfied and significant environmental effects will not result.",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(c)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "a60cb108-1bf6-5d6c-aec6-1dbbd3831c41"
+      },
+      {
+        "condition_id": "dot-condition-dc29d182d48e",
+        "condition_text": "Actions that FRA determines fall within the following categories of FRA CEs and that meet the criteria for CEs in paragraph (a) of this section may be designated as CEs only after FRA approval. FRA may request the applicant or project sponsor submit documentation to demonstrate that the specific conditions or criteria for these CEs are satisfied and significant environmental effects will not result.",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(c)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "f4448096-afb6-5bfa-9b8b-55a0fc5cc0aa"
+      },
+      {
+        "condition_id": "dot-condition-dc29d182d48e",
+        "condition_text": "Actions that FRA determines fall within the following categories of FRA CEs and that meet the criteria for CEs in paragraph (a) of this section may be designated as CEs only after FRA approval. FRA may request the applicant or project sponsor submit documentation to demonstrate that the specific conditions or criteria for these CEs are satisfied and significant environmental effects will not result.",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(c)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "d93d1cef-89f6-508a-a970-ceb95a8a676a"
+      },
+      {
+        "condition_id": "dot-condition-dc29d182d48e",
+        "condition_text": "Actions that FRA determines fall within the following categories of FRA CEs and that meet the criteria for CEs in paragraph (a) of this section may be designated as CEs only after FRA approval. FRA may request the applicant or project sponsor submit documentation to demonstrate that the specific conditions or criteria for these CEs are satisfied and significant environmental effects will not result.",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(c)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "54549cf4-564e-5b08-aa24-89aaf43097bc"
+      },
+      {
+        "condition_id": "dot-condition-dc29d182d48e",
+        "condition_text": "Actions that FRA determines fall within the following categories of FRA CEs and that meet the criteria for CEs in paragraph (a) of this section may be designated as CEs only after FRA approval. FRA may request the applicant or project sponsor submit documentation to demonstrate that the specific conditions or criteria for these CEs are satisfied and significant environmental effects will not result.",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(c)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "8b4727d7-db33-59c7-9ac4-febf653b91c6"
+      },
+      {
+        "condition_id": "dot-condition-dc29d182d48e",
+        "condition_text": "Actions that FRA determines fall within the following categories of FRA CEs and that meet the criteria for CEs in paragraph (a) of this section may be designated as CEs only after FRA approval. FRA may request the applicant or project sponsor submit documentation to demonstrate that the specific conditions or criteria for these CEs are satisfied and significant environmental effects will not result.",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(c)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "c82d86a1-11e1-54b8-b6bb-e5d060701d4d"
+      },
+      {
+        "condition_id": "dot-condition-dc29d182d48e",
+        "condition_text": "Actions that FRA determines fall within the following categories of FRA CEs and that meet the criteria for CEs in paragraph (a) of this section may be designated as CEs only after FRA approval. FRA may request the applicant or project sponsor submit documentation to demonstrate that the specific conditions or criteria for these CEs are satisfied and significant environmental effects will not result.",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(c)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "1e8fd923-4f69-5e16-9d85-3fb09fb26ccf"
+      },
+      {
+        "condition_id": "dot-condition-dc29d182d48e",
+        "condition_text": "Actions that FRA determines fall within the following categories of FRA CEs and that meet the criteria for CEs in paragraph (a) of this section may be designated as CEs only after FRA approval. FRA may request the applicant or project sponsor submit documentation to demonstrate that the specific conditions or criteria for these CEs are satisfied and significant environmental effects will not result.",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(c)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "f22badc7-b1e4-5efa-bf86-1f66ca4d929e"
+      },
+      {
+        "condition_id": "dot-condition-dc29d182d48e",
+        "condition_text": "Actions that FRA determines fall within the following categories of FRA CEs and that meet the criteria for CEs in paragraph (a) of this section may be designated as CEs only after FRA approval. FRA may request the applicant or project sponsor submit documentation to demonstrate that the specific conditions or criteria for these CEs are satisfied and significant environmental effects will not result.",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(c)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "96211399-4628-5e9b-acac-c355495305c4"
+      },
+      {
+        "condition_id": "dot-condition-dc29d182d48e",
+        "condition_text": "Actions that FRA determines fall within the following categories of FRA CEs and that meet the criteria for CEs in paragraph (a) of this section may be designated as CEs only after FRA approval. FRA may request the applicant or project sponsor submit documentation to demonstrate that the specific conditions or criteria for these CEs are satisfied and significant environmental effects will not result.",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(c)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "1933ff3b-822f-5cef-959d-4699166bba6f"
+      },
+      {
+        "condition_id": "dot-condition-dc29d182d48e",
+        "condition_text": "Actions that FRA determines fall within the following categories of FRA CEs and that meet the criteria for CEs in paragraph (a) of this section may be designated as CEs only after FRA approval. FRA may request the applicant or project sponsor submit documentation to demonstrate that the specific conditions or criteria for these CEs are satisfied and significant environmental effects will not result.",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(c)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "0d6a719b-23c0-58f4-a0da-713d1e7201ca"
+      },
+      {
+        "condition_id": "dot-condition-dc29d182d48e",
+        "condition_text": "Actions that FRA determines fall within the following categories of FRA CEs and that meet the criteria for CEs in paragraph (a) of this section may be designated as CEs only after FRA approval. FRA may request the applicant or project sponsor submit documentation to demonstrate that the specific conditions or criteria for these CEs are satisfied and significant environmental effects will not result.",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(c)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "requirement_type": "application_procedure",
+        "source_exclusion_id": "88b5b7a4-ceda-5a84-bd6e-f90e413f8e75"
+      }
+    ],
+    "exclusion_details": [
+      {
+        "display_title": "(c)(1)",
+        "header": "23 CFR 771.116(c)(1)",
+        "source_exclusion_id": "89be4bc7-ee83-5d80-99c0-4a9870e22d36",
+        "source_url": "https://www.ecfr.gov/current/title-23/section-771.116#p-771.116(c)(1)"
+      },
+      {
+        "display_title": "(c)(2)",
+        "header": "23 CFR 771.116(c)(2)",
+        "source_exclusion_id": "8d98a03b-7a00-5136-8da7-3858d6ca6391",
+        "source_url": "https://www.ecfr.gov/current/title-23/section-771.116#p-771.116(c)(2)"
+      },
+      {
+        "display_title": "(c)(3)",
+        "header": "23 CFR 771.116(c)(3)",
+        "source_exclusion_id": "7e2b74de-e298-5a9b-b3db-4befd08ffb81",
+        "source_url": "https://www.ecfr.gov/current/title-23/section-771.116#p-771.116(c)(3)"
+      },
+      {
+        "display_title": "(c)(4)",
+        "header": "23 CFR 771.116(c)(4)",
+        "source_exclusion_id": "99d33e57-9c5d-594c-ae24-ed586e512b8f",
+        "source_url": "https://www.ecfr.gov/current/title-23/section-771.116#p-771.116(c)(4)"
+      },
+      {
+        "display_title": "(c)(5)",
+        "header": "23 CFR 771.116(c)(5)",
+        "source_exclusion_id": "b8ed1dac-cdf3-54bb-ac2e-49d6a6885621",
+        "source_url": "https://www.ecfr.gov/current/title-23/section-771.116#p-771.116(c)(5)"
+      },
+      {
+        "display_title": "(c)(6)",
+        "header": "23 CFR 771.116(c)(6)",
+        "source_exclusion_id": "515a4e9c-590a-5a8b-8412-876705da208c",
+        "source_url": "https://www.ecfr.gov/current/title-23/section-771.116#p-771.116(c)(6)"
+      },
+      {
+        "display_title": "(c)(7)",
+        "header": "23 CFR 771.116(c)(7)",
+        "source_exclusion_id": "fbe5b7c1-2dcb-5356-821f-e643fa558064",
+        "source_url": "https://www.ecfr.gov/current/title-23/section-771.116#p-771.116(c)(7)"
+      },
+      {
+        "display_title": "(c)(8)",
+        "header": "23 CFR 771.116(c)(8)",
+        "source_exclusion_id": "11c25c49-1c08-554b-9152-0338a2277346",
+        "source_url": "https://www.ecfr.gov/current/title-23/section-771.116#p-771.116(c)(8)"
+      },
+      {
+        "display_title": "(c)(9)",
+        "header": "23 CFR 771.116(c)(9)",
+        "source_exclusion_id": "432a29f6-b51f-534f-82d9-8352c8281f7e",
+        "source_url": "https://www.ecfr.gov/current/title-23/section-771.116#p-771.116(c)(9)"
+      },
+      {
+        "display_title": "(c)(10)",
+        "header": "23 CFR 771.116(c)(10)",
+        "source_exclusion_id": "4c580277-3377-5bd6-8eea-90cd1b869a59",
+        "source_url": "https://www.ecfr.gov/current/title-23/section-771.116#p-771.116(c)(10)"
+      },
+      {
+        "display_title": "(c)(11)",
+        "header": "23 CFR 771.116(c)(11)",
+        "source_exclusion_id": "a60cb108-1bf6-5d6c-aec6-1dbbd3831c41",
+        "source_url": "https://www.ecfr.gov/current/title-23/section-771.116#p-771.116(c)(11)"
+      },
+      {
+        "display_title": "(c)(12)",
+        "header": "23 CFR 771.116(c)(12)",
+        "source_exclusion_id": "f4448096-afb6-5bfa-9b8b-55a0fc5cc0aa",
+        "source_url": "https://www.ecfr.gov/current/title-23/section-771.116#p-771.116(c)(12)"
+      },
+      {
+        "display_title": "(c)(13)",
+        "header": "23 CFR 771.116(c)(13)",
+        "source_exclusion_id": "d93d1cef-89f6-508a-a970-ceb95a8a676a",
+        "source_url": "https://www.ecfr.gov/current/title-23/section-771.116#p-771.116(c)(13)"
+      },
+      {
+        "display_title": "(c)(14)",
+        "header": "23 CFR 771.116(c)(14)",
+        "source_exclusion_id": "54549cf4-564e-5b08-aa24-89aaf43097bc",
+        "source_url": "https://www.ecfr.gov/current/title-23/section-771.116#p-771.116(c)(14)"
+      },
+      {
+        "display_title": "(c)(15)",
+        "header": "23 CFR 771.116(c)(15)",
+        "source_exclusion_id": "8b4727d7-db33-59c7-9ac4-febf653b91c6",
+        "source_url": "https://www.ecfr.gov/current/title-23/section-771.116#p-771.116(c)(15)"
+      },
+      {
+        "display_title": "(c)(16)",
+        "header": "23 CFR 771.116(c)(16)",
+        "source_exclusion_id": "c82d86a1-11e1-54b8-b6bb-e5d060701d4d",
+        "source_url": "https://www.ecfr.gov/current/title-23/section-771.116#p-771.116(c)(16)"
+      },
+      {
+        "display_title": "(c)(17)",
+        "header": "23 CFR 771.116(c)(17)",
+        "source_exclusion_id": "1e8fd923-4f69-5e16-9d85-3fb09fb26ccf",
+        "source_url": "https://www.ecfr.gov/current/title-23/section-771.116#p-771.116(c)(17)"
+      },
+      {
+        "display_title": "(c)(18)",
+        "header": "23 CFR 771.116(c)(18)",
+        "source_exclusion_id": "f22badc7-b1e4-5efa-bf86-1f66ca4d929e",
+        "source_url": "https://www.ecfr.gov/current/title-23/section-771.116#p-771.116(c)(18)"
+      },
+      {
+        "display_title": "(c)(19)",
+        "header": "23 CFR 771.116(c)(19)",
+        "source_exclusion_id": "96211399-4628-5e9b-acac-c355495305c4",
+        "source_url": "https://www.ecfr.gov/current/title-23/section-771.116#p-771.116(c)(19)"
+      },
+      {
+        "display_title": "(c)(20)",
+        "header": "23 CFR 771.116(c)(20)",
+        "source_exclusion_id": "1933ff3b-822f-5cef-959d-4699166bba6f",
+        "source_url": "https://www.ecfr.gov/current/title-23/section-771.116#p-771.116(c)(20)"
+      },
+      {
+        "display_title": "(c)(21)",
+        "header": "23 CFR 771.116(c)(21)",
+        "source_exclusion_id": "0d6a719b-23c0-58f4-a0da-713d1e7201ca",
+        "source_url": "https://www.ecfr.gov/current/title-23/section-771.116#p-771.116(c)(21)"
+      },
+      {
+        "display_title": "(c)(22)",
+        "header": "23 CFR 771.116(c)(22)",
+        "source_exclusion_id": "88b5b7a4-ceda-5a84-bd6e-f90e413f8e75",
+        "source_url": "https://www.ecfr.gov/current/title-23/section-771.116#p-771.116(c)(22)"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": [
+      {
+        "circumstance_text": "Significant environmental impacts;",
+        "extraordinary_circumstance_id": "ec-dot-fra-1",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "89be4bc7-ee83-5d80-99c0-4a9870e22d36"
+      },
+      {
+        "circumstance_text": "Substantial controversy on environmental grounds;",
+        "extraordinary_circumstance_id": "ec-dot-fra-2",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "89be4bc7-ee83-5d80-99c0-4a9870e22d36"
+      },
+      {
+        "circumstance_text": "Significant impact on properties protected by Section 4(f) requirements or Section 106 of the National Historic Preservation Act; or",
+        "extraordinary_circumstance_id": "ec-dot-fra-3",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "89be4bc7-ee83-5d80-99c0-4a9870e22d36"
+      },
+      {
+        "circumstance_text": "Inconsistencies with any Federal, State, or local law, requirement or administrative determination relating to the environmental aspects of the action.",
+        "extraordinary_circumstance_id": "ec-dot-fra-4",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "89be4bc7-ee83-5d80-99c0-4a9870e22d36"
+      },
+      {
+        "circumstance_text": "Significant environmental impacts;",
+        "extraordinary_circumstance_id": "ec-dot-fra-1",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "8d98a03b-7a00-5136-8da7-3858d6ca6391"
+      },
+      {
+        "circumstance_text": "Substantial controversy on environmental grounds;",
+        "extraordinary_circumstance_id": "ec-dot-fra-2",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "8d98a03b-7a00-5136-8da7-3858d6ca6391"
+      },
+      {
+        "circumstance_text": "Significant impact on properties protected by Section 4(f) requirements or Section 106 of the National Historic Preservation Act; or",
+        "extraordinary_circumstance_id": "ec-dot-fra-3",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "8d98a03b-7a00-5136-8da7-3858d6ca6391"
+      },
+      {
+        "circumstance_text": "Inconsistencies with any Federal, State, or local law, requirement or administrative determination relating to the environmental aspects of the action.",
+        "extraordinary_circumstance_id": "ec-dot-fra-4",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "8d98a03b-7a00-5136-8da7-3858d6ca6391"
+      },
+      {
+        "circumstance_text": "Significant environmental impacts;",
+        "extraordinary_circumstance_id": "ec-dot-fra-1",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "7e2b74de-e298-5a9b-b3db-4befd08ffb81"
+      },
+      {
+        "circumstance_text": "Substantial controversy on environmental grounds;",
+        "extraordinary_circumstance_id": "ec-dot-fra-2",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "7e2b74de-e298-5a9b-b3db-4befd08ffb81"
+      },
+      {
+        "circumstance_text": "Significant impact on properties protected by Section 4(f) requirements or Section 106 of the National Historic Preservation Act; or",
+        "extraordinary_circumstance_id": "ec-dot-fra-3",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "7e2b74de-e298-5a9b-b3db-4befd08ffb81"
+      },
+      {
+        "circumstance_text": "Inconsistencies with any Federal, State, or local law, requirement or administrative determination relating to the environmental aspects of the action.",
+        "extraordinary_circumstance_id": "ec-dot-fra-4",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "7e2b74de-e298-5a9b-b3db-4befd08ffb81"
+      },
+      {
+        "circumstance_text": "Significant environmental impacts;",
+        "extraordinary_circumstance_id": "ec-dot-fra-1",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "99d33e57-9c5d-594c-ae24-ed586e512b8f"
+      },
+      {
+        "circumstance_text": "Substantial controversy on environmental grounds;",
+        "extraordinary_circumstance_id": "ec-dot-fra-2",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "99d33e57-9c5d-594c-ae24-ed586e512b8f"
+      },
+      {
+        "circumstance_text": "Significant impact on properties protected by Section 4(f) requirements or Section 106 of the National Historic Preservation Act; or",
+        "extraordinary_circumstance_id": "ec-dot-fra-3",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "99d33e57-9c5d-594c-ae24-ed586e512b8f"
+      },
+      {
+        "circumstance_text": "Inconsistencies with any Federal, State, or local law, requirement or administrative determination relating to the environmental aspects of the action.",
+        "extraordinary_circumstance_id": "ec-dot-fra-4",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "99d33e57-9c5d-594c-ae24-ed586e512b8f"
+      },
+      {
+        "circumstance_text": "Significant environmental impacts;",
+        "extraordinary_circumstance_id": "ec-dot-fra-1",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "b8ed1dac-cdf3-54bb-ac2e-49d6a6885621"
+      },
+      {
+        "circumstance_text": "Substantial controversy on environmental grounds;",
+        "extraordinary_circumstance_id": "ec-dot-fra-2",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "b8ed1dac-cdf3-54bb-ac2e-49d6a6885621"
+      },
+      {
+        "circumstance_text": "Significant impact on properties protected by Section 4(f) requirements or Section 106 of the National Historic Preservation Act; or",
+        "extraordinary_circumstance_id": "ec-dot-fra-3",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "b8ed1dac-cdf3-54bb-ac2e-49d6a6885621"
+      },
+      {
+        "circumstance_text": "Inconsistencies with any Federal, State, or local law, requirement or administrative determination relating to the environmental aspects of the action.",
+        "extraordinary_circumstance_id": "ec-dot-fra-4",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "b8ed1dac-cdf3-54bb-ac2e-49d6a6885621"
+      },
+      {
+        "circumstance_text": "Significant environmental impacts;",
+        "extraordinary_circumstance_id": "ec-dot-fra-1",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "515a4e9c-590a-5a8b-8412-876705da208c"
+      },
+      {
+        "circumstance_text": "Substantial controversy on environmental grounds;",
+        "extraordinary_circumstance_id": "ec-dot-fra-2",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "515a4e9c-590a-5a8b-8412-876705da208c"
+      },
+      {
+        "circumstance_text": "Significant impact on properties protected by Section 4(f) requirements or Section 106 of the National Historic Preservation Act; or",
+        "extraordinary_circumstance_id": "ec-dot-fra-3",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "515a4e9c-590a-5a8b-8412-876705da208c"
+      },
+      {
+        "circumstance_text": "Inconsistencies with any Federal, State, or local law, requirement or administrative determination relating to the environmental aspects of the action.",
+        "extraordinary_circumstance_id": "ec-dot-fra-4",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "515a4e9c-590a-5a8b-8412-876705da208c"
+      },
+      {
+        "circumstance_text": "Significant environmental impacts;",
+        "extraordinary_circumstance_id": "ec-dot-fra-1",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "fbe5b7c1-2dcb-5356-821f-e643fa558064"
+      },
+      {
+        "circumstance_text": "Substantial controversy on environmental grounds;",
+        "extraordinary_circumstance_id": "ec-dot-fra-2",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "fbe5b7c1-2dcb-5356-821f-e643fa558064"
+      },
+      {
+        "circumstance_text": "Significant impact on properties protected by Section 4(f) requirements or Section 106 of the National Historic Preservation Act; or",
+        "extraordinary_circumstance_id": "ec-dot-fra-3",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "fbe5b7c1-2dcb-5356-821f-e643fa558064"
+      },
+      {
+        "circumstance_text": "Inconsistencies with any Federal, State, or local law, requirement or administrative determination relating to the environmental aspects of the action.",
+        "extraordinary_circumstance_id": "ec-dot-fra-4",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "fbe5b7c1-2dcb-5356-821f-e643fa558064"
+      },
+      {
+        "circumstance_text": "Significant environmental impacts;",
+        "extraordinary_circumstance_id": "ec-dot-fra-1",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "11c25c49-1c08-554b-9152-0338a2277346"
+      },
+      {
+        "circumstance_text": "Substantial controversy on environmental grounds;",
+        "extraordinary_circumstance_id": "ec-dot-fra-2",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "11c25c49-1c08-554b-9152-0338a2277346"
+      },
+      {
+        "circumstance_text": "Significant impact on properties protected by Section 4(f) requirements or Section 106 of the National Historic Preservation Act; or",
+        "extraordinary_circumstance_id": "ec-dot-fra-3",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "11c25c49-1c08-554b-9152-0338a2277346"
+      },
+      {
+        "circumstance_text": "Inconsistencies with any Federal, State, or local law, requirement or administrative determination relating to the environmental aspects of the action.",
+        "extraordinary_circumstance_id": "ec-dot-fra-4",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "11c25c49-1c08-554b-9152-0338a2277346"
+      },
+      {
+        "circumstance_text": "Significant environmental impacts;",
+        "extraordinary_circumstance_id": "ec-dot-fra-1",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "432a29f6-b51f-534f-82d9-8352c8281f7e"
+      },
+      {
+        "circumstance_text": "Substantial controversy on environmental grounds;",
+        "extraordinary_circumstance_id": "ec-dot-fra-2",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "432a29f6-b51f-534f-82d9-8352c8281f7e"
+      },
+      {
+        "circumstance_text": "Significant impact on properties protected by Section 4(f) requirements or Section 106 of the National Historic Preservation Act; or",
+        "extraordinary_circumstance_id": "ec-dot-fra-3",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "432a29f6-b51f-534f-82d9-8352c8281f7e"
+      },
+      {
+        "circumstance_text": "Inconsistencies with any Federal, State, or local law, requirement or administrative determination relating to the environmental aspects of the action.",
+        "extraordinary_circumstance_id": "ec-dot-fra-4",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "432a29f6-b51f-534f-82d9-8352c8281f7e"
+      },
+      {
+        "circumstance_text": "Significant environmental impacts;",
+        "extraordinary_circumstance_id": "ec-dot-fra-1",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "4c580277-3377-5bd6-8eea-90cd1b869a59"
+      },
+      {
+        "circumstance_text": "Substantial controversy on environmental grounds;",
+        "extraordinary_circumstance_id": "ec-dot-fra-2",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "4c580277-3377-5bd6-8eea-90cd1b869a59"
+      },
+      {
+        "circumstance_text": "Significant impact on properties protected by Section 4(f) requirements or Section 106 of the National Historic Preservation Act; or",
+        "extraordinary_circumstance_id": "ec-dot-fra-3",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "4c580277-3377-5bd6-8eea-90cd1b869a59"
+      },
+      {
+        "circumstance_text": "Inconsistencies with any Federal, State, or local law, requirement or administrative determination relating to the environmental aspects of the action.",
+        "extraordinary_circumstance_id": "ec-dot-fra-4",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "4c580277-3377-5bd6-8eea-90cd1b869a59"
+      },
+      {
+        "circumstance_text": "Significant environmental impacts;",
+        "extraordinary_circumstance_id": "ec-dot-fra-1",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "a60cb108-1bf6-5d6c-aec6-1dbbd3831c41"
+      },
+      {
+        "circumstance_text": "Substantial controversy on environmental grounds;",
+        "extraordinary_circumstance_id": "ec-dot-fra-2",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "a60cb108-1bf6-5d6c-aec6-1dbbd3831c41"
+      },
+      {
+        "circumstance_text": "Significant impact on properties protected by Section 4(f) requirements or Section 106 of the National Historic Preservation Act; or",
+        "extraordinary_circumstance_id": "ec-dot-fra-3",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "a60cb108-1bf6-5d6c-aec6-1dbbd3831c41"
+      },
+      {
+        "circumstance_text": "Inconsistencies with any Federal, State, or local law, requirement or administrative determination relating to the environmental aspects of the action.",
+        "extraordinary_circumstance_id": "ec-dot-fra-4",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "a60cb108-1bf6-5d6c-aec6-1dbbd3831c41"
+      },
+      {
+        "circumstance_text": "Significant environmental impacts;",
+        "extraordinary_circumstance_id": "ec-dot-fra-1",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "f4448096-afb6-5bfa-9b8b-55a0fc5cc0aa"
+      },
+      {
+        "circumstance_text": "Substantial controversy on environmental grounds;",
+        "extraordinary_circumstance_id": "ec-dot-fra-2",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "f4448096-afb6-5bfa-9b8b-55a0fc5cc0aa"
+      },
+      {
+        "circumstance_text": "Significant impact on properties protected by Section 4(f) requirements or Section 106 of the National Historic Preservation Act; or",
+        "extraordinary_circumstance_id": "ec-dot-fra-3",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "f4448096-afb6-5bfa-9b8b-55a0fc5cc0aa"
+      },
+      {
+        "circumstance_text": "Inconsistencies with any Federal, State, or local law, requirement or administrative determination relating to the environmental aspects of the action.",
+        "extraordinary_circumstance_id": "ec-dot-fra-4",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "f4448096-afb6-5bfa-9b8b-55a0fc5cc0aa"
+      },
+      {
+        "circumstance_text": "Significant environmental impacts;",
+        "extraordinary_circumstance_id": "ec-dot-fra-1",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "d93d1cef-89f6-508a-a970-ceb95a8a676a"
+      },
+      {
+        "circumstance_text": "Substantial controversy on environmental grounds;",
+        "extraordinary_circumstance_id": "ec-dot-fra-2",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "d93d1cef-89f6-508a-a970-ceb95a8a676a"
+      },
+      {
+        "circumstance_text": "Significant impact on properties protected by Section 4(f) requirements or Section 106 of the National Historic Preservation Act; or",
+        "extraordinary_circumstance_id": "ec-dot-fra-3",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "d93d1cef-89f6-508a-a970-ceb95a8a676a"
+      },
+      {
+        "circumstance_text": "Inconsistencies with any Federal, State, or local law, requirement or administrative determination relating to the environmental aspects of the action.",
+        "extraordinary_circumstance_id": "ec-dot-fra-4",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "d93d1cef-89f6-508a-a970-ceb95a8a676a"
+      },
+      {
+        "circumstance_text": "Significant environmental impacts;",
+        "extraordinary_circumstance_id": "ec-dot-fra-1",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "54549cf4-564e-5b08-aa24-89aaf43097bc"
+      },
+      {
+        "circumstance_text": "Substantial controversy on environmental grounds;",
+        "extraordinary_circumstance_id": "ec-dot-fra-2",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "54549cf4-564e-5b08-aa24-89aaf43097bc"
+      },
+      {
+        "circumstance_text": "Significant impact on properties protected by Section 4(f) requirements or Section 106 of the National Historic Preservation Act; or",
+        "extraordinary_circumstance_id": "ec-dot-fra-3",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "54549cf4-564e-5b08-aa24-89aaf43097bc"
+      },
+      {
+        "circumstance_text": "Inconsistencies with any Federal, State, or local law, requirement or administrative determination relating to the environmental aspects of the action.",
+        "extraordinary_circumstance_id": "ec-dot-fra-4",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "54549cf4-564e-5b08-aa24-89aaf43097bc"
+      },
+      {
+        "circumstance_text": "Significant environmental impacts;",
+        "extraordinary_circumstance_id": "ec-dot-fra-1",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "8b4727d7-db33-59c7-9ac4-febf653b91c6"
+      },
+      {
+        "circumstance_text": "Substantial controversy on environmental grounds;",
+        "extraordinary_circumstance_id": "ec-dot-fra-2",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "8b4727d7-db33-59c7-9ac4-febf653b91c6"
+      },
+      {
+        "circumstance_text": "Significant impact on properties protected by Section 4(f) requirements or Section 106 of the National Historic Preservation Act; or",
+        "extraordinary_circumstance_id": "ec-dot-fra-3",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "8b4727d7-db33-59c7-9ac4-febf653b91c6"
+      },
+      {
+        "circumstance_text": "Inconsistencies with any Federal, State, or local law, requirement or administrative determination relating to the environmental aspects of the action.",
+        "extraordinary_circumstance_id": "ec-dot-fra-4",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "8b4727d7-db33-59c7-9ac4-febf653b91c6"
+      },
+      {
+        "circumstance_text": "Significant environmental impacts;",
+        "extraordinary_circumstance_id": "ec-dot-fra-1",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "c82d86a1-11e1-54b8-b6bb-e5d060701d4d"
+      },
+      {
+        "circumstance_text": "Substantial controversy on environmental grounds;",
+        "extraordinary_circumstance_id": "ec-dot-fra-2",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "c82d86a1-11e1-54b8-b6bb-e5d060701d4d"
+      },
+      {
+        "circumstance_text": "Significant impact on properties protected by Section 4(f) requirements or Section 106 of the National Historic Preservation Act; or",
+        "extraordinary_circumstance_id": "ec-dot-fra-3",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "c82d86a1-11e1-54b8-b6bb-e5d060701d4d"
+      },
+      {
+        "circumstance_text": "Inconsistencies with any Federal, State, or local law, requirement or administrative determination relating to the environmental aspects of the action.",
+        "extraordinary_circumstance_id": "ec-dot-fra-4",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "c82d86a1-11e1-54b8-b6bb-e5d060701d4d"
+      },
+      {
+        "circumstance_text": "Significant environmental impacts;",
+        "extraordinary_circumstance_id": "ec-dot-fra-1",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "1e8fd923-4f69-5e16-9d85-3fb09fb26ccf"
+      },
+      {
+        "circumstance_text": "Substantial controversy on environmental grounds;",
+        "extraordinary_circumstance_id": "ec-dot-fra-2",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "1e8fd923-4f69-5e16-9d85-3fb09fb26ccf"
+      },
+      {
+        "circumstance_text": "Significant impact on properties protected by Section 4(f) requirements or Section 106 of the National Historic Preservation Act; or",
+        "extraordinary_circumstance_id": "ec-dot-fra-3",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "1e8fd923-4f69-5e16-9d85-3fb09fb26ccf"
+      },
+      {
+        "circumstance_text": "Inconsistencies with any Federal, State, or local law, requirement or administrative determination relating to the environmental aspects of the action.",
+        "extraordinary_circumstance_id": "ec-dot-fra-4",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "1e8fd923-4f69-5e16-9d85-3fb09fb26ccf"
+      },
+      {
+        "circumstance_text": "Significant environmental impacts;",
+        "extraordinary_circumstance_id": "ec-dot-fra-1",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "f22badc7-b1e4-5efa-bf86-1f66ca4d929e"
+      },
+      {
+        "circumstance_text": "Substantial controversy on environmental grounds;",
+        "extraordinary_circumstance_id": "ec-dot-fra-2",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "f22badc7-b1e4-5efa-bf86-1f66ca4d929e"
+      },
+      {
+        "circumstance_text": "Significant impact on properties protected by Section 4(f) requirements or Section 106 of the National Historic Preservation Act; or",
+        "extraordinary_circumstance_id": "ec-dot-fra-3",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "f22badc7-b1e4-5efa-bf86-1f66ca4d929e"
+      },
+      {
+        "circumstance_text": "Inconsistencies with any Federal, State, or local law, requirement or administrative determination relating to the environmental aspects of the action.",
+        "extraordinary_circumstance_id": "ec-dot-fra-4",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "f22badc7-b1e4-5efa-bf86-1f66ca4d929e"
+      },
+      {
+        "circumstance_text": "Significant environmental impacts;",
+        "extraordinary_circumstance_id": "ec-dot-fra-1",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "96211399-4628-5e9b-acac-c355495305c4"
+      },
+      {
+        "circumstance_text": "Substantial controversy on environmental grounds;",
+        "extraordinary_circumstance_id": "ec-dot-fra-2",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "96211399-4628-5e9b-acac-c355495305c4"
+      },
+      {
+        "circumstance_text": "Significant impact on properties protected by Section 4(f) requirements or Section 106 of the National Historic Preservation Act; or",
+        "extraordinary_circumstance_id": "ec-dot-fra-3",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "96211399-4628-5e9b-acac-c355495305c4"
+      },
+      {
+        "circumstance_text": "Inconsistencies with any Federal, State, or local law, requirement or administrative determination relating to the environmental aspects of the action.",
+        "extraordinary_circumstance_id": "ec-dot-fra-4",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "96211399-4628-5e9b-acac-c355495305c4"
+      },
+      {
+        "circumstance_text": "Significant environmental impacts;",
+        "extraordinary_circumstance_id": "ec-dot-fra-1",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "1933ff3b-822f-5cef-959d-4699166bba6f"
+      },
+      {
+        "circumstance_text": "Substantial controversy on environmental grounds;",
+        "extraordinary_circumstance_id": "ec-dot-fra-2",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "1933ff3b-822f-5cef-959d-4699166bba6f"
+      },
+      {
+        "circumstance_text": "Significant impact on properties protected by Section 4(f) requirements or Section 106 of the National Historic Preservation Act; or",
+        "extraordinary_circumstance_id": "ec-dot-fra-3",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "1933ff3b-822f-5cef-959d-4699166bba6f"
+      },
+      {
+        "circumstance_text": "Inconsistencies with any Federal, State, or local law, requirement or administrative determination relating to the environmental aspects of the action.",
+        "extraordinary_circumstance_id": "ec-dot-fra-4",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "1933ff3b-822f-5cef-959d-4699166bba6f"
+      },
+      {
+        "circumstance_text": "Significant environmental impacts;",
+        "extraordinary_circumstance_id": "ec-dot-fra-1",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "0d6a719b-23c0-58f4-a0da-713d1e7201ca"
+      },
+      {
+        "circumstance_text": "Substantial controversy on environmental grounds;",
+        "extraordinary_circumstance_id": "ec-dot-fra-2",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "0d6a719b-23c0-58f4-a0da-713d1e7201ca"
+      },
+      {
+        "circumstance_text": "Significant impact on properties protected by Section 4(f) requirements or Section 106 of the National Historic Preservation Act; or",
+        "extraordinary_circumstance_id": "ec-dot-fra-3",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "0d6a719b-23c0-58f4-a0da-713d1e7201ca"
+      },
+      {
+        "circumstance_text": "Inconsistencies with any Federal, State, or local law, requirement or administrative determination relating to the environmental aspects of the action.",
+        "extraordinary_circumstance_id": "ec-dot-fra-4",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "0d6a719b-23c0-58f4-a0da-713d1e7201ca"
+      },
+      {
+        "circumstance_text": "Significant environmental impacts;",
+        "extraordinary_circumstance_id": "ec-dot-fra-1",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "88b5b7a4-ceda-5a84-bd6e-f90e413f8e75"
+      },
+      {
+        "circumstance_text": "Substantial controversy on environmental grounds;",
+        "extraordinary_circumstance_id": "ec-dot-fra-2",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "88b5b7a4-ceda-5a84-bd6e-f90e413f8e75"
+      },
+      {
+        "circumstance_text": "Significant impact on properties protected by Section 4(f) requirements or Section 106 of the National Historic Preservation Act; or",
+        "extraordinary_circumstance_id": "ec-dot-fra-3",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "88b5b7a4-ceda-5a84-bd6e-f90e413f8e75"
+      },
+      {
+        "circumstance_text": "Inconsistencies with any Federal, State, or local law, requirement or administrative determination relating to the environmental aspects of the action.",
+        "extraordinary_circumstance_id": "ec-dot-fra-4",
+        "references": [
+          {
+            "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+            "document_date": "2026-09-01",
+            "locator": "23 CFR 771.116(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+          }
+        ],
+        "source_exclusion_id": "88b5b7a4-ceda-5a84-bd6e-f90e413f8e75"
+      }
+    ]
+  },
+  "published": {
+    "current_as_of": "2026-12-01",
+    "last_updated": "2025-07-03",
+    "version": "as of 2025-07-03"
+  },
+  "references": [
+    {
+      "citation": "23 CFR part 771, Environmental Impact and Related Procedures (eCFR, current through November 27, 2026; last amended 91 FR 56029, Sept. 1, 2026)",
+      "document_date": "2026-09-01",
+      "role": "basis",
+      "source_kind": "regulation",
+      "url": "https://www.ecfr.gov/current/title-23/chapter-I/subchapter-H/part-771"
+    }
+  ],
+  "schema_version": "1.2"
+}

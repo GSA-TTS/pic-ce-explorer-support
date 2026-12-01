@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Content Review · Environmental Review Exchange</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23087c69'/%3E%3Ctext x='7' y='29' font-size='30' fill='white'%3E↔%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script src="content-fields.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="app-header">
+    <a class="wordmark" href="./" aria-label="Review home"><span class="brand-mark" aria-hidden="true">↔</span><span>ENVIRONMENTAL REVIEW EXCHANGE<small><span class="agency-abbreviation"></span> content review workspace</small></span></a>
+    <div class="header-tools"><span id="workspace-badge" class="local-badge">LOCAL DRAFT</span><label class="reviewer-label" for="reviewer">Reviewing as</label><input id="reviewer" placeholder="Your name" autocomplete="name" maxlength="120"><button id="sign-out" class="sign-out" hidden>Sign out</button></div>
+  </header>
+  <section class="workspace-bar">
+    <div><span class="eyebrow"><span id="agency-heading"></span> · CONTENT REVIEW</span><h1>Does this text look right?</h1><p>Review the wording below. Add a comment or suggest a correction. Nothing publishes from this workspace.</p></div>
+    <div class="export-actions"><a href="api/export/review" class="button primary">Export feedback</a><details class="export-more"><summary>More options</summary><a href="api/export/source" class="button secondary">Export draft JSON ↓</a></details></div>
+  </section>
+  <div id="message" role="status" aria-live="polite"></div>
+  <main class="workspace">
+    <aside class="catalog" aria-label="Categorical exclusion navigation">
+      <div class="catalog-tools"><div class="catalog-heading"><h2>Categorical exclusions</h2><span id="record-count" class="count">—</span></div><label for="ce-search" class="sr-only">Find a CE</label><input id="ce-search" type="search" placeholder="Find a title or citation…"><label for="ce-filter" class="sr-only">Filter CEs</label><select id="ce-filter"><option value="all">All records</option><option value="active" selected>Active only</option><option value="deprecated">Deprecated only</option><option value="comments">With open comments</option><option value="changed">With proposed edits</option><option value="unreviewed">Not yet marked reviewed</option></select><div id="progress" class="progress-text"></div></div>
+      <div id="ce-list" class="ce-list"></div>
+      <div class="catalog-footer"><span class="dot shared-dot"></span> Amber records share the selected field.</div>
+    </aside>
+    <section class="review-main" aria-label="Selected CE">
+      <div class="selected-header"><div><span id="ce-citation" class="eyebrow">LOADING DATASET</span><h2 id="ce-title">Opening the review workspace…</h2></div><button id="mark-reviewed" class="button secondary" disabled>Mark reviewed</button></div>
+      <div class="view-tabs" role="tablist" aria-label="Review view"><button role="tab" id="preview-tab" aria-selected="true" data-view="preview">CE Explorer view</button><button role="tab" id="content-tab" aria-selected="false" data-view="content">Missing or hidden text</button><button role="tab" id="activity-tab" aria-selected="false" data-view="activity">Feedback <span id="activity-total"></span></button><button role="tab" id="fields-tab" aria-selected="false" data-view="fields">Technical details</button></div>
+      <div id="deprecated-note" class="deprecated-note" hidden>This record is deprecated. It is available for reference, but is not published in the active public explorer.</div>
+      <section id="content-panel" role="tabpanel" aria-labelledby="content-tab" hidden><div class="panel-intro"><h3>Add missing text or review hidden wording</h3><p>These are review controls, not extra sections on the public page. Add a requirement or circumstance below, or fill an absent heading. Existing wording that the template hides (such as a fallback header) is also available here. Saved additions appear in the CE Explorer view wherever the real template displays them.</p></div><div id="addition-fields"></div><div id="content-fields"></div></section>
+      <section id="preview-panel" role="tabpanel" aria-labelledby="preview-tab">
+        <div class="preview-note"><div><strong>The CE Explorer detail page, with optional review controls.</strong><span id="template-note"></span></div></div>
+        <div class="review-toolbar"><label><input type="checkbox" id="review-controls"> Show edit &amp; comment controls</label><button id="add-text" class="button secondary" type="button">Add missing text or another requirement</button><span class="help">Static site labels, authority notices and PIC classification are read-only.</span></div>
+        <div id="highlight-status" class="highlight-status" hidden></div>
+        <button id="jump-highlight" class="button secondary jump-highlight" hidden>Jump to highlighted text ↓</button>
+        <iframe id="site-preview" title="Production CE detail preview" sandbox="allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe>
+      </section>
+      <section id="fields-panel" role="tabpanel" aria-labelledby="fields-tab" hidden><div class="panel-intro"><h3>Technical details · optional</h3><p>No need to review these to check the wording. All supplied fields remain available here, including identifiers, source links, dates and dataset metadata. <span id="field-total"></span> fields for this CE.</p></div><div class="field-filters"><label class="sr-only" for="field-search">Find a data field</label><input id="field-search" type="search" placeholder="Find text or a field…"><label class="sr-only" for="field-section">Field section</label><select id="field-section"><option value="">All sections</option><option>CE content</option><option>Titles & context</option><option>Conditions & procedures</option><option>Extraordinary circumstances</option><option>Adoption</option><option>Dataset metadata</option></select></div><div id="field-list" hidden></div><div id="all-fields"></div></section>
+      <section id="activity-panel" role="tabpanel" aria-labelledby="activity-tab" hidden><div class="panel-intro"><h3>Feedback & proposed changes</h3><p>Comments and editing history are saved in this workspace. “Reviewed” is a workspace marker, not agency or legal approval.</p><button id="undo" class="button secondary">Undo latest edit</button></div><div id="activity-list"></div></section>
+    </section>
+    <aside class="inspector" aria-label="Comment or suggest an edit" hidden>
+      <div class="inspector-heading"><span class="eyebrow">YOUR FEEDBACK</span><h2>Comment or suggest an edit</h2><p>Your changes are saved as proposals, not published content.</p></div>
+      <section id="field-editor" class="field-editor" hidden>
+        <div class="editor-title"><div><span id="field-group" class="eyebrow"></span><h3 id="field-name"></h3></div><button id="close-editor" class="icon-button" aria-label="Close field editor">×</button></div>
+        <div class="editor-modes" aria-label="Feedback action"><button id="comment-mode" class="button secondary" type="button" aria-pressed="true">Comment</button><button id="edit-mode" class="button secondary" type="button" aria-pressed="false">Suggest an edit</button></div>
+        <label id="addition-scope-label" class="addition-scope" hidden>Apply new text to<select id="addition-scope"><option value="ce">Only this exclusion</option><option value="active">All active exclusions</option></select><span class="help">This adds a new shared definition; it does not replace existing requirements.</span></label>
+        <details class="technical-path"><summary>Technical field location</summary><code id="field-path" class="field-path"></code></details>
+        <div id="shared-warning" class="shared-warning" hidden><strong id="shared-heading"></strong><p id="shared-explanation"></p><details><summary id="affected-count"></summary><div id="affected-list" class="affected-list"></div></details></div>
+        <form id="edit-form"><label id="value-label" for="edit-value">Proposed field value</label><textarea id="edit-value" rows="6" spellcheck="true"></textarea><p id="type-help" class="help"></p><label id="confirm-label" class="checkbox-label" hidden><input type="checkbox" id="confirm-shared"><span id="confirm-text">I understand the impact.</span></label><div class="editor-actions"><button id="save-edit" class="button primary" type="submit">Save proposed edit</button><button id="view-original" class="button secondary" type="button">Original</button></div><pre id="original-value" class="original-value" hidden></pre><div id="field-errors" class="field-errors" role="alert"></div></form>
+        <div class="comment-area"><h4>Field comments <span id="comment-count"></span></h4><div id="comment-thread"></div><form id="comment-form"><label class="sr-only" for="comment-text">Comment on this field</label><textarea id="comment-text" rows="3" placeholder="What should the agency confirm or correct?" required maxlength="12000"></textarea><button class="button secondary" type="submit">Add comment</button></form></div>
+      </section>
+    </aside>
+  </main>
+  <footer class="app-footer"><span id="save-status">Opening draft…</span><span id="workspace-boundary">Source JSON stays untouched · Local prototype</span></footer>
+</body>
+</html>

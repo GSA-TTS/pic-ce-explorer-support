@@ -1,0 +1,2771 @@
+{
+  "adopted_categorical_exclusions": [],
+  "agency": {
+    "abbreviation": "NCPC",
+    "legal_reference": {
+      "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+      "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+    },
+    "name": "National Capital Planning Commission"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "National Capital Planning Commission categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "Approval of the installation or restoration of onsite primary or secondary electrical distribution systems including minor solar panel arrays.",
+        "citation": "1 CFR 601.12(a)(1)",
+        "identity": {
+          "legacy_ids": [
+            "NCPC-1--1-1"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "§ 601.12(a)(1)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "9e3a77ec-d612-5172-9c53-944710a1bb5a",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Approval of the installation or restoration of minor site elements, such as but not limited to identification signs, sidewalks, patios, fences, curbs, retaining walls, landscaping, and trail or stream improvements. Additional features include water distribution lines and sewer lines which involve work that is essentially replacement in kind.",
+        "citation": "1 CFR 601.12(a)(2)",
+        "identity": {
+          "legacy_ids": [
+            "NCPC-1--1-2"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "§ 601.12(a)(2)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "3bc1dae5-6346-57c9-9c63-104c7461da3d",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Approval of the installation or restoration of minor building elements, such as, but not limited to windows, doors, roofs, building signs, and rooftop equipment and green roofs.",
+        "citation": "1 CFR 601.12(a)(3)",
+        "identity": {
+          "legacy_ids": [
+            "NCPC-1--1-3"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "§ 601.12(a)(3)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "57e1993e-ca01-5f47-87d5-a680578ef599",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Adoption of a Federal Element of the Comprehensive Plan or amendment thereto or broad based policy or feasibility plans prepared and adopted by the Commission in response to the Comprehensive Plan.",
+        "citation": "1 CFR 601.12(a)(4)",
+        "identity": {
+          "legacy_ids": [
+            "NCPC-1--1-4"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "§ 601.12(a)(4)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "f4b675fc-9ea1-54c1-9998-2f0e7830bcea",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Approval of the installation of communication antennae on Federal buildings and co-location of communication antennae on Federal property consistent with GSA Bulletin FMR D-242, Placement of Commercial Antennas on Federal Property.",
+        "citation": "1 CFR 601.12(a)(5)",
+        "identity": {
+          "legacy_ids": [
+            "NCPC-1--1-5"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "§ 601.12(a)(5)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "98d7e549-4398-54a0-88a5-8af87ca3c038",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Approval of Federal and District government agency proposals for new construction, building expansion, or improvements to existing facilities, when all of the following apply:\n(i) The new structure and proposed use are in compliance with local planning and zoning and any applicable District of Columbia, state, or Federal requirements.\n(ii) The site and the scale of construction are consistent with those of existing adjacent or nearby buildings.\n(iii) The proposed use will not substantially increase the number of motor vehicles in the vicinity of the facility.\n(iv) There is little to no evidence of unresolved resource conflicts or community controversy related to environmental concerns or other environmental issues.",
+        "citation": "1 CFR 601.12(a)(6)",
+        "identity": {
+          "legacy_ids": [
+            "NCPC-1--1-6"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "§ 601.12(a)(6)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "df1d13d3-bbf4-5a98-a4c2-4ffa87be26ca",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Approval of transfers of jurisdiction pursuant to 40 U.S.C. 8124 that are not anticipated to result in changes in land-use and that have no potential for environmental impact.",
+        "citation": "1 CFR 601.12(a)(7)",
+        "identity": {
+          "legacy_ids": [
+            "NCPC-1--1-7"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "§ 601.12(a)(7)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "5f027209-a6c9-5d68-846f-00f7f0a32757",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Approval of a minor modification to a General Development Plan applicable to lands acquired pursuant to the Capper-Cramton Act, 46 Stat. 482 (1930), as amended, when non-significant environmental impacts are anticipated.",
+        "citation": "1 CFR 601.12(a)(8)",
+        "identity": {
+          "legacy_ids": [
+            "NCPC-1--1-8"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "§ 601.12(a)(8)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "068e300d-7809-5771-9e43-5c3977be271a",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Reorganization of NCPC.",
+        "citation": "1 CFR 601.12(a)(9)",
+        "identity": {
+          "legacy_ids": [
+            "NCPC-1--1-9"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "§ 601.12(a)(9)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "a48d27b2-b060-566c-86bd-6e8c6e38333c",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Personnel actions, including, but not limited to, investigations; performance reviews; award of personal service contracts, promotions and awards; reductions in force, reassignments and relocations; and employee supervision and training.",
+        "citation": "1 CFR 601.12(a)(10)",
+        "identity": {
+          "legacy_ids": [
+            "NCPC-1--1-10"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "§ 601.12(a)(10)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "6a7f90c1-dd7e-5a0e-893b-fae0b1cbd756",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Legal activities including, but not limited to, legal advice and opinions; litigation or other methods of dispute resolution; and procurement of outside legal services.",
+        "citation": "1 CFR 601.12(a)(11)",
+        "identity": {
+          "legacy_ids": [
+            "NCPC-1--1-11"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "§ 601.12(a)(11)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "142203d9-b999-5b0d-9532-e9347ae399ed",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Procurement of goods and services, transactions, and other types of activities related to the routine and continuing administration, management, maintenance and operations of the Commission or its facilities.",
+        "citation": "1 CFR 601.12(a)(12)",
+        "identity": {
+          "legacy_ids": [
+            "NCPC-1--1-12"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "§ 601.12(a)(12)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "4b0e7e14-09f8-5507-a7ee-2d2c7947ba1c",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Adoption and issuance of rules, directives, official policies, guidelines, and publications or recommendations of an educational, financial, informational, legal, technical or procedural nature.",
+        "citation": "1 CFR 601.12(a)(13)",
+        "identity": {
+          "legacy_ids": [
+            "NCPC-1--1-13"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "§ 601.12(a)(13)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "3fcde4bd-3861-5295-b6e2-b3f8f9a97770",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [
+      {
+        "condition_id": "ncpc-condition-2226213bb583",
+        "condition_text": "The Executive Director shall include in his/her EDR, or the documentation of a delegated action, his/her decision to apply a Categorical Exclusion and the rationale for this decision.",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.12(b)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "9e3a77ec-d612-5172-9c53-944710a1bb5a"
+      },
+      {
+        "condition_id": "ncpc-condition-2226213bb583",
+        "condition_text": "The Executive Director shall include in his/her EDR, or the documentation of a delegated action, his/her decision to apply a Categorical Exclusion and the rationale for this decision.",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.12(b)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "3bc1dae5-6346-57c9-9c63-104c7461da3d"
+      },
+      {
+        "condition_id": "ncpc-condition-2226213bb583",
+        "condition_text": "The Executive Director shall include in his/her EDR, or the documentation of a delegated action, his/her decision to apply a Categorical Exclusion and the rationale for this decision.",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.12(b)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "57e1993e-ca01-5f47-87d5-a680578ef599"
+      },
+      {
+        "condition_id": "ncpc-condition-2226213bb583",
+        "condition_text": "The Executive Director shall include in his/her EDR, or the documentation of a delegated action, his/her decision to apply a Categorical Exclusion and the rationale for this decision.",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.12(b)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "f4b675fc-9ea1-54c1-9998-2f0e7830bcea"
+      },
+      {
+        "condition_id": "ncpc-condition-2226213bb583",
+        "condition_text": "The Executive Director shall include in his/her EDR, or the documentation of a delegated action, his/her decision to apply a Categorical Exclusion and the rationale for this decision.",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.12(b)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "98d7e549-4398-54a0-88a5-8af87ca3c038"
+      },
+      {
+        "condition_id": "ncpc-condition-2226213bb583",
+        "condition_text": "The Executive Director shall include in his/her EDR, or the documentation of a delegated action, his/her decision to apply a Categorical Exclusion and the rationale for this decision.",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.12(b)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "df1d13d3-bbf4-5a98-a4c2-4ffa87be26ca"
+      },
+      {
+        "condition_id": "ncpc-condition-2226213bb583",
+        "condition_text": "The Executive Director shall include in his/her EDR, or the documentation of a delegated action, his/her decision to apply a Categorical Exclusion and the rationale for this decision.",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.12(b)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "5f027209-a6c9-5d68-846f-00f7f0a32757"
+      },
+      {
+        "condition_id": "ncpc-condition-2226213bb583",
+        "condition_text": "The Executive Director shall include in his/her EDR, or the documentation of a delegated action, his/her decision to apply a Categorical Exclusion and the rationale for this decision.",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.12(b)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "068e300d-7809-5771-9e43-5c3977be271a"
+      },
+      {
+        "condition_id": "ncpc-condition-2226213bb583",
+        "condition_text": "The Executive Director shall include in his/her EDR, or the documentation of a delegated action, his/her decision to apply a Categorical Exclusion and the rationale for this decision.",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.12(b)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "a48d27b2-b060-566c-86bd-6e8c6e38333c"
+      },
+      {
+        "condition_id": "ncpc-condition-2226213bb583",
+        "condition_text": "The Executive Director shall include in his/her EDR, or the documentation of a delegated action, his/her decision to apply a Categorical Exclusion and the rationale for this decision.",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.12(b)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "6a7f90c1-dd7e-5a0e-893b-fae0b1cbd756"
+      },
+      {
+        "condition_id": "ncpc-condition-2226213bb583",
+        "condition_text": "The Executive Director shall include in his/her EDR, or the documentation of a delegated action, his/her decision to apply a Categorical Exclusion and the rationale for this decision.",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.12(b)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "142203d9-b999-5b0d-9532-e9347ae399ed"
+      },
+      {
+        "condition_id": "ncpc-condition-2226213bb583",
+        "condition_text": "The Executive Director shall include in his/her EDR, or the documentation of a delegated action, his/her decision to apply a Categorical Exclusion and the rationale for this decision.",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.12(b)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "4b0e7e14-09f8-5507-a7ee-2d2c7947ba1c"
+      },
+      {
+        "condition_id": "ncpc-condition-2226213bb583",
+        "condition_text": "The Executive Director shall include in his/her EDR, or the documentation of a delegated action, his/her decision to apply a Categorical Exclusion and the rationale for this decision.",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.12(b)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "3fcde4bd-3861-5295-b6e2-b3f8f9a97770"
+      }
+    ],
+    "exclusion_details": [
+      {
+        "display_title": "(a)(1)",
+        "header": "1 CFR 601.12(a)(1)",
+        "source_exclusion_id": "9e3a77ec-d612-5172-9c53-944710a1bb5a",
+        "source_url": "https://www.ecfr.gov/current/title-1/section-601.12#p-601.12(a)(1)"
+      },
+      {
+        "display_title": "(a)(2)",
+        "header": "1 CFR 601.12(a)(2)",
+        "source_exclusion_id": "3bc1dae5-6346-57c9-9c63-104c7461da3d",
+        "source_url": "https://www.ecfr.gov/current/title-1/section-601.12#p-601.12(a)(2)"
+      },
+      {
+        "display_title": "(a)(3)",
+        "header": "1 CFR 601.12(a)(3)",
+        "source_exclusion_id": "57e1993e-ca01-5f47-87d5-a680578ef599",
+        "source_url": "https://www.ecfr.gov/current/title-1/section-601.12#p-601.12(a)(3)"
+      },
+      {
+        "display_title": "(a)(4)",
+        "header": "1 CFR 601.12(a)(4)",
+        "source_exclusion_id": "f4b675fc-9ea1-54c1-9998-2f0e7830bcea",
+        "source_url": "https://www.ecfr.gov/current/title-1/section-601.12#p-601.12(a)(4)"
+      },
+      {
+        "display_title": "(a)(5)",
+        "header": "1 CFR 601.12(a)(5)",
+        "source_exclusion_id": "98d7e549-4398-54a0-88a5-8af87ca3c038",
+        "source_url": "https://www.ecfr.gov/current/title-1/section-601.12#p-601.12(a)(5)"
+      },
+      {
+        "display_title": "(a)(6)",
+        "header": "1 CFR 601.12(a)(6)",
+        "source_exclusion_id": "df1d13d3-bbf4-5a98-a4c2-4ffa87be26ca",
+        "source_url": "https://www.ecfr.gov/current/title-1/section-601.12#p-601.12(a)(6)"
+      },
+      {
+        "display_title": "(a)(7)",
+        "header": "1 CFR 601.12(a)(7)",
+        "source_exclusion_id": "5f027209-a6c9-5d68-846f-00f7f0a32757",
+        "source_url": "https://www.ecfr.gov/current/title-1/section-601.12#p-601.12(a)(7)"
+      },
+      {
+        "display_title": "(a)(8)",
+        "header": "1 CFR 601.12(a)(8)",
+        "source_exclusion_id": "068e300d-7809-5771-9e43-5c3977be271a",
+        "source_url": "https://www.ecfr.gov/current/title-1/section-601.12#p-601.12(a)(8)"
+      },
+      {
+        "display_title": "(a)(9)",
+        "header": "1 CFR 601.12(a)(9)",
+        "source_exclusion_id": "a48d27b2-b060-566c-86bd-6e8c6e38333c",
+        "source_url": "https://www.ecfr.gov/current/title-1/section-601.12#p-601.12(a)(9)"
+      },
+      {
+        "display_title": "(a)(10)",
+        "header": "1 CFR 601.12(a)(10)",
+        "source_exclusion_id": "6a7f90c1-dd7e-5a0e-893b-fae0b1cbd756",
+        "source_url": "https://www.ecfr.gov/current/title-1/section-601.12#p-601.12(a)(10)"
+      },
+      {
+        "display_title": "(a)(11)",
+        "header": "1 CFR 601.12(a)(11)",
+        "source_exclusion_id": "142203d9-b999-5b0d-9532-e9347ae399ed",
+        "source_url": "https://www.ecfr.gov/current/title-1/section-601.12#p-601.12(a)(11)"
+      },
+      {
+        "display_title": "(a)(12)",
+        "header": "1 CFR 601.12(a)(12)",
+        "source_exclusion_id": "4b0e7e14-09f8-5507-a7ee-2d2c7947ba1c",
+        "source_url": "https://www.ecfr.gov/current/title-1/section-601.12#p-601.12(a)(12)"
+      },
+      {
+        "display_title": "(a)(13)",
+        "header": "1 CFR 601.12(a)(13)",
+        "source_exclusion_id": "3fcde4bd-3861-5295-b6e2-b3f8f9a97770",
+        "source_url": "https://www.ecfr.gov/current/title-1/section-601.12#p-601.12(a)(13)"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": [
+      {
+        "circumstance_text": "A reasonable likelihood of significant impact on public health or safety.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-1",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "9e3a77ec-d612-5172-9c53-944710a1bb5a"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significant environmental impacts on sensitive resources unless the impacts have been or will be avoided, minimized, or mitigated to non-significant levels through another process to include, without limitation, Section 106 of the NHPA. Environmentally sensitive resources include without limitation:\n(i) Proposed federally listed, threatened or endangered species or their designated critical habitats.\n(ii) Properties listed or eligible for listing on the National Register of Historic Places.\n(iii) Areas having special designation or recognition based on Federal law or an Executive Order, to include without limitation, National Historic Landmarks, floodplains, wetlands, and National Parks.\n(iv) Cultural, scientific or historic resources.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-2",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "9e3a77ec-d612-5172-9c53-944710a1bb5a"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of effects on the environment that are risky, highly uncertain, or unique.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-3",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "9e3a77ec-d612-5172-9c53-944710a1bb5a"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of violating an Executive Order, or Federal, state or local law or requirements imposed for the protection of the environment.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-4",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "9e3a77ec-d612-5172-9c53-944710a1bb5a"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of causing a significant increase in surface transportation congestion, disruption of mass transit, and interference with pedestrian and bicycle movements.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-5",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "9e3a77ec-d612-5172-9c53-944710a1bb5a"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significantly degrading air quality or violating air quality control standards under the Clean Air Act (42 U.S.C. 7401-7671q).",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-6",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(6)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "9e3a77ec-d612-5172-9c53-944710a1bb5a"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significantly impacting water quality, public water supply systems, or state or local water quality control standards under the Clean Water Act (33 U.S.C. 1251 et seq.) and the Safe Drinking Act (42 U.S.C. 300f).",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-7",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(7)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "9e3a77ec-d612-5172-9c53-944710a1bb5a"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of a disproportionately high and adverse effect on low income and minority populations.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-8",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "9e3a77ec-d612-5172-9c53-944710a1bb5a"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of degrading existing unsatisfactory environmental conditions.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-9",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(9)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "9e3a77ec-d612-5172-9c53-944710a1bb5a"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of establishing a precedent for future action or making a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-10",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(10)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "9e3a77ec-d612-5172-9c53-944710a1bb5a"
+      },
+      {
+        "circumstance_text": "Any other circumstance that makes the action sufficiently unique in its potential impacts on the human environment that further environmental analysis and review is appropriate.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-11",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(11)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "9e3a77ec-d612-5172-9c53-944710a1bb5a"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significant impact on public health or safety.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-1",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "3bc1dae5-6346-57c9-9c63-104c7461da3d"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significant environmental impacts on sensitive resources unless the impacts have been or will be avoided, minimized, or mitigated to non-significant levels through another process to include, without limitation, Section 106 of the NHPA. Environmentally sensitive resources include without limitation:\n(i) Proposed federally listed, threatened or endangered species or their designated critical habitats.\n(ii) Properties listed or eligible for listing on the National Register of Historic Places.\n(iii) Areas having special designation or recognition based on Federal law or an Executive Order, to include without limitation, National Historic Landmarks, floodplains, wetlands, and National Parks.\n(iv) Cultural, scientific or historic resources.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-2",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "3bc1dae5-6346-57c9-9c63-104c7461da3d"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of effects on the environment that are risky, highly uncertain, or unique.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-3",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "3bc1dae5-6346-57c9-9c63-104c7461da3d"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of violating an Executive Order, or Federal, state or local law or requirements imposed for the protection of the environment.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-4",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "3bc1dae5-6346-57c9-9c63-104c7461da3d"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of causing a significant increase in surface transportation congestion, disruption of mass transit, and interference with pedestrian and bicycle movements.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-5",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "3bc1dae5-6346-57c9-9c63-104c7461da3d"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significantly degrading air quality or violating air quality control standards under the Clean Air Act (42 U.S.C. 7401-7671q).",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-6",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(6)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "3bc1dae5-6346-57c9-9c63-104c7461da3d"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significantly impacting water quality, public water supply systems, or state or local water quality control standards under the Clean Water Act (33 U.S.C. 1251 et seq.) and the Safe Drinking Act (42 U.S.C. 300f).",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-7",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(7)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "3bc1dae5-6346-57c9-9c63-104c7461da3d"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of a disproportionately high and adverse effect on low income and minority populations.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-8",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "3bc1dae5-6346-57c9-9c63-104c7461da3d"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of degrading existing unsatisfactory environmental conditions.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-9",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(9)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "3bc1dae5-6346-57c9-9c63-104c7461da3d"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of establishing a precedent for future action or making a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-10",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(10)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "3bc1dae5-6346-57c9-9c63-104c7461da3d"
+      },
+      {
+        "circumstance_text": "Any other circumstance that makes the action sufficiently unique in its potential impacts on the human environment that further environmental analysis and review is appropriate.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-11",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(11)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "3bc1dae5-6346-57c9-9c63-104c7461da3d"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significant impact on public health or safety.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-1",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "57e1993e-ca01-5f47-87d5-a680578ef599"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significant environmental impacts on sensitive resources unless the impacts have been or will be avoided, minimized, or mitigated to non-significant levels through another process to include, without limitation, Section 106 of the NHPA. Environmentally sensitive resources include without limitation:\n(i) Proposed federally listed, threatened or endangered species or their designated critical habitats.\n(ii) Properties listed or eligible for listing on the National Register of Historic Places.\n(iii) Areas having special designation or recognition based on Federal law or an Executive Order, to include without limitation, National Historic Landmarks, floodplains, wetlands, and National Parks.\n(iv) Cultural, scientific or historic resources.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-2",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "57e1993e-ca01-5f47-87d5-a680578ef599"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of effects on the environment that are risky, highly uncertain, or unique.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-3",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "57e1993e-ca01-5f47-87d5-a680578ef599"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of violating an Executive Order, or Federal, state or local law or requirements imposed for the protection of the environment.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-4",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "57e1993e-ca01-5f47-87d5-a680578ef599"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of causing a significant increase in surface transportation congestion, disruption of mass transit, and interference with pedestrian and bicycle movements.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-5",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "57e1993e-ca01-5f47-87d5-a680578ef599"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significantly degrading air quality or violating air quality control standards under the Clean Air Act (42 U.S.C. 7401-7671q).",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-6",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(6)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "57e1993e-ca01-5f47-87d5-a680578ef599"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significantly impacting water quality, public water supply systems, or state or local water quality control standards under the Clean Water Act (33 U.S.C. 1251 et seq.) and the Safe Drinking Act (42 U.S.C. 300f).",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-7",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(7)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "57e1993e-ca01-5f47-87d5-a680578ef599"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of a disproportionately high and adverse effect on low income and minority populations.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-8",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "57e1993e-ca01-5f47-87d5-a680578ef599"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of degrading existing unsatisfactory environmental conditions.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-9",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(9)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "57e1993e-ca01-5f47-87d5-a680578ef599"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of establishing a precedent for future action or making a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-10",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(10)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "57e1993e-ca01-5f47-87d5-a680578ef599"
+      },
+      {
+        "circumstance_text": "Any other circumstance that makes the action sufficiently unique in its potential impacts on the human environment that further environmental analysis and review is appropriate.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-11",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(11)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "57e1993e-ca01-5f47-87d5-a680578ef599"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significant impact on public health or safety.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-1",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "f4b675fc-9ea1-54c1-9998-2f0e7830bcea"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significant environmental impacts on sensitive resources unless the impacts have been or will be avoided, minimized, or mitigated to non-significant levels through another process to include, without limitation, Section 106 of the NHPA. Environmentally sensitive resources include without limitation:\n(i) Proposed federally listed, threatened or endangered species or their designated critical habitats.\n(ii) Properties listed or eligible for listing on the National Register of Historic Places.\n(iii) Areas having special designation or recognition based on Federal law or an Executive Order, to include without limitation, National Historic Landmarks, floodplains, wetlands, and National Parks.\n(iv) Cultural, scientific or historic resources.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-2",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "f4b675fc-9ea1-54c1-9998-2f0e7830bcea"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of effects on the environment that are risky, highly uncertain, or unique.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-3",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "f4b675fc-9ea1-54c1-9998-2f0e7830bcea"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of violating an Executive Order, or Federal, state or local law or requirements imposed for the protection of the environment.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-4",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "f4b675fc-9ea1-54c1-9998-2f0e7830bcea"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of causing a significant increase in surface transportation congestion, disruption of mass transit, and interference with pedestrian and bicycle movements.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-5",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "f4b675fc-9ea1-54c1-9998-2f0e7830bcea"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significantly degrading air quality or violating air quality control standards under the Clean Air Act (42 U.S.C. 7401-7671q).",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-6",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(6)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "f4b675fc-9ea1-54c1-9998-2f0e7830bcea"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significantly impacting water quality, public water supply systems, or state or local water quality control standards under the Clean Water Act (33 U.S.C. 1251 et seq.) and the Safe Drinking Act (42 U.S.C. 300f).",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-7",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(7)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "f4b675fc-9ea1-54c1-9998-2f0e7830bcea"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of a disproportionately high and adverse effect on low income and minority populations.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-8",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "f4b675fc-9ea1-54c1-9998-2f0e7830bcea"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of degrading existing unsatisfactory environmental conditions.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-9",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(9)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "f4b675fc-9ea1-54c1-9998-2f0e7830bcea"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of establishing a precedent for future action or making a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-10",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(10)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "f4b675fc-9ea1-54c1-9998-2f0e7830bcea"
+      },
+      {
+        "circumstance_text": "Any other circumstance that makes the action sufficiently unique in its potential impacts on the human environment that further environmental analysis and review is appropriate.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-11",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(11)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "f4b675fc-9ea1-54c1-9998-2f0e7830bcea"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significant impact on public health or safety.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-1",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "98d7e549-4398-54a0-88a5-8af87ca3c038"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significant environmental impacts on sensitive resources unless the impacts have been or will be avoided, minimized, or mitigated to non-significant levels through another process to include, without limitation, Section 106 of the NHPA. Environmentally sensitive resources include without limitation:\n(i) Proposed federally listed, threatened or endangered species or their designated critical habitats.\n(ii) Properties listed or eligible for listing on the National Register of Historic Places.\n(iii) Areas having special designation or recognition based on Federal law or an Executive Order, to include without limitation, National Historic Landmarks, floodplains, wetlands, and National Parks.\n(iv) Cultural, scientific or historic resources.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-2",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "98d7e549-4398-54a0-88a5-8af87ca3c038"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of effects on the environment that are risky, highly uncertain, or unique.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-3",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "98d7e549-4398-54a0-88a5-8af87ca3c038"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of violating an Executive Order, or Federal, state or local law or requirements imposed for the protection of the environment.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-4",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "98d7e549-4398-54a0-88a5-8af87ca3c038"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of causing a significant increase in surface transportation congestion, disruption of mass transit, and interference with pedestrian and bicycle movements.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-5",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "98d7e549-4398-54a0-88a5-8af87ca3c038"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significantly degrading air quality or violating air quality control standards under the Clean Air Act (42 U.S.C. 7401-7671q).",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-6",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(6)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "98d7e549-4398-54a0-88a5-8af87ca3c038"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significantly impacting water quality, public water supply systems, or state or local water quality control standards under the Clean Water Act (33 U.S.C. 1251 et seq.) and the Safe Drinking Act (42 U.S.C. 300f).",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-7",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(7)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "98d7e549-4398-54a0-88a5-8af87ca3c038"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of a disproportionately high and adverse effect on low income and minority populations.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-8",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "98d7e549-4398-54a0-88a5-8af87ca3c038"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of degrading existing unsatisfactory environmental conditions.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-9",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(9)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "98d7e549-4398-54a0-88a5-8af87ca3c038"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of establishing a precedent for future action or making a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-10",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(10)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "98d7e549-4398-54a0-88a5-8af87ca3c038"
+      },
+      {
+        "circumstance_text": "Any other circumstance that makes the action sufficiently unique in its potential impacts on the human environment that further environmental analysis and review is appropriate.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-11",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(11)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "98d7e549-4398-54a0-88a5-8af87ca3c038"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significant impact on public health or safety.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-1",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "df1d13d3-bbf4-5a98-a4c2-4ffa87be26ca"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significant environmental impacts on sensitive resources unless the impacts have been or will be avoided, minimized, or mitigated to non-significant levels through another process to include, without limitation, Section 106 of the NHPA. Environmentally sensitive resources include without limitation:\n(i) Proposed federally listed, threatened or endangered species or their designated critical habitats.\n(ii) Properties listed or eligible for listing on the National Register of Historic Places.\n(iii) Areas having special designation or recognition based on Federal law or an Executive Order, to include without limitation, National Historic Landmarks, floodplains, wetlands, and National Parks.\n(iv) Cultural, scientific or historic resources.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-2",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "df1d13d3-bbf4-5a98-a4c2-4ffa87be26ca"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of effects on the environment that are risky, highly uncertain, or unique.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-3",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "df1d13d3-bbf4-5a98-a4c2-4ffa87be26ca"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of violating an Executive Order, or Federal, state or local law or requirements imposed for the protection of the environment.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-4",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "df1d13d3-bbf4-5a98-a4c2-4ffa87be26ca"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of causing a significant increase in surface transportation congestion, disruption of mass transit, and interference with pedestrian and bicycle movements.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-5",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "df1d13d3-bbf4-5a98-a4c2-4ffa87be26ca"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significantly degrading air quality or violating air quality control standards under the Clean Air Act (42 U.S.C. 7401-7671q).",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-6",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(6)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "df1d13d3-bbf4-5a98-a4c2-4ffa87be26ca"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significantly impacting water quality, public water supply systems, or state or local water quality control standards under the Clean Water Act (33 U.S.C. 1251 et seq.) and the Safe Drinking Act (42 U.S.C. 300f).",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-7",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(7)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "df1d13d3-bbf4-5a98-a4c2-4ffa87be26ca"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of a disproportionately high and adverse effect on low income and minority populations.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-8",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "df1d13d3-bbf4-5a98-a4c2-4ffa87be26ca"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of degrading existing unsatisfactory environmental conditions.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-9",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(9)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "df1d13d3-bbf4-5a98-a4c2-4ffa87be26ca"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of establishing a precedent for future action or making a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-10",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(10)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "df1d13d3-bbf4-5a98-a4c2-4ffa87be26ca"
+      },
+      {
+        "circumstance_text": "Any other circumstance that makes the action sufficiently unique in its potential impacts on the human environment that further environmental analysis and review is appropriate.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-11",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(11)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "df1d13d3-bbf4-5a98-a4c2-4ffa87be26ca"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significant impact on public health or safety.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-1",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "5f027209-a6c9-5d68-846f-00f7f0a32757"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significant environmental impacts on sensitive resources unless the impacts have been or will be avoided, minimized, or mitigated to non-significant levels through another process to include, without limitation, Section 106 of the NHPA. Environmentally sensitive resources include without limitation:\n(i) Proposed federally listed, threatened or endangered species or their designated critical habitats.\n(ii) Properties listed or eligible for listing on the National Register of Historic Places.\n(iii) Areas having special designation or recognition based on Federal law or an Executive Order, to include without limitation, National Historic Landmarks, floodplains, wetlands, and National Parks.\n(iv) Cultural, scientific or historic resources.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-2",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "5f027209-a6c9-5d68-846f-00f7f0a32757"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of effects on the environment that are risky, highly uncertain, or unique.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-3",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "5f027209-a6c9-5d68-846f-00f7f0a32757"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of violating an Executive Order, or Federal, state or local law or requirements imposed for the protection of the environment.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-4",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "5f027209-a6c9-5d68-846f-00f7f0a32757"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of causing a significant increase in surface transportation congestion, disruption of mass transit, and interference with pedestrian and bicycle movements.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-5",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "5f027209-a6c9-5d68-846f-00f7f0a32757"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significantly degrading air quality or violating air quality control standards under the Clean Air Act (42 U.S.C. 7401-7671q).",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-6",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(6)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "5f027209-a6c9-5d68-846f-00f7f0a32757"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significantly impacting water quality, public water supply systems, or state or local water quality control standards under the Clean Water Act (33 U.S.C. 1251 et seq.) and the Safe Drinking Act (42 U.S.C. 300f).",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-7",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(7)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "5f027209-a6c9-5d68-846f-00f7f0a32757"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of a disproportionately high and adverse effect on low income and minority populations.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-8",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "5f027209-a6c9-5d68-846f-00f7f0a32757"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of degrading existing unsatisfactory environmental conditions.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-9",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(9)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "5f027209-a6c9-5d68-846f-00f7f0a32757"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of establishing a precedent for future action or making a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-10",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(10)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "5f027209-a6c9-5d68-846f-00f7f0a32757"
+      },
+      {
+        "circumstance_text": "Any other circumstance that makes the action sufficiently unique in its potential impacts on the human environment that further environmental analysis and review is appropriate.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-11",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(11)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "5f027209-a6c9-5d68-846f-00f7f0a32757"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significant impact on public health or safety.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-1",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "068e300d-7809-5771-9e43-5c3977be271a"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significant environmental impacts on sensitive resources unless the impacts have been or will be avoided, minimized, or mitigated to non-significant levels through another process to include, without limitation, Section 106 of the NHPA. Environmentally sensitive resources include without limitation:\n(i) Proposed federally listed, threatened or endangered species or their designated critical habitats.\n(ii) Properties listed or eligible for listing on the National Register of Historic Places.\n(iii) Areas having special designation or recognition based on Federal law or an Executive Order, to include without limitation, National Historic Landmarks, floodplains, wetlands, and National Parks.\n(iv) Cultural, scientific or historic resources.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-2",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "068e300d-7809-5771-9e43-5c3977be271a"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of effects on the environment that are risky, highly uncertain, or unique.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-3",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "068e300d-7809-5771-9e43-5c3977be271a"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of violating an Executive Order, or Federal, state or local law or requirements imposed for the protection of the environment.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-4",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "068e300d-7809-5771-9e43-5c3977be271a"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of causing a significant increase in surface transportation congestion, disruption of mass transit, and interference with pedestrian and bicycle movements.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-5",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "068e300d-7809-5771-9e43-5c3977be271a"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significantly degrading air quality or violating air quality control standards under the Clean Air Act (42 U.S.C. 7401-7671q).",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-6",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(6)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "068e300d-7809-5771-9e43-5c3977be271a"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significantly impacting water quality, public water supply systems, or state or local water quality control standards under the Clean Water Act (33 U.S.C. 1251 et seq.) and the Safe Drinking Act (42 U.S.C. 300f).",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-7",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(7)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "068e300d-7809-5771-9e43-5c3977be271a"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of a disproportionately high and adverse effect on low income and minority populations.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-8",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "068e300d-7809-5771-9e43-5c3977be271a"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of degrading existing unsatisfactory environmental conditions.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-9",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(9)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "068e300d-7809-5771-9e43-5c3977be271a"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of establishing a precedent for future action or making a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-10",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(10)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "068e300d-7809-5771-9e43-5c3977be271a"
+      },
+      {
+        "circumstance_text": "Any other circumstance that makes the action sufficiently unique in its potential impacts on the human environment that further environmental analysis and review is appropriate.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-11",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(11)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "068e300d-7809-5771-9e43-5c3977be271a"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significant impact on public health or safety.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-1",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "a48d27b2-b060-566c-86bd-6e8c6e38333c"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significant environmental impacts on sensitive resources unless the impacts have been or will be avoided, minimized, or mitigated to non-significant levels through another process to include, without limitation, Section 106 of the NHPA. Environmentally sensitive resources include without limitation:\n(i) Proposed federally listed, threatened or endangered species or their designated critical habitats.\n(ii) Properties listed or eligible for listing on the National Register of Historic Places.\n(iii) Areas having special designation or recognition based on Federal law or an Executive Order, to include without limitation, National Historic Landmarks, floodplains, wetlands, and National Parks.\n(iv) Cultural, scientific or historic resources.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-2",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "a48d27b2-b060-566c-86bd-6e8c6e38333c"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of effects on the environment that are risky, highly uncertain, or unique.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-3",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "a48d27b2-b060-566c-86bd-6e8c6e38333c"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of violating an Executive Order, or Federal, state or local law or requirements imposed for the protection of the environment.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-4",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "a48d27b2-b060-566c-86bd-6e8c6e38333c"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of causing a significant increase in surface transportation congestion, disruption of mass transit, and interference with pedestrian and bicycle movements.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-5",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "a48d27b2-b060-566c-86bd-6e8c6e38333c"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significantly degrading air quality or violating air quality control standards under the Clean Air Act (42 U.S.C. 7401-7671q).",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-6",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(6)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "a48d27b2-b060-566c-86bd-6e8c6e38333c"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significantly impacting water quality, public water supply systems, or state or local water quality control standards under the Clean Water Act (33 U.S.C. 1251 et seq.) and the Safe Drinking Act (42 U.S.C. 300f).",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-7",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(7)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "a48d27b2-b060-566c-86bd-6e8c6e38333c"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of a disproportionately high and adverse effect on low income and minority populations.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-8",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "a48d27b2-b060-566c-86bd-6e8c6e38333c"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of degrading existing unsatisfactory environmental conditions.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-9",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(9)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "a48d27b2-b060-566c-86bd-6e8c6e38333c"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of establishing a precedent for future action or making a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-10",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(10)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "a48d27b2-b060-566c-86bd-6e8c6e38333c"
+      },
+      {
+        "circumstance_text": "Any other circumstance that makes the action sufficiently unique in its potential impacts on the human environment that further environmental analysis and review is appropriate.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-11",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(11)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "a48d27b2-b060-566c-86bd-6e8c6e38333c"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significant impact on public health or safety.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-1",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "6a7f90c1-dd7e-5a0e-893b-fae0b1cbd756"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significant environmental impacts on sensitive resources unless the impacts have been or will be avoided, minimized, or mitigated to non-significant levels through another process to include, without limitation, Section 106 of the NHPA. Environmentally sensitive resources include without limitation:\n(i) Proposed federally listed, threatened or endangered species or their designated critical habitats.\n(ii) Properties listed or eligible for listing on the National Register of Historic Places.\n(iii) Areas having special designation or recognition based on Federal law or an Executive Order, to include without limitation, National Historic Landmarks, floodplains, wetlands, and National Parks.\n(iv) Cultural, scientific or historic resources.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-2",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "6a7f90c1-dd7e-5a0e-893b-fae0b1cbd756"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of effects on the environment that are risky, highly uncertain, or unique.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-3",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "6a7f90c1-dd7e-5a0e-893b-fae0b1cbd756"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of violating an Executive Order, or Federal, state or local law or requirements imposed for the protection of the environment.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-4",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "6a7f90c1-dd7e-5a0e-893b-fae0b1cbd756"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of causing a significant increase in surface transportation congestion, disruption of mass transit, and interference with pedestrian and bicycle movements.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-5",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "6a7f90c1-dd7e-5a0e-893b-fae0b1cbd756"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significantly degrading air quality or violating air quality control standards under the Clean Air Act (42 U.S.C. 7401-7671q).",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-6",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(6)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "6a7f90c1-dd7e-5a0e-893b-fae0b1cbd756"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significantly impacting water quality, public water supply systems, or state or local water quality control standards under the Clean Water Act (33 U.S.C. 1251 et seq.) and the Safe Drinking Act (42 U.S.C. 300f).",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-7",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(7)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "6a7f90c1-dd7e-5a0e-893b-fae0b1cbd756"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of a disproportionately high and adverse effect on low income and minority populations.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-8",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "6a7f90c1-dd7e-5a0e-893b-fae0b1cbd756"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of degrading existing unsatisfactory environmental conditions.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-9",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(9)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "6a7f90c1-dd7e-5a0e-893b-fae0b1cbd756"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of establishing a precedent for future action or making a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-10",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(10)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "6a7f90c1-dd7e-5a0e-893b-fae0b1cbd756"
+      },
+      {
+        "circumstance_text": "Any other circumstance that makes the action sufficiently unique in its potential impacts on the human environment that further environmental analysis and review is appropriate.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-11",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(11)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "6a7f90c1-dd7e-5a0e-893b-fae0b1cbd756"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significant impact on public health or safety.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-1",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "142203d9-b999-5b0d-9532-e9347ae399ed"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significant environmental impacts on sensitive resources unless the impacts have been or will be avoided, minimized, or mitigated to non-significant levels through another process to include, without limitation, Section 106 of the NHPA. Environmentally sensitive resources include without limitation:\n(i) Proposed federally listed, threatened or endangered species or their designated critical habitats.\n(ii) Properties listed or eligible for listing on the National Register of Historic Places.\n(iii) Areas having special designation or recognition based on Federal law or an Executive Order, to include without limitation, National Historic Landmarks, floodplains, wetlands, and National Parks.\n(iv) Cultural, scientific or historic resources.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-2",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "142203d9-b999-5b0d-9532-e9347ae399ed"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of effects on the environment that are risky, highly uncertain, or unique.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-3",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "142203d9-b999-5b0d-9532-e9347ae399ed"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of violating an Executive Order, or Federal, state or local law or requirements imposed for the protection of the environment.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-4",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "142203d9-b999-5b0d-9532-e9347ae399ed"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of causing a significant increase in surface transportation congestion, disruption of mass transit, and interference with pedestrian and bicycle movements.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-5",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "142203d9-b999-5b0d-9532-e9347ae399ed"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significantly degrading air quality or violating air quality control standards under the Clean Air Act (42 U.S.C. 7401-7671q).",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-6",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(6)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "142203d9-b999-5b0d-9532-e9347ae399ed"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significantly impacting water quality, public water supply systems, or state or local water quality control standards under the Clean Water Act (33 U.S.C. 1251 et seq.) and the Safe Drinking Act (42 U.S.C. 300f).",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-7",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(7)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "142203d9-b999-5b0d-9532-e9347ae399ed"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of a disproportionately high and adverse effect on low income and minority populations.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-8",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "142203d9-b999-5b0d-9532-e9347ae399ed"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of degrading existing unsatisfactory environmental conditions.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-9",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(9)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "142203d9-b999-5b0d-9532-e9347ae399ed"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of establishing a precedent for future action or making a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-10",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(10)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "142203d9-b999-5b0d-9532-e9347ae399ed"
+      },
+      {
+        "circumstance_text": "Any other circumstance that makes the action sufficiently unique in its potential impacts on the human environment that further environmental analysis and review is appropriate.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-11",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(11)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "142203d9-b999-5b0d-9532-e9347ae399ed"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significant impact on public health or safety.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-1",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "4b0e7e14-09f8-5507-a7ee-2d2c7947ba1c"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significant environmental impacts on sensitive resources unless the impacts have been or will be avoided, minimized, or mitigated to non-significant levels through another process to include, without limitation, Section 106 of the NHPA. Environmentally sensitive resources include without limitation:\n(i) Proposed federally listed, threatened or endangered species or their designated critical habitats.\n(ii) Properties listed or eligible for listing on the National Register of Historic Places.\n(iii) Areas having special designation or recognition based on Federal law or an Executive Order, to include without limitation, National Historic Landmarks, floodplains, wetlands, and National Parks.\n(iv) Cultural, scientific or historic resources.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-2",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "4b0e7e14-09f8-5507-a7ee-2d2c7947ba1c"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of effects on the environment that are risky, highly uncertain, or unique.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-3",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "4b0e7e14-09f8-5507-a7ee-2d2c7947ba1c"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of violating an Executive Order, or Federal, state or local law or requirements imposed for the protection of the environment.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-4",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "4b0e7e14-09f8-5507-a7ee-2d2c7947ba1c"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of causing a significant increase in surface transportation congestion, disruption of mass transit, and interference with pedestrian and bicycle movements.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-5",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "4b0e7e14-09f8-5507-a7ee-2d2c7947ba1c"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significantly degrading air quality or violating air quality control standards under the Clean Air Act (42 U.S.C. 7401-7671q).",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-6",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(6)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "4b0e7e14-09f8-5507-a7ee-2d2c7947ba1c"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significantly impacting water quality, public water supply systems, or state or local water quality control standards under the Clean Water Act (33 U.S.C. 1251 et seq.) and the Safe Drinking Act (42 U.S.C. 300f).",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-7",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(7)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "4b0e7e14-09f8-5507-a7ee-2d2c7947ba1c"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of a disproportionately high and adverse effect on low income and minority populations.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-8",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "4b0e7e14-09f8-5507-a7ee-2d2c7947ba1c"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of degrading existing unsatisfactory environmental conditions.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-9",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(9)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "4b0e7e14-09f8-5507-a7ee-2d2c7947ba1c"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of establishing a precedent for future action or making a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-10",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(10)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "4b0e7e14-09f8-5507-a7ee-2d2c7947ba1c"
+      },
+      {
+        "circumstance_text": "Any other circumstance that makes the action sufficiently unique in its potential impacts on the human environment that further environmental analysis and review is appropriate.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-11",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(11)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "4b0e7e14-09f8-5507-a7ee-2d2c7947ba1c"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significant impact on public health or safety.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-1",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "3fcde4bd-3861-5295-b6e2-b3f8f9a97770"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significant environmental impacts on sensitive resources unless the impacts have been or will be avoided, minimized, or mitigated to non-significant levels through another process to include, without limitation, Section 106 of the NHPA. Environmentally sensitive resources include without limitation:\n(i) Proposed federally listed, threatened or endangered species or their designated critical habitats.\n(ii) Properties listed or eligible for listing on the National Register of Historic Places.\n(iii) Areas having special designation or recognition based on Federal law or an Executive Order, to include without limitation, National Historic Landmarks, floodplains, wetlands, and National Parks.\n(iv) Cultural, scientific or historic resources.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-2",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "3fcde4bd-3861-5295-b6e2-b3f8f9a97770"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of effects on the environment that are risky, highly uncertain, or unique.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-3",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "3fcde4bd-3861-5295-b6e2-b3f8f9a97770"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of violating an Executive Order, or Federal, state or local law or requirements imposed for the protection of the environment.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-4",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "3fcde4bd-3861-5295-b6e2-b3f8f9a97770"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of causing a significant increase in surface transportation congestion, disruption of mass transit, and interference with pedestrian and bicycle movements.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-5",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "3fcde4bd-3861-5295-b6e2-b3f8f9a97770"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significantly degrading air quality or violating air quality control standards under the Clean Air Act (42 U.S.C. 7401-7671q).",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-6",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(6)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "3fcde4bd-3861-5295-b6e2-b3f8f9a97770"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of significantly impacting water quality, public water supply systems, or state or local water quality control standards under the Clean Water Act (33 U.S.C. 1251 et seq.) and the Safe Drinking Act (42 U.S.C. 300f).",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-7",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(7)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "3fcde4bd-3861-5295-b6e2-b3f8f9a97770"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of a disproportionately high and adverse effect on low income and minority populations.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-8",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "3fcde4bd-3861-5295-b6e2-b3f8f9a97770"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of degrading existing unsatisfactory environmental conditions.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-9",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(9)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "3fcde4bd-3861-5295-b6e2-b3f8f9a97770"
+      },
+      {
+        "circumstance_text": "A reasonable likelihood of establishing a precedent for future action or making a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-10",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(10)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "3fcde4bd-3861-5295-b6e2-b3f8f9a97770"
+      },
+      {
+        "circumstance_text": "Any other circumstance that makes the action sufficiently unique in its potential impacts on the human environment that further environmental analysis and review is appropriate.",
+        "extraordinary_circumstance_id": "ec-ncpc-ncpc-11",
+        "references": [
+          {
+            "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+            "document_date": "2017-10-19",
+            "locator": "1 CFR 601.11(b)(11)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+          }
+        ],
+        "source_exclusion_id": "3fcde4bd-3861-5295-b6e2-b3f8f9a97770"
+      }
+    ]
+  },
+  "published": {
+    "current_as_of": "2026-12-01",
+    "last_updated": "2017-10-19",
+    "version": "as of 2017-10-19"
+  },
+  "references": [
+    {
+      "citation": "1 CFR part 601, Implementation of the National Environmental Policy Act (82 FR 45424, Sept. 29, 2017; 82 FR 48609, Oct. 19, 2017)",
+      "document_date": "2017-10-19",
+      "role": "basis",
+      "source_kind": "regulation",
+      "url": "https://www.ecfr.gov/current/title-1/chapter-VI/part-601"
+    }
+  ],
+  "schema_version": "1.2"
+}

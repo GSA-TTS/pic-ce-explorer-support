@@ -1,0 +1,183 @@
+---
+pagination:
+  data: cards.categorical_exclusions
+  size: 1
+  alias: exclusion
+permalink: "exclusions/{{ exclusion.agency_abbreviation | slugify }}-{{ exclusion.source_exclusion_id | slugify }}.html"
+layout: layouts/wide
+---
+
+{% assign e = exclusion %}
+{{ e.unit | default: e.agency_abbreviation | set_title }}
+<section class="usa-section margin-top-neg-3">
+    <div class="grid-container">
+        <div class="grid-row grid-gap">
+            <div class="grid-col-12">
+                <div class="usa-alert usa-alert--info">
+                    <div class="usa-alert__body">
+                    <p class="usa-alert__text">
+                        {% if authorityPresentation.approved %}
+                          {{ authority.disclaimer.approved_text }}
+                        {% else %}
+                          {{ authority.disclaimer.pending_text }}
+                        {% endif %}
+                    </p>
+                    </div>
+                </div>
+
+                <a class="usa-button usa-button--unstyled usa-button--unstyled-secondary margin-top-5" href="{% link '/' %}"><< Go back to CE Search</a>
+                <h1>Categorical Exclusion (CE)</h1>
+                <article class="body-content opportunity">
+                    <header class="search-block__content-wrapper opportunity__header">
+                        <h1 class="opportunity__title text-light">{{ e.unit_label | default: e.agency_abbreviation | escape }}</h1>
+
+                        <span class="usa-tag bg-base">{{ e.authority_label | default: 'Source status not assessed' | escape }}</span>
+                        {% if e.established_by_statute %}<span class="usa-tag ce-tag--statute">{{ e.statute_label | escape }}</span>{% endif %}
+
+                        {% if e.source_url %}
+                          {% assign source_ext = e.source_url | split: '?' | first | split: '#' | first | downcase | slice: -4, 4 %}
+                          <a href="{{ e.source_url | escape }}" class="usa-button usa-button--accent-warm margin-top-2" target="_blank" rel="noopener noreferrer">{{ e.citation | escape }}{% if source_ext == '.pdf' %} (PDF){% endif %}{% opens_in_new_tab %}</a>
+                        {% endif %}
+                    </header>
+                    <div class="position__details">
+                        <section class="position__summary">
+                            <h2>Categorical Exclusion</h2>
+                            {% if e.section_header %}<h3>{{ e.section_header | escape }}</h3>{% endif %}
+                            {% assign display_title = e.display_title | default: e.header %}
+                            {% if display_title %}<h3>{{ display_title | escape }}</h3>{% endif %}
+                            <p>{{ e.text | escape | ce_text: e.ce_core_annotations, e.text | newline_to_br }}</p>
+                            {% render 'components/ce-deletions.html', annotations: e.ce_core_annotations %}
+                            {% if e.intro_text %}<p><em>{{ e.intro_text | escape | newline_to_br }}</em></p>{% endif %}
+                            {% if e.references.size > 0 %}
+                              <h3>CE source references</h3>
+                              {% render 'components/ce-references.html', references: e.references %}
+                            {% endif %}
+
+                            {% for group in e.requirement_groups %}
+                              <h3>{{ group.label | escape }}</h3>
+                                {% for c in group.rows %}
+                                <div class="margin-bottom-3">
+                                  <p>{{ c.condition_text | escape | newline_to_br }}</p>
+                                  {% render 'components/ce-references.html', references: c.references %}
+                                </div>
+                                {% endfor %}
+                            {% endfor %}
+
+                            {% if e.extraordinary_circumstances and e.extraordinary_circumstances.size > 0 %}
+                              <h3>Extraordinary circumstances</h3>
+                                {% for x in e.extraordinary_circumstance_rows %}
+                                <div class="margin-bottom-3">
+                                  <p>{{ x.circumstance_text | escape | newline_to_br }}</p>
+                                  {% render 'components/ce-references.html', references: x.references %}
+                                </div>
+                                {% endfor %}
+                            {% endif %}
+
+                            {% if e.classification %}
+                              <h3>Classification</h3>
+                              <p>{{ e.classification.category | escape }}
+                                {% if e.classification.tags and e.classification.tags.size > 0 %}
+                                  — tags: {{ e.classification.tags | join: ", " | escape }}
+                                {% endif %}
+                              </p>
+                            {% endif %}
+
+                            {% if e.adopted %}
+                              <h3>Adopted from</h3>
+                              <p>{{ e.adoption.adopted_from_agency | default: e.adoption.adopted_from_agency_abbreviation | escape }} —
+                                <em>{{ e.adoption.adopted_from_citation | escape }}</em>
+                                {% if e.adoption.resolved_source_exclusion_id %}
+                                  (matching origin identifier: <code>{{ e.adoption.resolved_source_exclusion_id | escape }}</code>)
+                                  {% if e.adoption.resolved_origin_active %}
+                                    {% capture origin_path %}/exclusions/{{ e.adoption.adopted_from_agency_abbreviation | slugify }}-{{ e.adoption.resolved_source_exclusion_id | slugify }}.html{% endcapture %}
+                                    — <a href="{% link origin_path %}">View current originating CE</a> (not a historical-version verification)
+                                  {% endif %}
+                                {% endif %}
+                              </p>
+                              <ul>
+                                <li><strong>Originating CE identifier:</strong> <code>{{ e.adoption.adopted_from_source_exclusion_id | escape }}</code></li>
+                                {% if e.adoption.adoption_scope %}
+                                  <li><strong>Adoption scope:</strong> {{ e.adoption.adoption_scope | escape }}</li>
+                                {% else %}
+                                  <li>Scope not supplied; do not assume full adoption.</li>
+                                {% endif %}
+                                {% if e.adoption.adopted_from_locator %}<li><strong>Adopted subsection:</strong> {{ e.adoption.adopted_from_locator | escape }}</li>{% endif %}
+                                {% if e.adoption.adopted_from_version %}<li><strong>Origin version:</strong> {{ e.adoption.adopted_from_version | escape }} (no historical lookup implied)</li>{% endif %}
+                                {% if e.adoption.adoption_date %}<li><strong>Adoption date:</strong> {{ e.adoption.adoption_date | escape }}</li>{% endif %}
+                                {% if e.adoption.adoption_notice_date %}<li><strong>Notice date:</strong> {{ e.adoption.adoption_notice_date | escape }} (not necessarily the adoption or effective date)</li>{% endif %}
+                                {% if e.adoption.adoption_notice_url %}<li><a href="{{ e.adoption.adoption_notice_url | escape }}" target="_blank" rel="noopener noreferrer">Adoption notice{% opens_in_new_tab %}</a></li>{% endif %}
+                                {% if e.adoption.adoption_authority_citation %}<li><strong>Adoption authority citation:</strong> {{ e.adoption.adoption_authority_citation | escape }}</li>{% endif %}
+                                {% if e.adoption.effective_from %}<li><strong>Adoption effective from:</strong> {{ e.adoption.effective_from | escape }}</li>{% endif %}
+                                {% if e.adoption.effective_to %}<li><strong>Adoption effective through:</strong> {{ e.adoption.effective_to | escape }}</li>{% endif %}
+                              </ul>
+                              {% if e.adoption.adoption_scope == 'partial' %}<p>The identifier references the parent CE; only the specified portion was adopted.</p>{% endif %}
+                              {% if e.adoption.adopted_notes %}<p>{{ e.adoption.adopted_notes | escape | newline_to_br }}</p>{% endif %}
+                              <h4>Adopted text supplied by the adopting agency</h4>
+                              <p>{{ e.adoption.adopted_text | escape | ce_text: e.adoption.adopted_text_annotations, e.adoption.adopted_text | newline_to_br }}</p>
+                              {% render 'components/ce-deletions.html', annotations: e.adoption.adopted_text_annotations %}
+                              {% render 'components/ce-references.html', references: e.adoption.references %}
+                            {% endif %}
+                        </section>
+                        <hr class="thin-margin" aria-hidden="true">
+                        <section>
+                            <h2>Provenance</h2>
+                            <ul>
+                              <li><strong>Agency:</strong> {{ e.unit_label | default: e.agency_abbreviation | escape }} ({{ e.unit | default: e.agency_abbreviation | escape }})</li>
+                              {% if e.source.name %}<li><strong>Dataset:</strong> {{ e.source.name | escape }}</li>{% endif %}
+                              <li><strong>Source provenance:</strong> {{ e.authority_label | default: 'Source status not assessed' | escape }}</li>
+                              {% if e.source.source_type %}<li><strong>Source type:</strong> {{ e.source.source_type | replace: '_', ' ' | escape }}</li>{% endif %}
+                              <li><strong>Identifier:</strong> <code>{{ e.source_exclusion_id | escape }}</code></li>
+                              {% if e.effective_from %}<li><strong>Effective from:</strong> {{ e.effective_from | escape }}</li>{% endif %}
+                              {% if e.effective_to %}<li><strong>Effective through:</strong> {{ e.effective_to | escape }}</li>{% endif %}
+                              {% if e.identity %}
+                                {% if e.identity.issuer %}<li><strong>Identity issuer:</strong> {{ e.identity.issuer | escape }}</li>{% endif %}
+                                {% if e.identity.legacy_ids.size > 0 %}<li><strong>Legacy identifiers:</strong> {{ e.identity.legacy_ids | join: ', ' | escape }}</li>{% endif %}
+                              {% endif %}
+                              {% if e.review %}
+                                <li><strong>Review status:</strong> {{ e.review.status | escape }}</li>
+                                {% if e.review.reviewed_at %}<li><strong>Reviewed at:</strong> {{ e.review.reviewed_at | escape }}</li>{% endif %}
+                                {% if e.review.reviewing_organization %}<li><strong>Reviewing organization:</strong> {{ e.review.reviewing_organization | escape }}</li>{% endif %}
+                                {% if e.review.notes %}<li><strong>Review notes:</strong> {{ e.review.notes | escape }}</li>{% endif %}
+                              {% endif %}
+                              {% if e.source.published.version %}<li><strong>Source release:</strong> {{ e.source.published.version | escape }}</li>{% endif %}
+                              {% if e.source.published.last_updated %}<li><strong>Source last updated:</strong> {{ e.source.published.last_updated | escape }}</li>{% endif %}
+                              {% assign current_as_of = e.source.published.current_as_of | default: e.source.current_as_of %}
+                              {% if current_as_of %}<li><strong>Source current as of:</strong> {{ current_as_of | escape }}</li>{% endif %}
+                              {% comment %} The UTC date we first retrieved this content (ADR-0006). Seeds that were never fetched carry the 1970 placeholder, which is not a date. {% endcomment %}
+                              {% assign retrieved = e.source.fetched_at | slice: 0, 10 %}
+                              {% if retrieved != blank and retrieved != '1970-01-01' %}<li><strong>Retrieved:</strong> {{ retrieved | escape }}</li>{% endif %}
+                            </ul>
+                            {% if e.identity.issuance_reference %}
+                              <h3>Identity issuance evidence</h3>
+                              {% render 'components/ce-reference.html', reference: e.identity.issuance_reference %}
+                            {% endif %}
+                            {% if e.source.legal_reference %}
+                              <h3>Source legal reference</h3>
+                              {% render 'components/ce-reference.html', reference: e.source.legal_reference %}
+                            {% endif %}
+                            {% render 'components/ce-references.html', references: e.source.references %}
+                        </section>
+                        <hr class="thin-margin" aria-hidden="true">
+                        <section>
+                            <h2>Disclaimer</h2>
+                            {% if authorityPresentation.approved %}
+                              <p>{{ authority.disclaimer.approved_text }}</p>
+                            {% else %}
+                              <p>{{ authority.disclaimer.pending_text }}</p>
+                            {% endif %}
+                            <p>When using the CE Explorer Tool, Federal agencies and stakeholders should review the relevant
+                                agency's NEPA procedures for information about how to apply the CE, including any limitations
+                                or potential extraordinary circumstances, and to ensure that a CE is current and applicable to
+                                a given proposed action. To adopt and use another agency's categorical exclusion,
+                                an agency must follow the steps described in section 109 of
+                                <a href="https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title42-section4336c&num=0&edition=prelim" target="_blank" rel="noopener noreferrer">NEPA, 42 U.S.C. 4336c{% opens_in_new_tab %}</a>.</p>
+                        </section>
+
+                    </div>
+
+                </article>
+
+            </div>
+        </div>
+    </div>
+</section>

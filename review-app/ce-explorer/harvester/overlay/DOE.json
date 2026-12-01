@@ -1,0 +1,1268 @@
+{
+  "abbreviation": "DOE",
+  "classifications": [
+    {
+      "category": "Administrative & Management",
+      "source_exclusion_id": "23f8d936-e7d9-5e27-8888-67da5c2cfd3d",
+      "tags": [
+        "administrative-and-routine-actions",
+        "marine",
+        "personnel"
+      ]
+    },
+    {
+      "category": "Administrative & Management",
+      "source_exclusion_id": "1e6846f6-49bd-5fd7-87c9-719b3b9f36e8",
+      "tags": [
+        "administrative-and-routine-actions",
+        "contracts"
+      ]
+    },
+    {
+      "category": "Administrative & Management",
+      "source_exclusion_id": "523562c9-0daf-568a-89f7-2169e936590f",
+      "tags": [
+        "administrative-and-routine-actions"
+      ]
+    },
+    {
+      "category": "Administrative & Management",
+      "source_exclusion_id": "d69ca76f-2098-5a64-ab43-fe1a94bef5f3",
+      "tags": [
+        "administrative-and-routine-actions",
+        "rulemaking"
+      ]
+    },
+    {
+      "category": "Administrative & Management",
+      "source_exclusion_id": "471bbdb5-eab2-5558-8d16-edc756d5bd26",
+      "tags": [
+        "administrative-and-routine-actions",
+        "rulemaking"
+      ]
+    },
+    {
+      "category": "Administrative & Management",
+      "source_exclusion_id": "a3b198ba-99f1-5a0c-8781-4269fd7d2c2e",
+      "tags": [
+        "administrative-and-routine-actions",
+        "rulemaking",
+        "funding",
+        "contracts",
+        "inspection"
+      ]
+    },
+    {
+      "category": "Administrative & Management",
+      "source_exclusion_id": "1792cb8c-f534-5559-900c-bda96883df09",
+      "tags": [
+        "administrative-and-routine-actions",
+        "marine",
+        "contracts"
+      ]
+    },
+    {
+      "category": "Administrative & Management",
+      "source_exclusion_id": "990c4079-2626-59d2-b6d5-71d2d02f4819",
+      "tags": [
+        "administrative-and-routine-actions",
+        "information-technology",
+        "monitoring",
+        "training",
+        "planning",
+        "inspection"
+      ]
+    },
+    {
+      "category": "Administrative & Management",
+      "source_exclusion_id": "caaad4eb-a769-5977-b9db-0eaa5f163599",
+      "tags": [
+        "administrative-and-routine-actions",
+        "rulemaking"
+      ]
+    },
+    {
+      "category": "Administrative & Management",
+      "source_exclusion_id": "5f72bb2b-f47a-52a4-bfa1-0b5f2443a393",
+      "tags": [
+        "administrative-and-routine-actions",
+        "planning"
+      ]
+    },
+    {
+      "category": "Administrative & Management",
+      "source_exclusion_id": "be72a0a9-b0c5-5bb5-be5b-a553543986ff",
+      "tags": [
+        "administrative-and-routine-actions",
+        "emergency-response",
+        "planning"
+      ]
+    },
+    {
+      "category": "Administrative & Management",
+      "source_exclusion_id": "be73de45-0e8f-5c4b-8431-a03e67e52c33",
+      "tags": [
+        "administrative-and-routine-actions"
+      ]
+    },
+    {
+      "category": "Administrative & Management",
+      "source_exclusion_id": "3b48d621-7c9d-5240-926a-97b3fbcfdf8b",
+      "tags": [
+        "administrative-and-routine-actions",
+        "personnel"
+      ]
+    },
+    {
+      "category": "Administrative & Management",
+      "source_exclusion_id": "8ba2394c-3b2d-5519-95dd-29e804d3d974",
+      "tags": [
+        "administrative-and-routine-actions",
+        "research"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "356b8227-6651-59ca-98bb-e1897b9a7894",
+      "tags": [
+        "facility-operation"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "73819413-d0ad-5e95-a6ee-4dbe976fbeb3",
+      "tags": [
+        "facility-operation",
+        "remediation",
+        "spill-response",
+        "emergency-response",
+        "training"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "634831d2-c78f-5c3b-93a8-0ba805809c0e",
+      "tags": [
+        "facility-operation",
+        "nuclear",
+        "wells",
+        "transmission-lines",
+        "roads",
+        "rail"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "ae1b853e-eb03-5153-91e9-d24351fb7235",
+      "tags": [
+        "facility-operation"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "c0e3e0bf-963f-53f5-b06d-628d864825d5",
+      "tags": [
+        "facility-operation",
+        "hazardous-materials",
+        "planning",
+        "permits"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "27662ffc-e29a-5047-9730-4bc960485b9e",
+      "tags": [
+        "facility-operation",
+        "stormwater",
+        "spill-response"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "14159278-71ee-581b-9825-03fbda88b82c",
+      "tags": [
+        "facility-operation",
+        "monitoring"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "42dfa189-961d-50f1-ba45-a65b7564d47c",
+      "tags": [
+        "facility-operation",
+        "permits"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "d02fa5ce-71ec-53e2-adc5-aa0e14780082",
+      "tags": [
+        "facility-operation",
+        "transmission-lines",
+        "wind",
+        "telecommunications",
+        "maintenance"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "c7d5fa13-84c2-5283-95b0-6eb1607d2edf",
+      "tags": [
+        "facility-operation",
+        "telecommunications"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "a0c45688-5083-5ea4-ad0f-59ac6db77769",
+      "tags": [
+        "facility-operation",
+        "fencing"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "92d3a08b-917f-5b68-b2ed-3c7874f8e646",
+      "tags": [
+        "facility-operation",
+        "permits"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "06a62584-4869-5451-b1ce-9581d99b721c",
+      "tags": [
+        "facility-operation",
+        "easement-right-of-way",
+        "roads",
+        "trails",
+        "rail",
+        "construction"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "100d13d8-a9e9-5070-89a5-520f83aa12b1",
+      "tags": [
+        "facility-operation",
+        "nuclear"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "9bd363bb-8e72-5bd4-8559-c4590953d127",
+      "tags": [
+        "facility-operation",
+        "recreation",
+        "nuclear",
+        "roads",
+        "trails",
+        "marine"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "596cbca6-ed4e-5e43-ac57-7aebd788819a",
+      "tags": [
+        "facility-operation",
+        "asbestos",
+        "construction",
+        "contracts",
+        "rulemaking"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "f14bc865-8b62-5509-be70-33789f033405",
+      "tags": [
+        "facility-operation",
+        "pcb",
+        "spill-response"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "ce28abee-1e28-53a8-aa5d-98c3ecc1200f",
+      "tags": [
+        "facility-operation",
+        "wells",
+        "groundwater",
+        "water-supply",
+        "construction"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "69d1e0a1-1d84-5d5c-bc2b-3e9dcb0e3d79",
+      "tags": [
+        "facility-operation",
+        "telecommunications",
+        "construction"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "3b0a1e37-71d6-50ba-a166-befb74d2b688",
+      "tags": [
+        "facility-operation",
+        "fisheries",
+        "fencing",
+        "planning"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "cccc1c99-5c62-53eb-b976-9db977ed367f",
+      "tags": [
+        "facility-operation",
+        "construction"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "bd07f8a4-2fdf-59ff-a4cf-fa2f5414694e",
+      "tags": [
+        "facility-operation",
+        "roads",
+        "trails"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "b41f9931-1500-554c-97cd-8c0c2c0f9912",
+      "tags": [
+        "facility-operation",
+        "demolition",
+        "leasing",
+        "marine"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "45daef72-3e0c-542e-a5ab-a1aad40fdc65",
+      "tags": [
+        "facility-operation",
+        "leasing",
+        "land-transfer"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "d6e0aa7c-9ff0-5c44-9c54-e0945bf1dfbb",
+      "tags": [
+        "facility-operation",
+        "leasing",
+        "land-transfer"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "fb595b00-4fa0-5b72-83b6-795c9cf45005",
+      "tags": [
+        "facility-operation",
+        "wastewater",
+        "water-supply",
+        "construction"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "6f77bce9-703b-5e40-a5ae-d947437e9e03",
+      "tags": [
+        "facility-operation",
+        "telecommunications"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "603ab98b-710b-5049-ba67-3ba06330b840",
+      "tags": [
+        "facility-operation",
+        "nuclear"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "390afa1b-3e9e-5657-a5b3-3e1332a695ca",
+      "tags": [
+        "facility-operation",
+        "demolition",
+        "leasing",
+        "waste-management",
+        "construction"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "f199bee8-1b07-5e88-bd8b-abfc28963a1e",
+      "tags": [
+        "facility-operation",
+        "permits"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "f4128fce-f80f-5afa-849a-f1fe282b527d",
+      "tags": [
+        "facility-operation",
+        "maintenance",
+        "research"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "13c520c9-04c3-56c2-a471-26a06a194651",
+      "tags": [
+        "facility-operation",
+        "easement-right-of-way",
+        "roads",
+        "planning"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "a1e8adad-f259-5858-8726-a3970eb31e6c",
+      "tags": [
+        "facility-operation",
+        "stormwater",
+        "fencing",
+        "construction"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "68bd0a47-25b4-5779-9009-32681527d505",
+      "tags": [
+        "facility-operation",
+        "lead-paint",
+        "contracts"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "cb08c8ef-a9df-5f57-87bc-33f7cde5965c",
+      "tags": [
+        "facility-operation",
+        "hazardous-materials",
+        "waste-management",
+        "construction"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "9062db69-1d1b-5c87-b845-687aaf18bff1",
+      "tags": [
+        "facility-operation"
+      ]
+    },
+    {
+      "category": "Safety, Security & Emergency Response",
+      "source_exclusion_id": "11e49d43-3758-5559-bd7a-28e9376bd295",
+      "tags": [
+        "safety-and-health"
+      ]
+    },
+    {
+      "category": "Safety, Security & Emergency Response",
+      "source_exclusion_id": "d85a70d8-bb44-5350-9591-6c73e094d055",
+      "tags": [
+        "safety-and-health",
+        "security",
+        "emergency-response",
+        "monitoring"
+      ]
+    },
+    {
+      "category": "Safety, Security & Emergency Response",
+      "source_exclusion_id": "b2723c0a-620e-5326-a254-1daebdb61575",
+      "tags": [
+        "safety-and-health",
+        "monitoring",
+        "personnel"
+      ]
+    },
+    {
+      "category": "Safety, Security & Emergency Response",
+      "source_exclusion_id": "e4a6af60-412a-546d-a623-ccd583fe0f43",
+      "tags": [
+        "safety-and-health"
+      ]
+    },
+    {
+      "category": "Safety, Security & Emergency Response",
+      "source_exclusion_id": "cfa3be73-30dc-50f6-a670-cf431053fb0a",
+      "tags": [
+        "safety-and-health",
+        "substations",
+        "nuclear",
+        "marine",
+        "hazardous-materials",
+        "remediation"
+      ]
+    },
+    {
+      "category": "Safety, Security & Emergency Response",
+      "source_exclusion_id": "949247ae-525c-50f9-851a-eb6f02fdc041",
+      "tags": [
+        "safety-and-health",
+        "nuclear",
+        "telecommunications",
+        "permits"
+      ]
+    },
+    {
+      "category": "Research, Monitoring & Data",
+      "source_exclusion_id": "d2cb0c15-9705-5275-b05b-7e0aa358857c",
+      "tags": [
+        "site-characterization-monitoring-and-general-research",
+        "wells",
+        "groundwater",
+        "wind",
+        "streams",
+        "archaeology"
+      ]
+    },
+    {
+      "category": "Research, Monitoring & Data",
+      "source_exclusion_id": "b3b9547d-9f41-5f8a-a3d5-b4a92956f978",
+      "tags": [
+        "site-characterization-monitoring-and-general-research",
+        "security",
+        "monitoring",
+        "rulemaking",
+        "data-collection"
+      ]
+    },
+    {
+      "category": "Research, Monitoring & Data",
+      "source_exclusion_id": "90a4cbd7-c8d1-59d0-86eb-ff4cbfc5ac36",
+      "tags": [
+        "site-characterization-monitoring-and-general-research",
+        "research",
+        "data-collection"
+      ]
+    },
+    {
+      "category": "Research, Monitoring & Data",
+      "source_exclusion_id": "c25ce38e-36c9-5a45-9c3f-26291f15e6af",
+      "tags": [
+        "site-characterization-monitoring-and-general-research",
+        "nuclear",
+        "marine",
+        "hazardous-materials",
+        "telecommunications"
+      ]
+    },
+    {
+      "category": "Research, Monitoring & Data",
+      "source_exclusion_id": "ff870ea3-c126-5bd9-8e05-1f7e2b3587b1",
+      "tags": [
+        "site-characterization-monitoring-and-general-research",
+        "rail"
+      ]
+    },
+    {
+      "category": "Research, Monitoring & Data",
+      "source_exclusion_id": "afa81354-6a16-59dc-ab12-825189158192",
+      "tags": [
+        "site-characterization-monitoring-and-general-research",
+        "roads",
+        "research",
+        "construction"
+      ]
+    },
+    {
+      "category": "Research, Monitoring & Data",
+      "source_exclusion_id": "f06d6451-855c-5e7f-bee4-e6481091f490",
+      "tags": [
+        "site-characterization-monitoring-and-general-research",
+        "wells",
+        "leasing",
+        "mining",
+        "groundwater",
+        "construction"
+      ]
+    },
+    {
+      "category": "Research, Monitoring & Data",
+      "source_exclusion_id": "ad976ce8-7001-56ce-8c18-d5ce969a9758",
+      "tags": [
+        "site-characterization-monitoring-and-general-research",
+        "research",
+        "construction"
+      ]
+    },
+    {
+      "category": "Research, Monitoring & Data",
+      "source_exclusion_id": "7cb7bb3f-10d6-553c-8166-6dde8cafe88a",
+      "tags": [
+        "site-characterization-monitoring-and-general-research",
+        "nuclear",
+        "mining"
+      ]
+    },
+    {
+      "category": "Research, Monitoring & Data",
+      "source_exclusion_id": "78885be3-5de0-5293-bbb7-d6e6f22321fb",
+      "tags": [
+        "site-characterization-monitoring-and-general-research",
+        "roads",
+        "construction",
+        "research"
+      ]
+    },
+    {
+      "category": "Research, Monitoring & Data",
+      "source_exclusion_id": "b9c67a3b-fbf6-5227-9442-fe664dc15947",
+      "tags": [
+        "site-characterization-monitoring-and-general-research",
+        "nuclear",
+        "training",
+        "research"
+      ]
+    },
+    {
+      "category": "Research, Monitoring & Data",
+      "source_exclusion_id": "7f9ac66b-097f-5668-ad9d-a2431916cc11",
+      "tags": [
+        "site-characterization-monitoring-and-general-research",
+        "roads",
+        "telecommunications",
+        "construction",
+        "research"
+      ]
+    },
+    {
+      "category": "Research, Monitoring & Data",
+      "source_exclusion_id": "5ffd3e33-d854-5d5d-af52-f90089a09946",
+      "tags": [
+        "site-characterization-monitoring-and-general-research",
+        "research"
+      ]
+    },
+    {
+      "category": "Research, Monitoring & Data",
+      "source_exclusion_id": "c0cc136a-f234-53f3-9a93-38dfa4b5e631",
+      "tags": [
+        "site-characterization-monitoring-and-general-research",
+        "roads",
+        "recreation",
+        "construction",
+        "inspection",
+        "research"
+      ]
+    },
+    {
+      "category": "Research, Monitoring & Data",
+      "source_exclusion_id": "2d5044f5-0da5-56ad-b89d-03d0eac8340c",
+      "tags": [
+        "site-characterization-monitoring-and-general-research",
+        "roads",
+        "hazardous-materials",
+        "research",
+        "construction",
+        "rulemaking"
+      ]
+    },
+    {
+      "category": "Research, Monitoring & Data",
+      "source_exclusion_id": "9406aa2e-9b58-52b1-890f-a102e51b276f",
+      "tags": [
+        "site-characterization-monitoring-and-general-research",
+        "wells",
+        "easement-right-of-way",
+        "mining",
+        "marine",
+        "spill-response"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "ad41629e-e8d4-5525-ba67-a1208ce55e5e",
+      "tags": [
+        "electrical-power-and-transmission",
+        "contracts",
+        "planning"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "e8a6e8b4-62f8-5893-9a40-dfdee02cc0be",
+      "tags": [
+        "electrical-power-and-transmission",
+        "marine"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "da5558aa-3fd8-5642-bcc8-527df1783ba5",
+      "tags": [
+        "electrical-power-and-transmission"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "102f9e48-d5c3-5a42-92db-1a3b790eb69c",
+      "tags": [
+        "electrical-power-and-transmission"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "b825204d-c405-5415-8918-0584bb14ff5e",
+      "tags": [
+        "electrical-power-and-transmission",
+        "streams"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "c88d0b13-bfd9-5bb8-8480-c6af7961e6d2",
+      "tags": [
+        "electrical-power-and-transmission",
+        "transmission-lines"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "2207e27e-9e9a-5ee0-9435-9fe802f3840f",
+      "tags": [
+        "electrical-power-and-transmission",
+        "easement-right-of-way",
+        "pipelines",
+        "transmission-lines",
+        "fiber-optic"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "7850edf4-e612-5b95-ae6f-6fd264e7ad85",
+      "tags": [
+        "electrical-power-and-transmission"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "d307d7ff-f14e-5eef-8a27-f273d75fe4a7",
+      "tags": [
+        "electrical-power-and-transmission",
+        "easement-right-of-way",
+        "pipelines",
+        "transmission-lines",
+        "roads",
+        "grazing"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "51696215-2023-58a4-be08-94f2c4b609cd",
+      "tags": [
+        "electrical-power-and-transmission",
+        "easement-right-of-way",
+        "transmission-lines",
+        "substations",
+        "roads"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "56867358-b4f0-560f-9854-ee845905a7f1",
+      "tags": [
+        "electrical-power-and-transmission",
+        "substations",
+        "marine",
+        "construction"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "656f7127-0033-557a-8127-37b741af78d9",
+      "tags": [
+        "electrical-power-and-transmission",
+        "easement-right-of-way",
+        "pipelines",
+        "transmission-lines",
+        "construction"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "019a2cac-ab54-5974-990a-47248b6ce14d",
+      "tags": [
+        "electrical-power-and-transmission",
+        "easement-right-of-way",
+        "transmission-lines",
+        "construction"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "08147749-e7f9-5dcc-88e7-2ac1fe5d0596",
+      "tags": [
+        "electrical-power-and-transmission",
+        "construction"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "bf2a67c7-fe1b-51be-8a2e-4fb7cb1737a4",
+      "tags": [
+        "conservation-fossil-and-renewable-energy-activities",
+        "energy-efficiency",
+        "vehicles",
+        "tribal",
+        "hazardous-materials",
+        "rulemaking"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "6152b24e-33ef-5ee4-943a-8256d438851e",
+      "tags": [
+        "conservation-fossil-and-renewable-energy-activities",
+        "permits"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "92a6cbee-d39b-5d84-aa7d-71ef86d91787",
+      "tags": [
+        "conservation-fossil-and-renewable-energy-activities",
+        "wells",
+        "leasing",
+        "mining",
+        "groundwater"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "fc52a2f2-f29a-54c1-a0f1-c5a6a3e0ad81",
+      "tags": [
+        "conservation-fossil-and-renewable-energy-activities",
+        "pipelines",
+        "maintenance",
+        "permits"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "e6e539d8-64ef-50e3-ac05-5ed3b24c2513",
+      "tags": [
+        "conservation-fossil-and-renewable-energy-activities",
+        "easement-right-of-way",
+        "pipelines",
+        "construction"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "b26b6b4e-62f1-5f69-9e9d-72bbd07879ef",
+      "tags": [
+        "conservation-fossil-and-renewable-energy-activities",
+        "hazardous-materials",
+        "remediation",
+        "spill-response",
+        "planning"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "0b21303d-da7e-5555-b937-0a427f47cb8d",
+      "tags": [
+        "conservation-fossil-and-renewable-energy-activities",
+        "marine",
+        "permits"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "7dee1618-8e44-5f8e-86e1-0d8a9f323e66",
+      "tags": [
+        "conservation-fossil-and-renewable-energy-activities",
+        "planning",
+        "funding"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "cc105da6-6793-523e-b5c0-a1796d0297f0",
+      "tags": [
+        "conservation-fossil-and-renewable-energy-activities",
+        "planning",
+        "funding"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "eba8d73e-099f-519c-9b2d-8f547404a992",
+      "tags": [
+        "conservation-fossil-and-renewable-energy-activities",
+        "planning",
+        "funding",
+        "permits"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "7350318e-87be-56b8-b793-6e4dc36bc1e9",
+      "tags": [
+        "conservation-fossil-and-renewable-energy-activities",
+        "wells",
+        "leasing",
+        "mining",
+        "groundwater"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "78b8f7f5-60cb-5822-ad47-fb05c52bb204",
+      "tags": [
+        "conservation-fossil-and-renewable-energy-activities",
+        "wells",
+        "leasing",
+        "mining",
+        "groundwater",
+        "construction"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "c3cd0301-f7db-5880-b983-91690665dc51",
+      "tags": [
+        "conservation-fossil-and-renewable-energy-activities"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "d1e65bd7-da43-5347-9332-1cd262e8b5f4",
+      "tags": [
+        "conservation-fossil-and-renewable-energy-activities",
+        "research"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "6072854b-b87b-5ef9-baec-9224329ab31c",
+      "tags": [
+        "conservation-fossil-and-renewable-energy-activities",
+        "solar",
+        "fencing",
+        "planning"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "f1483136-1ab7-544c-8331-8298a18280f5",
+      "tags": [
+        "conservation-fossil-and-renewable-energy-activities",
+        "solar"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "37add379-8e4c-57e3-8322-190e266ccb7b",
+      "tags": [
+        "conservation-fossil-and-renewable-energy-activities",
+        "wind",
+        "aviation",
+        "marine"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "31c93274-937b-5426-a508-ede3fd4aaae3",
+      "tags": [
+        "conservation-fossil-and-renewable-energy-activities",
+        "wells",
+        "marine",
+        "groundwater"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "ca812761-d20c-522f-9fb6-d1c08e991566",
+      "tags": [
+        "conservation-fossil-and-renewable-energy-activities",
+        "marine",
+        "planning"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "11629bd4-2589-5eda-982e-249deaca660b",
+      "tags": [
+        "conservation-fossil-and-renewable-energy-activities",
+        "wastewater",
+        "planning"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "9ec53c34-30ea-58c3-9f61-37c190ba01c8",
+      "tags": [
+        "conservation-fossil-and-renewable-energy-activities",
+        "vehicles"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "57c41541-cdda-575b-bfd1-a583a9d68cc4",
+      "tags": [
+        "conservation-fossil-and-renewable-energy-activities",
+        "vehicles"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "8cb8267e-2008-5895-b528-d601b03a508e",
+      "tags": [
+        "conservation-fossil-and-renewable-energy-activities",
+        "streams",
+        "hydropower",
+        "endangered-species",
+        "fisheries",
+        "construction"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "69ea7e52-c46b-5646-8e79-3a969566ae96",
+      "tags": [
+        "conservation-fossil-and-renewable-energy-activities",
+        "wells",
+        "mining",
+        "marine",
+        "spill-response",
+        "research"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "8fedbe7d-f4b1-5a79-be67-7026eaf0151d",
+      "tags": [
+        "conservation-fossil-and-renewable-energy-activities",
+        "nuclear",
+        "hazardous-materials",
+        "leasing",
+        "telecommunications",
+        "construction"
+      ]
+    },
+    {
+      "category": "Waste, Cleanup & Remediation",
+      "source_exclusion_id": "6cfdb875-5e2b-5278-976b-f2e818280fb8",
+      "tags": [
+        "environmental-restoration-and-waste-management-activities",
+        "nuclear",
+        "hazardous-materials",
+        "remediation",
+        "leasing",
+        "groundwater"
+      ]
+    },
+    {
+      "category": "Waste, Cleanup & Remediation",
+      "source_exclusion_id": "e93d250d-ecb7-581d-a7b5-a5a2ee468c66",
+      "tags": [
+        "environmental-restoration-and-waste-management-activities",
+        "construction",
+        "planning",
+        "research"
+      ]
+    },
+    {
+      "category": "Waste, Cleanup & Remediation",
+      "source_exclusion_id": "64583411-5d70-50b4-b355-6eec52ef48d8",
+      "tags": [
+        "environmental-restoration-and-waste-management-activities",
+        "leasing",
+        "hazardous-materials",
+        "waste-management",
+        "monitoring",
+        "permits"
+      ]
+    },
+    {
+      "category": "Waste, Cleanup & Remediation",
+      "source_exclusion_id": "e3ca314b-fa3c-535b-b3fd-d6980af86470",
+      "tags": [
+        "environmental-restoration-and-waste-management-activities",
+        "hazardous-materials",
+        "construction"
+      ]
+    },
+    {
+      "category": "Waste, Cleanup & Remediation",
+      "source_exclusion_id": "e194ec9d-a4aa-5c6b-9021-0f6f88f3ed5d",
+      "tags": [
+        "environmental-restoration-and-waste-management-activities",
+        "nuclear",
+        "telecommunications",
+        "waste-management",
+        "construction"
+      ]
+    },
+    {
+      "category": "Waste, Cleanup & Remediation",
+      "source_exclusion_id": "da80fca0-4b57-5fd9-a859-f0321cabd8eb",
+      "tags": [
+        "environmental-restoration-and-waste-management-activities",
+        "nuclear",
+        "telecommunications"
+      ]
+    },
+    {
+      "category": "Waste, Cleanup & Remediation",
+      "source_exclusion_id": "3684a28a-8f40-5dcf-b772-f6f56fe38fff",
+      "tags": [
+        "environmental-restoration-and-waste-management-activities",
+        "streams",
+        "waste-management"
+      ]
+    },
+    {
+      "category": "Waste, Cleanup & Remediation",
+      "source_exclusion_id": "f2d53784-3871-5ce8-a5ca-cd4ab3b51ddc",
+      "tags": [
+        "environmental-restoration-and-waste-management-activities",
+        "groundwater",
+        "construction"
+      ]
+    },
+    {
+      "category": "Waste, Cleanup & Remediation",
+      "source_exclusion_id": "bdf5ff15-03b6-5147-9e44-34bd35703661",
+      "tags": [
+        "environmental-restoration-and-waste-management-activities",
+        "nuclear",
+        "roads",
+        "telecommunications",
+        "waste-management",
+        "construction"
+      ]
+    },
+    {
+      "category": "Administrative & Management",
+      "source_exclusion_id": "fc99548c-afff-5319-9144-f7d7425b0fcf",
+      "tags": [
+        "international-activities",
+        "emergency-response",
+        "planning"
+      ]
+    },
+    {
+      "category": "Administrative & Management",
+      "source_exclusion_id": "f5e356a3-db78-55f4-baf4-15c4cacbaa98",
+      "tags": [
+        "international-activities",
+        "nuclear",
+        "marine"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "425e0f25-40b4-5c6f-b94b-8ba781b5f2b7",
+      "tags": [
+        "marine",
+        "wastewater",
+        "telecommunications",
+        "maintenance",
+        "construction"
+      ]
+    },
+    {
+      "category": "Energy & Electric Power",
+      "source_exclusion_id": "2c29ed70-10bc-5e35-903c-014962ac021e",
+      "tags": [
+        "transmission-lines",
+        "construction",
+        "funding"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "d391a20a-e85f-5a8f-a06e-2041d58a999c",
+      "tags": [
+        "wildfire",
+        "roads",
+        "trails",
+        "habitat-restoration",
+        "recreation",
+        "fencing"
+      ]
+    },
+    {
+      "category": "Forestry & Vegetation",
+      "source_exclusion_id": "efe1410c-f295-568d-bedc-3419fb3a593f",
+      "tags": [
+        "timber-harvest",
+        "roads",
+        "trails",
+        "construction"
+      ]
+    },
+    {
+      "category": "Forestry & Vegetation",
+      "source_exclusion_id": "d3dc82de-0cd6-50c6-b614-de8438850604",
+      "tags": [
+        "roads",
+        "trails",
+        "timber-harvest",
+        "construction"
+      ]
+    },
+    {
+      "category": "Transportation",
+      "source_exclusion_id": "48da9a19-0d8a-55c8-b012-8ce489481692",
+      "tags": [
+        "invasive-species",
+        "roads",
+        "trails",
+        "construction"
+      ]
+    },
+    {
+      "category": "Water Resources",
+      "source_exclusion_id": "b41f8ba6-49cc-5ef9-bad5-b080a14de305",
+      "tags": [
+        "streams",
+        "leasing",
+        "dredging",
+        "roads",
+        "bridges",
+        "trails"
+      ]
+    },
+    {
+      "category": "Water Resources",
+      "source_exclusion_id": "00a9c927-b439-568c-8630-502c8040ced1",
+      "tags": [
+        "streams",
+        "marine",
+        "wetlands",
+        "floodplains",
+        "planning"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "ed4f0a68-6c76-58d7-a802-8c5712d8ff91",
+      "tags": [
+        "roads",
+        "trails",
+        "maintenance",
+        "construction"
+      ]
+    },
+    {
+      "category": "Facilities & Infrastructure",
+      "source_exclusion_id": "0e5fff43-4d41-5cbe-bd05-85a977ced8ae",
+      "tags": [
+        "security",
+        "vehicles",
+        "planning",
+        "construction"
+      ]
+    }
+  ]
+}
