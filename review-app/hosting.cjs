@@ -28,6 +28,10 @@ function originOf(value) {
 
 function configuration(env = process.env, agencies = loadAgencies()) {
   const hosted = env.REVIEW_HOSTED === 'true' || !!env.VCAP_APPLICATION;
+  // REVIEW_AGENCIES limits the app to some agencies, e.g. "doe,epa". Each one is checked at startup, so fewer start faster.
+  const only = (env.REVIEW_AGENCIES || '').split(',').map(s => s.trim().toLowerCase()).filter(Boolean);
+  for (const code of only) if (!agencies.some(a => a.code === code)) throw new Error(`Unknown agency in REVIEW_AGENCIES: ${code}`);
+  if (only.length) agencies = agencies.filter(a => only.includes(a.code));
   const withCredentials = agencies.map(agency => {
     const password = env[`REVIEW_PASSWORD_${envKey(agency)}`] || '';
     return { ...agency, username: env[`REVIEW_USERNAME_${envKey(agency)}`] || agency.code, password, enabled: !hosted || password.length >= 20 };
