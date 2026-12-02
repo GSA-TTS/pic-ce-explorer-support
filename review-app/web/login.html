@@ -3,23 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Sign in · {{agency}} Content Review</title>
+  <title>Sign in · CE Content Review</title>
   <link rel="stylesheet" href="/login.css">
   <link rel="icon" href="data:,">
 </head>
 <body>
-  <header><span class="brand-mark" aria-hidden="true">↔</span><div>ENVIRONMENTAL REVIEW EXCHANGE<small>{{agency}} content review</small></div></header>
+  <header><span class="brand-mark" aria-hidden="true">↔</span><div>ENVIRONMENTAL REVIEW EXCHANGE<small>Agency content review</small></div></header>
   <main>
     <span class="eyebrow">STAKEHOLDER REVIEW PILOT</span>
-    <h1>Sign in to review {{agency}} content</h1>
-    <p>Use the pilot username and password shared with you. Your feedback stays in the review workspace and does not publish to the explorer.</p>
+    <h1>Sign in to review your agency's content</h1>
+    <p>Use the pilot username and password shared with you. Your username takes you to your agency's review workspace. Your feedback stays in the review workspace and does not publish to the explorer.</p>
     {{error}}
-    <form action="{{base}}/login" method="post">
+    <form action="{{action}}" method="post">
       <input type="hidden" name="csrf" value="{{csrf}}">
       <label for="username">Username</label>
-      <input id="username" name="username" autocomplete="username" value="{{username}}" required maxlength="120">
+      <input id="username" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required maxlength="120" autofocus>
       <label for="password">Password</label>
-      <input id="password" name="password" type="password" autocomplete="current-password" required maxlength="1024" autofocus>
+      <input id="password" name="password" type="password" autocomplete="current-password" required maxlength="1024">
       <button type="submit">Sign in</button>
     </form>
     <p class="help">Need access? Ask the person who invited you for the pilot credentials.</p>
