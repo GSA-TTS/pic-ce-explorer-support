@@ -11,19 +11,29 @@ that follows the categorical exclusion data standard, part of version 1.3 of the
 NEPA and Permitting Data and Technology Standard. The file's format version
 (`schema_version`) is 1.2. CE Explorer reads agency files in this format. This guide explains how to change a file by hand:
 
-- add, change or retire a CE, including one established by Congress
+- add, revise or retire a CE, including one established by Congress
 - record a CE the agency adopted from another agency
 - add or change conditions and extraordinary circumstances
 - update the other fields: dates, titles, references and so on
 
-All examples use a made-up agency, `EXA`. The IDs are made up but in the same form as
-real ones: a CE's ID is a UUID such as `6f1d2c3a-8b4e-4f7a-9c21-5d3e8a7b1c42`, and
-condition, circumstance and heading IDs are short labels such as
-`condition-exa-trail-width`.
+These instructions are for recording a change **after** the agency has made it.
+Establishing, revising, removing or adopting a CE, or changing its conditions or
+extraordinary circumstances, follows the agency's NEPA procedures and applicable
+CEQ guidance. Editing the data file doesn't take the place of that process: the file
+records its result.
 
-The format is published as the categorical exclusion data standard in
-[GSA-TTS/pic-standards](https://github.com/GSA-TTS/pic-standards), in the folder
-`src/data-standards-annex/ce-schema/`:
+All examples use a made-up agency, `EXA`. The IDs are made up but in the same form as
+real ones: a CE's ID is a UUID (universally unique identifier: a random
+36-character value that no other CE will have) such as
+`6f1d2c3a-8b4e-4f7a-9c21-5d3e8a7b1c42`, and condition, extraordinary circumstance
+and heading IDs are short labels such as `condition-exa-trail-width`.
+
+The format is published as the categorical exclusion data standard in the
+[GSA-TTS/pic-standards](https://github.com/GSA-TTS/pic-standards) repository on
+GitHub. Its files are in the folder
+[`src/data-standards-annex/ce-schema/`](https://github.com/GSA-TTS/pic-standards/tree/main/src/data-standards-annex/ce-schema)
+(from the repository's main page, open `src`, then `data-standards-annex`, then
+`ce-schema`):
 
 | File | What it is |
 |---|---|
@@ -42,7 +52,8 @@ document is the reference.
 
 ## Know which file to edit
 
-Edit the agency's **master copy**, the file the agency publishes. CE Explorer reads the
+Edit the agency's **master copy** of its data file: the JSON file the agency
+publishes at the address registered with CE Explorer. CE Explorer reads the
 published file, so a change only counts once it's in that file.
 
 - **Don't edit other copies,** such as one downloaded from CE Explorer. They're
@@ -62,7 +73,7 @@ published file, so a change only counts once it's in that file.
 # How the file is organized
 
 The file has four lists of CE information, under `categorical_exclusions`, plus a
-list of adoptions. Each list is a property of the file whose value is an array of
+list of adopted CEs. Each list is a property of the file whose value is an array of
 entries. Every entry that belongs to a CE carries that CE's `source_exclusion_id`.
 That ID is what links the entries together.
 
@@ -122,7 +133,7 @@ empty (`[]`). A version 1.2 file must also have the `catalog` block (see
 3. **Every entry must point to a CE that exists.** If a condition, detail, extraordinary
    circumstance or adoption entry uses an ID that isn't in `core_exclusions`, the file
    fails.
-4. **Don't use the citation as an ID.** Citations change when an agency renumbers.
+4. **Don't use the agency's citation as an ID.** Citations change when an agency renumbers.
 5. **Use these formats:**
    - dates are `YYYY-MM-DD`, such as `2026-11-16`
    - links start with `https://`
@@ -130,7 +141,7 @@ empty (`[]`). A version 1.2 file must also have the `catalog` block (see
 6. **Keep the JSON valid.** Text goes in double quotes, items in a list are separated
    by commas, and there's no comma after the last item.
 
-# Categorical exclusions
+# Adding, revising or retiring categorical exclusions
 
 ## Adding a CE
 
@@ -138,11 +149,16 @@ A new CE needs one entry in `core_exclusions`. It should also get one entry in
 `exclusion_details`, and, if they apply, condition and extraordinary circumstance
 entries.
 
-**Step 1. Make a new ID.** Run this in a terminal and copy the result:
+**Step 1. Make a new ID.** Run one of these commands and copy the result:
 
-```bash
-python3 -c "import uuid; print(uuid.uuid4())"
-```
+- **Mac:** open Terminal (in Applications › Utilities) and run
+  `uuidgen | tr A-Z a-z`
+- **Windows:** open PowerShell from the Start menu and run
+  `[guid]::NewGuid().ToString()`
+- **Linux:** in a terminal, run `cat /proc/sys/kernel/random/uuid`
+
+Each run prints a new ID such as `6f1d2c3a-8b4e-4f7a-9c21-5d3e8a7b1c42`. Use lowercase
+letters, as these commands do.
 
 **Step 2. Add the core entry** to `core_exclusions`:
 
@@ -171,7 +187,7 @@ python3 -c "import uuid; print(uuid.uuid4())"
 | `source_exclusion_id` | The new ID from step 1. Required. |
 | `citation` | How the agency cites the CE. Required. |
 | `ce_core` | The CE's text, exactly as the agency publishes it. Required. Use `\n` for a line break between list items. |
-| `adopted` | `false` for the agency's own CE. See [Adoptions](#adoptions). |
+| `adopted` | `false` for the agency's own CE. See [Adopted CEs](#adopted-ces). |
 | `status` | `active`, or `deprecated` for a retired CE. |
 | `identity.status` | `provisional` for a new CE with no CEQ-issued ID. |
 | `references` | Where the CE comes from. See [References](#references). |
@@ -183,16 +199,25 @@ titled and grouped on the site:
 {
   "source_exclusion_id": "6f1d2c3a-8b4e-4f7a-9c21-5d3e8a7b1c42",
   "display_title": "A5 Trail maintenance",
-  "header": "A5 — EXA Procedures, Appendix A",
   "section_header": "Recreation",
   "section_header_id": "header-exa-recreation",
   "source_url": "https://www.example.gov/nepa#a5"
 }
 ```
 
+| Field | What to put in it |
+|---|---|
+| `source_exclusion_id` | The CE's ID, the same as its core entry. Required. |
+| `display_title` | A short title for this one CE, as it appears on the site. |
+| `section_header` | The heading of the section of the agency's procedures that the CE sits in. |
+| `section_header_id` | A short ID for that heading, in lowercase with hyphens. |
+| `source_url` | A link to the CE's text in the agency's procedures. Starts with `https://`. |
+| `intro_text` | Any text the agency prints just before the CE or its group, such as "Established by Congress". |
+| `header` | Older files only. New entries use `display_title` and `section_header` instead. |
+
 Only `source_exclusion_id` is required. A CE can have **at most one** detail entry.
 CEs that share a `section_header` are grouped together. Use the same
-`section_header_id` for all of them, written in lowercase with hyphens.
+`section_header` and `section_header_id` for all of them.
 
 **Step 4.** Add any conditions and extraordinary circumstances. See
 [Conditions](#conditions) and
@@ -238,9 +263,9 @@ regulation or handbook that repeats the CE as a separate reference with
   under its own authority uses `implementing_procedures` or `regulation` as its
   basis, even if the agency's procedures mention a statute.
 - Put the reference on the CE's own entry in `core_exclusions`. References on its
-  detail, conditions or circumstances don't count.
+  detail, conditions or extraordinary circumstances don't count.
 - If the agency **adopted** a CE that Congress established for another agency,
-  record it as an adoption instead (see [Adoptions](#adoptions)) and don't add a
+  record it as an adopted CE instead (see [Adopted CEs](#adopted-ces)) and don't add a
   `statute` basis reference.
 - You can also say so to readers, for example with a section heading such as
   "Established by statute" or `intro_text` that begins "Established by Congress".
@@ -249,7 +274,7 @@ regulation or handbook that repeats the CE as a separate reference with
 The check can't tell whether a law established a CE, so it won't warn you if the
 `statute` reference is missing.
 
-## Changing a CE's text or citation
+## Revising a CE's text or citation
 
 Edit `ce_core` or `citation` in place. **Keep the same `source_exclusion_id`.**
 
@@ -267,17 +292,35 @@ After:
 
 Then update `published.last_updated` (see [Dates](#dates-and-versions)).
 
-> **Struck-through words.** Some CEs have a `ce_core_annotations` list that marks
-> words as deleted. Each mark gives the exact position of the words (`start` and
-> `end` count characters from the beginning of the text). If you edit text **before**
-> or **inside** a marked word, the positions no longer match and the check fails with
-> `deletion marks must be ordered, nonoverlapping, in bounds and match the text`. Edits **after** the last marked word are safe. If you must
-> edit earlier text, recount `start` and `end`, or ask a developer.
+### Struck-through words
+
+Some agencies print CEs with words struck through, for example where an amendment
+removed them. The file keeps those words in `ce_core` and marks them in a
+`ce_core_annotations` list. Each mark gives the position of the struck words:
+`start` is the number of characters before them, counting from 0, and `end` is
+`start` plus the length of the struck words. `text` repeats the words exactly.
+
+```json
+"ce_core": "Repair of existing trails and roads, including clearing brush.",
+"ce_core_annotations": [
+  { "type": "deletion", "start": 26, "end": 35, "text": "and roads" }
+]
+```
+
+Here "Repair of existing trails " is 26 characters, so "and roads" (9 characters)
+runs from 26 to 35.
+
+If you edit text **before** or **inside** marked words, the positions no longer
+match and the check fails with
+`deletion marks must be ordered, nonoverlapping, in bounds and match the text`. For
+example, changing "Repair" to "Repairs" adds a character before the mark, so it
+must become `"start": 27, "end": 36`. Edits **after** the last mark are safe.
 
 ## Retiring a CE
 
-Don't delete a CE that has been published. Mark it retired so the history is kept and
-the site hides it:
+When an agency removes a CE from its NEPA procedures, retire it in the file. Don't
+delete a CE that has previously been published. Mark it retired (`deprecated`) so the
+history is kept and the site hides it:
 
 ```json
 {
@@ -296,13 +339,23 @@ Delete a CE outright only if it was never published, for example a mistake in a
 draft. When you do, also delete **every** entry that uses its ID: the detail entry,
 conditions, extraordinary circumstances and any adoption entry.
 
-## Replacing a CE with a new version
+## Revising a CE or replacing it
 
-If the agency revises a CE but it's still "the same" CE, edit it in place and keep
-the ID. If the agency withdraws a CE and creates a different one, retire the old
-CE and add the new one with a new ID.
+What matters in the file is whether the CE keeps its ID. Follow how the agency's
+procedures describe the change:
 
-# Adoptions
+- **The agency revised the CE.** Its procedures amend the existing CE, usually
+  keeping its number. Edit it in place and keep the ID, as in
+  [Revising a CE's text or citation](#revising-a-ces-text-or-citation).
+- **The agency removed the CE and established a different one.** Retire the old CE
+  (see [Retiring a CE](#retiring-a-ce)) and add the new one with a new ID (see
+  [Adding a CE](#adding-a-ce)).
+
+Keeping the ID lets anyone who refers to the CE, such as an adopting agency or a
+past decision, follow it through the revision. If it isn't clear which applies, ask
+the agency's NEPA staff how the procedures treat the change.
+
+# Adopted CEs
 
 An agency can adopt another agency's CE under NEPA section 109. An adopted CE needs
 **two** things, and the file fails if either is missing:
@@ -351,29 +404,41 @@ CE Explorer links the adoption to the original. Don't use the citation for this.
 |---|---|
 | `source_exclusion_id` | The adopting agency's ID for this CE, the same as the core entry. Required. |
 | `adopted_from_agency_abbreviation` | The original agency, in uppercase. Required. |
+| `adopted_from_agency` | The original agency's full name. |
 | `adopted_from_source_exclusion_id` | The original CE's ID from step 1. Required. |
+| `adopted_from_citation` | The original agency's citation for the CE. |
 | `adopted_text` | The CE text as the **adopting** agency states it. Required. Copy it even if it's identical to the original, because the original may change later. |
 | `adoption_scope` | `full`; `partial` if only part was adopted; `modified` if the wording was changed. Explain partial or modified adoptions in `notes`. A `partial` adoption **must** also have `adopted_from_locator`, saying which part was adopted, such as `"(a)(1)-(3)"`. |
 | `adopted_from_locator` | Where the adopted CE sits in the original agency's procedures. Required when the scope is `partial`. |
 | `adoption_date` | When the adoption took effect. |
-| `adoption_notice_date`, `adoption_notice_url` | The public notice of adoption. |
-| `effective_from`, `effective_to` | Optional. If both are given, the start can't be after the end. |
+| `adoption_notice_date`, `adoption_notice_url` | The date and link for the public notice of adoption. |
+| `adoption_authority_citation` | The legal authority for the adoption, such as NEPA section 109. |
+| `notes` | Anything a reader needs to know, such as which office adopted the CE or why an adoption is partial or modified. |
+| `effective_from`, `effective_to` | Optional. Use them when the adoption starts or stops on a known date; set `effective_to` when an adoption ends (see below). If both are given, the start can't be after the end. |
 
 Each adopted CE has **exactly one** adoption entry. If two offices adopted the same CE,
 use one entry: put the earliest date in `adoption_date` and describe both in `notes`.
 
 ## Changing or ending an adoption
 
-- **The original agency changed its text, but the adopting agency didn't re-adopt it.**
-  Leave `adopted_text` alone. It records what was adopted.
-- **The adopting agency changed its wording.** Update both `ce_core` and
-  `adopted_text`, and set `adoption_scope` to `modified`.
+As with the agency's own CEs, record a change here only after the agency has
+completed the process its NEPA procedures and CEQ guidance require. Changing the
+wording of an adopted CE, or adopting the originating agency's revised version of
+it, is a new action by the adopting agency, not just a data update.
+
+- **The original agency changed its text, but the adopting agency didn't adopt the
+  revised CE.** Leave `adopted_text` alone. It records what was adopted.
+- **The adopting agency changed its wording, through the required process.** Update
+  both `ce_core` and `adopted_text`, set `adoption_scope` to `modified`, and record
+  the new notice in `adoption_notice_date` and `adoption_notice_url`. Explain the
+  change in `notes`.
 - **The adoption ended.** Retire the core entry (`"status": "deprecated"`, plus a
   `status_note`) and add `effective_to` to the adoption entry. Keep both entries.
 
 # Conditions
 
-Conditions are the requirements and limits that come with a CE. They include
+Conditions are the requirements and limits that may be incorporated into a CE or
+into an agency's process for applying a CE. Examples of conditions include
 documentation requirements, acreage caps, and steps to follow before using the CE.
 A CE can have any number of conditions, each its own entry in `exclusion_conditions`.
 
@@ -396,6 +461,14 @@ A CE can have any number of conditions, each its own entry in `exclusion_conditi
   ]
 }
 ```
+
+| Field | What to put in it |
+|---|---|
+| `source_exclusion_id` | The ID of the CE the condition applies to. Required. |
+| `condition_id` | A short label for the condition, such as `condition-exa-trail-width`. Optional, but needed when the same condition applies to several CEs (see below). |
+| `condition_text` | The condition's text, exactly as the agency publishes it. Required. |
+| `requirement_type` | The kind of condition, from the list below. |
+| `references` | Where the condition is stated. Give each reference `"role": "condition"`, which marks it as the source of the condition (see [References](#references)). |
 
 Choose `requirement_type` from this list:
 
@@ -439,14 +512,18 @@ A CE can't list the same `condition_id` twice. That fails with
 
 # Extraordinary circumstances
 
-Extraordinary circumstances are the situations that mean a CE can't be used without
-more review, such as effects on endangered species or historic properties. They work
-the same way as conditions, in the list `exclusion_extraordinary_circumstances`.
+When determining whether it is appropriate to apply a CE to a proposed action,
+agencies evaluate the action for extraordinary circumstances. An agency's NEPA
+procedures identify applicable extraordinary circumstances and the process the agency
+will follow if extraordinary circumstances are present.
+
+In the file, extraordinary circumstances work the same way as conditions, in the
+list `exclusion_extraordinary_circumstances`.
 
 ## Adding extraordinary circumstances
 
 Most agencies have one list of extraordinary circumstances that applies to every CE.
-Add one entry per circumstance **for each CE**, reusing the same
+Add one entry per extraordinary circumstance **for each CE**, reusing the same
 `extraordinary_circumstance_id` across CEs:
 
 ```json
@@ -466,24 +543,45 @@ Add one entry per circumstance **for each CE**, reusing the same
 }
 ```
 
-With 8 circumstances and 100 CEs, that's 800 entries. That's normal. This kind of change
-is usually made with a short script rather than by hand.
+With 8 extraordinary circumstances and 100 CEs, that's 800 entries. That's normal.
+This kind of change is usually made with a short script rather than by hand.
 
 Entries appear on the site in the order they're listed in the file. To put an
-introduction above the list, for example the paragraph that says how circumstances
-are to be considered, make it the **first** entry for each CE and give it its own
-ID.
+introduction above the list, for example the paragraph that says how extraordinary
+circumstances are to be considered, make it the **first** entry for each CE and give
+it its own ID:
 
-## Changing or removing circumstances
+```json
+{
+  "source_exclusion_id": "6f1d2c3a-8b4e-4f7a-9c21-5d3e8a7b1c42",
+  "extraordinary_circumstance_id": "ec-exa-intro",
+  "circumstance_text": "Before using a CE, the responsible official considers whether any of the following extraordinary circumstances are present.",
+  "references": [
+    {
+      "citation": "EXA NEPA Procedures (2026)",
+      "locator": "Section 4(c)",
+      "source_kind": "implementing_procedures",
+      "role": "extraordinary_circumstance"
+    }
+  ]
+}
+```
+
+Some agencies don't list extraordinary circumstances, and only have a paragraph
+saying how they are considered. Record that paragraph as the CE's only entry, in the
+same way, with an ID such as `ec-exa-consideration`.
+
+## Changing or removing extraordinary circumstances
 
 The rules are the same as for conditions:
 
 - Entries that share an `extraordinary_circumstance_id` must be identical apart from
   `source_exclusion_id`.
 - To change the wording, change it in every entry with that ID.
-- To stop a circumstance applying to one CE, delete that CE's entry.
+- To stop an extraordinary circumstance applying to one CE, delete that CE's entry.
 - A CE that has no extraordinary circumstances review (some CEs established by statute,
-  for example) simply has no entries. Explain why in its detail entry's `intro_text`.
+  for example) simply has no entries. We recommend explaining why in its detail
+  entry's `intro_text`. This is optional: the check doesn't require it.
 
 # Other fields
 
@@ -493,7 +591,7 @@ The `published` block says how fresh the file is:
 
 | Field | Meaning | When to change it |
 |---|---|---|
-| `last_updated` | When the CE content last changed | When you change CE text, conditions, circumstances or adoptions |
+| `last_updated` | When the CE content last changed | When you change CE text, conditions, extraordinary circumstances or adopted CEs |
 | `current_as_of` | The date through which the agency says the file is complete and correct | Each time someone confirms the file is up to date, even with no changes |
 | `version` | The agency's own label, such as `2026-11` or `2026-02, as amended` | When the agency issues a new version of its procedures |
 
@@ -504,7 +602,7 @@ after the end.
 ## References
 
 References say where something comes from. They can go on the whole file, a CE, a
-condition, a circumstance or an adoption. Only `citation` is required:
+condition, an extraordinary circumstance or an adoption. Only `citation` is required:
 
 ```json
 {
@@ -525,8 +623,8 @@ condition, a circumstance or an adoption. Only `citation` is required:
     `basis` reference with `source_kind` `statute`; see
     [Adding a CE established by Congress](#adding-a-ce-established-by-congress).
   - `condition`: the source of a condition
-  - `extraordinary_circumstance`: the source of a circumstance
-  - `adoption`: an adoption notice
+  - `extraordinary_circumstance`: the source of an extraordinary circumstance
+  - `adoption`: a CE adoption notice
   - `related`: other background
 
 ## Agency and catalog
@@ -632,9 +730,9 @@ Errors about how entries fit together name the list and the entry, such as
 | `more than one detail for "…"` | A CE has two detail entries | Merge them into one |
 | `is adopted but has no adoption record` or `is not marked adopted` | A CE is marked `adopted: true` with no adoption entry, or the reverse | Add the missing adoption entry, or fix the `adopted` flag |
 | `more than one adoption record` | A CE has two adoption entries | Merge them into one |
-| `has a different definition elsewhere` | Entries sharing a condition or circumstance ID don't match | Make them identical, or give the different one its own ID |
-| `lists condition_id "…" twice` (or `extraordinary_circumstance_id`) | A CE lists the same condition or circumstance twice | Delete one of the two entries |
-| `deletion marks must be ordered, nonoverlapping, in bounds and match the text` | A struck-through word mark no longer matches the text | See the note in [Changing a CE's text](#changing-a-ces-text-or-citation) |
+| `has a different definition elsewhere` | Entries sharing a condition or extraordinary circumstance ID don't match | Make them identical, or give the different one its own ID |
+| `lists condition_id "…" twice` (or `extraordinary_circumstance_id`) | A CE lists the same condition or extraordinary circumstance twice | Delete one of the two entries |
+| `deletion marks must be ordered, nonoverlapping, in bounds and match the text` | A struck-through word mark no longer matches the text | See [Struck-through words](#struck-through-words) |
 | `effective_from is after effective_to` | The dates are the wrong way round | Fix the dates |
 
 ## Before you hand off a file
@@ -647,6 +745,6 @@ Errors about how entries fit together name the list and the entry, such as
       and `"role": "basis"`.
 - [ ] Every adopted CE has `"adopted": true` **and** an adoption entry with the original
       CE's ID.
-- [ ] Shared conditions and circumstances were changed in every entry.
+- [ ] Shared conditions and extraordinary circumstances were changed in every entry.
 - [ ] `published.last_updated` and `current_as_of` are up to date.
 - [ ] Retired CEs are marked `deprecated` with a `status_note`, not deleted.
