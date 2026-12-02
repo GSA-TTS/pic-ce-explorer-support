@@ -45,7 +45,11 @@ function createRouter({ hosting, entries, signIn, port }) {
       }
       const [, code, ...rest] = url.pathname.split('/');
       const entry = entries.get(code);
-      if (!entry) throw fail('Not found', 404);
+      if (!entry) {
+        // Hosted: an old or mistyped page address leads to sign-in instead of an error.
+        if (hosting.hosted && req.method === 'GET' && rest[0] !== 'api') { res.writeHead(303, { Location: '/login', 'Cache-Control': 'no-store' }); return res.end(); }
+        throw fail('Not found', 404);
+      }
       if (!rest.length) { res.writeHead(301, { Location: `/${code}/${url.search}` }); return res.end(); }
       const inner = new URL('/' + rest.join('/') + url.search, origin);
       if (await entry.auth.protect(req, res, inner)) return;

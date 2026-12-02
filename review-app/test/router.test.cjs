@@ -60,8 +60,27 @@ test('the front page leads to one sign-in that names no agency, and unknown agen
   const page = await (await f.request('/login')).text();
   assert.match(page, /action="\/login"/);
   assert.doesNotMatch(page, /\b(doe|epa|nasa)\b/i, 'the sign-in page does not list agencies');
-  assert.equal((await f.request('/nasa/')).status, 404, 'an agency without a password is not served');
-  assert.equal((await f.request('/epa')).headers.get('location'), '/epa/');
+  assert.equal((await f.request('/nasa/api/session')).status, 404, 'an agency without a password is not served');
+});
+
+test('old links lead to the shared sign-in page', async t => {
+  const f = await fixture(t);
+  // Follow redirects by hand, switching host when the old DOE address sends us to the new one.
+  async function lands(route, host = 'review.example') {
+    for (let hops = 0; hops < 4; hops++) {
+      const response = await f.request(route, { host });
+      if (response.status < 300 || response.status >= 400) return { route, status: response.status };
+      const next = new URL(response.headers.get('location'), `https://${host}`);
+      host = next.host; route = next.pathname + next.search;
+    }
+    throw new Error('too many redirects');
+  }
+  for (const route of ['/', '/doe', '/doe/', '/doe/login', '/epa/login', '/epa/?ce=14', '/epa/exclusions/x.html', '/nasa/', '/nasa/login', '/no-such-page']) {
+    assert.deepEqual(await lands(route), { route: '/login', status: 200 }, route);
+  }
+  for (const route of ['/', '/login', '/?ce=14']) {
+    assert.deepEqual(await lands(route, 'doe-content-review.example'), { route: '/login', status: 200 }, `old DOE address ${route}`);
+  }
 });
 
 test('the username decides which agency opens, and a session opens only that agency', async t => {
