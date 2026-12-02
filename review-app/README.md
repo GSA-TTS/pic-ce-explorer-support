@@ -5,9 +5,10 @@ A small web app for reviewing and editing an agency's categorical exclusion
 displays it, lets reviewers edit the text and leave comments, and exports a
 valid file in the CE catalog format.
 
-Each agency in `agencies.json` gets its own address (`/doe/`, `/dhs/`), its own
-saved review and, when hosted, its own sign-in. The app never changes the file
-it started from; reviewers export their edited copy.
+Each agency in `agencies.json` gets its own address (`/doe/`, `/dhs/`) and its
+own saved review. When hosted, everyone signs in on one page and the username
+decides which agency opens. The app never changes the file it started from;
+reviewers export their edited copy.
 
 ## Run it on your computer
 
@@ -108,7 +109,7 @@ an HTTPS origin and at least one agency password.
 | `REVIEW_HOSTED` | unset | `true` turns on sign-in and the database |
 | `REVIEW_PUBLIC_ORIGIN` | unset | The app's HTTPS address when hosted |
 | `REVIEW_DB_SERVICE`, `REVIEW_DB_CA_FILE` | unset | Database service name and CA bundle when hosted |
-| `REVIEW_USERNAME_<ABBREVIATION>`, `REVIEW_PASSWORD_<ABBREVIATION>` | code, unset | Each agency's sign-in when hosted |
+| `REVIEW_USERNAME_<ABBREVIATION>`, `REVIEW_PASSWORD_<ABBREVIATION>` | code, unset | Each agency's sign-in when hosted. Usernames must differ, because the username decides which agency opens |
 
 ## What's in `ce-explorer/`
 

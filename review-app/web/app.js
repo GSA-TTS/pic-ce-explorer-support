@@ -349,7 +349,7 @@ $('sign-out').addEventListener('click', async () => {
     const response = await fetch(BASE + '/logout', { method: 'POST', headers: { 'X-Review-Token': session.token } });
     if (!response.ok) throw new Error('Could not sign out. Please try again.');
     $('comment-text').value = ''; activeField = null;
-    window.location.assign(BASE + '/login');
+    window.location.assign('/login');
   } catch (error) { notify(error.message, true); }
 });
 $('reviewer').addEventListener('input', () => localStorage.setItem(reviewerKey, $('reviewer').value));

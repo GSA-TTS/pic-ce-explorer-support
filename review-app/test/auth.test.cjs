@@ -2,15 +2,17 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const http = require('node:http');
 const { once } = require('node:events');
-const { createAuthentication, SESSION_COOKIE, SESSION_MS } = require('../auth.cjs');
+const { createAuthentication, createSignIn, SESSION_COOKIE, SESSION_MS } = require('../auth.cjs');
 
 async function fixture(t, options = {}) {
   let time = 1000000;
   const config = { hosted:true, origin:'https://review.example', username:'doe', password:'test-only-password-long-enough' };
-  const auth = createAuthentication(config, {csrfToken:'review-csrf-token',now:()=>time,...options});
+  const auth = createAuthentication(config, {csrfToken:'review-csrf-token',now:()=>time});
+  const signIn = createSignIn([{config,auth}], {origin:config.origin,now:()=>time,...options});
   const server = http.createServer(async (req,res) => {
     try {
-      if (await auth.protect(req,res,new URL(req.url,config.origin))) return;
+      const url = new URL(req.url,config.origin);
+      if (await signIn.handle(req,res,url) || await auth.protect(req,res,url)) return;
       res.writeHead(200,{'Content-Type':'application/json'}); res.end('{"protected":true}');
     } catch (error) { res.writeHead(500); res.end(error.message); }
   });
@@ -49,10 +51,12 @@ test('valid form credentials set a secure session; sign-out revokes it server-si
   const f = await fixture(t);
   const response = await f.login(await f.form());
   assert.equal(response.status,303);
+  assert.equal(response.headers.get('location'),'/');
   const setCookie = response.headers.getSetCookie().find(c=>c.startsWith(SESSION_COOKIE+'='));
   for (const attribute of ['Secure','HttpOnly','SameSite=Lax','Path=/','Max-Age=28800']) assert.ok(setCookie.includes(attribute),attribute);
   const cookie = setCookie.split(';')[0];
   assert.equal((await f.request('/api/session',{headers:{Cookie:cookie}})).status,200);
+  assert.equal((await f.request('/login',{headers:{Cookie:cookie}})).headers.get('location'),'/','a signed-in browser skips the sign-in page');
   const blocked = await f.request('/logout',{method:'POST',headers:{Cookie:cookie,Origin:'https://untrusted.example','X-Review-Token':'review-csrf-token'}});
   assert.equal(blocked.status,403);
   const logout = await f.request('/logout',{method:'POST',headers:{Cookie:cookie,Origin:'https://review.example','X-Review-Token':'review-csrf-token'}});
@@ -70,6 +74,8 @@ test('bad credentials and missing, reused, malformed, expired or cross-origin lo
   assert.equal(wrong.headers.get('www-authenticate'),null);
   assert.match(await wrong.text(),/username or password is incorrect/);
   assert.equal((await f.login(first)).status,403,'login nonce cannot be replayed');
+  assert.equal((await f.login(await f.form(),{fields:{username:' DOE '}})).status,303,'usernames ignore case and spaces');
+  assert.equal((await f.login(await f.form(),{fields:{username:'nobody'}})).status,401);
   assert.equal((await f.login(await f.form(),{fields:{csrf:'é'.repeat(64)}})).status,403);
   assert.equal((await f.login(await f.form(),{fields:{csrf:''}})).status,403);
   assert.equal((await f.login(await f.form(),{headers:{Origin:'https://untrusted.example'}})).status,403);

@@ -45,14 +45,21 @@ function configuration(env = process.env, agencies = loadAgencies()) {
       if (!agencies.some(a => a.code === code)) throw new Error(`Unknown agency in REVIEW_LEGACY_ORIGINS: ${code}`);
       legacy[originOf(from).host] = code;
     }
+    // The username alone decides which agency a sign-in opens, so each must be unique.
+    const names = withCredentials.filter(a => a.enabled).map(a => signInName(a.username));
+    const repeated = names.find((name, i) => names.indexOf(name) !== i);
+    if (repeated) throw new Error(`Two agencies share the sign-in username: ${repeated}`);
     if (!withCredentials.some(a => a.enabled)) throw new Error('Hosted review requires REVIEW_PASSWORD_<AGENCY> (at least 20 characters) for at least one agency');
   }
   return { hosted, origin: origin?.origin, host: origin?.host, legacy, agencies: withCredentials, bind: hosted ? '0.0.0.0' : '127.0.0.1' };
 }
 
+// Usernames ignore case and surrounding spaces; passwords are exact.
+function signInName(username) { return String(username ?? '').trim().toLowerCase(); }
+
 function credentialsMatch(username, password, agency) {
   const digest = value => createHash('sha256').update(value).digest();
-  return timingSafeEqual(digest(JSON.stringify([username, password])), digest(JSON.stringify([agency.username, agency.password])));
+  return timingSafeEqual(digest(JSON.stringify([signInName(username), password])), digest(JSON.stringify([signInName(agency.username), agency.password])));
 }
 
 function databaseOptions(env = process.env) {
