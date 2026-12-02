@@ -33,6 +33,11 @@ test('each agency has its own credentials; an agency without a password is not s
   assert.deepEqual(configuration({}, agencies).agencies.map(a => a.enabled), [true, true], 'local mode serves every agency without sign-in');
 });
 
+test('hosted review refuses two agencies with the same sign-in username', () => {
+  const env = { REVIEW_HOSTED: 'true', REVIEW_PASSWORD_DOE: strong, REVIEW_PASSWORD_EPA: 'another-test-password-here', REVIEW_USERNAME_EPA: ' DOE ' };
+  assert.throws(() => configuration(env, agencies), /share the sign-in username: doe/);
+});
+
 test('legacy origins redirect to one agency and must name a known agency', () => {
   const config = configuration({ REVIEW_HOSTED: 'true', REVIEW_PASSWORD_DOE: strong, REVIEW_LEGACY_ORIGINS: 'https://doe-content-review.app.cloud.gov=doe' }, agencies);
   assert.deepEqual(config.legacy, { 'doe-content-review.app.cloud.gov': 'doe' });

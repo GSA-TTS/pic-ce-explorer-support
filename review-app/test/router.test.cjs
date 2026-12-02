@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const http = require('node:http');
 const { once } = require('node:events');
 const { configuration } = require('../hosting.cjs');
-const { createAuthentication } = require('../auth.cjs');
+const { createAuthentication, createSignIn } = require('../auth.cjs');
 const { createRouter } = require('../router.cjs');
 
 const agencies = [
@@ -13,17 +13,18 @@ const agencies = [
 ];
 const passwords = { doe: 'doe-test-only-password-here', epa: 'epa-test-only-password-here' };
 
-// Hosted mode with stub workspaces: exercises routing and the real per-agency sign-in.
+// Hosted mode with stub workspaces: exercises routing and the real shared sign-in.
 async function fixture(t) {
   const hosting = configuration({ REVIEW_HOSTED: 'true', REVIEW_PUBLIC_ORIGIN: 'https://review.example', REVIEW_PASSWORD_DOE: passwords.doe, REVIEW_PASSWORD_EPA: passwords.epa, REVIEW_LEGACY_ORIGINS: 'https://doe-content-review.example=doe' }, agencies);
   const entries = new Map();
   for (const agency of hosting.agencies.filter(a => a.enabled)) {
     entries.set(agency.code, {
       workspace: { agency, read: async () => ({}), handle: async (req, res, url) => { res.writeHead(200, { 'Content-Type': 'application/json' }); res.end(JSON.stringify({ agency: agency.code, path: url.pathname })); } },
-      auth: createAuthentication({ ...agency, hosted: true, origin: hosting.origin }, { csrfToken: `${agency.code}-token`, basePath: `/${agency.code}`, sessionCookie: `__Host-review-${agency.code}`, formCookie: `__Host-login-${agency.code}` }),
+      config: agency,
+      auth: createAuthentication({ ...agency, hosted: true, origin: hosting.origin }, { csrfToken: `${agency.code}-token`, basePath: `/${agency.code}`, sessionCookie: `__Host-review-${agency.code}` }),
     });
   }
-  const handle = createRouter({ hosting, entries, port: () => 0 });
+  const handle = createRouter({ hosting, entries, signIn: createSignIn([...entries.values()], { origin: hosting.origin }), port: () => 0 });
   const server = http.createServer(handle);
   server.listen(0, '127.0.0.1'); await once(server, 'listening');
   t.after(() => new Promise(resolve => { server.close(resolve); server.closeAllConnections(); }));
@@ -41,46 +42,51 @@ async function fixture(t) {
       req.on('error', reject); req.end(body === undefined ? undefined : String(body));
     });
   }
-  async function signIn(code, username, password) {
-    const page = await request(`/${code}/login`);
+  async function signIn(username, password) {
+    const page = await request('/login');
     const html = await page.text();
     const formCookie = page.headers.getSetCookie()[0].split(';')[0];
     const csrf = html.match(/name="csrf" value="([a-f0-9]+)"/)[1];
-    return request(`/${code}/login`, { method: 'POST', headers: { Origin: 'https://review.example', 'Content-Type': 'application/x-www-form-urlencoded', Cookie: formCookie }, body: new URLSearchParams({ csrf, username, password }) });
+    return request('/login', { method: 'POST', headers: { Origin: 'https://review.example', 'Content-Type': 'application/x-www-form-urlencoded', Cookie: formCookie }, body: new URLSearchParams({ csrf, username, password }) });
   }
   return { request, signIn };
 }
 
-test('the chooser lists only agencies with a password, and unknown agencies are not found', async t => {
+test('the front page leads to one sign-in that names no agency, and unknown agencies are not found', async t => {
   const f = await fixture(t);
-  const html = await (await f.request('/')).text();
-  assert.match(html, /href="\/doe\/"/);
-  assert.match(html, /href="\/epa\/"/);
-  assert.doesNotMatch(html, /nasa/i, 'an agency without a password is not served');
-  assert.equal((await f.request('/nasa/')).status, 404);
+  const front = await f.request('/');
+  assert.equal(front.status, 303);
+  assert.equal(front.headers.get('location'), '/login');
+  const page = await (await f.request('/login')).text();
+  assert.match(page, /action="\/login"/);
+  assert.doesNotMatch(page, /\b(doe|epa|nasa)\b/i, 'the sign-in page does not list agencies');
+  assert.equal((await f.request('/nasa/')).status, 404, 'an agency without a password is not served');
   assert.equal((await f.request('/epa')).headers.get('location'), '/epa/');
 });
 
-test('each agency signs in on its own page and its session opens only that agency', async t => {
+test('the username decides which agency opens, and a session opens only that agency', async t => {
   const f = await fixture(t);
-  const anonymous = await f.request('/epa/');
-  assert.equal(anonymous.status, 303);
-  assert.equal(anonymous.headers.get('location'), '/epa/login');
-  const page = await (await f.request('/epa/login')).text();
-  assert.match(page, /Sign in to review EPA content/);
-  assert.match(page, /action="\/epa\/login"/);
+  for (const route of ['/epa/', '/epa/login']) {
+    const anonymous = await f.request(route);
+    assert.equal(anonymous.status, 303);
+    assert.equal(anonymous.headers.get('location'), '/login');
+  }
   assert.equal((await f.request('/epa/api/session')).status, 401);
 
-  assert.equal((await f.signIn('epa', 'doe', passwords.doe)).status, 401, "DOE's credentials do not open EPA");
-  const signedIn = await f.signIn('epa', 'epa', passwords.epa);
+  assert.equal((await f.signIn('epa', passwords.doe)).status, 401, "DOE's password does not open EPA");
+  assert.equal((await f.signIn('nasa', passwords.doe)).status, 401, 'an agency without a password cannot sign in');
+  const signedIn = await f.signIn('epa', passwords.epa);
   assert.equal(signedIn.status, 303);
   assert.equal(signedIn.headers.get('location'), '/epa/');
   const cookie = signedIn.headers.getSetCookie().find(c => c.startsWith('__Host-review-epa=')).split(';')[0];
+  assert.equal((await f.request('/login', { headers: { Cookie: cookie } })).headers.get('location'), '/epa/', 'a signed-in browser goes back to its agency');
 
   const epa = await f.request('/epa/api/session', { headers: { Cookie: cookie } });
   assert.deepEqual(await epa.json(), { agency: 'epa', path: '/api/session' });
   assert.equal((await f.request('/doe/api/session', { headers: { Cookie: cookie } })).status, 401, "EPA's session does not open DOE");
-  const doeCookie = (await f.signIn('doe', 'doe', passwords.doe)).headers.getSetCookie().find(c => c.startsWith('__Host-review-doe=')).split(';')[0];
+  const doe = await f.signIn('doe', passwords.doe);
+  assert.equal(doe.headers.get('location'), '/doe/');
+  const doeCookie = doe.headers.getSetCookie().find(c => c.startsWith('__Host-review-doe=')).split(';')[0];
   assert.equal((await f.request('/epa/api/session', { headers: { Cookie: doeCookie } })).status, 401, "DOE's session does not open EPA");
 });
 

@@ -4,7 +4,7 @@ const { randomBytes } = require('node:crypto');
 const { execFileSync } = require('node:child_process');
 const { createProduction } = require('./production.cjs');
 const { configuration, databaseOptions } = require('./hosting.cjs');
-const { createAuthentication } = require('./auth.cjs');
+const { createAuthentication, createSignIn } = require('./auth.cjs');
 const { FileStore, PostgresStore } = require('./store.cjs');
 const { createWorkspace, json } = require('./workspace.cjs');
 const { createRouter } = require('./router.cjs');
@@ -19,17 +19,20 @@ const pool = hosting.hosted ? new (require('pg').Pool)(databaseOptions()) : null
 let upstreamCommit = process.env.REVIEW_UPSTREAM_COMMIT || 'unknown';
 if (upstreamCommit === 'unknown') try { upstreamCommit = require('node:fs').readFileSync(path.join(UPSTREAM, 'VERSION'), 'utf8').trim(); } catch {}
 
-// Each enabled agency gets its own workspace, sign-in, cookies and saved review.
+// Each enabled agency gets its own workspace, session cookie and saved review.
+// One sign-in page serves them all: the username decides which agency opens.
 const entries = new Map();
 for (const agency of hosting.agencies.filter(a => a.enabled)) {
   const token = randomBytes(32).toString('hex');
   const store = pool ? new PostgresStore(pool, agency.workspace) : new FileStore(path.join(DATA, agency.localData ?? agency.code));
   entries.set(agency.code, {
     workspace: createWorkspace({ agency, upstream: UPSTREAM, store, site, hosted: hosting.hosted, token, upstreamCommit }),
-    auth: createAuthentication({ ...agency, hosted: hosting.hosted, origin: hosting.origin }, { csrfToken: token, basePath: `/${agency.code}`, sessionCookie: `__Host-review-${agency.code}`, formCookie: `__Host-login-${agency.code}` }),
+    config: agency,
+    auth: createAuthentication({ ...agency, hosted: hosting.hosted, origin: hosting.origin }, { csrfToken: token, basePath: `/${agency.code}`, sessionCookie: `__Host-review-${agency.code}` }),
   });
 }
-const handle = createRouter({ hosting, entries, port: () => PORT });
+const signIn = createSignIn([...entries.values()], { origin: hosting.origin });
+const handle = createRouter({ hosting, entries, signIn, port: () => PORT });
 let queue = Promise.resolve();
 
 async function start() {
