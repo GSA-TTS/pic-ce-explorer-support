@@ -29,12 +29,14 @@ from ce_harvester.registry import AgencySource
 DEFAULT_TIMEOUT = 30  # seconds
 DEFAULT_MAX_BYTES = 50 * 1024 * 1024  # 50 MiB
 MAX_REDIRECTS = 5
-# Sent on every request. Agency CDNs (e.g. USDA's Akamai) match on the
-# "ce-explorer-harvester/" product token; the trailing python-requests token
-# keeps any rule that already matches the library's default User-Agent.
+# Sent on every request. It leads with the "ce-explorer-harvester/" product
+# token, so agency web teams can see who is calling. USDA's Akamai rule allows
+# any User-Agent containing "HarvesterBot" and refuses the product token alone.
+# The trailing python-requests token keeps any rule that already matches the
+# library's default User-Agent.
 USER_AGENT = (
     f"ce-explorer-harvester/{__version__} (+mailto:ce-explorer@gsa.gov) "
-    f"{requests.utils.default_user_agent()}"
+    f"HarvesterBot {requests.utils.default_user_agent()}"
 )
 
 
