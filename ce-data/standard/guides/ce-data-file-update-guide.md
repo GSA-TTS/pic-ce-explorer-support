@@ -1,7 +1,7 @@
 ---
 title: "Updating CE data files"
-subtitle: "How to add and change categorical exclusions, adoptions, conditions and extraordinary circumstances"
-date: "November 2026 · Data standard 1.3 · CE file format 1.2"
+subtitle: "How to add and change categorical exclusions, adoptions, conditions, extraordinary circumstances and tags"
+date: "December 2026 · Data standard 1.3 · CE file format 1.3"
 ---
 
 # About this guide
@@ -9,11 +9,13 @@ date: "November 2026 · Data standard 1.3 · CE file format 1.2"
 Each agency's categorical exclusions (CEs) live in one **data file**, a JSON file
 that follows the categorical exclusion data standard, part of version 1.3 of the
 NEPA and Permitting Data and Technology Standard. The file's format version
-(`schema_version`) is 1.2. CE Explorer reads agency files in this format. This guide explains how to change a file by hand:
+(`schema_version`) is 1.3. Files in versions 1.0 to 1.2 are still accepted as they
+are. CE Explorer reads agency files in this format. This guide explains how to change a file by hand:
 
 - add, revise or retire a CE, including one established by Congress
 - record a CE the agency adopted from another agency
 - add or change conditions and extraordinary circumstances
+- group CEs under the agency's own tags
 - update the other fields: dates, titles, references and so on
 
 These instructions are for recording a change **after** the agency has made it.
@@ -39,7 +41,8 @@ GitHub. Its files are in the folder
 |---|---|
 | `categorical-exclusions.schema.json` | The schema: the exact rules a data file must follow |
 | `nepa_ce_catalog_standard.md` | The full standard, field by field |
-| `example-data/categorical-exclusions.json` | A complete made-up file that uses every part of the standard |
+| `example-data/categorical-exclusions.json` | A complete made-up file that uses every part of the standard except tags |
+| `example-data/categorical-exclusions-tagged.json` | A short made-up file with tags |
 | `worked-implementations/` | Short excerpts of real agency files |
 
 The check described in [Check your work](#check-your-work) is
@@ -54,7 +57,9 @@ document is the reference.
 
 Edit the agency's **master copy** of its data file: the JSON file the agency
 publishes at the address registered with CE Explorer. CE Explorer reads the
-published file, so a change only counts once it's in that file.
+published file, so a change only counts once it's in that file. For how CE
+Explorer collects it, and what your web team must allow, see the
+[CE file hosting guide](ce-file-hosting-guide.md).
 
 - **Don't edit other copies,** such as one downloaded from CE Explorer. They're
   overwritten the next time CE Explorer reads the agency's file.
@@ -84,13 +89,14 @@ categorical_exclusions
   exclusion_conditions                    zero or more entries per CE
   exclusion_extraordinary_circumstances   zero or more entries per CE
 adopted_categorical_exclusions            one entry per adopted CE
+tags                                      optional: the agency's own tags
 ```
 
 A trimmed-down file looks like this:
 
 ```json
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "agency": {
     "abbreviation": "EXA",
     "name": "Example Agency",
@@ -119,7 +125,7 @@ A trimmed-down file looks like this:
 ```
 
 All four properties under `categorical_exclusions` must be present, even when
-empty (`[]`). A version 1.2 file must also have the `catalog` block (see
+empty (`[]`). A file in version 1.1 or later must also have the `catalog` block (see
 [Agency and catalog](#agency-and-catalog)).
 
 # Rules that always apply
@@ -583,6 +589,95 @@ The rules are the same as for conditions:
   for example) simply has no entries. We recommend explaining why in its detail
   entry's `intro_text`. This is optional: the check doesn't require it.
 
+# Tags
+
+Tags let the agency group its CEs under its own categories, such as the resource
+area or the kind of activity a CE covers. Tags are optional. A file with tags needs
+`"schema_version": "1.3"`.
+
+Tags aren't the same as section headings. A CE's `section_header`, in its detail
+entry, says where the CE sits in the agency's document, and a CE has only one.
+Tags say what the CE is about, and a CE can have several.
+
+There are two kinds of tag:
+
+- A **defined tag** is listed once, in the `tags` list at the top level of the file,
+  with an ID, a name and, if you like, a category and a description. CEs refer to it
+  by its ID. Use defined tags for the agency's established categories.
+- A **free-text tag** is just a name, written on the CE. Use it for a label that
+  doesn't need a description.
+
+## Adding a defined tag
+
+**Step 1. Define the tag** in the top-level `tags` list. If the file has no `tags`
+list yet, add one after the `catalog` block:
+
+```json
+"tags": [
+  {
+    "tag_id": "tag-exa-recreation",
+    "name": "Recreation",
+    "category": "Resource area",
+    "description": "Actions on trails, campgrounds, boat ramps and other recreation sites."
+  }
+]
+```
+
+| Field | What to put in it |
+|---|---|
+| `tag_id` | A short label for the tag, used only in this file. Required, and different from every other tag's ID. |
+| `name` | The tag as readers should see it. Required. At most 120 characters. |
+| `category` | The agency's name for the group the tag belongs to. Optional. Use the same wording on every tag in the group. |
+| `description` | What the tag covers. Optional. At most 1,000 characters. |
+
+**Step 2. Tag the CEs.** In each CE's entry in `core_exclusions`, add a `tags` list
+with the tag's ID:
+
+```json
+{
+  "source_exclusion_id": "6f1d2c3a-8b4e-4f7a-9c21-5d3e8a7b1c42",
+  "citation": "EXA Procedures, Appendix A, A5",
+  "ce_core": "Routine maintenance of existing trails, including clearing brush and repairing tread.",
+  "tags": [
+    { "tag_id": "tag-exa-recreation" }
+  ]
+}
+```
+
+## Adding a free-text tag
+
+Add an entry with just a `name` to the CE's `tags` list. Here the trail CE gets the
+free-text tag "Trail work" as well as the defined tag:
+
+```json
+"tags": [
+  { "tag_id": "tag-exa-recreation" },
+  { "name": "Trail work" }
+]
+```
+
+Each entry has either `tag_id` or `name`, never both, and is always written in
+braces: `{ "name": "Trail work" }`, not `"Trail work"`.
+
+## Changing or removing tags
+
+- **To rename a defined tag,** or change its category or description, edit its entry
+  in the top-level `tags` list. Every CE that uses it picks up the change. Don't
+  change its `tag_id`.
+- **To take a tag off one CE,** delete that entry from the CE's `tags` list.
+- **To stop using a defined tag,** take it off every CE first, then delete its
+  definition. A CE that still uses a deleted tag fails the check.
+- **To turn a free-text tag into a defined tag,** define it, then replace
+  `{ "name": "…" }` with `{ "tag_id": "…" }` on each CE that has it.
+
+A few more rules:
+
+- A CE lists each tag once, and has at most 50 tags. A file defines at most 500.
+- An adopted CE doesn't get the tags the originating agency gave it. Tag it here
+  like any other CE.
+- Tags belong to the agency's own file. Another agency's tag with the same ID or
+  name isn't connected to yours.
+
 # Other fields
 
 ## Dates and versions
@@ -669,8 +764,9 @@ For a CE that hasn't been checked yet, use `{ "status": "unreviewed" }`.
 
 ## Schema version
 
-Leave `schema_version` as `"1.2"`. Struck-through word marks (`*_annotations`) only
-work in version 1.2.
+New files use `"1.3"`. A file in version 1.2 doesn't need to change unless you add
+tags, which need `"1.3"`. Struck-through word marks (`*_annotations`) work in version
+1.2 or later.
 
 # Check your work
 
@@ -734,6 +830,12 @@ Errors about how entries fit together name the list and the entry, such as
 | `lists condition_id "…" twice` (or `extraordinary_circumstance_id`) | A CE lists the same condition or extraordinary circumstance twice | Delete one of the two entries |
 | `deletion marks must be ordered, nonoverlapping, in bounds and match the text` | A struck-through word mark no longer matches the text | See [Struck-through words](#struck-through-words) |
 | `effective_from is after effective_to` | The dates are the wrong way round | Fix the dates |
+| `tags need schema_version "1.3"` | The file has tags but declares an earlier version | Set `schema_version` to `"1.3"` |
+| `duplicate tag_id "…"` | Two defined tags have the same ID | Give one of them a new ID, or merge them |
+| `is not defined in tags` | A CE uses a `tag_id` that isn't in the top-level `tags` list | Fix the ID, or define the tag |
+| `lists tag_id "…" twice` or `lists tag "…" twice` | A CE has the same tag twice | Delete one of the two entries |
+| `must NOT have more than 1 properties` | A tag on a CE has both `tag_id` and `name` | Keep one: `tag_id` for a defined tag, `name` for a free-text tag |
+| `must be object` | A tag on a CE is written as plain text, such as `"Trail work"` | Write it as `{ "name": "Trail work" }` |
 
 ## Before you hand off a file
 

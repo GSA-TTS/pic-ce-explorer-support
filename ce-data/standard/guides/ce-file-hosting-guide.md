@@ -10,7 +10,7 @@ from your website once a week. This guide lists what your web team needs to set
 up so that download works. The file itself must follow the CE data standard; see
 the [guide to updating CE data files](ce-data-file-update-guide.md).
 
-**Checked against:** CE Explorer's harvester as of November 2026. The limits below
+**Checked against:** CE Explorer's harvester as of December 2026. The limits below
 are the harvester's, not the data standard's, and may change; the CE Explorer team
 updates this guide when they do.
 
@@ -23,6 +23,7 @@ it, start with [Let the harvester through](#let-the-harvester-through).
 | Requirement | Why |
 |---|---|
 | **A public `https://` address** | The harvester only uses HTTPS and won't send a password, token or cookie. |
+| **No sign-in or bot challenge** | The harvester is a program, not a browser. It can't sign in, keep cookies, run JavaScript or solve a CAPTCHA, so a "checking your browser" page stops it. |
 | **A valid TLS certificate, TLS 1.2 or newer** | Certificate errors stop the download. |
 | **A `200 OK` response with the file itself** | Any other status (`403`, `404`, `500`) counts as a failed download. A web page saying "not found" or "access denied" also fails. |
 | **Redirects only within the same host** | A redirect from `www.agency.gov/a` to `www.agency.gov/b` is fine. A redirect to another host, even `agency.gov` without `www` or a CDN or cloud-storage host, is refused. At most 5 redirects. |
@@ -47,14 +48,18 @@ Akamai, Cloudflare or AWS WAF) that blocks programs it doesn't recognize. If
 yours does, add an allow rule for the harvester.
 
 **Match on the User-Agent.** Every request from the harvester sends a
-User-Agent that starts with `ce-explorer-harvester/`, for example:
+User-Agent like this one:
 
 ```
-ce-explorer-harvester/0.0.0 (+mailto:ce-explorer@gsa.gov) python-requests/2.33.0
+ce-explorer-harvester/0.0.0 (+mailto:ce-explorer@gsa.gov) HarvesterBot python-requests/2.33.0
 ```
 
-Match on the `ce-explorer-harvester/` prefix only. The version numbers change
-over time.
+The version numbers change over time, so don't match the whole string. Match on
+either of these parts, whichever your tool handles best:
+
+- **`ce-explorer-harvester/`**, the harvester's name;
+- **`HarvesterBot`**, for bot-management tools that only allow programs that
+  identify themselves as bots.
 
 **Don't rely on IP addresses.** The harvester runs on GitHub Actions hosted
 machines, whose IP addresses change from run to run. An IP allowlist will block
@@ -69,15 +74,17 @@ from it. It doesn't crawl your site.
 
 ## Test it
 
-Run this from any computer, using your file's address. It sends the same
-User-Agent as the harvester and prints the status code:
+Run this from any computer, using your file's address. It sends a User-Agent
+like the harvester's and prints the status code and the type of what came back:
 
 ```
-curl -s -o /dev/null -w '%{http_code}\n' -A 'ce-explorer-harvester/0.0.0 (+mailto:ce-explorer@gsa.gov) python-requests/2.33.0' https://www.agency.gov/path/to/ce-source.json
+curl -sS -o /dev/null -w '%{http_code} %{content_type}\n' -A 'ce-explorer-harvester/1.0 (+mailto:ce-explorer@gsa.gov) HarvesterBot' https://www.agency.gov/path/to/ce-source.json
 ```
 
-- **`200`**: the harvester can reach the file.
-- **`403`**: a security tool is blocking it. See
+- **`200 application/json`**: the harvester can reach the file. Another type,
+  such as `text/plain`, also works, as long as it isn't `text/html`.
+- **`403`, or `200 text/html`**: a security tool is blocking the harvester, or
+  sending a web page instead of the file. See
   [Let the harvester through](#let-the-harvester-through).
 - **`404`**: nothing is at that address. Check the address and that the file is
   published.
@@ -98,8 +105,8 @@ their logs.
 ## Before you tell us the file is ready
 
 - [ ] The file is at its permanent `https://` address.
-- [ ] The test command above prints `200`.
-- [ ] Any CDN or firewall rule matches the `ce-explorer-harvester/` User-Agent, not IP addresses.
+- [ ] The test command above prints `200`, and not `text/html`.
+- [ ] Any CDN or firewall rule matches `ce-explorer-harvester/` or `HarvesterBot` in the User-Agent, not IP addresses.
 - [ ] Any redirect stays on the same host.
 - [ ] The file is UTF-8 JSON without a BOM, under 50 MB.
 

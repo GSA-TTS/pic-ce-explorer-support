@@ -16,9 +16,10 @@
       "enum": [
         "1.0",
         "1.1",
-        "1.2"
+        "1.2",
+        "1.3"
       ],
-      "description": "Select the version of this standard the file follows. Use 1.2 for new files. Versions 1.0 and 1.1 are accepted while publishers migrate; deletion annotations require 1.2, and catalog details are required from 1.1.",
+      "description": "Select the version of this standard the file follows. Use 1.3 for new files. Versions 1.0, 1.1 and 1.2 are accepted unchanged; tags require 1.3, deletion annotations require 1.2 or later, and catalog details are required from 1.1.",
       "title": "Schema version"
     },
     "agency": {
@@ -162,6 +163,15 @@
       },
       "title": "File references",
       "description": "Optional. List the documents this catalog as a whole is drawn from."
+    },
+    "tags": {
+      "type": "array",
+      "maxItems": 500,
+      "items": {
+        "$ref": "#/$defs/tagDefinition"
+      },
+      "title": "Tags",
+      "description": "Version 1.3 only. Optional. Define the tags this agency uses to group its CEs by topic. Each tag ID must be unique in the file. Tags mean nothing outside this file; at most 500."
     }
   },
   "$defs": {
@@ -245,10 +255,19 @@
           "title": "References",
           "description": "Optional. List the documents that establish this CE, with a locator for the exact section. Required for a CE established by Congress: include a reference with role basis and kind statute."
         },
+        "tags": {
+          "type": "array",
+          "maxItems": 50,
+          "items": {
+            "$ref": "#/$defs/exclusionTag"
+          },
+          "title": "Tags",
+          "description": "Version 1.3 only. Optional. List the tags that describe what this CE is about: a defined tag by its tag ID, or a free-text tag by name. List each tag once; at most 50. An adopted CE does not inherit tags from the CE it was adopted from."
+        },
         "ce_core_annotations": {
           "$ref": "#/$defs/textAnnotations",
           "title": "Deletion marks on the core text",
-          "description": "Version 1.2 only. Mark words the source prints struck through. The core text keeps those words."
+          "description": "Version 1.2 or later. Mark words the source prints struck through. The core text keeps those words."
         }
       },
       "title": "Core exclusion",
@@ -511,7 +530,7 @@
         "adopted_text_annotations": {
           "$ref": "#/$defs/textAnnotations",
           "title": "Deletion marks on the adopted text",
-          "description": "Version 1.2 only. Mark words the adopting agency prints struck through, such as the originating agency's name."
+          "description": "Version 1.2 or later. Mark words the adopting agency prints struck through, such as the originating agency's name."
         }
       },
       "allOf": [
@@ -727,11 +746,75 @@
       "title": "Review",
       "description": "Optional. Whether this record has been reviewed, and by whom."
     },
+    "tagDefinition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tag_id",
+        "name"
+      ],
+      "properties": {
+        "tag_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "title": "Tag ID",
+          "description": "Enter a stable ID for the tag, unique in this file, such as forest-management. CEs refer to the tag by this ID. Keep it the same in every release."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "title": "Tag name",
+          "description": "Enter the tag as readers should see it, such as Forest management. At most 120 characters."
+        },
+        "category": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "title": "Category",
+          "description": "Optional. Enter the agency category the tag belongs to, such as Resource area. Free text; use the same wording on every tag in the category."
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000,
+          "title": "Description",
+          "description": "Optional. Explain what the tag covers. At most 1,000 characters."
+        }
+      },
+      "title": "Tag definition",
+      "description": "One tag the agency uses to group its CEs."
+    },
+    "exclusionTag": {
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "maxProperties": 1,
+      "properties": {
+        "tag_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "title": "Tag ID",
+          "description": "Enter the ID of a tag defined in this file's tags list."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "title": "Free-text tag",
+          "description": "Enter a tag that has no definition in the file. At most 120 characters."
+        }
+      },
+      "title": "Tag on a CE",
+      "description": "Exactly one of tag_id (a defined tag) or name (a free-text tag)."
+    },
     "textAnnotations": {
       "type": "array",
       "minItems": 1,
       "maxItems": 64,
-      "description": "Version 1.2 only. Each mark gives the start and end of words the source prints struck through, counted in Unicode characters from zero with the end excluded, and repeats those words exactly. The text itself is not changed. List marks in order without overlaps; at most 64.",
+      "description": "Version 1.2 or later. Each mark gives the start and end of words the source prints struck through, counted in Unicode characters from zero with the end excluded, and repeats those words exactly. The text itself is not changed. List marks in order without overlaps; at most 64.",
       "items": {
         "type": "object",
         "additionalProperties": false,
@@ -774,7 +857,7 @@
       "title": "Deletion marks"
     }
   },
-  "$comment": "Version 1.2 of the CE data standard. Rules beyond JSON Schema are listed in nepa_ce_catalog_standard.md section 5. scripts/check-ce-file.js checks a file against this schema and those rules.",
+  "$comment": "Version 1.3 of the CE data standard. Rules beyond JSON Schema are listed in nepa_ce_catalog_standard.md section 5. scripts/check-ce-file.js checks a file against this schema and those rules.",
   "allOf": [
     {
       "if": {
@@ -782,7 +865,8 @@
           "schema_version": {
             "enum": [
               "1.1",
-              "1.2"
+              "1.2",
+              "1.3"
             ]
           }
         }
@@ -798,7 +882,10 @@
         "properties": {
           "schema_version": {
             "not": {
-              "const": "1.2"
+              "enum": [
+                "1.2",
+                "1.3"
+              ]
             }
           }
         }
@@ -824,6 +911,33 @@
                 "required": [
                   "adopted_text_annotations"
                 ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "schema_version": {
+            "not": {
+              "const": "1.3"
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "tags": false,
+          "categorical_exclusions": {
+            "properties": {
+              "core_exclusions": {
+                "items": {
+                  "properties": {
+                    "tags": false
+                  }
+                }
               }
             }
           }
