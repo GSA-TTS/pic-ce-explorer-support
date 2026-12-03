@@ -12,7 +12,7 @@ NEPA and Permitting Data and Technology Standard. The file's format version
 (`schema_version`) is 1.3. Files in versions 1.0 to 1.2 are still accepted as they
 are. CE Explorer reads agency files in this format. This guide explains how to change a file by hand:
 
-- add, revise or retire a CE, including one established by Congress
+- add, revise or retire a CE, including one with a statutory basis
 - record a CE the agency adopted from another agency
 - add or change conditions and extraordinary circumstances
 - group CEs under the agency's own tags
@@ -218,7 +218,7 @@ titled and grouped on the site:
 | `section_header` | The heading of the section of the agency's procedures that the CE sits in. |
 | `section_header_id` | A short ID for that heading, in lowercase with hyphens. |
 | `source_url` | A link to the CE's text in the agency's procedures. Starts with `https://`. |
-| `intro_text` | Any text the agency prints just before the CE or its group, such as "Established by Congress". |
+| `intro_text` | Any text the agency prints just before the CE or its group, such as "Established by statute". |
 | `header` | Older files only. New entries use `display_title` and `section_header` instead. |
 
 Only `source_exclusion_id` is required. A CE can have **at most one** detail entry.
@@ -229,29 +229,33 @@ CEs that share a `section_header` are grouped together. Use the same
 [Conditions](#conditions) and
 [Extraordinary circumstances](#extraordinary-circumstances).
 
-## Adding a CE established by Congress
+## Adding a CE with a statutory basis
 
-Some CEs are set by law rather than by the agency, for example a statute that says
-certain actions "shall be categorically excluded." Add one the same way as any other
-CE, with one difference: its `references` **must** include a reference to the statute
-with `"source_kind": "statute"` and `"role": "basis"`. That reference is how CE
-Explorer and other tools know Congress established the CE. List the agency's
+Some CEs come from a statute rather than from the agency's own procedures, for
+example a statute that says certain actions "shall be categorically excluded." The file
+records what the agency's own sources say about where a CE comes from; it doesn't
+decide that question.
+
+When the agency's sources identify a statute as a CE's basis, add the CE the same way as
+any other, with one difference: its `references` should include a reference to the
+statute with `"source_kind": "statute"` and `"role": "basis"`. That reference is how CE
+Explorer and other tools know the agency reports a statutory basis. List the agency's
 regulation or handbook that repeats the CE as a separate reference with
-`"role": "related"`:
+`"role": "related"`. This example is made up:
 
 ```json
 {
   "source_exclusion_id": "9b7e5d1c-2f4a-4c8e-b6d3-7a1e0f9c5b28",
-  "citation": "16 U.S.C. 6554(d)",
-  "ce_core": "Applied silvicultural assessment and research treatments, as described in the Act, on not more than 1,000 acres.",
+  "citation": "99 U.S.C. 1234(b)",
+  "ce_core": "Construction of a boat ramp or fishing pier of not more than 0.5 acre at an existing developed recreation site.",
   "adopted": false,
   "status": "active",
   "identity": { "status": "provisional" },
   "references": [
     {
-      "citation": "Healthy Forests Restoration Act of 2003, § 404(d) (Pub. L. 108-148)",
-      "locator": "16 U.S.C. 6554(d)",
-      "url": "https://www.govinfo.gov/link/uscode/16/6554",
+      "citation": "Example Public Lands Act of 2024, § 12(b)",
+      "locator": "99 U.S.C. 1234(b)",
+      "url": "https://example.gov/statutes/example-public-lands-act#sec-12",
       "source_kind": "statute",
       "role": "basis"
     },
@@ -265,19 +269,21 @@ regulation or handbook that repeats the CE as a separate reference with
 }
 ```
 
-- Use `statute` only when the law itself creates the CE. A CE the agency created
-  under its own authority uses `implementing_procedures` or `regulation` as its
-  basis, even if the agency's procedures mention a statute.
+- Use `statute` as the basis only when the agency's sources say the statute itself
+  provides the CE. A CE the agency created under its own authority uses
+  `implementing_procedures` or `regulation` as its basis, even if the agency's
+  procedures mention a statute.
+- If a statute **directed** the agency to create the CE and the agency's procedures
+  created it, the basis is the procedures. Add the statute as a `related` reference.
 - Put the reference on the CE's own entry in `core_exclusions`. References on its
   detail, conditions or extraordinary circumstances don't count.
-- If the agency **adopted** a CE that Congress established for another agency,
-  record it as an adopted CE instead (see [Adopted CEs](#adopted-ces)) and don't add a
-  `statute` basis reference.
+- If the agency **adopted** the CE from another agency, record it as an adopted CE
+  instead (see [Adopted CEs](#adopted-ces)) and don't add a `statute` basis reference.
 - You can also say so to readers, for example with a section heading such as
-  "Established by statute" or `intro_text` that begins "Established by Congress".
-  Tools don't rely on these, so the `statute` reference is still needed.
+  "Established by statute". Tools don't rely on these, so the `statute` reference is
+  still needed.
 
-The check can't tell whether a law established a CE, so it won't warn you if the
+The check can't tell whether a statute is a CE's basis, so it won't warn you if the
 `statute` reference is missing.
 
 ## Revising a CE's text or citation
@@ -430,7 +436,7 @@ use one entry: put the earliest date in `adoption_date` and describe both in `no
 As with the agency's own CEs, record a change here only after the agency has
 completed the process its NEPA procedures and CEQ guidance require. Changing the
 wording of an adopted CE, or adopting the originating agency's revised version of
-it, is a new action by the adopting agency, not just a data update.
+it, goes through the adopting agency's own process. It isn't just a data update.
 
 - **The original agency changed its text, but the adopting agency didn't adopt the
   revised CE.** Leave `adopted_text` alone. It records what was adopted.
@@ -585,9 +591,9 @@ The rules are the same as for conditions:
   `source_exclusion_id`.
 - To change the wording, change it in every entry with that ID.
 - To stop an extraordinary circumstance applying to one CE, delete that CE's entry.
-- A CE that has no extraordinary circumstances review (some CEs established by statute,
-  for example) simply has no entries. We recommend explaining why in its detail
-  entry's `intro_text`. This is optional: the check doesn't require it.
+- A CE for which the agency's procedures list no extraordinary circumstances simply has
+  no entries. We recommend explaining why in its detail entry's `intro_text`. This is
+  optional: the check doesn't require it.
 
 # Tags
 
@@ -714,9 +720,9 @@ condition, an extraordinary circumstance or an adoption. Only `citation` is requ
 - **`source_kind`** is one of `implementing_procedures`, `regulation`, `statute`,
   `adoption_notice`, `guidance` or `other`.
 - **`role`** is one of the following:
-  - `basis`: where the CE itself comes from. A CE established by Congress needs a
-    `basis` reference with `source_kind` `statute`; see
-    [Adding a CE established by Congress](#adding-a-ce-established-by-congress).
+  - `basis`: where the CE itself comes from. For a CE whose basis is a statute, use
+    `source_kind` `statute`; see
+    [Adding a CE with a statutory basis](#adding-a-ce-with-a-statutory-basis).
   - `condition`: the source of a condition
   - `extraordinary_circumstance`: the source of an extraordinary circumstance
   - `adoption`: a CE adoption notice
@@ -843,8 +849,8 @@ Errors about how entries fit together name the list and the entry, such as
 - [ ] No existing `source_exclusion_id` changed.
 - [ ] Every new CE has a detail entry, and has `"identity": { "status": "provisional" }`
       unless CEQ issued its ID.
-- [ ] Every CE established by Congress has a reference with `"source_kind": "statute"`
-      and `"role": "basis"`.
+- [ ] Every CE whose basis, in the agency's sources, is a statute has a reference with
+      `"source_kind": "statute"` and `"role": "basis"`.
 - [ ] Every adopted CE has `"adopted": true` **and** an adoption entry with the original
       CE's ID.
 - [ ] Shared conditions and extraordinary circumstances were changed in every entry.

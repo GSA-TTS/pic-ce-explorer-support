@@ -12,8 +12,8 @@ It enables agencies to:
 
 - Publish a versioned, complete inventory of their CEs.
 - Record CEs adopted from other agencies and trace them to the originating CE.
-- Show where each CE comes from: created by the agency, established by
-  Congress, or adopted from another agency.
+- Show where each CE comes from, as the agency reports it: the agency's own
+  procedures, a statute, or adoption from another agency.
 - Keep core CE text separate from presentation, conditions and extraordinary
   circumstances.
 - Group their CEs under their own tags.
@@ -38,7 +38,7 @@ legal applicability determinations by itself.
   Core exclusion                  What is the CE, and is it active?
   Exclusion detail                How is the CE titled and grouped for readers?
   Condition                       What limits or procedures apply to the CE?
-  Extraordinary circumstance      When must the CE be elevated for more review?
+  Extraordinary circumstance      Which circumstances call for further review under the agency's procedures?
   Adoption lineage                Was the CE adopted, and from which CE?
   Tag                             What is the CE about, in the agency's own categories?
   Reference                       Which document, and which part of it, supports a record?
@@ -95,7 +95,7 @@ an assertion to review, not proof.
 | `effective_from`, `effective_to` | No | When the CE was in effect |
 | `identity` | No | How the ID was issued: `status` (`bootstrap`, `ceq_issued`, `provisional`), `issuer`, `issuance_reference`, `legacy_ids` |
 | `review` | No | `status` (`unreviewed`, `reviewed`); a reviewed record needs `reviewed_at` and `reviewing_organization` |
-| `references` | No | Documents that establish the CE. A CE established by Congress must have a `statute` basis reference (section 4.5.1) |
+| `references` | No | Documents that establish the CE. Where the agency's sources identify a statute as the CE's basis, include a `statute` basis reference (section 4.5.1) |
 | `tags` | No (1.3 only) | Tags on this CE (section 4.8) |
 | `ce_core_annotations` | No (1.2 or later) | Deletion marks on `ce_core` (section 4.6) |
 
@@ -133,8 +133,9 @@ lists each shared qualifier once.
 - `documentation_requirement`: what the agency must record.
 - `interpretive_guidance`: how to read the CE's terms.
 
-Extraordinary circumstances identify situations that call for more
-environmental review before the agency relies on the CE.
+An agency's NEPA procedures identify extraordinary circumstances and the
+process the agency follows if one is present. These records list the ones
+that apply to each CE.
 
 #### 4.4 Adoption lineage
 
@@ -171,61 +172,73 @@ Only references on a core exclusion's own row describe where the CE comes
 from. References on details, conditions, extraordinary circumstances,
 adoption records and the file as a whole do not.
 
-#### 4.5.1 CEs established by Congress
+#### 4.5.1 CEs with a statutory basis
 
-A CE is **established by Congress** when a statute itself makes a category of
-actions a categorical exclusion, for example a provision that says certain
-actions "shall be categorically excluded." A CE that an agency created under
-its own authority is not established by Congress, even if its procedures cite
-a statute as background. Its basis is the agency's `implementing_procedures`
-or a `regulation`.
+Some CEs come from a statute rather than from the agency's own procedures, for
+example a provision that says certain actions "shall be categorically
+excluded." This standard records what the agency's sources say about a CE's
+basis. It does not decide whether a statute established a CE; that is a
+question for the agency and CEQ.
 
-For a CE established by Congress, the core exclusion's `references` must
-include at least one reference with `"role": "basis"` and
-`"source_kind": "statute"`. It cites the provision that establishes the CE,
-with the U.S. Code section in `locator` and a `url` where one exists. The
-regulation, handbook or procedures in which the agency lists the CE go in
-separate references with `"role": "related"`:
+When the agency's sources identify a statute as the basis of a CE, the core
+exclusion's `references` should include a reference with `"role": "basis"` and
+`"source_kind": "statute"` that cites the provision, with the U.S. Code
+section in `locator` and a `url` where one exists. The regulation, handbook or
+procedures in which the agency lists the CE go in separate references with
+`"role": "related"`. This example is fictional:
 
 ```json
 "references": [
   {
-    "citation": "Healthy Forests Restoration Act of 2003, § 404(d) (Pub. L. 108-148)",
-    "locator": "16 U.S.C. 6554(d)",
-    "url": "https://www.govinfo.gov/link/uscode/16/6554",
+    "citation": "Example Public Lands Act of 2024, § 12(b)",
+    "locator": "99 U.S.C. 1234(b)",
+    "url": "https://example.gov/statutes/example-public-lands-act#sec-12",
     "source_kind": "statute",
     "role": "basis"
   },
   {
-    "citation": "7 CFR 1b.3(e)",
-    "source_kind": "regulation",
+    "citation": "EDNR NEPA Implementing Procedures",
+    "locator": "App. D, D1",
+    "source_kind": "implementing_procedures",
     "role": "related"
   }
 ]
 ```
 
+Two cases need care:
+
+- **A statute directs the agency to establish a CE.** If the agency's own
+  procedures create the CE, its basis is those procedures
+  (`implementing_procedures` or `regulation`). Cite the statute with
+  `"role": "related"`.
+- **A statute and a regulation both state the CE.** If the statute provides the
+  CE and a regulation repeats or implements it, the statute is the `basis` and
+  the regulation is `related`. If the agency's sources treat the regulation as
+  the basis, record it that way.
+
 Tools read a CE's origin from the file in this order:
 
 1. **Adopted:** `adopted` is true.
-2. **Established by Congress:** otherwise, any `basis` reference on the core
-   row has `source_kind` `statute`. One such reference is enough, even if the
-   CE has other `basis` references.
-3. **Created by the agency:** otherwise.
+2. **Statutory basis:** otherwise, any `basis` reference on the core row has
+   `source_kind` `statute`. One such reference is enough, even if the CE has
+   other `basis` references.
+3. **Agency procedures:** otherwise.
 
-An agency that adopts a CE established by Congress records it as adopted. It
-does not add a `statute` basis reference to its own row; the adoption record
-names the originating CE, and tools that show the CE's statutory origin find
-it by following `adopted_from_source_exclusion_id` to the originating
-agency's record.
+Tools should present the second case as what the agency reports, for example
+"statutory basis reported by the agency," not as a legal finding.
 
-Agencies may also show the origin to readers, for example with a U.S. Code
+An adopted CE is shown as adopted, whatever the basis of the originating CE.
+The adopting agency does not add a `statute` basis reference to its own row.
+The adoption record names the originating CE, and tools can follow
+`adopted_from_source_exclusion_id` to the originating agency's record.
+
+Agencies may also show the basis to readers, for example with a U.S. Code
 citation as the CE's `citation`, a `section_header` such as "Established by
-statute", or `intro_text` that begins "Established by Congress". These are
-conventions for readers. Tools do not rely on them.
+statute", or `intro_text`. These are conventions for readers. Tools do not
+rely on them.
 
-The check (section 5) cannot tell whether a statute established a CE, so it
-cannot find a CE established by Congress that lacks the `statute` basis
-reference. Agencies are responsible for adding it.
+The check (section 5) cannot tell whether a statute is the basis of a CE, so it
+does not report a missing `statute` reference.
 
 #### 4.6 Deletion marks
 
@@ -381,6 +394,8 @@ are a PIC overlay and are not part of an agency catalog. Agency tags (section
   and an optional `tags` list on each core exclusion applies them, by ID or as
   free text (section 4.8). Tags require `schema_version` 1.3.
 - **Deletion marks** are allowed in version 1.2 or later.
+- **Statutory basis.** Section 4.5.1 describes how to record a CE whose basis,
+  as the agency's sources identify it, is a statute.
 
 Every file valid under versions 1.0, 1.1 and 1.2 stays valid without changes,
 and a version 1.3 file without tags is valid. To move a file to 1.3, change
@@ -390,7 +405,7 @@ and a version 1.3 file without tags is valid. To move a file to 1.3, change
 
 ### 9. Changes from the v0.1 Draft
 
-Version 1.2 replaces the v0.1 draft. It brings in what CE Explorer's first
+Version 1.2 replaced the v0.1 draft. It brings in what CE Explorer's first
 implementation showed agency files need, so the standard and CE Explorer use
 one format.
 
@@ -416,7 +431,7 @@ To convert a v0.1 relational file: move `metadata` into `agency`, rename the
 fields above, move each dataset's `version`, `last_updated` and
 `current_as_of` into `published`, add `catalog`, turn
 `adoption_relationships` into the `adopted_categorical_exclusions` array with
-each CE's `adopted_text`, and set `schema_version` to `1.2`.
+each CE's `adopted_text`, and set `schema_version` to `1.3`, the current version.
 
 ------------------------------------------------------------------------
 
