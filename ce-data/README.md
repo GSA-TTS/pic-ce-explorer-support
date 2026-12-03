@@ -16,7 +16,7 @@ Only the Department of Energy file is published by the agency itself. Every othe
 |---|---|
 | `agencies/<ABBREVIATION>/source.json` | One agency's CE file |
 | `index.json` | Every file with its agency, group, counts, date and status |
-| `standard/` | The CE catalog standard, its JSON Schema, an example file and the guides for agencies |
+| `standard/` | The CE catalog standard, its JSON Schema, example files (one untagged, one with tags) and the guides for agencies |
 
 ## The standard
 

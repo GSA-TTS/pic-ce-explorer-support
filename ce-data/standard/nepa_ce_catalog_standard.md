@@ -1,7 +1,7 @@
 ## NEPA Categorical Exclusions Catalog
 
 **Data Standard Overview (part of version 1.3 of the NEPA and Permitting Data and
-Technology Standard; CE file schema version 1.2)**
+Technology Standard; CE file schema version 1.3)**
 
 ### 1. Purpose
 
@@ -16,12 +16,13 @@ It enables agencies to:
   Congress, or adopted from another agency.
 - Keep core CE text separate from presentation, conditions and extraordinary
   circumstances.
+- Group their CEs under their own tags.
 - Record lifecycle, identity and source references for each record.
 - Support search, filtering and reuse in CE tools.
 
 This standard is the source of truth for agency CE files. CE Explorer
 implements it: its harvester accepts files that are valid under this standard,
-version 1.2, without conversion, and applies the same rules.
+version 1.3, without conversion, and applies the same rules.
 
 The catalog supports screening and workflow preparation. It does not make
 legal applicability determinations by itself.
@@ -39,6 +40,7 @@ legal applicability determinations by itself.
   Condition                       What limits or procedures apply to the CE?
   Extraordinary circumstance      When must the CE be elevated for more review?
   Adoption lineage                Was the CE adopted, and from which CE?
+  Tag                             What is the CE about, in the agency's own categories?
   Reference                       Which document, and which part of it, supports a record?
 
 One file holds one agency catalog. Child records join to a core exclusion by
@@ -48,6 +50,8 @@ One file holds one agency catalog. Child records join to a core exclusion by
                             -> exclusion_conditions (0 or more per CE)
                             -> exclusion_extraordinary_circumstances (0 or more per CE)
                             -> adopted_categorical_exclusions (1 per adopted CE)
+                            -> tags (0 or more per CE: a defined tag or free text)
+    file -> tags (tag definitions, 0 or more per file)
 
 ------------------------------------------------------------------------
 
@@ -55,13 +59,14 @@ One file holds one agency catalog. Child records join to a core exclusion by
 
 | Field | Required | Meaning |
 |---|---|---|
-| `schema_version` | Yes | `1.2` for new files. `1.0` and `1.1` are accepted while publishers migrate |
+| `schema_version` | Yes | `1.3` for new files. `1.0`, `1.1` and `1.2` are accepted unchanged |
 | `agency` | Yes | `abbreviation` (uppercase, matches the PIC registry), optional `name`, and `legal_reference` (`citation` and HTTPS `url`) |
 | `published` | Recommended | `version` (the agency's release label), `last_updated`, `current_as_of` |
 | `catalog` | Yes from 1.1 | `scope` (`agency`, `bureau` or `program`), `is_complete_catalog`, optional `name` |
 | `references` | No | Documents the catalog as a whole is drawn from |
 | `categorical_exclusions` | Yes | The four CE tables below. All four arrays are required, and may be empty |
 | `adopted_categorical_exclusions` | When any CE is adopted | One lineage record per adopted CE |
+| `tags` | No (1.3 only) | The agency's tag definitions (section 4.8) |
 
 `published.version` is the agency's own release label and is independent of
 `schema_version`. `last_updated` is when the CE content last changed.
@@ -91,7 +96,8 @@ an assertion to review, not proof.
 | `identity` | No | How the ID was issued: `status` (`bootstrap`, `ceq_issued`, `provisional`), `issuer`, `issuance_reference`, `legacy_ids` |
 | `review` | No | `status` (`unreviewed`, `reviewed`); a reviewed record needs `reviewed_at` and `reviewing_organization` |
 | `references` | No | Documents that establish the CE. A CE established by Congress must have a `statute` basis reference (section 4.5.1) |
-| `ce_core_annotations` | No (1.2 only) | Deletion marks on `ce_core` (section 4.6) |
+| `tags` | No (1.3 only) | Tags on this CE (section 4.8) |
+| `ce_core_annotations` | No (1.2 or later) | Deletion marks on `ce_core` (section 4.6) |
 
 #### 4.2 Exclusion detail
 
@@ -147,7 +153,7 @@ When a core exclusion has `adopted: true`, the file must contain exactly one
 | `adoption_date`, `adoption_notice_date`, `adoption_notice_url`, `adoption_authority_citation` | No | The adoption event and its authority |
 | `effective_from`, `effective_to` | No | When the adoption was in effect |
 | `notes`, `references` | No | Context and supporting documents |
-| `adopted_text_annotations` | No (1.2 only) | Deletion marks on `adopted_text` |
+| `adopted_text_annotations` | No (1.2 or later) | Deletion marks on `adopted_text` |
 
 The originating agency's own record is not changed by an adoption. CE Explorer
 adds the resolved link to the originating CE in its download file; that link
@@ -233,7 +239,7 @@ records it without changing the text:
 
 `start` and `end` count Unicode code points from zero, with `end` excluded.
 `text` must equal that span exactly. Marks are listed in order, do not
-overlap, and number at most 64. They require `schema_version` 1.2.
+overlap, and number at most 64. They require `schema_version` 1.2 or later.
 
 #### 4.7 Identifiers
 
@@ -246,6 +252,49 @@ Across agencies, a CE is identified by the pair (`agency.abbreviation`,
 - `bootstrap`: from the CEQ-compiled baseline, not a formal CEQ issuance.
 - `ceq_issued`: formally issued by CEQ.
 - `provisional`: used until an ID is issued.
+
+#### 4.8 Tags
+
+Tags let an agency group its CEs under its own categories, such as a resource
+area or a kind of activity. They are optional and require `schema_version` 1.3.
+
+Tags differ from section headings. `section_header` (section 4.2) is where a CE
+sits in the agency's document: one heading per CE, following the document's
+layout. Tags are what a CE is about: a CE can have several, and a tag can apply
+to CEs in different sections.
+
+**Tag definitions.** The top-level `tags` array, once per file, defines the
+agency's tags:
+
+| Field | Required | Meaning |
+|---|---|---|
+| `tag_id` | Yes | ID of the tag, unique in the file. At most 64 characters |
+| `name` | Yes | The tag as readers see it. At most 120 characters |
+| `category` | No | Free text naming the agency's category for the tag, such as `Resource area`. At most 120 characters |
+| `description` | No | What the tag covers. At most 1,000 characters |
+
+A file defines at most 500 tags.
+
+**Tags on a CE.** A core exclusion's `tags` array lists the tags that apply to
+it, at most 50. Each item is exactly one of:
+
+- `{ "tag_id": "…" }`: a tag defined in the same file;
+- `{ "name": "…" }`: a free-text tag with no definition, at most 120 characters.
+
+```json
+"tags": [
+  { "tag_id": "recreation" },
+  { "name": "Trail work" }
+]
+```
+
+Tags are scoped to the agency's file. A `tag_id` means nothing outside it, and
+nothing links one agency's tags to another's, even when the IDs or names match.
+An adopted CE does not inherit the originating CE's tags; the adopting agency
+tags its own row.
+
+Agency tags are not PIC's classifications (section 6). Those are PIC's
+cross-agency labels, kept outside agency files.
 
 ------------------------------------------------------------------------
 
@@ -266,6 +315,10 @@ too:
   belongs to a CE marked adopted.
 - `effective_from` is not after `effective_to`.
 - Deletion marks are ordered, do not overlap, stay within the text, and match it.
+- `tag_id` is unique in the top-level `tags` list.
+- Every `tag_id` on a CE is defined in the same file's `tags` list.
+- A CE does not list the same tag twice: the same `tag_id`, or the same
+  free-text `name`.
 
 CE Explorer's harvester also checks that `agency.abbreviation` matches the
 agency it fetched the file for, and warns when an ID changes for a known
@@ -288,21 +341,28 @@ The SQL files store a catalog in normalized PostgreSQL tables:
 - `004_load_catalog_function.sql` adds `ce_load_catalog(jsonb)`, which loads
   one catalog document into the tables. Loading a release again replaces its
   rows.
-- `example-data/seed_migration.sql` loads the example catalog with that
-  function.
+- `005_agency_tags.sql` accepts `schema_version` 1.3 and adds agency tags:
+  `ce_catalog_tags` holds a catalog's tag definitions, and `ce_exclusion_tags`
+  the tags on each CE, each row either a defined tag or a free-text name, in
+  file order. It replaces `ce_load_catalog` with a version that also loads tags.
+- `example-data/seed_migration.sql` loads the example catalog with
+  `ce_load_catalog`.
 
 Lists of references and deletion marks are stored as `jsonb` in the JSON
 shape. A release is keyed by (`agency_abbreviation`, `version`).
 
 The `ce_exclusion_classifications` table holds PIC's category and tags. These
-are a PIC overlay and are not part of an agency catalog.
+are a PIC overlay and are not part of an agency catalog. Agency tags (section
+4.8) are stored in their own tables, apart from it.
 
 ------------------------------------------------------------------------
 
 ### 7. Examples
 
 - [`example-data/categorical-exclusions.json`](./example-data/categorical-exclusions.json):
-  a small fictional catalog that uses every part of the standard.
+  a small fictional catalog that uses every part of the standard except tags.
+- [`example-data/categorical-exclusions-tagged.json`](./example-data/categorical-exclusions-tagged.json):
+  a short version 1.3 catalog with defined and free-text tags, and an untagged CE.
 - [`worked-implementations/`](./worked-implementations/README.md): short
   excerpts of real catalogs (DOE's live file and a PIC-drafted EPA file) and of
   CE Explorer's download file.
@@ -315,7 +375,20 @@ are a PIC overlay and are not part of an agency catalog.
 
 ------------------------------------------------------------------------
 
-### 8. Changes from the v0.1 Draft
+### 8. Changes in Version 1.3
+
+- **Added tags.** An optional top-level `tags` list defines the agency's tags,
+  and an optional `tags` list on each core exclusion applies them, by ID or as
+  free text (section 4.8). Tags require `schema_version` 1.3.
+- **Deletion marks** are allowed in version 1.2 or later.
+
+Every file valid under versions 1.0, 1.1 and 1.2 stays valid without changes,
+and a version 1.3 file without tags is valid. To move a file to 1.3, change
+`schema_version` to `1.3`; nothing else is required.
+
+------------------------------------------------------------------------
+
+### 9. Changes from the v0.1 Draft
 
 Version 1.2 replaces the v0.1 draft. It brings in what CE Explorer's first
 implementation showed agency files need, so the standard and CE Explorer use
@@ -347,12 +420,12 @@ each CE's `adopted_text`, and set `schema_version` to `1.2`.
 
 ------------------------------------------------------------------------
 
-### 9. Intended Use in NEPA Workflows
+### 10. Intended Use in NEPA Workflows
 
 The catalog supports:
 
 - CE inventory publication and maintenance.
-- CE filtering by qualifiers, status and source.
+- CE filtering by qualifiers, status, source and the agency's tags.
 - Adopted CE lineage tracking.
 - Standardized CE data exchange between tools.
 - Grounding CE assistant and explorer interfaces in a consistent schema.
