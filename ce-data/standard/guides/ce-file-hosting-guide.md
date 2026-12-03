@@ -45,7 +45,8 @@ configuration before the update is picked up.
 
 Many agency sites sit behind a CDN or web application firewall (for example
 Akamai, Cloudflare or AWS WAF) that blocks programs it doesn't recognize. If
-yours does, add an allow rule for the harvester.
+yours does, add an allow rule for the harvester. Limit the rule to your CE
+file's address.
 
 **Match on the User-Agent.** Every request from the harvester sends a
 User-Agent like this one:
@@ -65,9 +66,12 @@ either of these parts, whichever your tool handles best:
 machines, whose IP addresses change from run to run. An IP allowlist will block
 it sooner or later.
 
-**Limit the rule to your CE file** if you like. The harvester only ever
-requests the address registered for your agency, plus any same-host redirect
-from it. It doesn't crawl your site.
+**Limit the rule to your CE file.** Anyone can send this User-Agent, so a rule
+that matches it everywhere on your site would let other programs through too.
+Scope the rule to the file's path, and to the path a redirect sends it to, if
+any. The harvester only ever requests the address registered for your agency,
+plus any same-host redirect from it, so it needs nothing else. Your security
+team may want to review the rule.
 
 **What to expect:** one request per scheduled run (currently weekly, Mondays at
 06:00 UTC), plus an occasional manual run by the CE Explorer team.
@@ -106,7 +110,7 @@ their logs.
 
 - [ ] The file is at its permanent `https://` address.
 - [ ] The test command above prints `200`, and not `text/html`.
-- [ ] Any CDN or firewall rule matches `ce-explorer-harvester/` or `HarvesterBot` in the User-Agent, not IP addresses.
+- [ ] Any CDN or firewall rule matches `ce-explorer-harvester/` or `HarvesterBot` in the User-Agent, not IP addresses, and applies only to the CE file's address.
 - [ ] Any redirect stays on the same host.
 - [ ] The file is UTF-8 JSON without a BOM, under 50 MB.
 

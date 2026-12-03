@@ -253,7 +253,7 @@
             "$ref": "#/$defs/reference"
           },
           "title": "References",
-          "description": "Optional. List the documents that establish this CE, with a locator for the exact section. Required for a CE established by Congress: include a reference with role basis and kind statute."
+          "description": "Optional. List the documents that establish this CE, with a locator for the exact section. Where the agency's sources identify a statute as the CE's basis, include a reference with role basis and kind statute."
         },
         "tags": {
           "type": "array",
@@ -602,7 +602,7 @@
             "other"
           ],
           "title": "Kind of document",
-          "description": "Optional. Select what kind of document this is. For a CE established by Congress, give the CE's own row a reference with kind statute and role basis that cites the establishing provision."
+          "description": "Optional. Select what kind of document this is. Where a statute is the basis of a CE, give the CE's own row a reference with kind statute and role basis that cites the provision."
         },
         "role": {
           "enum": [
