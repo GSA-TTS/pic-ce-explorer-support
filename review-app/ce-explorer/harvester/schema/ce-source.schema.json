@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://ce-explorer.pic.gov/schema/ce-source.schema.json",
-  "title": "CE Explorer — Source (Agency Import) Contract v1.2",
+  "title": "CE Explorer — Source (Agency Import) Contract v1.3",
   "description": "The canonical Source contract: the per-agency input file the harvester ingests and validates (ADR-0002). CE data is normalized into related tables joined on source_exclusion_id (ADR-0011 — relational-only). Agency identity is carried in `agency.abbreviation`; for authoritative (registered) sources the full agency name is resolved from the PIC registry (not stored per-CE — no unit/unit_label). Adoption fact + lineage remain agency-owned/authoritative (ADR-0005): the adopting agency supplies the originating agency's stable source_exclusion_id as the join key and snapshots the adopted text. The RESOLVED cross-agency link is a PIC overlay added post-merge and is NOT part of this contract.",
   "type": "object",
   "additionalProperties": false,
@@ -16,9 +16,10 @@
       "enum": [
         "1.0",
         "1.1",
-        "1.2"
+        "1.2",
+        "1.3"
       ],
-      "description": "Contract version. 1.0 remains supported; 1.1 adds lifecycle and structured provenance. Version 1.2 adds validated source deletion annotations."
+      "description": "Contract version. 1.0 remains supported; 1.1 adds lifecycle and structured provenance. Version 1.2 adds validated source deletion annotations. Version 1.3 adds agency tags (ADR-0023)."
     },
     "agency": {
       "type": "object",
@@ -140,6 +141,14 @@
       "items": {
         "$ref": "#/$defs/reference"
       }
+    },
+    "tags": {
+      "type": "array",
+      "maxItems": 500,
+      "items": {
+        "$ref": "#/$defs/tagDefinition"
+      },
+      "description": "Version 1.3 only. Optional. The agency's tag definitions (ADR-0023). Each tag_id is unique in the file (enforced by the harvester); a tag means nothing outside this file."
     }
   },
   "$defs": {
@@ -206,6 +215,14 @@
           "items": {
             "$ref": "#/$defs/reference"
           }
+        },
+        "tags": {
+          "type": "array",
+          "maxItems": 50,
+          "items": {
+            "$ref": "#/$defs/exclusionTag"
+          },
+          "description": "Version 1.3 only. Optional. Tags on this CE: a defined tag by tag_id, or a free-text tag by name. Each tag is listed once (enforced by the harvester). An adopted CE does not inherit its origin's tags."
         },
         "ce_core_annotations": {
           "$ref": "#/$defs/textAnnotations"
@@ -581,11 +598,65 @@
         }
       ]
     },
+    "tagDefinition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "tag_id",
+        "name"
+      ],
+      "description": "One tag the agency uses to group its CEs (ADR-0023).",
+      "properties": {
+        "tag_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64,
+          "description": "Stable ID for the tag, unique in the file. CEs refer to the tag by this ID."
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "description": "The tag as readers see it."
+        },
+        "category": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "description": "Optional. Free text naming the agency's category for the tag."
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000,
+          "description": "Optional. What the tag covers."
+        }
+      }
+    },
+    "exclusionTag": {
+      "type": "object",
+      "additionalProperties": false,
+      "minProperties": 1,
+      "maxProperties": 1,
+      "description": "Exactly one of tag_id (a tag defined in this file) or name (a free-text tag).",
+      "properties": {
+        "tag_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 64
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        }
+      }
+    },
     "textAnnotations": {
       "type": "array",
       "minItems": 1,
       "maxItems": 64,
-      "description": "Version 1.2 only. Exact source deletion spans; Unicode code-point offsets, exclusive end. Plain text remains unchanged.",
+      "description": "Version 1.2 or later. Exact source deletion spans; Unicode code-point offsets, exclusive end. Plain text remains unchanged.",
       "items": {
         "type": "object",
         "additionalProperties": false,
@@ -617,7 +688,7 @@
       }
     }
   },
-  "$comment": "Rules the harvester enforces beyond JSON Schema: (1) source_exclusion_id is unique within core_exclusions; (2) every source_exclusion_id in a child table (details/conditions/extraordinary_circumstances/adopted) exists in core_exclusions; (3) agency.abbreviation matches the PIC registry and resolves the display name; (4) an adoption row is required when the referenced core exclusion has adopted=true; (5) the resolved cross-agency adoption link is added post-merge and is NOT part of this contract (ADR-0005). Version 1.1 adds catalog completeness, lifecycle, effective dates, qualifier identity/purpose, references, issuance/review context, and adoption scope/events. Referential cardinality and consistent qualifier definitions are validated in code. No legal correctness or formal issuance is inferred.",
+  "$comment": "Rules the harvester enforces beyond JSON Schema: (1) source_exclusion_id is unique within core_exclusions; (2) every source_exclusion_id in a child table (details/conditions/extraordinary_circumstances/adopted) exists in core_exclusions; (3) agency.abbreviation matches the PIC registry and resolves the display name; (4) an adoption row is required when the referenced core exclusion has adopted=true; (5) the resolved cross-agency adoption link is added post-merge and is NOT part of this contract (ADR-0005). Version 1.1 adds catalog completeness, lifecycle, effective dates, qualifier identity/purpose, references, issuance/review context, and adoption scope/events. Referential cardinality and consistent qualifier definitions are validated in code. No legal correctness or formal issuance is inferred. Version 1.3 adds agency tags (ADR-0023): tag_id is unique in the top-level tags list, every tag_id on a CE is defined there, and a CE lists each tag once; these are validated in code.",
   "allOf": [
     {
       "if": {
@@ -625,7 +696,8 @@
           "schema_version": {
             "enum": [
               "1.1",
-              "1.2"
+              "1.2",
+              "1.3"
             ]
           }
         }
@@ -641,7 +713,10 @@
         "properties": {
           "schema_version": {
             "not": {
-              "const": "1.2"
+              "enum": [
+                "1.2",
+                "1.3"
+              ]
             }
           }
         }
@@ -667,6 +742,33 @@
                 "required": [
                   "adopted_text_annotations"
                 ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "schema_version": {
+            "not": {
+              "const": "1.3"
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "tags": false,
+          "categorical_exclusions": {
+            "properties": {
+              "core_exclusions": {
+                "items": {
+                  "properties": {
+                    "tags": false
+                  }
+                }
               }
             }
           }

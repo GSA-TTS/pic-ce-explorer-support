@@ -118,6 +118,10 @@ that a reviewer sees exactly what the public site would show. `ce-explorer/VERSI
 records the CE Explorer commit they were copied from. They are in the public
 domain (`ce-explorer/LICENSE.md`).
 
+The file checks accept CE file format 1.3 and agency tags. Tags pass the checks
+and reach the preview cards, but the page template doesn't show them until CE
+Explorer's site does.
+
 ## Tests
 
 ```sh

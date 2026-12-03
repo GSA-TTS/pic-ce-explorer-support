@@ -1,6 +1,8 @@
 """Validate source-owned deletion marks against unchanged Unicode text."""
 
 ANNOTATED_FIELDS = ("ce_core", "adopted_text")
+# Deletion annotations arrived in 1.2 and stay valid in every later version.
+ANNOTATION_VERSIONS = frozenset({"1.2", "1.3"})
 
 
 def annotation_errors(text: object, spans: object) -> list[str]:
@@ -33,8 +35,8 @@ def record_annotation_errors(row: dict, version: str) -> list[str]:
         key = field + "_annotations"
         if key not in row:
             continue
-        if version != "1.2":
-            errors.append(f"{key} requires schema_version 1.2")
+        if version not in ANNOTATION_VERSIONS:
+            errors.append(f"{key} requires schema_version 1.2 or later")
         errors.extend(
             f"{key}: {message}" for message in annotation_errors(row.get(field), row[key])
         )

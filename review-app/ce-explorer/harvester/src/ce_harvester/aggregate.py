@@ -23,11 +23,19 @@ from pathlib import Path
 
 from jsonschema import Draft202012Validator, FormatChecker
 
-from ce_harvester.contract import ADOPTION_FIELDS, CORE_FIELDS, DETAIL_FIELDS, copy_fields
+from ce_harvester.contract import (
+    ADOPTION_FIELDS,
+    CORE_FIELDS,
+    DETAIL_FIELDS,
+    SOURCE_FIELDS,
+    TAG_VERSION,
+    copy_fields,
+    tag_errors,
+)
 from ce_harvester.correlate import CorrelationReport, correlate_adoptions
 from ce_harvester.normalize import normalize_source, to_relational_aggregate
 from ce_harvester.overlay import Overlay, ReconciliationReport, merge_overlay
-from ce_harvester.text_annotations import record_annotation_errors
+from ce_harvester.text_annotations import ANNOTATION_VERSIONS, record_annotation_errors
 from ce_harvester.validator import ValidationResult, parse_source, validate_source
 
 AGGREGATE_SCHEMA_VERSION = "1.1"
@@ -325,7 +333,7 @@ def assemble(
         provenance["legal_reference"] = copy_fields(doc["agency"], ("legal_reference",))[
             "legal_reference"
         ]
-        provenance.update(copy_fields(doc, ("published", "catalog", "references")))
+        provenance.update(copy_fields(doc, SOURCE_FIELDS))
         if "current_as_of" in doc.get("published", {}):
             provenance["current_as_of"] = doc["published"]["current_as_of"]
         sources_block.append(provenance)
@@ -349,20 +357,25 @@ def assemble(
 
     feed = to_relational_aggregate(
         aggregate_ces,
-        schema_version=(
-            "1.2"
-            if any(
-                "ce_core_annotations" in ce or "adopted_text_annotations" in ce.get("adoption", {})
-                for ce in aggregate_ces
-            )
-            else AGGREGATE_SCHEMA_VERSION
-        ),
+        schema_version=_feed_version(aggregate_ces, sources_block),
         generated_at=generated_at,
         sources=sources_block,
     )
     result.feed = feed
     result.records = aggregate_ces
     return result
+
+
+def _feed_version(aggregate_ces: list[dict], sources: list[dict]) -> str:
+    """The lowest feed version that can express what the feed contains."""
+    if any("tags" in row for row in aggregate_ces + sources):
+        return TAG_VERSION
+    if any(
+        "ce_core_annotations" in ce or "adopted_text_annotations" in ce.get("adoption", {})
+        for ce in aggregate_ces
+    ):
+        return "1.2"
+    return AGGREGATE_SCHEMA_VERSION
 
 
 _aggregate_validator: Draft202012Validator | None = None
@@ -421,11 +434,24 @@ def validate_aggregate(
         for error in record_annotation_errors(row, feed["schema_version"]):
             messages.append(f"{row['source_exclusion_id']}: {error}")
         if "ce_core_annotations" in row or "adopted_text_annotations" in row:
-            if sources.get(row["agency_abbreviation"], {}).get("schema_version") != "1.2":
-                messages.append("annotated rows require source provenance schema_version 1.2")
+            declared = sources.get(row["agency_abbreviation"], {}).get("schema_version")
+            if declared not in ANNOTATION_VERSIONS:
+                messages.append(
+                    "annotated rows require source provenance schema_version 1.2 or later"
+                )
         start, end = row.get("effective_from"), row.get("effective_to")
         if start and end and start > end:
             messages.append("effective_from must not follow effective_to")
+    # Agency tags (ADR-0023): only from a 1.3 source, and resolved within the agency.
+    for abbrev, source in sources.items():
+        rows = [row for key, row in core.items() if key[0] == abbrev]
+        if "tags" not in source and not any("tags" in row for row in rows):
+            continue
+        if source.get("schema_version") != TAG_VERSION:
+            messages.append(f"{abbrev}: tags require source provenance schema_version 1.3")
+        tagged = [(row["source_exclusion_id"], row.get("tags")) for row in rows]
+        for location, message in tag_errors(source.get("tags"), tagged):
+            messages.append(f"{abbrev} {location}: {message}")
     adoption_keys: set[tuple[str, str]] = set()
     for table in ces:
         if table == "core_exclusions":
