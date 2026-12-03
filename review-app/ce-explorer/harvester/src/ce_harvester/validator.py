@@ -21,6 +21,9 @@ referential rules JSON Schema cannot express:
 7. **id-drift warning** — when a CE's ``source_exclusion_id`` changes between runs
    for the same citation, that is a *warning*, not a hard failure.
 8. **PII-shape guard** — unexpected PII-shaped content (SSN, email) is a *warning*.
+9. **Agency tags (1.3, ADR-0023)** — ``tag_id`` is unique in the top-level ``tags``
+   list, every ``tag_id`` on a CE is defined there, a CE lists each tag once, and
+   tags appear only in a file that declares version 1.3.
 
 Fail-closed: structural or referential **errors** mean the file does not validate
 and MUST NOT be published; the caller retains last-good and opens a tracked issue.
@@ -35,10 +38,12 @@ from pathlib import Path
 
 from jsonschema import Draft202012Validator, FormatChecker
 
+from ce_harvester.contract import TAG_VERSION, tag_errors
 from ce_harvester.text_annotations import record_annotation_errors
 
-# 1.2 adds deletion annotations; retain 1.0/1.1 during publisher migration.
-SUPPORTED_SCHEMA_VERSIONS: frozenset[str] = frozenset({"1.0", "1.1", "1.2"})
+# 1.2 adds deletion annotations and 1.3 agency tags; every earlier version stays
+# accepted unchanged, so no publisher has to migrate.
+SUPPORTED_SCHEMA_VERSIONS: frozenset[str] = frozenset({"1.0", "1.1", "1.2", "1.3"})
 
 # The canonical Source schema lives under ``harvester/schema/``, resolved relative
 # to the harvester root. Callers may override via ``schema_path``.
@@ -162,6 +167,14 @@ def validate_source(
             location="schema_version",
         )
         return result
+
+    # Say plainly that tags need 1.3; the schema reports it only as a false schema.
+    if declared_version != TAG_VERSION and _has_tags(doc):
+        result.add_error(
+            "tag_version",
+            f"tags require schema_version {TAG_VERSION}; this file declares {declared_version!r}",
+            location="schema_version",
+        )
 
     # Structural validation (Draft 2020-12, incl. adopted -> adopted_from if/then).
     validator = _load_validator(str(schema_path))
@@ -316,14 +329,31 @@ def validate_source(
                 location="adopted_categorical_exclusions",
             )
 
+    core_rows = ces.get("core_exclusions", [])
+    tagged = [
+        (f"categorical_exclusions/core_exclusions/{idx}", row.get("tags"))
+        for idx, row in enumerate(core_rows)
+    ]
+    for location, message in tag_errors(doc.get("tags"), tagged):
+        result.add_error("tag", message, location=location)
+
     for table, rows in (
-        ("categorical_exclusions/core_exclusions", ces.get("core_exclusions", [])),
+        ("categorical_exclusions/core_exclusions", core_rows),
         ("adopted_categorical_exclusions", doc.get("adopted_categorical_exclusions", [])),
     ):
         for idx, row in enumerate(rows):
             for error in record_annotation_errors(row, declared_version):
                 result.add_error("text_annotation", error, location=f"{table}/{idx}")
     return result
+
+
+def _has_tags(doc: dict) -> bool:
+    """True when the file defines tags or any core row carries them."""
+    ces = doc.get("categorical_exclusions")
+    rows = ces.get("core_exclusions") if isinstance(ces, dict) else None
+    return "tags" in doc or any(
+        isinstance(row, dict) and "tags" in row for row in (rows if isinstance(rows, list) else [])
+    )
 
 
 def _validate_effective_dates(row: dict, result: ValidationResult, location: str) -> None:
