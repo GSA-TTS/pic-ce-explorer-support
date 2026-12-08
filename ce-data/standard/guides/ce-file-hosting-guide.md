@@ -114,4 +114,4 @@ their logs.
 - [ ] Any redirect stays on the same host.
 - [ ] The file is UTF-8 JSON without a BOM, under 50 MB.
 
-Send the address to **ce-explorer@gsa.gov**.
+Send the address to **e-nepa@ceq.eop.gov**.
