@@ -11,8 +11,8 @@ up so that download works. The file itself must follow the CE data standard; see
 the [guide to updating CE data files](ce-data-file-update-guide.md).
 
 **Checked against:** CE Explorer's harvester as of December 2026. The limits below
-are the harvester's, not the data standard's, and may change; the CE Explorer team
-updates this guide when they do.
+are the harvester's, not the data standard's, and may change; the Permitting
+Innovation Center updates this guide when they do.
 
 Most problems come from security tools that block programs that aren't web
 browsers. If the file opens in your browser but the harvester can't download
@@ -74,7 +74,7 @@ plus any same-host redirect from it, so it needs nothing else. Your security
 team may want to review the rule.
 
 **What to expect:** one request per scheduled run (currently weekly, Mondays at
-06:00 UTC), plus an occasional manual run by the CE Explorer team.
+06:00 UTC), plus an occasional manual run by the Permitting Innovation Center.
 
 ## Test it
 
@@ -102,9 +102,9 @@ real test. We'll tell you if it fails.
 ## If a download fails
 
 Nothing is lost. CE Explorer keeps showing the last version of your CEs it
-accepted, and the CE Explorer team gets an alert. We'll contact you with the
-status code and the time of the failed request so your web team can find it in
-their logs.
+accepted, and the Permitting Innovation Center gets an alert. We'll contact you
+with the status code and the time of the failed request so your web team can
+find it in their logs.
 
 ## Before you tell us the file is ready
 
@@ -114,4 +114,4 @@ their logs.
 - [ ] Any redirect stays on the same host.
 - [ ] The file is UTF-8 JSON without a BOM, under 50 MB.
 
-Send the address to **ce-explorer@gsa.gov**.
+Send the address to **e-nepa@ceq.eop.gov**.
