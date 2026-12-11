@@ -426,8 +426,8 @@
       "group": "DOI",
       "group_name": "Department of the Interior",
       "file": "agencies/DOI/source.json",
-      "categorical_exclusions": 95,
-      "adopted": 83,
+      "categorical_exclusions": 102,
+      "adopted": 90,
       "established_by_statute": 0,
       "current_as_of": "2026-11-04",
       "status": "draft, not confirmed by the agency"

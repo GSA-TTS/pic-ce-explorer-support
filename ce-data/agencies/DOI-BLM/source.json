@@ -1823,7 +1823,8 @@
           }
         ],
         "source_exclusion_id": "56325506-e2f5-5223-bd25-44997ef5d8c5",
-        "status": "active"
+        "status": "deprecated",
+        "status_note": "Retired at the Department of the Interior's request in its December 2026 review, which identifies this Energy Policy Act of 2005 section 390 provision as superseded. Kept for history."
       },
       {
         "adopted": false,
@@ -2156,6 +2157,21 @@
           }
         ],
         "requirement_type": "application_procedure",
+        "source_exclusion_id": "bc5b2c11-cfe5-5a9e-aa80-09d1ac7114f6"
+      },
+      {
+        "condition_id": "doi-condition-65e31099db4e",
+        "condition_text": "For actions relying on this categorical exclusion, BLM must document CE applicability and extraordinary circumstances review using a checklist that demonstrates applicability and absence of extraordinary circumstances that would result in a normally excluded action having a significant effect.",
+        "references": [
+          {
+            "citation": "91 FR 64675",
+            "locator": "64675",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-09/pdf/2026-20763.pdf"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
         "source_exclusion_id": "bc5b2c11-cfe5-5a9e-aa80-09d1ac7114f6"
       },
       {
@@ -14658,7 +14674,7 @@
   },
   "published": {
     "current_as_of": "2026-11-04",
-    "last_updated": "2026-10-09",
+    "last_updated": "2026-12-11",
     "version": "2026-02, as amended 2026-10-09"
   },
   "references": [

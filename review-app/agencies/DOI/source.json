@@ -8,6 +8,7 @@
       "adopted_from_source_exclusion_id": "3b0a1e37-71d6-50ba-a166-befb74d2b688",
       "adopted_text": "Small-scale activities undertaken to protect cultural resources (such as fencing, labeling, and flagging) or to protect, restore, or improve fish and wildlife habitat, fish passage facilities (such as fish ladders and minor diversion channels), or fisheries. Such activities would be conducted in accordance with an existing natural or cultural resource plan, if any.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-01-16",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-4774",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B1.20), as adopted by BIA and BLM in 90 FR 4774. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021Appendix B).",
@@ -29,6 +30,7 @@
       "adopted_from_source_exclusion_id": "69d1e0a1-1d84-5d5c-bc2b-3e9dcb0e3d79",
       "adopted_text": "Siting, construction, modification, operation, and removal of microwave, radio communication, and meteorological towers and associated facilities, provided that the towers and associated facilities would not be in a governmentally designated\nscenic area (see B(4)(iv) of this appendix) unless otherwise authorized by the appropriate governmental entity",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-01-16",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-4774",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B1.19), as adopted by BIA and BLM in 90 FR 4774 and 90 FR 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B). The use of this CX is restricted to existing communication sites.",
@@ -56,6 +58,7 @@
       "adopted_from_source_exclusion_id": "c88d0b13-bfd9-5bb8-8480-c6af7961e6d2",
       "adopted_text": "Additions or modifications to electric power transmission facilities within a previously disturbed or developed facility area. Covered activities include, but are not limited to, switchyard rock grounding upgrades, secondary containment projects, paving projects, seismic upgrading, tower modifications, load shaping projects (such as reducing energy use during periods of peak demand), changing insulators, and replacement of poles, circuit breakers, conductors, transformers, and crossarms.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-01-16",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-4774",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B4.6), as adopted by BIA and BLM in 90 FR 4774. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B).",
@@ -72,14 +75,15 @@
     {
       "adopted_from_agency": "Department of Energy",
       "adopted_from_agency_abbreviation": "DOE",
-      "adopted_from_citation": "10 CFR 1021(D) (Appendix B4).7)",
-      "adopted_from_locator": "10 CFR 1021(D) (Appendix B4).7)",
+      "adopted_from_citation": "10 CFR part 1021, subpart D, appendix B, B4.7",
+      "adopted_from_locator": "10 CFR part 1021, subpart D, appendix B, B4.7",
       "adopted_from_source_exclusion_id": "2207e27e-9e9a-5ee0-9435-9fe802f3840f",
       "adopted_text": "Adding fiber optic cables to transmission facilities or burying fiber optic cable in existing powerline or pipeline rights-of-way. Covered actions may include associated vaults and pulling and tensioning sites outside of rights-of-way in nearby previously disturbed or developed areas.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-01-16",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-4774",
       "adoption_scope": "full",
-      "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B4).7), as adopted by BIA and BLM in 90 FR 4774. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B).",
+      "notes": "Department of Energy, 10 CFR part 1021, subpart D, appendix B, B4.7, as adopted by BIA and BLM in 90 FR 4774. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B).",
       "references": [
         {
           "citation": "90 FR 4774",
@@ -98,6 +102,7 @@
       "adopted_from_source_exclusion_id": "019a2cac-ab54-5974-990a-47248b6ce14d",
       "adopted_text": "Upgrading or rebuilding existing electric powerlines, which may involve relocations of small segments of the powerlines within an existing powerline right-of-way or within otherwise previously disturbed or developed lands (as discussed at 10 CFR 1021.410(g)(1)). Upgrading or rebuilding existing electric powerlines also may involve widening an existing powerline right-of-way to meet current electrical standards if the widening remains within previously disturbed or developed lands and only extends into a small area beyond such lands as needed to comply with applicable electrical standards. Covered actions would be in accordance with applicable requirements, including the “Integral Elements” listed at the start of appendix B of this part; and would incorporate appropriate design and construction standards, control technologies, and best management practices. This categorical exclusion does not apply to underwater powerlines. As used in this categorical exclusion, “small” has the meaning discussed at 10 CFR 1021.410(g)(2).",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-01-16",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-4774",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B4.13), as adopted by BIA and BLM in 90 FR 4774. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B).",
@@ -119,6 +124,7 @@
       "adopted_from_source_exclusion_id": "08147749-e7f9-5dcc-88e7-2ac1fe5d0596",
       "adopted_text": "Construction, operation, upgrade, or decommissioning of an electrochemical-battery or flywheel energy storage system within a previously disturbed or developed area or within a small (as discussed at 10 CFR 1021.410(g)(2)) area contiguous to a previously disturbed or developed area. Covered actions would be in accordance with applicable requirements (such as land use and zoning requirements) in the proposed project area and the “Integral Elements” listed at the start of appendix B of this part, and would incorporate appropriate safety standards (including the current National Fire Protection Association 855, Standard for the Installation of Stationary Energy Storage Systems), design and construction standards, control technologies, and best management practices.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-01-16",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-4774",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B4.14), as adopted by BIA and BLM in 90 FR 4774. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B).",
@@ -140,6 +146,7 @@
       "adopted_from_source_exclusion_id": "6072854b-b87b-5ef9-baec-9224329ab31c",
       "adopted_text": "(a) The installation, modification, operation, or decommissioning of commercially available solar photovoltaic systems: (1) Located on a building or other structure (such as rooftop, parking lot or facility, or mounted to signage, lighting, gates, or fences); or (2) Located within a previously disturbed or developed area. (b) Covered actions would be in accordance with applicable requirements (such as land use and zoning requirements) in the proposed project area and the “Integral Elements” listed at the start of appendix B of this part, and would be consistent with applicable plans for the management of wildlife and habitat, including plans to maintain habitat connectivity, and incorporate appropriate control technologies and best management practices.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-01-16",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-4774",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B5.16), as adopted by BIA and BLM in 90 FR 4774 and 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B).",
@@ -167,6 +174,7 @@
       "adopted_from_source_exclusion_id": "57c41541-cdda-575b-bfd1-a583a9d68cc4",
       "adopted_text": "The installation, modification, operation, and removal of electric vehicle charging stations, using commercially available technology, within a previously disturbed or developed area. Covered actions are limited to areas where access and parking are in accordance with applicable requirements (such as local land use and zoning requirements) in the proposed project area and would incorporate appropriate control technologies and best management practices.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-01-16",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-4774",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B5.23), as adopted by BIA and BLM in 90 FR 4774. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B).",
@@ -188,7 +196,8 @@
       "adopted_from_source_exclusion_id": "1ea0606f-ea1c-574e-bce7-8d8772e97710",
       "adopted_text": "New construction or improvement of land, operations, or support facilities, switching stations, maintenance facilities, and other non-tower structures supporting wired or wireless communications systems in a developed area and/or on previously disturbed ground with no more than 1 acre (0.4 hectare) of ground disturbance where the proposed facility use is generally compatible with the surrounding land use and applicable zoning standards and will not require additional support infrastructure.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
-      "adoption_notice_url": "https://www.federalregister.gov/citation/89-FR-22688",
+      "adoption_date": "2025-01-16",
+      "adoption_notice_url": "https://www.govinfo.gov/content/pkg/FR-2025-01-16/pdf/2025-01057.pdf",
       "adoption_scope": "full",
       "notes": "National Telecommunication and Information Administration, 89 FR 22688, Categorical Exclusions, Operational, C-4 as adopted by BIA and BLM in 90 FR 4774.",
       "references": [
@@ -215,7 +224,8 @@
       "adopted_from_source_exclusion_id": "c466e7e2-6942-5914-bdb6-d77677d3b95b",
       "adopted_text": "Installing, operating, maintaining, retrofitting, upgrading, repairing, removing, and/or replacement of existing microwave or radio communication towers, instruments, structures, or buildings that do not require ground disturbance outside of the original footprint, including installing or collocating equipment such as antennas, microwave dishes, or power units. For communications towers at or below 199 feet, renovations and equipment additions must not cause the total height of the tower to exceed 199 feet. Existing structures must not be eligible for listing in the National Register of Historic Places.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
-      "adoption_notice_url": "https://www.federalregister.gov/citation/89-FR-22688",
+      "adoption_date": "2025-01-16",
+      "adoption_notice_url": "https://www.govinfo.gov/content/pkg/FR-2025-01-16/pdf/2025-01057.pdf",
       "adoption_scope": "full",
       "notes": "National Telecommunication and Information Administration, 89 FR 22688, Categorical Exclusions, Operational, C-5 as adopted by BIA and BLM in 90 FR 4774 and NPS in 90 FR 24644.",
       "references": [
@@ -248,7 +258,8 @@
       "adopted_from_source_exclusion_id": "73d9cdbc-478d-5b45-893a-cf050e3fa4de",
       "adopted_text": "New construction or improvement of temporary buildings or experimental equipment (e.g., trailers, prefabricated buildings, and test slabs) on previously disturbed ground, with no more than 1 acre (0.4 hectare) of ground disturbance, where the proposed facility use is generally compatible with the surrounding land use and applicable zoning standards and will not require additional support infrastructure.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
-      "adoption_notice_url": "https://www.federalregister.gov/citation/89-FR-22688",
+      "adoption_date": "2025-01-16",
+      "adoption_notice_url": "https://www.govinfo.gov/content/pkg/FR-2025-01-16/pdf/2025-01057.pdf",
       "adoption_scope": "full",
       "notes": "National Telecommunication and Information Administration, 89 FR 22688, Categorical Exclusions, Operational, C-6 as adopted by BIA and BLM in 90 FR 4774 and NPS in 90 FR 24644.",
       "references": [
@@ -281,7 +292,8 @@
       "adopted_from_source_exclusion_id": "608a34a8-45e1-557d-bfe4-fae086e0ddd4",
       "adopted_text": "New construction of self-supporting (e.g., monopole or lattice) wireless communication towers at or below 199 feet with no guy wires that require less than 1 acre (0.4 hectare) of ground disturbance and where another Federal agency would not require an EA or EIS for its acquisition, installation, operations, or maintenance.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
-      "adoption_notice_url": "https://www.federalregister.gov/citation/89-FR-22688",
+      "adoption_date": "2025-01-16",
+      "adoption_notice_url": "https://www.govinfo.gov/content/pkg/FR-2025-01-16/pdf/2025-01057.pdf",
       "adoption_scope": "full",
       "notes": "National Telecommunication and Information Administration, 89 FR 22688, Categorical Exclusions, Operational, C-7 as adopted by BIA and BLM in 90 FR 4774 and by NPS, in part, in 90 FR 24644.",
       "references": [
@@ -314,7 +326,8 @@
       "adopted_from_source_exclusion_id": "5b10f7dc-902f-5da8-8ba0-cf76f6ed9cda",
       "adopted_text": "Acquisition, installation, reconstruction, repair by replacement, and operation of aerial or buried utility (e.g., water, sewer, electrical), communication (e.g., fiber optic cable, data processing cable and similar electronic equipment), and security\nsystems that use existing rights-of-way, easements, grants of license, distribution systems, facilities, or similar arrangements.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
-      "adoption_notice_url": "https://www.federalregister.gov/citation/89-FR-22688",
+      "adoption_date": "2025-01-16",
+      "adoption_notice_url": "https://www.govinfo.gov/content/pkg/FR-2025-01-16/pdf/2025-01057.pdf",
       "adoption_scope": "full",
       "notes": "National Telecommunication and Information Administration, 89 FR 22688, Categorical Exclusions, Operational, C-8: as adopted by BIA and BLM in 90 FR 4774 and NPS in 90 FR 24644.",
       "references": [
@@ -347,7 +360,8 @@
       "adopted_from_source_exclusion_id": "6c48672d-81b5-5c3c-a0bd-9285ff081a2f",
       "adopted_text": "Construction of Sanitation Facilities — Actions associated with construction of sanitation facilities to serve Indian homes and communities, except that the following actions are not excluded: (1) Construction of a sanitary landfill at a new solid waste disposal site, and (2) Construction of a new wastewater treatment facility with direct discharge of treated sewage to surface waters.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
-      "adoption_notice_url": "https://www.federalregister.gov/citation/58-FR-569",
+      "adoption_date": "2025-06-27",
+      "adoption_notice_url": "https://www.govinfo.gov/content/pkg/FR-2025-06-27/pdf/2025-11921.pdf",
       "adoption_scope": "full",
       "notes": "Indian Health Service, categorical exclusion J, 58 FR 569, as adopted by BIA in 90 FR 27657.",
       "references": [
@@ -374,6 +388,7 @@
       "adopted_from_source_exclusion_id": "7350318e-87be-56b8-b793-6e4dc36bc1e9",
       "adopted_text": "Workover (operations to restore production, such as deepening, plugging back, pulling and resetting lines, and squeeze cementing) of existing wells (including, but not limited to, activities associated with brine, carbon dioxide, coalbed methane, gas hydrate, geothermal, natural gas, and oil) to restore functionality, provided that workover operations are restricted to the existing well pad and do not involve any new site preparation or earthwork that would have the potential to cause significant impacts on nearby habitat; that site characterization has verified a low potential for seismicity, subsidence, and contamination of freshwater aquifers; and the actions are otherwise consistent with best practices and DOE protocols, including those that protect against uncontrolled releases of harmful materials.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-01-16",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-4774",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B5.12), as adopted by BIA and BLM in 90 FR 4774. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B).",
@@ -390,11 +405,12 @@
     {
       "adopted_from_agency": "Department of Energy",
       "adopted_from_agency_abbreviation": "DOE",
-      "adopted_from_citation": "10 CFR 1021(Appendix (B1.13)",
-      "adopted_from_locator": "10 CFR 1021(Appendix (B1.13)",
+      "adopted_from_citation": "10 CFR part 1021, subpart D, appendix B, B1.13",
+      "adopted_from_locator": "10 CFR part 1021, subpart D, appendix B, B1.13",
       "adopted_from_source_exclusion_id": "06a62584-4869-5451-b1ce-9581d99b721c",
       "adopted_text": "Construction, acquisition, and relocation, consistent with applicable right-of-way conditions and approved land use or transportation improvement plans, of pedestrian walkways and trails, bicycle paths, small outdoor fitness areas, and short access roads and rail lines (such as branch and spur lines).",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-01-16",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-4774",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(Appendix (B1.13), as adopted by BIA and BLM in 90 FR 4774. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 subpart D, appendix B). Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B).",
@@ -416,6 +432,7 @@
       "adopted_from_source_exclusion_id": "a0c45688-5083-5ea4-ad0f-59ac6db77769",
       "adopted_text": "Installation of fencing, including, but not limited to border marking, that would not have the potential to significantly impede wildlife population movement (including migration) or surface water flow.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-01-16",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-4774",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B1.11), as adopted by BIA and BLM in 90 FR 4774. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B).",
@@ -437,7 +454,8 @@
       "adopted_from_source_exclusion_id": "81eee98c-1b7c-5a70-be3d-2d14b017fdc6",
       "adopted_text": "Outdoor research activities conducted in compliance with all applicable laws, regulations, and requirements. Examples include types of research, development, testing, and evaluation activities conducted outdoors where no new ground disturbance occurs and no sensitive resources (e.g., threatened or endangered species, archaeological sites, Tribal resources, wetlands, and waterbodies) are present, such as radar testing, radio noise measurements, and public safety communications research.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
-      "adoption_notice_url": "https://www.federalregister.gov/citation/89-FR-22688",
+      "adoption_date": "2025-01-16",
+      "adoption_notice_url": "https://www.govinfo.gov/content/pkg/FR-2025-01-16/pdf/2025-01057.pdf",
       "adoption_scope": "full",
       "notes": "National Telecommunications and Information administration, 89 FR 22688, Categorical Exclusions, Operational, C-2, as adopted BIA and BLM in 90 FR 4774.",
       "references": [
@@ -464,6 +482,7 @@
       "adopted_from_source_exclusion_id": "cccc1c99-5c62-53eb-b976-9db977ed367f",
       "adopted_text": "Noise abatement measures (including, but not limited to, construction of noise barriers and installation of noise control materials).",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B1.21), as adopted by BLM in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B).",
@@ -485,6 +504,7 @@
       "adopted_from_source_exclusion_id": "41aa350a-f174-5c3d-b445-6d4961b2becf",
       "adopted_text": "Installation of devices to protect human or animal life (e.g., raptor electrocution prevention devices, fencing to restrict wildlife movement onto airfields, and fencing and grating to prevent accidental entry to hazardous areas);",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "Department of the Navy, 32 CFR 775.6(f)(40) as adopted by BLM in 90 FR 42432.",
@@ -533,6 +553,7 @@
       "adopted_from_source_exclusion_id": "4ef660e8-3958-5787-93cc-f1d267f92d9d",
       "adopted_text": "Pre-lease upland exploration activities for oil, gas, or geothermal reserves, (e.g., geophysical surveys).",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2024-04-19",
       "adoption_notice_url": "https://www.federalregister.gov/citation/89-FR-28797",
       "adoption_scope": "full",
       "notes": "Department of the Navy, 32 CFR 775.6(f)(39) as adopted by BLM in 89 FR 28797 and 90 FR 42432.",
@@ -560,6 +581,7 @@
       "adopted_from_source_exclusion_id": "f14bc865-8b62-5509-be70-33789f033405",
       "adopted_text": "Removal of polychlorinated biphenyl (PCB)-containing items (including, but not limited to, transformers and capacitors), PCB-containing oils flushed from transformers, PCB-flushing solutions, and PCB-containing spill materials from buildings or other aboveground locations in accordance with applicable requirements (such as 40 CFR part 761).",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B1.17), as adopted by BLM in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B).",
@@ -581,6 +603,7 @@
       "adopted_from_source_exclusion_id": "ce28abee-1e28-53a8-aa5d-98c3ecc1200f",
       "adopted_text": "Siting, construction, and operation of additional water supply wells (or replacement wells) within an existing well field, or modification of an existing water supply well to restore production, provided that there would be no drawdown other than in the immediate vicinity of the pumping well, and the covered actions would not have the potential to cause significant long-term decline of the water table, and would not have the potential to cause significant degradation of the aquifer from the new or replacement well.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B1.18), as adopted by BLM in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B).",
@@ -602,6 +625,7 @@
       "adopted_from_source_exclusion_id": "fb595b00-4fa0-5b72-83b6-795c9cf45005",
       "adopted_text": "Siting, construction, expansion, modification, replacement, operation, and decommissioning of small (total capacity less than approximately 250,000 gallons per day) wastewater and surface water treatment facilities whose liquid discharges are externally regulated, and small potable water and sewage treatment facilities.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B1.26), as adopted by BLM in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B).",
@@ -623,6 +647,7 @@
       "adopted_from_source_exclusion_id": "f06d6451-855c-5e7f-bee4-e6481091f490",
       "adopted_text": "Siting, construction, and operation of new terrestrial infill exploratory and experimental (test) wells, for either extraction or injection use, in a locally characterized geological formation in a field that contains existing operating wells, properly abandoned wells, or unminable coal seams containing natural gas, provided that the site characterization has verified a low potential for seismicity, subsidence, and contamination of freshwater aquifers, and the actions are otherwise consistent with applicable best practices and DOE protocols, including those that protect against uncontrolled releases of harmful materials. Such wells may include those for brine, carbon dioxide, coalbed methane, gas hydrate, geothermal, natural gas, and oil. Uses for carbon sequestration wells include, but are not limited to, the study of saline formations, enhanced oil recovery, and enhanced coalbed methane extraction. [The BLM will not use this CX to authorize permits for production level applications (i.e., Applications for Permit to Drill, mine plans, drilling permits… etc.).]",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B3.7), as adopted by BLM in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B).",
@@ -639,14 +664,15 @@
     {
       "adopted_from_agency": "Department of Energy",
       "adopted_from_agency_abbreviation": "DOE",
-      "adopted_from_citation": "10 CFR 1021(D) (Appendix B5.(3)",
-      "adopted_from_locator": "10 CFR 1021(D) (Appendix B5.(3)",
+      "adopted_from_citation": "10 CFR part 1021, subpart D, appendix B, B5.3",
+      "adopted_from_locator": "10 CFR part 1021, subpart D, appendix B, B5.3",
       "adopted_from_source_exclusion_id": "92a6cbee-d39b-5d84-aa7d-71ef86d91787",
       "adopted_text": "Modification (but not expansion) or plugging and abandonment of wells, provided that site characterization has verified a low potential for seismicity, subsidence, and contamination of freshwater aquifers, and the actions are otherwise consistent with best practices and DOE protocols, including those that protect against uncontrolled releases of harmful materials. Such wells may include, but are not limited to,\nstorage and injection wells for brine, carbon dioxide, coalbed methane, gas hydrate, geothermal, natural gas, and oil. Covered modifications would not be part of site closure.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
-      "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B5.(3), as adopted by BLM in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B).",
+      "notes": "Department of Energy, 10 CFR part 1021, subpart D, appendix B, B5.3, as adopted by BLM in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B).",
       "references": [
         {
           "citation": "90 FR 42432",
@@ -665,6 +691,7 @@
       "adopted_from_source_exclusion_id": "b26b6b4e-62f1-5f69-9e9d-72bbd07879ef",
       "adopted_text": "Removal of oil and contaminated materials recovered in oil spill cleanup operations and disposal of these materials in accordance with applicable requirements (such as the National Oil and Hazardous Substances Pollution Contingency Plan).",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B5.6), as adopted by BLM in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B).",
@@ -686,6 +713,7 @@
       "adopted_from_source_exclusion_id": "012ae199-dc09-54c9-b28b-741e85c9acdc",
       "adopted_text": "Regeneration of an area to native tree species, including site preparation that does not involve the use of herbicides or result in vegetation type conversion. Examples include, but are not limited to:\n(i) Planting seedlings of superior trees in a progeny test site to evaluate genetic worth, and (ii) Planting trees or mechanical seed dispersal of native tree species following a fire, flood, or landslide.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-06-27",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-27655",
       "adoption_scope": "full",
       "notes": "USDA - U.S. Forest Service, 7 CFR 1b.4(d)(29), as adopted by BLM in 90 FR 27655.",
@@ -707,6 +735,7 @@
       "adopted_from_source_exclusion_id": "04eb3f30-99d3-535c-86a7-8f47714bc298",
       "adopted_text": "Timber stand and/or wildlife habitat improvement activities that do not include the use of herbicides or do not require more than 1 mile of low standard road construction. Examples include, but are not limited to:\n(a) Girdling trees to create snags;\n(b) Thinning or brush control to improve growth or to reduce ﬁre hazard including the opening of an existing road to a dense timber stand;\n(c) Prescribed burning to control understory hardwoods in stands of southern pine; and (d) Prescribed burning to reduce natural fuel build-up and improve plant vigor.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-06-11",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-24644",
       "adoption_scope": "full",
       "notes": "USDA - U.S. Forest Service, 7 CFR 1b.4(d)(30), as adopted by NPS in 90 FR 24644 and BLM in 90 FR 42432.",
@@ -734,6 +763,7 @@
       "adopted_from_source_exclusion_id": "3080fd3c-f4bf-5fe6-a292-2bb306908581",
       "adopted_text": "The following forest management activities:\n(a) Actions to manipulate species composition and age class, including, but not limited to, harvesting or thinning of live trees and other timber stand improvement actions (e.g., prescribed burns, non-commercial removal, chemical control), generally covering up to 125 acres and requiring no more than 1 mile of temporary or seasonal permanent road construction;\n(b) Actions to salvage dead and/or dying trees including, but not limited to, harvesting of trees to control insects or disease or address storm damage (including removal of affected trees and adjacent live, unaffected trees as determined necessary to control the spread of insects or disease), generally covering up to 250 acres and requiring no more than 1 mile of temporary or seasonal permanent road construction; and\n(c) Actions to regenerate forest stands, including, but not limited to, planting of native tree species upon site preparation, generally covering up to 125 acres and requiring no more than 1 mile of temporary or seasonal permanent road construction.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "Tennessee Valley Authority, 18 CFR Part 1318, Subpart C, Appendix A, n. 31, as adopted by BLM in 90 FR 42432.",
@@ -755,6 +785,7 @@
       "adopted_from_source_exclusion_id": "8df0a644-1c55-50d9-9396-57d57e9058c2",
       "adopted_text": "Implementation or modification of minor management practices to improve allotment condition or animal distribution. Examples include, but are not limited to:\n(i) Rebuilding a fence to improve animal distribution; (ii) Adding a stock watering facility to an existing water line; and (iii) Spot seeding native species of grass or applying lime to maintain forage condition.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-06-27",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-27655",
       "adoption_scope": "full",
       "notes": "USDA - U.S. Forest Service, 7 CFR 1b.4(d)(33), as adopted by BLM in 90 FR 27655.41",
@@ -776,6 +807,7 @@
       "adopted_from_source_exclusion_id": "47b0ab27-a62b-5e86-a3aa-b3b804444cb1",
       "adopted_text": "Routine modification, repair, and maintenance of, and minor upgrade of and addition to, existing transmission infrastructure, including the addition, retirement, and/or replacement of breakers, transformers, bushings, and relays; transmission line uprate, modification, reconductoring, and clearance resolution; and limited pole replacement. This exclusion also applies to improvements of existing access roads and construction of new access roads outside of the right-of-way that are generally no more than 1 mile in length.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-06-27",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-27655",
       "adoption_scope": "full",
       "notes": "Tennessee Valley Authority, 18 CFR Part 1318, Subpart C, Appendix A, n. 17, as adopted by BLM in 90 FR 27655.",
@@ -797,6 +829,7 @@
       "adopted_from_source_exclusion_id": "7c7d7d8c-6e25-5ffc-9242-a1c3d3ae5462",
       "adopted_text": "Planting actions. The following list includes categorical exclusions for planting proposed actions:\n(i) Bareland planting or planting without site preparation; (ii) Bedding site establishment for wildlife; (iii) Chiseling and subsoiling; (iv) Clean tilling firebreaks; (v) Conservation crop rotation; (vi) Contour farming; (vii) Contour grass strip establishment; (viii) Cover crop and green manure crop planting; (ix) Critical area planting; (x) Firebreak installation; (xi) Grass, forbs, or legume planting; (xii) Heavy use area protection; (xiii) Installation and maintenance of field borders or field strips; (xiv) Pasture, range, and hayland planting; (xv) Seeding of shrubs; (xvi) Seedling shrub planting; (xvii) Site preparation; (xviii) Strip cropping; (xix) Wildlife food plot planting; and (xx) Windbreak and shelterbelt establishment;",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "Farm Service Agency, 7 CFR 799.31(b)(4), as adopted by BLM in 90 FR 42432.",
@@ -818,6 +851,7 @@
       "adopted_from_source_exclusion_id": "2c71217c-103a-5026-95b2-603037b681be",
       "adopted_text": "Real estate grants for rights-of-way which involve only minor disturbances to earth, air, or water:\n(1) Minor access roads, streets and boat ramps.\n(2) Minor utility distribution and collection lines, including irrigation.\n(3) Removal of sand, gravel, rock, and other material from existing borrow areas.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "U.S. Army Corps of Engineers, 33 CFR 230.9(i), as adopted by BLM in 90 FR 42432.",
@@ -839,6 +873,7 @@
       "adopted_from_source_exclusion_id": "56867358-b4f0-560f-9854-ee845905a7f1",
       "adopted_text": "Construction or modification of electric power substations or interconnection facilities (including, but not limited to, switching stations and support facilities).",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B4.11), as adopted by BLM in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B)",
@@ -860,6 +895,7 @@
       "adopted_from_source_exclusion_id": "e6e539d8-64ef-50e3-ac05-5ed3b24c2513",
       "adopted_text": "Construction and subsequent operation of short (generally less than 20 miles in length) pipeline segments conveying materials (such as air, brine, carbon dioxide, geothermal system fluids, hydrogen gas, natural gas, nitrogen gas, oil, produced water, steam, and water) between existing source facilities and existing receiving facilities (such as facilities for use, reuse, transportation, storage, and refining), provided that the pipeline segments are within previously disturbed or developed rights-of-way.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B5.5), as adopted by BLM in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B)",
@@ -879,8 +915,9 @@
       "adopted_from_citation": "10 CFR 1021(D) (Appendix B5.15)",
       "adopted_from_locator": "10 CFR 1021(D) (Appendix B5.15)",
       "adopted_from_source_exclusion_id": "d1e65bd7-da43-5347-9332-1cd262e8b5f4",
-      "adopted_text": "Small-scale renewable energy research and development projects and small-scale pilot projects, provided that the projects are located within a previously disturbed or developed area. Covered actions would be in accordance with applicable requirements (such as local land use and zoning requirements) in the proposed project area and would incorporate appropriate control technologies and best management practices.\n(20) Tennessee Valley Authority, 18 CFR Part 1318, Subpart C, Appendix A, n. 16, as\nadopted by BLM in 90 FR 42432.\n*Construction of new transmission line infrastructure, including electric transmission lines generally no more than 10 miles in length and that require no more than 125 acres of new developed rights-of-way and no more than 1 mile of new access road construction outside the right-of-way; and/or construction of electric power substations or interconnection facilities, including switching stations, phase or voltage conversions, and support facilities that generally require the physical disturbance of no more than 10 acres.\n(21) Tennessee Valley Authority, 18 CFR Part 1318, Subpart C, Appendix A, n. 19, as adopted by BLM in 90 FR 42432.\n*Removal of conductors and structures, and/or the cessation of right-of-way vegetation management, when existing transmissions lines are retired; or the rebuilding of transmission lines within or contiguous to existing rights-of-way involving generally no more than 25 miles in length and no more than 125 acres of expansion of the existing right-of-way.\n(22) Rural Utility Service, 7 CFR 1970.54(c)(2), as adopted by BLM in 90 FR 42432.\n*Construction of electric power lines and associated facilities designed for or capable of operation at a nominal voltage of either:\n(iv)Less than 69 kilovolts (kV);\n(v) Less than 230 kV if no more than 25 miles of line are involved; or\n(iii) 230 kV or greater involving no more than three miles of line, but not for the integration of major new generation resources into a bulk transmission system;\n(23) Tennessee Valley Authority, 18 CFR Part 1318, Subpart C, Appendix A n. as adopted by NPS in 90 FR 24644.\n*Demolition and disposal of structures, buildings, equipment and associated infrastructure and subsequent site reclamation, subject to applicable review for historical value, on sites generally less than 10 acres in size.\n(24) Department of Energy, 10 CFR 1021(D) (Appendix B1.28), as adopted by BLM in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B).\n*PLACING A FACILITY IN AN ENVIRONMENTALLY SAFE CONDITION. Minor activities that are required to place a facility in an environmentally safe condition where there is no proposed use for the facility. These activities would include, but are not limited to, reducing surface contamination, and removing materials, equipment or waste (such as final defueling of a reactor, where there are adequate existing facilities for the treatment, storage, or disposal of the materials,\nequipment or waste). These activities would not include conditioning, treatment, or processing of spent nuclear fuel, high-level waste, or special nuclear materials.\n(25) USDA - U.S. Forest Service, 7 CFR 1b.4(d)(43), as adopted by BLM in 90 FR 27655.\n*Construction, reconstruction, decommissioning, relocation, or disposal of buildings, infrastructure, or other improvements at an existing administrative site, as that term is defined in section 502(1) of Public Law 109-54 (119 Stat. 559; 16 U.S.C. 580d note). Examples include but are not limited to:\n(i) Relocating an administrative facility to another existing administrative site;\n(ii) Construction, reconstruction, or expansion of an office, a warehouse, a lab, a greenhouse, or a fire-fighting facility;\n(iii) Surface or underground installation or decommissioning of water or waste disposal system infrastructure;\n(iv) Disposal of an administrative building; and\n(v) Construction or reconstruction of communications infrastructure.\n(26) Department of Energy, 10 CFR 1021(D) (Appendix B6.10), as adopted by BLM in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B)\n*UPGRADED OR REPLACEMENT WASTE STORAGE FACILITIES. Siting, construction, modification, expansion, operation, and decommissioning of a small upgraded or replacement facility (less than approximately 50,000 square feet in area) within or contiguous to a previously disturbed or developed area (where active utilities and currently used roads are readily accessible) for storage of waste that is already at the site at the time the storage capacity is to be provided. These actions do not include the storage of high-level radioactive waste, spent nuclear fuel or any waste that requires special precautions to prevent nuclear criticality. (See also B6.4, B6.5, B6.6 of this appendix, and C16 of appendix C.)\n(27) Department of Energy, 10 CFR 1021(D) (Appendix B6.2), as adopted by BLM in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B)\n*WASTE COLLECTION, TREATMENT, STABILIZATION, AND CONTAINMENT FACILITIES. The siting, construction, and operation of temporary (generally less than 2 years) pilot-scale waste collection and treatment facilities, and pilot-scale (generally less than 1 acre) waste stabilization and containment facilities (including siting, construction, and operation of a small-scale laboratory building or renovation of a room in an existing building for sample analysis), provided that the action (1) Supports remedial investigations/feasibility\nstudies under CERCLA, or similar studies under RCRA (such as RCRA facility investigations/corrective measure studies) or other authorities and (2) would not unduly limit the choice of reasonable remedial alternatives (such as by permanently altering substantial site area or by committing large amounts of funds relative to the scope of the remedial alternatives).\n(28) Department of Energy, 10 CFR 1021(D) (Appendix B6.4), as adopted by BLM in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B)\n*FACILITIES FOR STORING PACKAGED HAZARDOUS WASTE FOR 90 DAYS OR LESS. Siting, construction, modification, expansion, operation, and decommissioning of an onsite facility for storing packaged hazardous waste (as designated in 40 CFR part 261) for 90 days or less or for longer periods as provided in 40 CFR 262.34(d), (e), or (f) (such as accumulation or satellite areas).",
+      "adopted_text": "Small-scale renewable energy research and development projects and small-scale pilot projects, provided that the projects are located within a previously disturbed or developed area. Covered actions would be in accordance with applicable requirements (such as local land use and zoning requirements) in the proposed project area and would incorporate appropriate control technologies and best management practices.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B5.15), as adopted by BLM in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B)",
@@ -895,6 +932,138 @@
       "source_exclusion_id": "227799e2-7343-5fec-854c-c7982c59a7e0"
     },
     {
+      "adopted_from_agency": "Tennessee Valley Authority",
+      "adopted_from_agency_abbreviation": "TVA",
+      "adopted_from_citation": "18 CFR part 1318, subpart C, appendix A, n.16",
+      "adopted_from_locator": "18 CFR part 1318, subpart C, appendix A, n.16",
+      "adopted_from_source_exclusion_id": "296cee8e-510b-59ca-8e51-f244efabde6f",
+      "adopted_text": "Construction of new transmission line infrastructure, including electric transmission lines generally no more than 10 miles in length and that require no more than 125 acres of new developed rights-of-way and no more than 1 mile of new access road construction outside the right-of-way; and/or construction of electric power substations or interconnection facilities, including switching stations, phase or voltage conversions, and support facilities that generally require the physical disturbance of no more than 10 acres.",
+      "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
+      "adoption_notice_url": "https://www.federalregister.gov/d/2025-16759",
+      "adoption_scope": "full",
+      "notes": "Tennessee Valley Authority, 18 CFR Part 1318, Subpart C, Appendix A, n. 16, as adopted by BLM in 90 FR 42432.",
+      "references": [
+        {
+          "citation": "90 FR 42432",
+          "role": "adoption",
+          "source_kind": "adoption_notice",
+          "url": "https://www.federalregister.gov/d/2025-16759"
+        }
+      ],
+      "source_exclusion_id": "0008927f-eb7a-5612-90e2-8d26ec941f3f"
+    },
+    {
+      "adopted_from_agency": "Tennessee Valley Authority",
+      "adopted_from_agency_abbreviation": "TVA",
+      "adopted_from_citation": "18 CFR part 1318, subpart C, appendix A, n.19",
+      "adopted_from_locator": "18 CFR part 1318, subpart C, appendix A, n.19",
+      "adopted_from_source_exclusion_id": "2e8dcfdb-6b7b-5602-b71f-adf3a39a4665",
+      "adopted_text": "Removal of conductors and structures, and/or the cessation of right-of-way vegetation management, when existing transmissions lines are retired; or the rebuilding of transmission lines within or contiguous to existing rights-of-way involving generally no more than 25 miles in length and no more than 125 acres of expansion of the existing right-of-way.",
+      "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
+      "adoption_notice_url": "https://www.federalregister.gov/d/2025-16759",
+      "adoption_scope": "full",
+      "notes": "Tennessee Valley Authority, 18 CFR Part 1318, Subpart C, Appendix A, n. 19, as adopted by BLM in 90 FR 42432.",
+      "references": [
+        {
+          "citation": "90 FR 42432",
+          "role": "adoption",
+          "source_kind": "adoption_notice",
+          "url": "https://www.federalregister.gov/d/2025-16759"
+        }
+      ],
+      "source_exclusion_id": "857bdb28-bdac-5c38-b661-224cff769fc2"
+    },
+    {
+      "adopted_from_agency": "Rural Utilities Service",
+      "adopted_from_agency_abbreviation": "USDA",
+      "adopted_from_citation": "7 CFR 1970.54(c)(2)",
+      "adopted_from_locator": "7 CFR 1970.54(c)(2)",
+      "adopted_from_source_exclusion_id": "4eafc77c-14b7-5856-9683-1e2c7a24155f",
+      "adopted_text": "Construction of electric power lines and associated facilities designed for or capable of operation at a nominal voltage of either:\n(iv)Less than 69 kilovolts (kV);\n(v) Less than 230 kV if no more than 25 miles of line are involved; or\n(iii) 230 kV or greater involving no more than three miles of line, but not for the integration of major new generation resources into a bulk transmission system;",
+      "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
+      "adoption_notice_url": "https://www.federalregister.gov/d/2025-16759",
+      "adoption_scope": "full",
+      "notes": "Rural Utility Service, 7 CFR 1970.54(c)(2), as adopted by BLM in 90 FR 42432.",
+      "references": [
+        {
+          "citation": "90 FR 42432",
+          "role": "adoption",
+          "source_kind": "adoption_notice",
+          "url": "https://www.federalregister.gov/d/2025-16759"
+        }
+      ],
+      "source_exclusion_id": "f6b01abb-f4fb-5c5c-80ee-90b601551a24"
+    },
+    {
+      "adopted_from_agency": "USDA - U.S. Forest Service",
+      "adopted_from_agency_abbreviation": "USDA",
+      "adopted_from_citation": "36 CFR 220.6(e)(21)",
+      "adopted_from_locator": "36 CFR 220.6(e)(21)",
+      "adopted_from_source_exclusion_id": "bc05d93f-f527-5958-bd89-79ff1dba1939",
+      "adopted_text": "Construction, reconstruction, decommissioning, relocation, or disposal of buildings, infrastructure, or other improvements at an existing administrative site, as that term is defined in section 502(1) of Public Law 109-54 (119 Stat. 559; 16 U.S.C. 580d note). Examples include but are not limited to:\n(i) Relocating an administrative facility to another existing administrative site;\n(ii) Construction, reconstruction, or expansion of an office, a warehouse, a lab, a greenhouse, or a fire-fighting facility;\n(iii) Surface or underground installation or decommissioning of water or waste disposal system infrastructure;\n(iv) Disposal of an administrative building; and\n(v) Construction or reconstruction of communications infrastructure.",
+      "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-06-27",
+      "adoption_notice_url": "https://www.federalregister.gov/d/2025-11935",
+      "adoption_scope": "full",
+      "notes": "USDA - U.S. Forest Service, 7 CFR 1b.4(d)(43), as adopted by BLM in 90 FR 27655.",
+      "references": [
+        {
+          "citation": "90 FR 27655",
+          "role": "adoption",
+          "source_kind": "adoption_notice",
+          "url": "https://www.federalregister.gov/d/2025-11935"
+        }
+      ],
+      "source_exclusion_id": "2042dc0f-dbfc-597c-8ac7-0c0afedc7a80"
+    },
+    {
+      "adopted_from_agency": "Department of Energy",
+      "adopted_from_agency_abbreviation": "DOE",
+      "adopted_from_citation": "10 CFR part 1021, subpart D, appendix B, paragraph B6.2",
+      "adopted_from_locator": "10 CFR part 1021, subpart D, appendix B, paragraph B6.2",
+      "adopted_from_source_exclusion_id": "e93d250d-ecb7-581d-a7b5-a5a2ee468c66",
+      "adopted_text": "The siting, construction, and operation of temporary (generally less than 2 years) pilot-scale waste collection and treatment facilities, and pilot-scale (generally less than 1 acre) waste stabilization and containment facilities (including siting, construction, and operation of a small-scale laboratory building or renovation of a room in an existing building for sample analysis), provided that the action (1) Supports remedial investigations/feasibility\nstudies under CERCLA, or similar studies under RCRA (such as RCRA facility investigations/corrective measure studies) or other authorities and (2) would not unduly limit the choice of reasonable remedial alternatives (such as by permanently altering substantial site area or by committing large amounts of funds relative to the scope of the remedial alternatives).",
+      "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
+      "adoption_notice_url": "https://www.federalregister.gov/d/2025-16759",
+      "adoption_scope": "full",
+      "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B6.2), as adopted by BLM in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B)",
+      "references": [
+        {
+          "citation": "90 FR 42432",
+          "role": "adoption",
+          "source_kind": "adoption_notice",
+          "url": "https://www.federalregister.gov/d/2025-16759"
+        }
+      ],
+      "source_exclusion_id": "2a9d268f-ff9c-5609-9f93-800db1daf19c"
+    },
+    {
+      "adopted_from_agency": "Department of Energy",
+      "adopted_from_agency_abbreviation": "DOE",
+      "adopted_from_citation": "10 CFR part 1021, subpart D, appendix B, paragraph B6.4",
+      "adopted_from_locator": "10 CFR part 1021, subpart D, appendix B, paragraph B6.4",
+      "adopted_from_source_exclusion_id": "e3ca314b-fa3c-535b-b3fd-d6980af86470",
+      "adopted_text": "Siting, construction, modification, expansion, operation, and decommissioning of an onsite facility for storing packaged hazardous waste (as designated in 40 CFR part 261) for 90 days or less or for longer periods as provided in 40 CFR 262.34(d), (e), or (f) (such as accumulation or satellite areas).",
+      "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
+      "adoption_notice_url": "https://www.federalregister.gov/d/2025-16759",
+      "adoption_scope": "full",
+      "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B6.4), as adopted by BLM in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B)",
+      "references": [
+        {
+          "citation": "90 FR 42432",
+          "role": "adoption",
+          "source_kind": "adoption_notice",
+          "url": "https://www.federalregister.gov/d/2025-16759"
+        }
+      ],
+      "source_exclusion_id": "5377740b-4059-573d-a02d-77419784c9f5"
+    },
+    {
       "adopted_from_agency": "Department of Energy",
       "adopted_from_agency_abbreviation": "DOE",
       "adopted_from_citation": "10 CFR 1021(D) (Appendix B1.10)",
@@ -902,6 +1071,7 @@
       "adopted_from_source_exclusion_id": "c7d5fa13-84c2-5283-95b0-6eb1607d2edf",
       "adopted_text": "Routine, onsite storage at an existing facility of activated equipment and material (including, but not limited to, lead) used at that facility, to allow reuse after decay of radioisotopes with short half- lives.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B1.10), as adopted by BLM in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B).",
@@ -923,6 +1093,7 @@
       "adopted_from_source_exclusion_id": "85620f95-d111-576e-b2e7-000cf1434f35",
       "adopted_text": "Activities that restore, rehabilitate, or stabilize lands occupied by roads and trails, including unauthorized roads and trails and National Forest System roads and National Forest System trails, to a more natural condition that may include removing, replacing, or modifying drainage structures and ditches, reestablishing vegetation, reshaping natural contours and slopes, reestablishing drainage-ways, or other activities that would restore site productivity and reduce environmental impacts. Examples include but are not limited to:\n(i) Decommissioning a road to a more natural state by restoring natural contours and removing construction fills, loosening compacted soils, revegetating the roadbed and removing ditches and culverts to reestablish natural drainage patterns;\n(ii) Restoring a trail to a natural state by reestablishing natural drainage patterns, stabilizing slopes, reestablishing vegetation, and installing water bars; and\n(iii) Installing boulders, logs, and berms on a road segment to promote naturally regenerated grass, shrub, and tree growth.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-06-27",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-27655",
       "adoption_scope": "full",
       "notes": "USDA - U.S. Forest Service, 7 CFR 1b.4(d)(42), as adopted by BLM in 90 FR 27655.",
@@ -944,6 +1115,7 @@
       "adopted_from_source_exclusion_id": "f636baf6-a6b1-52f4-b508-225fbdacbfbf",
       "adopted_text": "Road management activities on up to 8 miles of NFS roads and associated parking areas. Activities under this category cannot include construction or realignment. Examples include but are not limited to:\n(i) Rehabilitating an NFS road or parking area where management activities go beyond repair and maintenance;\n(ii) Shoulder-widening or other safety improvements within the right-of-way for an NFS road; and\n(iii) Replacing a bridge along an NFS road.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-06-27",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-27655",
       "adoption_scope": "full",
       "notes": "USDA- U.S. Forest Service, 7 CFR 1b.4(d)(45), as adopted by BLM in 90 FR 27655.",
@@ -1009,6 +1181,7 @@
         }
       ],
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-06-11",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-24644",
       "adoption_scope": "partial",
       "notes": "Federal Highway Administration, 23 CFR 771.117(c)(28), along with sections (e)(1)-(6) and (d)(13) as adopted by NPS in 90 FR 24644 and BLM in 90 FR 42432.",
@@ -1036,6 +1209,7 @@
       "adopted_from_source_exclusion_id": "64d778ab-0dd4-5a4e-95d4-faea0341bfb9",
       "adopted_text": "Construction and realignment of up to 2 miles of [NFS] roads and associated parking areas. Examples include but are not limited to:\n(i) Constructing an [NFS] road to improve access to a trailhead or parking area;\n(ii) Rerouting an [NFS] road to minimize resource impacts; and\n(iii) Improving or upgrading the surface of an [NFS] road to expand its capacity.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-06-11",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-24644",
       "adoption_scope": "full",
       "notes": "USDA- U.S. Forest Service, 7 CFR 1b.4(d)(46), as adopted by NPS in 90 FR 24644 and BLM in 90 FR 42432.",
@@ -1063,6 +1237,7 @@
       "adopted_from_source_exclusion_id": "172c945d-6989-5c7c-901c-48d02d6b054b",
       "adopted_text": "Repair and maintenance of roads, trails, and landline boundaries. Examples include but are not limited to:\n(i) Authorizing a user to grade, resurface, and clean the culverts of an established NFS road;\n(ii) Grading a road and clearing the roadside of brush without the use of herbicides;\n(iii) Resurfacing a road to its original condition;\n(iv) Pruning vegetation and cleaning culverts along a trail and grooming the surface of the trail; and\n(v) Surveying, painting, and posting landline boundaries.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "USDA - U.S. Forest Service, 7 CFR 1b.4(c)(22), as adopted in 90 FR 42432.",
@@ -1084,6 +1259,7 @@
       "adopted_from_source_exclusion_id": "7a0d7240-bc80-5c4c-bb7a-cb620796031e",
       "adopted_text": "Repair and maintenance of recreation sites and facilities. Examples include but are not limited to:\n(i) Applying registered herbicides to control poison ivy on infested sites in a campground;\n(ii) Applying registered insecticides by compressed air sprayer to control insects at a recreation site complex;\n(iii) Repaving a parking lot; and\n(iv) Applying registered pesticides for rodent or vegetation control.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-06-27",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-27655",
       "adoption_scope": "full",
       "notes": "USDA - U.S. Forest Service, 7 CFR 1b.4(c)(23), as adopted by BLM in 90 FR 27655.",
@@ -1103,8 +1279,9 @@
       "adopted_from_citation": "7 CFR 1b.4(c)(29)",
       "adopted_from_locator": "7 CFR 1b.4(c)(29)",
       "adopted_from_source_exclusion_id": "ebded961-7e71-5dd8-a059-73fb1ced28fd",
-      "adopted_text": "(i) Issuance of an outfitting and guiding permit for mountain biking on NFS trails that are not closed to mountain biking;\n(ii) Issuance of a permit to host a competitive motorcycle event;\n(iii)Issuance of an outfitting and guiding permit for backcountry skiing;\n(iv) Issuance of a permit for a one-time use of existing facilities for other recreational events; and\n(v) Issuance of a campground concession permit for an existing campground that has previously been operated by the Forest Service.",
+      "adopted_text": "Issuance of a new authorization or amendment of an existing authorization for recreation special uses that occur on existing roads or trails, in existing facilities, in existing recreation sites, or in areas where such activities are allowed. Subject to the foregoing condition, examples include but are not limited to:\n\n(i) Issuance of an outfitting and guiding permit for mountain biking on NFS trails that are not closed to mountain biking;\n\n(ii) Issuance of a permit to host a competitive motorcycle event;\n\n(iii)Issuance of an outfitting and guiding permit for backcountry skiing;\n\n(iv) Issuance of a permit for a one-time use of existing facilities for other recreational events; and\n\n(v) Issuance of a campground concession permit for an existing campground that has previously been operated by the Forest Service.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-06-27",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-27655",
       "adoption_scope": "full",
       "notes": "USDA - U.S. Forest Service, 7 CFR 1b.4(c)(29), as adopted by BLM in 90 FR 27655. *Issuance of a new authorization or amendment of an existing authorization for recreation special uses that occur on existing roads or trails, in existing facilities, in existing recreation sites, or in areas where such activities are allowed. Subject to the foregoing condition, examples include but are not limited to:",
@@ -1126,6 +1303,7 @@
       "adopted_from_source_exclusion_id": "feb91be3-a8f4-55a2-9844-916d610380a5",
       "adopted_text": "Construction and reconstruction of trails. Examples include, but are not limited to:\n(i) Constructing or reconstructing a trail to a scenic overlook, and\n(ii) Reconstructing an existing trail to allow use by handicapped individuals. [This CE cannot be applied to NPS off-road vehicle routes.]",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-06-11",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-27655",
       "adoption_scope": "full",
       "notes": "U.S. Forest Service, 36 CFR 220.6(e)(1), as adopted by BLM in 90 FR 27655 and NPS in 90 FR 24644.",
@@ -1153,6 +1331,7 @@
       "adopted_from_source_exclusion_id": "2209072c-10e2-53ba-b3c8-6e6b22272a94",
       "adopted_text": "Construction, reconstruction, decommissioning, or disposal of buildings, infrastructure, or improvements at an existing recreation site, including infrastructure or improvements that are adjacent or connected to an existing recreation site and provide access or utilities for that site. Recreation sites include but are not limited to campgrounds and camping areas, picnic areas, day use areas, fishing sites, interpretive sites, visitor centers, trailheads, ski areas, and observation sites. Activities within this category are intended to apply to facilities located at recreation sites managed by the Forest Service and those managed by concessioners under a special use authorization. Examples include but are not limited to:\n(i) Constructing, reconstructing, or expanding a toilet or shower facility;\n(ii) Constructing or reconstructing a fishing pier, wildlife viewing platform, dock, or other constructed feature at a recreation site;\n(iii) Installing or reconstructing a water or waste disposal system;\n(iv) Constructing or reconstructing campsites;\n(v) Disposal of facilities at a recreation site;\n(vi) Constructing or reconstructing a boat landing;\n(vii) Replacing a chair lift at a ski area;\n(viii) Constructing or reconstructing a parking area or trailhead; and\n(ix) Reconstructing or expanding a recreation rental cabin.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-06-27",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-27655",
       "adoption_scope": "full",
       "notes": "USDA - U.S. Forest Service, 7 CFR 1b.4(d)(44), as adopted by BLM in 90 FR 27655.",
@@ -1174,6 +1353,7 @@
       "adopted_from_source_exclusion_id": "83f610b3-aba2-5216-afc3-302d8cb269de",
       "adopted_text": "Development of dispersed recreation sites (generally not to exceed 10 acres in size) to support activities such as hunting, fishing, primitive camping, wildlife observation, hiking, and mountain biking. Actions include, but are not limited to, installation of guardrails, gates and signage, hardening and stabilization of sites, trail construction, and access improvements/controls.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-06-11",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-27655",
       "adoption_scope": "full",
       "notes": "Tennessee Valley Authority, 18 CFR Part 1318, Subpart C, Appendix A, n. 22, as adopted by BLM in 90 FR 27655 and NPS in 90 FR 24644.",
@@ -1201,6 +1381,7 @@
       "adopted_from_source_exclusion_id": "8c761ff6-4a3a-5f23-b58d-f5cd22c11e35",
       "adopted_text": "Development of public use areas that generally result in the physical disturbance of no more than 10 acres, including, but not limited to, construction of parking areas, campgrounds, stream access points, and day use areas.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-06-27",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-27655",
       "adoption_scope": "full",
       "notes": "Tennessee Valley Authority, 18 CFR Part 1318, Subpart C, Appendix A, n. 23, as adopted by BLM in 90 FR 27655.",
@@ -1222,6 +1403,7 @@
       "adopted_from_source_exclusion_id": "cb3db8c8-f872-57ce-a2b2-33fcf9e3c302",
       "adopted_text": "Approval, modification, or continuation of minor, short-term (1 year or less) special uses of NFS lands. Examples include, but are not limited to:\n(i) Approving, on an annual basis, the intermittent use and occupancy by a State-licensed outfitter or guide;\n(ii) Approving the use of NFS land for apiaries; and\n(iii) Approving the gathering of forest products for personal use.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "USDA - U.S. Forest Service, 7 CFR 1b.4(c)(26), as adopted by BLM in 90 FR 42432.",
@@ -1243,6 +1425,7 @@
       "adopted_from_source_exclusion_id": "6c51b8a6-80be-56a8-b75e-ff5fcc24a494",
       "adopted_text": "Issuance of a new special use authorization to replace an existing or expired special use authorization, when such issuance is to account only for administrative changes, such as a change in ownership of authorized improvements or expiration\nof the current authorization, and where there are no changes to the authorized facilities or increases in the scope or magnitude of authorized activities. The applicant or holder must be in compliance with all the terms and conditions of the existing or expired special use authorization. Subject to the foregoing conditions, examples include but are not limited to:\n(i) Issuing a new authorization to replace a powerline facility authorization that is at the end of its term;\n(ii) Issuing a new permit to replace an expired permit for a road that continues to be used as access to non-NFS lands; and\n(iii) Converting a transitional priority use outfitting and guiding permit to a priority use outfitting and guiding permit.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "USDA - U.S. Forest Service, 7 CFR 1b.4(c)(28), as adopted by BLM in 90 FR 42432.",
@@ -1264,6 +1447,7 @@
       "adopted_from_source_exclusion_id": "f2843a8d-0ae0-53cc-97aa-191397d7ebe3",
       "adopted_text": "Approval, modification, or continuation of special uses that require less than 20 acres of NFS lands. Subject to the preceding condition, examples include but are not limited to:\n(i) Approving the construction of a meteorological sampling site;\n(ii) Approving the use of land for a one-time group event;\n(iii) Approving the construction of temporary facilities for filming of staged or natural events or studies of natural or cultural history;\n(iv) Approving the use of land for a utility corridor that crosses a national forest;\n(v) Approving the installation of a driveway or other facilities incidental to use of a private residence; and\n(vi) Approving new or additional communication facilities, associated improvements, or communication uses at a site already identified as available for these purposes.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "USDA - U.S. Forest Service, 7 CFR 1b.4(d)(28), as adopted by BLM in 90 FR 42432.",
@@ -1285,6 +1469,7 @@
       "adopted_from_source_exclusion_id": "7c80cfe6-7451-5637-9631-ff37c1d5152e",
       "adopted_text": "Removing and/or relocating debris and sediment following disturbance events (such as ﬂoods, hurricanes, tornados, mechanical/engineering failures, etc.) to restore uplands, wetlands, or riparian systems to pre-disturbance conditions, to the extent practicable, such that site conditions will not impede or negatively alter natural processes. Examples include but are not limited to:\ni. Removing an unstable debris jam on a river following a ﬂood event and relocating it back in the ﬂoodplain and stream channel to restore water ﬂow and local bank stability;\nii. Clean-up and removal of infrastructure ﬂood debris, such as, benches, tables, outhouses, concrete, culverts, and asphalt following a hurricane from a stream reach and adjacent wetland area; and\niii. Stabilizing stream banks and associated stabilization structures to reduce erosion through bioengineering techniques following a ﬂood event, including the use of living and nonliving plant materials in combination with natural and synthetic support materials, such as rocks, riprap, geo-textiles, for slope stabilization, erosion reduction, and vegetative establishment and establishment of appropriate plant communities (bank shaping and planting, brush mattresses, log, root wad, and boulder stabilization methods).",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-06-11",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-24644",
       "adoption_scope": "full",
       "notes": "USDA- U.S. Forest Service, 7 CFR 1b.4(d)(41) as adopted by NPS in 90 FR 24644 and BLM in 90 FR 42432.",
@@ -1312,6 +1497,7 @@
       "adopted_from_source_exclusion_id": "603ab98b-710b-5049-ba67-3ba06330b840",
       "adopted_text": "Minor activities that are required to place a facility in an environmentally safe condition where there is no proposed use for the facility. These activities would include, but are not limited to, reducing surface contamination, and removing materials, equipment or waste (such as final defueling of a reactor, where there are adequate existing facilities for the treatment, storage, or disposal of the materials, equipment or waste). These activities would not include conditioning, treatment, or processing of spent nuclear fuel, high- level waste, or special nuclear materials.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B1.28), as adopted by BLM in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B).",
@@ -1333,6 +1519,7 @@
       "adopted_from_source_exclusion_id": "6cfdb875-5e2b-5278-976b-f2e818280fb8",
       "adopted_text": "Small-scale, short-term cleanup actions, under RCRA, Atomic Energy Act, or other authorities, less than approximately 10 million dollars in cost (in 2011 dollars), to reduce risk to human health or the environment from the release or threat of release of a hazardous substance other than high-level radioactive waste and spent nuclear fuel, including treatment (such as incineration, encapsulation, physical or chemical separation, and compaction), recovery, storage, or disposal of wastes at existing facilities currently handling the type of waste involved in the action. These actions include, but are not limited to:\n(a) Excavation or consolidation of contaminated soils or materials from drainage channels, retention basins, ponds, and spill areas that are not receiving contaminated surface water or wastewater, if surface water or groundwater would not collect and if such actions would reduce the spread of, or direct contact with, the contamination;\n(b) Removal of bulk containers (such as drums and barrels) that contain or may contain hazardous substances, pollutants, contaminants, CERCLA-excluded petroleum or natural gas products, or hazardous wastes (designated in 40 CFR part 261 or applicable State requirements), if such actions would reduce the likelihood of spillage, leakage, fire, explosion, or exposure to humans, animals, or the food chain;\n(c) Removal of an underground storage tank including its associated piping and underlying containment systems in accordance with applicable requirements (such as RCRA, subtitle I; 40 CFR part 265, subpart J; and 40 CFR part 280, subparts F and G) if such action would reduce the likelihood of spillage, leakage, or the spread of, or direct contact with, contamination;\n(d) Repair or replacement of leaking containers;\n(e) Capping or other containment of contaminated soils or sludges if the capping or containment would not unduly limit future groundwater remediation and if needed to reduce migration of hazardous substances, pollutants, contaminants, or CERCLA-excluded petroleum and natural gas products into soil, groundwater, surface water, or air;\n(f) Drainage or closing of man-made surface impoundments if needed to maintain the integrity of the structures;\n(g) Confinement or perimeter protection using dikes, trenches, ditches, or diversions, or installing underground barriers, if needed to reduce the spread of, or direct contact with, the contamination;\n(h) Stabilization, but not expansion, of berms, dikes, impoundments, or caps if needed to maintain integrity of the structures;\n(i) Drainage controls (such as run-off or run-on diversion) if needed to reduce offsite migration of hazardous substances, pollutants, contaminants, or CERCLA- excluded petroleum or natural gas products or to prevent precipitation or run-off from other sources from entering the release area from other areas;\n(j) Segregation of wastes that may react with one another or form a mixture that could result in adverse environmental impacts;\n(k) Use of chemicals and other materials to neutralize the pH of wastes;\n(l) Use of chemicals and other materials to retard the spread of the release or to mitigate its effects if the use of such chemicals would reduce the spread of, or direct contact with, the contamination;\n(m) Installation and operation of gas ventilation systems in soil to remove methane or petroleum vapors without any toxic or radioactive co-contaminants if appropriate filtration or gas treatment is in place;\n(n) Installation of fences, warning signs, or other security or site control precautions if humans or animals have access to the release; and\n(o) Provision of an alternative water supply that would not create new water sources if necessary immediately to reduce exposure to contaminated household or industrial use water and continuing until such time as local authorities can satisfy the need for a permanent remedy.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B6.1), as adopted by BLM in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B)",
@@ -1354,6 +1541,7 @@
       "adopted_from_source_exclusion_id": "29adc156-8843-5636-be45-4e14eb3119c3",
       "adopted_text": "i. *Modification or maintenance of stream or lake aquatic habitat improvement structures using native materials or normal practices. Examples include, but are not limited to: ii. Reconstructing a gabion with stone from a nearby source;\niii. Adding brush to lake fish beds; and\n(iii) Cleaning and resurfacing a fish ladder at a hydroelectric dam.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-01-15",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-3908",
       "adoption_scope": "full",
       "notes": "USDA - U.S. Forest Service, 7 CFR 1b.4(d)(31), as adopted by BLM in 90 FR 3908 and NPS in 90 FR 24644.",
@@ -1381,6 +1569,7 @@
       "adopted_from_source_exclusion_id": "5a24a94e-011e-5502-8d60-513ee6fc2573",
       "adopted_text": "Restoring wetlands, streams, riparian areas or other water bodies by removing, replacing, or modifying water control structures such as, but not limited to, dams, levees, dikes, ditches, culverts, pipes, drainage tiles, valves, gates, and fencing, to allow waters to flow into natural channels and floodplains and restore natural flow regimes to the extent practicable where valid existing rights or special use authorizations are not unilaterally altered or canceled. Examples include but are not limited to:\ni. Repairing an existing water control structure that is no longer functioning properly with minimal dredging, excavation, or placement of fill, and does not involve releasing hazardous substances;\nii. Installing a newly-designed structure that replaces an existing culvert to improve aquatic organism passage and prevent resource and property damage where the road or trail maintenance level does not change; iii. Removing a culvert and installing a bridge to improve aquatic and/or terrestrial organism passage or prevent resource or property damage where the road or trail maintenance level does not change; and\niv. Removing a small earthen and rock fill dam with a low hazard potential classification that is no longer needed.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-01-15",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-3908",
       "adoption_scope": "full",
       "notes": "USDA - U.S. Forest Service, 7 CFR 1b.4(d)(40), as adopted by BLM in 90 FR 3908 and by NPS in 90 FR 24644.",
@@ -1408,6 +1597,7 @@
       "adopted_from_source_exclusion_id": "1a30de87-65cb-53ba-9507-387eed6aeb70",
       "adopted_text": "Forest and grassland management activities with a primary purpose of meeting restoration objectives or increasing resilience. Activities to improve ecosystem health, resilience, and other watershed and habitat conditions may not exceed 2,800 acres.\ni. Activities to meet restoration and resilience objectives may include, but are not limited to:\na. Stream restoration, aquatic organism passage rehabilitation, or erosion control; b. Invasive species control and reestablishment of native species; c. Prescribed burning; d. Reforestation; e. Road and/or trail decommissioning (system and non-system); f. Pruning; g. Vegetation thinning; and h. Timber harvesting.\nii. The following requirements or limitations apply to this category:\na. Projects shall be developed or refined through a collaborative process that includes multiple interested persons representing diverse interests; b. Vegetation thinning or timber harvesting activities shall be designed to achieve ecological restoration objectives, but shall not include salvage harvesting as defined in Agency policy; and c. Construction and reconstruction of permanent roads is limited to 0.5 miles. Construction of temporary roads is limited to 2.5 miles, and all temporary roads shall be decommissioned no later than 3 years after the date the project is completed. Projects may include repair and maintenance of [NFS] roads and trails to prevent or address resource impacts; repair and maintenance of [NFS] roads and trails is not subject to the above mileage limits.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-06-11",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-24644",
       "adoption_scope": "full",
       "notes": "USDA - U.S. Forest Service, 7 CFR 1b.4(d)(47), as adopted by NPS in 90 FR 24644 and BLM in 90 FR 42432.",
@@ -1430,11 +1620,12 @@
     {
       "adopted_from_agency": "Tennessee Valley Authority",
       "adopted_from_agency_abbreviation": "TVA",
-      "adopted_from_citation": "18 CFR Part 1318, Subpart C, Appendix A n.",
-      "adopted_from_locator": "18 CFR Part 1318, Subpart C, Appendix A n.",
+      "adopted_from_citation": "18 CFR Part 1318, Subpart C, Appendix A n. 30",
+      "adopted_from_locator": "18 CFR Part 1318, Subpart C, Appendix A n. 30",
       "adopted_from_source_exclusion_id": "5980ef0a-272e-5d29-80ca-67d01f35a89b",
       "adopted_text": "Actions to maintain, restore, or enhance terrestrial ecosystems that generally involve physical disturbance of no more than 125 acres, including, but not limited to, establishment and maintenance of non-invasive vegetation; bush hogging; prescribed fires; installation of nesting and roosting structures, fencing, and cave gates; and reintroduction or supplementation of native, formerly native, or established species into suitable habitat within their historic or established range. [Herbicide and pesticide use is not covered under this CE.]",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-06-11",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-24644",
       "adoption_scope": "full",
       "notes": "Tennessee Valley Authority, 18 CFR Part 1318, Subpart C, Appendix A n. as adopted by NPS in 90 FR 24644 and BLM in 90 FR 42432.",
@@ -1457,14 +1648,15 @@
     {
       "adopted_from_agency": "Department of Homeland Security",
       "adopted_from_agency_abbreviation": "DHS",
-      "adopted_from_citation": "18 CFR Part 1318, Subpart C, Appendix A, n. 34",
-      "adopted_from_locator": "18 CFR Part 1318, Subpart C, Appendix A, n. 34",
+      "adopted_from_citation": "DHS Instruction Manual 023-01-001-01, Appendix A, Table 1, B3",
+      "adopted_from_locator": "DHS Instruction Manual 023-01-001-01, Appendix A, Table 1, B3",
       "adopted_from_source_exclusion_id": "d72d5801-7cd8-5a87-8da1-31944350e062",
       "adopted_text": "Proposed activities and operations to be conducted in an existing structure that would be compatible with and similar in scope to its ongoing functional uses and would be consistent with previously established safety levels and in compliance with applicable Federal, Tribal, State, or local requirements.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
-      "notes": "Department of Homeland Security, 18 CFR Part 1318, Subpart C, Appendix A, n. 34, as adopted by BLM in 90 FR 42432.",
+      "notes": "Department of Homeland Security, DHS Instruction Manual 023-01-001-01, Appendix A, Table 1, B3, as adopted by BLM in 90 FR 42432. Published DOI Handbook citation to TVA No. 34 retained in provenance as editorial exception E-01.",
       "references": [
         {
           "citation": "90 FR 42432",
@@ -1478,11 +1670,12 @@
     {
       "adopted_from_agency": "Department of Energy",
       "adopted_from_agency_abbreviation": "DOE",
-      "adopted_from_citation": "10 CFR 1021(D) (Appendix B)(B3)(1)",
-      "adopted_from_locator": "10 CFR 1021(D) (Appendix B)(B3)(1)",
+      "adopted_from_citation": "10 CFR part 1021, subpart D, appendix B, B3.1",
+      "adopted_from_locator": "10 CFR part 1021, subpart D, appendix B, B3.1",
       "adopted_from_source_exclusion_id": "d2cb0c15-9705-5275-b05b-7e0aa358857c",
       "adopted_text": "Site characterization and environmental monitoring (including, but not limited to, siting, construction, modification, operation, and dismantlement and removal or otherwise proper closure (such as of a well) of characterization and monitoring devices, and siting, construction, and associated operation of a small-scale laboratory building or renovation of\na room in an existing building for sample analysis). Such activities would be designed in conformance with applicable requirements and use best management practices to limit the potential effects of any resultant ground disturbance. Covered activities include, but are not limited to, site characterization and environmental monitoring under CERCLA and RCRA. (This class of actions excludes activities in aquatic environments. See B3.16 of this appendix for such activities.) Specific activities include, but are not limited to:\n(a) Geological, geophysical (such as gravity, magnetic, electrical, seismic, radar, and temperature gradient), geochemical, and engineering surveys and mapping, and the establishment of survey marks. Seismic techniques would not include large-scale reflection or refraction testing;\n(b) Installation and operation of field instruments (such as stream-gauging stations or flow-measuring devices, telemetry systems, geochemical monitoring tools, and geophysical exploration tools);\n(c) Drilling of wells for sampling or monitoring of groundwater or the vadose (unsaturated) zone, well logging, and installation of water-level recording devices in wells;\n(d) Aquifer and underground reservoir response testing;\n(e) Installation and operation of ambient air monitoring equipment;\n(f) Sampling and characterization of water, soil, rock, or contaminants (such as drilling using truck- or mobile-scale equipment, and modification, use, and plugging of boreholes);\n(g) Sampling and characterization of water effluents, air emissions, or solid waste streams;\n(h) Installation and operation of meteorological towers and associated activities (such as assessment of potential wind energy resources);\n(i) Sampling of flora or fauna; and\n(j) Archeological, historic, and cultural resource identification in compliance with 36 CFR part 800 and 43 CFR part 7.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B)(B3)(1), as adopted by BLM in 90 FR 42432.",
@@ -1504,6 +1697,7 @@
       "adopted_from_source_exclusion_id": "5cc66b3e-e04b-5755-8c65-a9179942106b",
       "adopted_text": "Routine measures.\n(i) Routine measures, such as identifications, inspections, surveys, sampling that does not cause physical alteration of the environment, testing, seizures, quarantines, removals, sanitizing, inoculations, control, and monitoring employed by agency programs to pursue their missions and functions. Such measures may include the use—according to any label\ninstructions or other lawful requirements and consistent with standard, published program practices and precautions—of chemicals, pesticides, or other potentially hazardous or harmful substances, materials, and target-specific devices or remedies, provided that such use meets all of the following criteria (insofar as they may pertain to a particular action):\n(A) The use is localized or contained in areas where humans are not likely to be exposed, and is limited in terms of quantity, i.e., individualized dosages and remedies;\n(B) The use will not cause contaminants to enter water bodies, including wetlands;\n(C) The use does not adversely affect any federally protected species or critical habitat; and\n(D) The use does not cause bioaccumulation.\n(ii) Examples of routine measures include:\n(A) Inoculation or treatment of discrete herds of livestock or wildlife undertaken in contained areas (such as a barn or corral, a zoo, an exhibition, or an aviary);\n(B) Use of vaccinations or inoculations including new vaccines (e.g., genetically engineered vaccines) and applications of existing vaccines to new species provided that the project is conducted in a controlled and limited manner, and the impacts of the vaccine can be predicted; and\n(C) Isolated (for example, along a highway) weed control efforts.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "Animal and Plant Health Inspection Service, 7 CFR 372.5(c)(1), as adopted by BLM in 90 FR 42432.",
@@ -1525,6 +1719,7 @@
       "adopted_from_source_exclusion_id": "73819413-d0ad-5e95-a6ee-4dbe976fbeb3",
       "adopted_text": "Training exercises and simulations (including, but not limited to, firing-range training, small-scale and short-duration force-on- force exercises, emergency response training, fire fighter and rescue training, and decontamination and spill cleanup training) conducted under appropriately controlled conditions and in accordance with applicable requirements.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B1.2), as adopted by BLM in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B).",
@@ -1546,6 +1741,7 @@
       "adopted_from_source_exclusion_id": "42dfa189-961d-50f1-ba45-a65b7564d47c",
       "adopted_text": "Modifications to screened water intake and outflow structures such that intake velocities and volumes and water effluent quality and volumes are consistent with existing permit limits.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B1.8), as adopted by BLM in 90 FR 42432.",
@@ -1567,6 +1763,7 @@
       "adopted_from_source_exclusion_id": "92d3a08b-917f-5b68-b2ed-3c7874f8e646",
       "adopted_text": "Outdoor detonation or burning of explosives or propellants that failed (duds), were damaged (such as by fracturing), or were otherwise not consumed in testing. Outdoor detonation or burning would be in areas designated and routinely used for those purposes under existing applicable permits issued by Federal, state, and local authorities (such as a permit for a RCRA miscellaneous unit (40 CFR part 264, subpart X)).",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B1.12), as adopted by BLM in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B).",
@@ -1588,6 +1785,7 @@
       "adopted_from_source_exclusion_id": "596cbca6-ed4e-5e43-ac57-7aebd788819a",
       "adopted_text": "Removal of asbestos-containing materials from buildings in accordance with applicable requirements (such as 40 CFR part 61, ‘‘National Emission Standards for Hazardous Air Pollutants’’; 40 CFR part 763, ‘‘Asbestos’’; 29 CFR part 1910, subpart I, ‘‘Personal Protective Equipment’’; and 29 CFR part 1926, ‘‘Safety and Health Regulations for Construction’’; and appropriate state and local requirements, including certification of removal contractors and technicians).",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B1.16), as adopted by BLM in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B).",
@@ -1609,6 +1807,7 @@
       "adopted_from_source_exclusion_id": "390afa1b-3e9e-5657-a5b3-3e1332a695ca",
       "adopted_text": "Siting, construction, expansion, modification, operation, and decommissioning of small (less than approximately 10 acres) solid waste disposal facilities for construction and demolition waste, in accordance with applicable requirements (such as 40 CFR part 257, ‘‘Criteria for Classification of Solid Waste Disposal Facilities and Practices,’’ and 40 CFR part 61, ‘‘National Emission Standards for Hazardous Air Pollutants’’) that would not release substances at a level, or in a form, that could pose a threat to public health or the environment.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B1.29), as adopted by BLM in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B).",
@@ -1630,6 +1829,7 @@
       "adopted_from_source_exclusion_id": "a1e8adad-f259-5858-8726-a3970eb31e6c",
       "adopted_text": "Design, construction, and operation of control practices to reduce stormwater runoff and maintain natural hydrology. Activities include, but are not limited to, those that reduce impervious surfaces (such as vegetative practices and use of porous pavements), best management practices (such as silt fences, straw wattles, and fiber rolls), and use of green infrastructure or other low impact development practices (such as cisterns and green roofs).",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B1.33), as adopted in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B).",
@@ -1651,6 +1851,7 @@
       "adopted_from_source_exclusion_id": "68bd0a47-25b4-5779-9009-32681527d505",
       "adopted_text": "Containment, removal, and disposal of lead-based paint in accordance with applicable requirements (such as provisions relating to the certification of removal contractors and technicians at 40 CFR part 745, “Lead Based Paint Poisoning Prevention In Certain Residential Structures”).",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B1.34), as adopted by BLM in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B).",
@@ -1672,6 +1873,7 @@
       "adopted_from_source_exclusion_id": "cb08c8ef-a9df-5f57-87bc-33f7cde5965c",
       "adopted_text": "Siting, construction, modification, and operation of recycling or compostable material drop-off, collection, and transfer stations on or contiguous to a previously disturbed or developed area and in an area where such a facility would be consistent with existing zoning requirements. The stations would have appropriate facilities and procedures established in accordance with applicable requirements for the handling of recyclable or compostable materials and household hazardous waste (such as paint and pesticides). Except as specified above, the collection of hazardous waste for disposal and the processing of recyclable or compostable materials are not included in this class of actions.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B1.35), as adopted by BLM in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B).",
@@ -1693,6 +1895,7 @@
       "adopted_from_source_exclusion_id": "f2d53784-3871-5ce8-a5ca-cd4ab3b51ddc",
       "adopted_text": "Small-scale temporary measures to reduce migration of contaminated groundwater, including the siting, construction, operation, and decommissioning of necessary facilities. These measures include, but are not limited to, pumping, treating, storing, and reinjecting water, by mobile units or facilities that are built and then removed at the end of the action.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B6.9), as adopted by BLM in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B).",
@@ -1714,6 +1917,7 @@
       "adopted_from_source_exclusion_id": "bdf5ff15-03b6-5147-9e44-34bd35703661",
       "adopted_text": "Siting, construction, modification, expansion, operation, and decommissioning of a small upgraded or replacement facility (less than approximately 50,000 square feet in area) within or contiguous to a previously disturbed or developed area (where active utilities and currently used roads are readily accessible) for storage of waste that is already at the site at the time the storage capacity is to be provided. These actions do not include the storage of high-level radioactive waste, spent nuclear fuel or any waste that requires special precautions to prevent nuclear criticality. (See also B6.4, B6.5, B6.6 of this appendix, and C16 of appendix C.)",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-09-02",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-42432",
       "adoption_scope": "full",
       "notes": "Department of Energy, 10 CFR 1021(D) (Appendix B6.10), as adopted in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B).",
@@ -1735,6 +1939,7 @@
       "adopted_from_source_exclusion_id": "92dfd367-9d3c-548c-8574-9805f1cc07d7",
       "adopted_text": "Reburial of human remains and funerary objects under the Native American Graves Protection and Repatriation Act that are inadvertently discovered or intentionally excavated on [TVA] land.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-06-11",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-27655",
       "adoption_scope": "full",
       "notes": "Tennessee Valley Authority, 18 CFR Part 1318, Subpart C, Appendix A, n. 34, as adopted by BLM in 90 FR 27655 and NPS in 90 FR 24644.",
@@ -1755,6 +1960,28 @@
       "source_exclusion_id": "f8bf306f-50fb-5e05-abdb-29ad819fe2f5"
     },
     {
+      "adopted_from_agency": "Tennessee Valley Authority",
+      "adopted_from_agency_abbreviation": "TVA",
+      "adopted_from_citation": "18 CFR part 1318(C), Appendix A, paragraph (40)",
+      "adopted_from_locator": "18 CFR part 1318(C), Appendix A, paragraph (40)",
+      "adopted_from_source_exclusion_id": "6840c209-4e60-5791-8153-d2afae08b442",
+      "adopted_text": "Demolition and disposal of structures, buildings, equipment and associated infrastructure and subsequent site reclamation, subject to applicable review for historical value, on sites generally less than 10 acres in size.",
+      "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-06-11",
+      "adoption_notice_url": "https://www.federalregister.gov/d/2025-10629",
+      "adoption_scope": "full",
+      "notes": "Tennessee Valley Authority, 18 CFR Part 1318, Subpart C, Appendix A n. as adopted by NPS in 90 FR 24644.",
+      "references": [
+        {
+          "citation": "90 FR 24644",
+          "role": "adoption",
+          "source_kind": "adoption_notice",
+          "url": "https://www.federalregister.gov/d/2025-10629"
+        }
+      ],
+      "source_exclusion_id": "43132d1e-28c6-58c5-aeab-578631f4346c"
+    },
+    {
       "adopted_from_agency": "Federal Highway Administration",
       "adopted_from_agency_abbreviation": "DOT-FHWA",
       "adopted_from_citation": "23 CFR 771.117(c)(3)",
@@ -1762,6 +1989,7 @@
       "adopted_from_source_exclusion_id": "80dd4312-0f35-5a53-961d-0387b23cfabc",
       "adopted_text": "Construction of bicycle and pedestrian lanes, paths, and facilities.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-06-11",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-24644",
       "adoption_scope": "full",
       "notes": "Federal Highway Administration, 23 CFR 771.117(c)(3) as adopted by NPS in 90 FR 24644.",
@@ -1833,6 +2061,7 @@
         }
       ],
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-06-11",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-24644",
       "adoption_scope": "partial",
       "notes": "Federal Highway Administration, 23 CFR 771.117(c)(26), along with sections (e)(1)-(6) and (d)(13) as adopted by NPS in 90 FR 24644.",
@@ -1854,6 +2083,7 @@
       "adopted_from_source_exclusion_id": "5d2fd37f-f62b-5be8-938d-0dc38803b822",
       "adopted_text": "i. *Replacing and repairing existing culverts, grade stabilization, and water control structures and other small structures that were damaged by natural disasters where there is no new depth required and only minimal dredging, excavation, or placement of fill is required. [This CE may only used for actions that mitigate soil erosion, sedimentation, and downstream flooding; perpetuate native, non-invasive vegetation; are consistent with Federal principals of natural stream dynamics and processes; incorporate conservation practice standards and do not involve a significant risk of exposure to toxic or hazardous substances.]",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-06-11",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-24644",
       "adoption_scope": "full",
       "notes": "USDA- Natural Resource Conservation Service, 7 CFR 1b.4(d)(6) as adopted by NPS in 90 FR 24644.",
@@ -1870,14 +2100,15 @@
     {
       "adopted_from_agency": "Tennessee Valley Authority",
       "adopted_from_agency_abbreviation": "TVA",
-      "adopted_from_citation": "18 CFR Part 1318, Subpart C, Appendix A n.",
-      "adopted_from_locator": "18 CFR Part 1318, Subpart C, Appendix A n.",
+      "adopted_from_citation": "18 CFR Part 1318, Subpart C, Appendix A n. 29",
+      "adopted_from_locator": "18 CFR Part 1318, Subpart C, Appendix A n. 29",
       "adopted_from_source_exclusion_id": "dc101c51-c302-5ce9-838c-99ab76bf3fef",
       "adopted_text": "Actions to restore and enhance wetlands, riparian, and aquatic ecosystems that generally involve physical disturbance of no more than 10 acres, including, but not limited to, construction of small water control structures; revegetation actions using native materials; construction of small berms, dikes, and fish attractors; removal of debris and sediment following natural or human-caused disturbance events; installation of silt fences; construction of limited access routes for purposes of routine maintenance and management; and reintroduction or supplementation of native, formerly native, or established species into suitable habitat within their historic or established range.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-06-11",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-24644",
       "adoption_scope": "full",
-      "notes": "Tennessee Valley Authority, 18 CFR Part 1318, Subpart C, Appendix A n. as adopted by NPS in 90 FR 24644.",
+      "notes": "Tennessee Valley Authority, 18 CFR Part 1318, Subpart C, Appendix A n. 29 as adopted by NPS in 90 FR 24644.",
       "references": [
         {
           "citation": "90 FR 24644",
@@ -1896,6 +2127,7 @@
       "adopted_from_source_exclusion_id": "a0c35c3e-bdb2-5c66-830f-7c7ac8707bac",
       "adopted_text": "Localized geotechnical and other investigation to provide information for preliminary design and for environmental analyses and permitting purposes, such as drilling test bores for soil sampling; archeological investigations for archeology resources assessment or similar survey; and wetland surveys.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-06-11",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-24644",
       "adoption_scope": "full",
       "notes": "Federal Highway Administration, 23 CFR 771.117(c)(24) as adopted by NPS in 90 FR 24644.",
@@ -1917,6 +2149,7 @@
       "adopted_from_source_exclusion_id": "9d863d81-9256-5d50-b415-fa20a7dbecad",
       "adopted_text": "Environmental site characterization studies and environmental monitoring including: siting, constructing, operating, and dismantling or closing of characterization and monitoring devices. Such activities include but are not limited to the following:\n(a) Conducting geological, geophysical, geochemical, and engineering surveys and mapping, including the establishment of survey marks. (b) Installing and operating field instruments, such as stream-gauging stations or flow-measuring devices, telemetry systems, geochemical monitoring tools, and geophysical exploration tools. (c) Drilling wells for sampling or monitoring of groundwater, well logging, and installation of water-level recording devices in wells. (d) Conducting aquifer response testing. (e) Installing and operating ambient air monitoring equipment. (f) Sampling and characterizing water, soil, rock, or contaminants. (g) Sampling and characterizing water effluents, air emissions, or solid waste streams. (h) Sampling flora or fauna. (i) Conducting archeological, historic, and cultural resource identification and evaluation studies in compliance with 36 CFR part 800 and 43 CFR part 7. (j) Gathering data and information and conducting studies that involve no physical change to the environment. Examples include topographic surveys, bird counts, wetland mapping, and other inventories.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-06-11",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-24644",
       "adoption_scope": "full",
       "notes": "DHS- U.S. Coast Guard, Department of Homeland Security Instruction Manual 023-01- 001-01, Rev 01, Appendix A, Table 1 *L42 as adopted by NPS in 90 FR 24644.",
@@ -1938,6 +2171,7 @@
       "adopted_from_source_exclusion_id": "5303217f-42ae-5630-ad14-22c6ccc17c97",
       "adopted_text": "Maintenance dredging and debris disposal where no new depths are required, applicable permits are secured, and disposal will be at an existing approved disposal site.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-06-11",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-24644",
       "adoption_scope": "full",
       "notes": "DHS- U.S. Coast Guard, Department of Homeland Security Instruction Manual 023-01- 001-01, Rev 01, Appendix A, Table 1 *L26 as adopted by NPS in 90 FR 24644.",
@@ -1959,6 +2193,7 @@
       "adopted_from_source_exclusion_id": "0fa72140-c61a-5bd0-97fb-76219e7e6818",
       "adopted_text": "Rehabilitation, modification, or improvement of historic properties that have been determined to be in conformance with the Secretary of the Interior's “Standards for the Treatment of Historic Properties” at 36 CFR part 68 and that would have no or only minimal environmental impact.",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-06-11",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-24644",
       "adoption_scope": "full",
       "notes": "The Presidio Trust, 36 CFR 1010.7(a)(21) as adopted by NPS in 90 FR 24644.",
@@ -1980,6 +2215,7 @@
       "adopted_from_source_exclusion_id": "50d0d4c1-dc13-5e6b-a6ea-4b7278c861d1",
       "adopted_text": "Actions to protect cultural resources including, but not limited to, fencing, gating, signing, and bank stabilization (generally up to 1/2 mile in length when along stream banks or reservoir shoreline).",
       "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2025-06-11",
       "adoption_notice_url": "https://www.federalregister.gov/citation/90-FR-24644",
       "adoption_scope": "full",
       "notes": "Tennessee Valley Authority, 18 CFR Part 1318, Subpart C, Appendix A, n33 as adopted by NPS in 90 FR 24644.",
@@ -6474,7 +6710,8 @@
           }
         ],
         "source_exclusion_id": "56325506-e2f5-5223-bd25-44997ef5d8c5",
-        "status": "active"
+        "status": "deprecated",
+        "status_note": "Retired at the Department of the Interior's request in its December 2026 review, which identifies this Energy Policy Act of 2005 section 390 provision as superseded. Kept for history."
       },
       {
         "adopted": false,
@@ -6915,7 +7152,7 @@
       },
       {
         "adopted": true,
-        "ce_core": "Small-scale renewable energy research and development projects and small-scale pilot projects, provided that the projects are located within a previously disturbed or developed area. Covered actions would be in accordance with applicable requirements (such as local land use and zoning requirements) in the proposed project area and would incorporate appropriate control technologies and best management practices.\n(20) Tennessee Valley Authority, 18 CFR Part 1318, Subpart C, Appendix A, n. 16, as\nadopted by BLM in 90 FR 42432.\n*Construction of new transmission line infrastructure, including electric transmission lines generally no more than 10 miles in length and that require no more than 125 acres of new developed rights-of-way and no more than 1 mile of new access road construction outside the right-of-way; and/or construction of electric power substations or interconnection facilities, including switching stations, phase or voltage conversions, and support facilities that generally require the physical disturbance of no more than 10 acres.\n(21) Tennessee Valley Authority, 18 CFR Part 1318, Subpart C, Appendix A, n. 19, as adopted by BLM in 90 FR 42432.\n*Removal of conductors and structures, and/or the cessation of right-of-way vegetation management, when existing transmissions lines are retired; or the rebuilding of transmission lines within or contiguous to existing rights-of-way involving generally no more than 25 miles in length and no more than 125 acres of expansion of the existing right-of-way.\n(22) Rural Utility Service, 7 CFR 1970.54(c)(2), as adopted by BLM in 90 FR 42432.\n*Construction of electric power lines and associated facilities designed for or capable of operation at a nominal voltage of either:\n(iv)Less than 69 kilovolts (kV);\n(v) Less than 230 kV if no more than 25 miles of line are involved; or\n(iii) 230 kV or greater involving no more than three miles of line, but not for the integration of major new generation resources into a bulk transmission system;\n(23) Tennessee Valley Authority, 18 CFR Part 1318, Subpart C, Appendix A n. as adopted by NPS in 90 FR 24644.\n*Demolition and disposal of structures, buildings, equipment and associated infrastructure and subsequent site reclamation, subject to applicable review for historical value, on sites generally less than 10 acres in size.\n(24) Department of Energy, 10 CFR 1021(D) (Appendix B1.28), as adopted by BLM in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B).\n*PLACING A FACILITY IN AN ENVIRONMENTALLY SAFE CONDITION. Minor activities that are required to place a facility in an environmentally safe condition where there is no proposed use for the facility. These activities would include, but are not limited to, reducing surface contamination, and removing materials, equipment or waste (such as final defueling of a reactor, where there are adequate existing facilities for the treatment, storage, or disposal of the materials,\nequipment or waste). These activities would not include conditioning, treatment, or processing of spent nuclear fuel, high-level waste, or special nuclear materials.\n(25) USDA - U.S. Forest Service, 7 CFR 1b.4(d)(43), as adopted by BLM in 90 FR 27655.\n*Construction, reconstruction, decommissioning, relocation, or disposal of buildings, infrastructure, or other improvements at an existing administrative site, as that term is defined in section 502(1) of Public Law 109-54 (119 Stat. 559; 16 U.S.C. 580d note). Examples include but are not limited to:\n(i) Relocating an administrative facility to another existing administrative site;\n(ii) Construction, reconstruction, or expansion of an office, a warehouse, a lab, a greenhouse, or a fire-fighting facility;\n(iii) Surface or underground installation or decommissioning of water or waste disposal system infrastructure;\n(iv) Disposal of an administrative building; and\n(v) Construction or reconstruction of communications infrastructure.\n(26) Department of Energy, 10 CFR 1021(D) (Appendix B6.10), as adopted by BLM in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B)\n*UPGRADED OR REPLACEMENT WASTE STORAGE FACILITIES. Siting, construction, modification, expansion, operation, and decommissioning of a small upgraded or replacement facility (less than approximately 50,000 square feet in area) within or contiguous to a previously disturbed or developed area (where active utilities and currently used roads are readily accessible) for storage of waste that is already at the site at the time the storage capacity is to be provided. These actions do not include the storage of high-level radioactive waste, spent nuclear fuel or any waste that requires special precautions to prevent nuclear criticality. (See also B6.4, B6.5, B6.6 of this appendix, and C16 of appendix C.)\n(27) Department of Energy, 10 CFR 1021(D) (Appendix B6.2), as adopted by BLM in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B)\n*WASTE COLLECTION, TREATMENT, STABILIZATION, AND CONTAINMENT FACILITIES. The siting, construction, and operation of temporary (generally less than 2 years) pilot-scale waste collection and treatment facilities, and pilot-scale (generally less than 1 acre) waste stabilization and containment facilities (including siting, construction, and operation of a small-scale laboratory building or renovation of a room in an existing building for sample analysis), provided that the action (1) Supports remedial investigations/feasibility\nstudies under CERCLA, or similar studies under RCRA (such as RCRA facility investigations/corrective measure studies) or other authorities and (2) would not unduly limit the choice of reasonable remedial alternatives (such as by permanently altering substantial site area or by committing large amounts of funds relative to the scope of the remedial alternatives).\n(28) Department of Energy, 10 CFR 1021(D) (Appendix B6.4), as adopted by BLM in 90 FR 42432. Make sure DOE’s “Integral Elements” are incorporated in each DOE CX (10 CFR 1021 Appendix B)\n*FACILITIES FOR STORING PACKAGED HAZARDOUS WASTE FOR 90 DAYS OR LESS. Siting, construction, modification, expansion, operation, and decommissioning of an onsite facility for storing packaged hazardous waste (as designated in 40 CFR part 261) for 90 days or less or for longer periods as provided in 40 CFR 262.34(d), (e), or (f) (such as accumulation or satellite areas).",
+        "ce_core": "Small-scale renewable energy research and development projects and small-scale pilot projects, provided that the projects are located within a previously disturbed or developed area. Covered actions would be in accordance with applicable requirements (such as local land use and zoning requirements) in the proposed project area and would incorporate appropriate control technologies and best management practices.",
         "citation": "DOI NEPA Handbook, Appendix 2, 16.1(E)(19)",
         "identity": {
           "status": "provisional"
@@ -6930,6 +7167,120 @@
           }
         ],
         "source_exclusion_id": "227799e2-7343-5fec-854c-c7982c59a7e0",
+        "status": "active"
+      },
+      {
+        "adopted": true,
+        "ce_core": "Construction of new transmission line infrastructure, including electric transmission lines generally no more than 10 miles in length and that require no more than 125 acres of new developed rights-of-way and no more than 1 mile of new access road construction outside the right-of-way; and/or construction of electric power substations or interconnection facilities, including switching stations, phase or voltage conversions, and support facilities that generally require the physical disturbance of no more than 10 acres.",
+        "citation": "DOI NEPA Handbook, Appendix 2, 16.1(E)(20)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2, 16.1(E)(20)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "source_exclusion_id": "0008927f-eb7a-5612-90e2-8d26ec941f3f",
+        "status": "active"
+      },
+      {
+        "adopted": true,
+        "ce_core": "Removal of conductors and structures, and/or the cessation of right-of-way vegetation management, when existing transmissions lines are retired; or the rebuilding of transmission lines within or contiguous to existing rights-of-way involving generally no more than 25 miles in length and no more than 125 acres of expansion of the existing right-of-way.",
+        "citation": "DOI NEPA Handbook, Appendix 2, 16.1(E)(21)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2, 16.1(E)(21)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "source_exclusion_id": "857bdb28-bdac-5c38-b661-224cff769fc2",
+        "status": "active"
+      },
+      {
+        "adopted": true,
+        "ce_core": "Construction of electric power lines and associated facilities designed for or capable of operation at a nominal voltage of either:\n(iv)Less than 69 kilovolts (kV);\n(v) Less than 230 kV if no more than 25 miles of line are involved; or\n(iii) 230 kV or greater involving no more than three miles of line, but not for the integration of major new generation resources into a bulk transmission system;",
+        "citation": "DOI NEPA Handbook, Appendix 2, 16.1(E)(22)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2, 16.1(E)(22)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "source_exclusion_id": "f6b01abb-f4fb-5c5c-80ee-90b601551a24",
+        "status": "active"
+      },
+      {
+        "adopted": true,
+        "ce_core": "Construction, reconstruction, decommissioning, relocation, or disposal of buildings, infrastructure, or other improvements at an existing administrative site, as that term is defined in section 502(1) of Public Law 109-54 (119 Stat. 559; 16 U.S.C. 580d note). Examples include but are not limited to:\n(i) Relocating an administrative facility to another existing administrative site;\n(ii) Construction, reconstruction, or expansion of an office, a warehouse, a lab, a greenhouse, or a fire-fighting facility;\n(iii) Surface or underground installation or decommissioning of water or waste disposal system infrastructure;\n(iv) Disposal of an administrative building; and\n(v) Construction or reconstruction of communications infrastructure.",
+        "citation": "DOI NEPA Handbook, Appendix 2, 16.1(E)(25)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2, 16.1(E)(25)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "source_exclusion_id": "2042dc0f-dbfc-597c-8ac7-0c0afedc7a80",
+        "status": "active"
+      },
+      {
+        "adopted": true,
+        "ce_core": "The siting, construction, and operation of temporary (generally less than 2 years) pilot-scale waste collection and treatment facilities, and pilot-scale (generally less than 1 acre) waste stabilization and containment facilities (including siting, construction, and operation of a small-scale laboratory building or renovation of a room in an existing building for sample analysis), provided that the action (1) Supports remedial investigations/feasibility\nstudies under CERCLA, or similar studies under RCRA (such as RCRA facility investigations/corrective measure studies) or other authorities and (2) would not unduly limit the choice of reasonable remedial alternatives (such as by permanently altering substantial site area or by committing large amounts of funds relative to the scope of the remedial alternatives).",
+        "citation": "DOI NEPA Handbook, Appendix 2, 16.1(E)(27)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2, 16.1(E)(27)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "source_exclusion_id": "2a9d268f-ff9c-5609-9f93-800db1daf19c",
+        "status": "active"
+      },
+      {
+        "adopted": true,
+        "ce_core": "Siting, construction, modification, expansion, operation, and decommissioning of an onsite facility for storing packaged hazardous waste (as designated in 40 CFR part 261) for 90 days or less or for longer periods as provided in 40 CFR 262.34(d), (e), or (f) (such as accumulation or satellite areas).",
+        "citation": "DOI NEPA Handbook, Appendix 2, 16.1(E)(28)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2, 16.1(E)(28)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "source_exclusion_id": "5377740b-4059-573d-a02d-77419784c9f5",
         "status": "active"
       },
       {
@@ -7111,7 +7462,7 @@
       },
       {
         "adopted": true,
-        "ce_core": "(i) Issuance of an outfitting and guiding permit for mountain biking on NFS trails that are not closed to mountain biking;\n(ii) Issuance of a permit to host a competitive motorcycle event;\n(iii)Issuance of an outfitting and guiding permit for backcountry skiing;\n(iv) Issuance of a permit for a one-time use of existing facilities for other recreational events; and\n(v) Issuance of a campground concession permit for an existing campground that has previously been operated by the Forest Service.",
+        "ce_core": "Issuance of a new authorization or amendment of an existing authorization for recreation special uses that occur on existing roads or trails, in existing facilities, in existing recreation sites, or in areas where such activities are allowed. Subject to the foregoing condition, examples include but are not limited to:\n\n(i) Issuance of an outfitting and guiding permit for mountain biking on NFS trails that are not closed to mountain biking;\n\n(ii) Issuance of a permit to host a competitive motorcycle event;\n\n(iii)Issuance of an outfitting and guiding permit for backcountry skiing;\n\n(iv) Issuance of a permit for a one-time use of existing facilities for other recreational events; and\n\n(v) Issuance of a campground concession permit for an existing campground that has previously been operated by the Forest Service.",
         "citation": "DOI NEPA Handbook, Appendix 2, 16.1(H)(2)",
         "identity": {
           "status": "provisional"
@@ -7291,6 +7642,13 @@
           {
             "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
             "locator": "Appendix 2, 16.1(I)(3)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          },
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2, 16.1(E)(24)",
             "role": "basis",
             "source_kind": "implementing_procedures",
             "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
@@ -7633,6 +7991,13 @@
           {
             "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
             "locator": "Appendix 2, 16.1(K)(18)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          },
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2, 16.1(E)(26)",
             "role": "basis",
             "source_kind": "implementing_procedures",
             "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
@@ -9066,6 +9431,25 @@
           }
         ],
         "source_exclusion_id": "863e7917-5438-597d-8f15-9ddcf727d1f9",
+        "status": "active"
+      },
+      {
+        "adopted": true,
+        "ce_core": "Demolition and disposal of structures, buildings, equipment and associated infrastructure and subsequent site reclamation, subject to applicable review for historical value, on sites generally less than 10 acres in size.",
+        "citation": "DOI NEPA Handbook, Appendix 2, 16.1(E)(23)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2, 16.1(E)(23)",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "source_exclusion_id": "43132d1e-28c6-58c5-aeab-578631f4346c",
         "status": "active"
       },
       {
@@ -14306,6 +14690,21 @@
         "source_exclusion_id": "bc5b2c11-cfe5-5a9e-aa80-09d1ac7114f6"
       },
       {
+        "condition_id": "doi-condition-65e31099db4e",
+        "condition_text": "For actions relying on this categorical exclusion, BLM must document CE applicability and extraordinary circumstances review using a checklist that demonstrates applicability and absence of extraordinary circumstances that would result in a normally excluded action having a significant effect.",
+        "references": [
+          {
+            "citation": "91 FR 64675",
+            "locator": "64675",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-09/pdf/2026-20763.pdf"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "bc5b2c11-cfe5-5a9e-aa80-09d1ac7114f6"
+      },
+      {
         "condition_id": "doi-condition-20e28f275bde",
         "condition_text": "When multiple categorical exclusions are combined to cover a single proposed action, that use must be documented, including a finding that none of the elements of the proposed action would result in significant impacts (DOI NEPA Handbook, Appendix 1 § 2).",
         "references": [
@@ -16238,6 +16637,126 @@
           }
         ],
         "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "0008927f-eb7a-5612-90e2-8d26ec941f3f"
+      },
+      {
+        "condition_id": "doi-condition-dbe9d2714713",
+        "condition_text": "Responsible Officials must document reliance on this adopted categorical exclusion, including how the proposed action conforms to its terms and written confirmation that none of the DOI extraordinary circumstances apply (DOI NEPA Handbook, Appendix 2, 16.1).",
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "857bdb28-bdac-5c38-b661-224cff769fc2"
+      },
+      {
+        "condition_id": "doi-condition-dbe9d2714713",
+        "condition_text": "Responsible Officials must document reliance on this adopted categorical exclusion, including how the proposed action conforms to its terms and written confirmation that none of the DOI extraordinary circumstances apply (DOI NEPA Handbook, Appendix 2, 16.1).",
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "f6b01abb-f4fb-5c5c-80ee-90b601551a24"
+      },
+      {
+        "condition_id": "doi-condition-dbe9d2714713",
+        "condition_text": "Responsible Officials must document reliance on this adopted categorical exclusion, including how the proposed action conforms to its terms and written confirmation that none of the DOI extraordinary circumstances apply (DOI NEPA Handbook, Appendix 2, 16.1).",
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "2042dc0f-dbfc-597c-8ac7-0c0afedc7a80"
+      },
+      {
+        "condition_id": "doi-condition-dbe9d2714713",
+        "condition_text": "Responsible Officials must document reliance on this adopted categorical exclusion, including how the proposed action conforms to its terms and written confirmation that none of the DOI extraordinary circumstances apply (DOI NEPA Handbook, Appendix 2, 16.1).",
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "2a9d268f-ff9c-5609-9f93-800db1daf19c"
+      },
+      {
+        "condition_id": "doi-condition-6a2c2d4e42e3",
+        "condition_text": "DOE's \"Integral Elements\" conditions (10 CFR 1021, Appendix B) are incorporated in this categorical exclusion.",
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "2a9d268f-ff9c-5609-9f93-800db1daf19c"
+      },
+      {
+        "condition_id": "doi-condition-dbe9d2714713",
+        "condition_text": "Responsible Officials must document reliance on this adopted categorical exclusion, including how the proposed action conforms to its terms and written confirmation that none of the DOI extraordinary circumstances apply (DOI NEPA Handbook, Appendix 2, 16.1).",
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "5377740b-4059-573d-a02d-77419784c9f5"
+      },
+      {
+        "condition_id": "doi-condition-6a2c2d4e42e3",
+        "condition_text": "DOE's \"Integral Elements\" conditions (10 CFR 1021, Appendix B) are incorporated in this categorical exclusion.",
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "5377740b-4059-573d-a02d-77419784c9f5"
+      },
+      {
+        "condition_id": "doi-condition-dbe9d2714713",
+        "condition_text": "Responsible Officials must document reliance on this adopted categorical exclusion, including how the proposed action conforms to its terms and written confirmation that none of the DOI extraordinary circumstances apply (DOI NEPA Handbook, Appendix 2, 16.1).",
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
         "source_exclusion_id": "21bc43b1-4278-5837-bcca-efc40a9c7e54"
       },
       {
@@ -16463,6 +16982,21 @@
           }
         ],
         "requirement_type": "application_procedure",
+        "source_exclusion_id": "94af795e-92e5-53c9-a98e-dd6f4aab28c5"
+      },
+      {
+        "condition_id": "doi-condition-dbe9d2714713",
+        "condition_text": "Responsible Officials must document reliance on this adopted categorical exclusion, including how the proposed action conforms to its terms and written confirmation that none of the DOI extraordinary circumstances apply (DOI NEPA Handbook, Appendix 2, 16.1).",
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
         "source_exclusion_id": "94af795e-92e5-53c9-a98e-dd6f4aab28c5"
       },
       {
@@ -16823,6 +17357,21 @@
           }
         ],
         "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "865e3b18-ca70-583f-ad45-e027db3a15b4"
+      },
+      {
+        "condition_id": "doi-condition-dbe9d2714713",
+        "condition_text": "Responsible Officials must document reliance on this adopted categorical exclusion, including how the proposed action conforms to its terms and written confirmation that none of the DOI extraordinary circumstances apply (DOI NEPA Handbook, Appendix 2, 16.1).",
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
         "source_exclusion_id": "7ae16079-4ff6-5ecc-87e6-62fc31c69138"
       },
       {
@@ -16958,6 +17507,21 @@
           }
         ],
         "requirement_type": "application_procedure",
+        "source_exclusion_id": "d2fe9c63-c6c4-55ca-ab8a-bd0a96d5f83f"
+      },
+      {
+        "condition_id": "doi-condition-6a2c2d4e42e3",
+        "condition_text": "DOE's \"Integral Elements\" conditions (10 CFR 1021, Appendix B) are incorporated in this categorical exclusion.",
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "requirement_type": "application_condition",
         "source_exclusion_id": "d2fe9c63-c6c4-55ca-ab8a-bd0a96d5f83f"
       },
       {
@@ -17063,6 +17627,21 @@
           }
         ],
         "requirement_type": "application_procedure",
+        "source_exclusion_id": "64d2031f-ee6b-5c47-b1f0-908a75475b69"
+      },
+      {
+        "condition_id": "doi-condition-6a2c2d4e42e3",
+        "condition_text": "DOE's \"Integral Elements\" conditions (10 CFR 1021, Appendix B) are incorporated in this categorical exclusion.",
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "requirement_type": "application_condition",
         "source_exclusion_id": "64d2031f-ee6b-5c47-b1f0-908a75475b69"
       },
       {
@@ -19148,6 +19727,21 @@
           }
         ],
         "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "43132d1e-28c6-58c5-aeab-578631f4346c"
+      },
+      {
+        "condition_id": "doi-condition-dbe9d2714713",
+        "condition_text": "Responsible Officials must document reliance on this adopted categorical exclusion, including how the proposed action conforms to its terms and written confirmation that none of the DOI extraordinary circumstances apply (DOI NEPA Handbook, Appendix 2, 16.1).",
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
         "source_exclusion_id": "12f1f410-7353-540a-aff8-52878c4c1c9a"
       },
       {
@@ -19208,6 +19802,21 @@
           }
         ],
         "requirement_type": "application_procedure",
+        "source_exclusion_id": "57d2961d-11b1-5afe-8de7-8f788bf5a576"
+      },
+      {
+        "condition_id": "doi-condition-dbe9d2714713",
+        "condition_text": "Responsible Officials must document reliance on this adopted categorical exclusion, including how the proposed action conforms to its terms and written confirmation that none of the DOI extraordinary circumstances apply (DOI NEPA Handbook, Appendix 2, 16.1).",
+        "references": [
+          {
+            "citation": "DOI NEPA Handbook (516 DM 1), February 2026",
+            "locator": "Appendix 2",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
         "source_exclusion_id": "57d2961d-11b1-5afe-8de7-8f788bf5a576"
       },
       {
@@ -23005,6 +23614,54 @@
         "source_url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
       },
       {
+        "display_title": "New transmission lines, substations and interconnection facilities",
+        "header": "DOI NEPA Handbook, Appendix 2, 16.1(E)(20) — New transmission lines, substations and interconnection facilities",
+        "section_header": "Adopted from other agencies: Realty, Facilities and Utilities",
+        "section_header_id": "header-adopted-from-other-agencies-realty-facilities-and-utilities",
+        "source_exclusion_id": "0008927f-eb7a-5612-90e2-8d26ec941f3f",
+        "source_url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+      },
+      {
+        "display_title": "Retire or rebuild transmission lines",
+        "header": "DOI NEPA Handbook, Appendix 2, 16.1(E)(21) — Retire or rebuild transmission lines",
+        "section_header": "Adopted from other agencies: Realty, Facilities and Utilities",
+        "section_header_id": "header-adopted-from-other-agencies-realty-facilities-and-utilities",
+        "source_exclusion_id": "857bdb28-bdac-5c38-b661-224cff769fc2",
+        "source_url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+      },
+      {
+        "display_title": "Electric power lines within voltage and distance limits",
+        "header": "DOI NEPA Handbook, Appendix 2, 16.1(E)(22) — Electric power lines within voltage and distance limits",
+        "section_header": "Adopted from other agencies: Realty, Facilities and Utilities",
+        "section_header_id": "header-adopted-from-other-agencies-realty-facilities-and-utilities",
+        "source_exclusion_id": "f6b01abb-f4fb-5c5c-80ee-90b601551a24",
+        "source_url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+      },
+      {
+        "display_title": "Buildings and infrastructure at administrative sites",
+        "header": "DOI NEPA Handbook, Appendix 2, 16.1(E)(25) — Buildings and infrastructure at administrative sites",
+        "section_header": "Adopted from other agencies: Realty, Facilities and Utilities",
+        "section_header_id": "header-adopted-from-other-agencies-realty-facilities-and-utilities",
+        "source_exclusion_id": "2042dc0f-dbfc-597c-8ac7-0c0afedc7a80",
+        "source_url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+      },
+      {
+        "display_title": "Waste collection, treatment, stabilization, and containment facilities",
+        "header": "DOI NEPA Handbook, Appendix 2, 16.1(E)(27) — Waste collection, treatment, stabilization, and containment facilities",
+        "section_header": "Adopted from other agencies: Realty, Facilities and Utilities",
+        "section_header_id": "header-adopted-from-other-agencies-realty-facilities-and-utilities",
+        "source_exclusion_id": "2a9d268f-ff9c-5609-9f93-800db1daf19c",
+        "source_url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+      },
+      {
+        "display_title": "Facilities for storing packaged hazardous waste for 90 days or less",
+        "header": "DOI NEPA Handbook, Appendix 2, 16.1(E)(28) — Facilities for storing packaged hazardous waste for 90 days or less",
+        "section_header": "Adopted from other agencies: Realty, Facilities and Utilities",
+        "section_header_id": "header-adopted-from-other-agencies-realty-facilities-and-utilities",
+        "source_exclusion_id": "5377740b-4059-573d-a02d-77419784c9f5",
+        "source_url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+      },
+      {
         "display_title": "Onsite storage of activated material",
         "header": "DOI NEPA Handbook, Appendix 2, 16.1(F)(2) — Onsite storage of activated material",
         "section_header": "Adopted from other agencies: Solid Minerals",
@@ -23726,6 +24383,14 @@
         "section_header": "National Park Service: Actions Related to Grant Programs",
         "section_header_id": "header-national-park-service-actions-related-to-grant-programs",
         "source_exclusion_id": "863e7917-5438-597d-8f15-9ddcf727d1f9",
+        "source_url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
+      },
+      {
+        "display_title": "Demolish structures and reclaim sites",
+        "header": "DOI NEPA Handbook, Appendix 2, 16.1(E)(23) — Demolish structures and reclaim sites",
+        "section_header": "Adopted from other agencies: Realty, Facilities and Utilities",
+        "section_header_id": "header-adopted-from-other-agencies-realty-facilities-and-utilities",
+        "source_exclusion_id": "43132d1e-28c6-58c5-aeab-578631f4346c",
         "source_url": "https://www.doi.gov/document-library/handbook/516-dm-1-handbook-national-environmental-policy-act-implementing"
       },
       {
@@ -53174,6 +53839,762 @@
             "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
           }
         ],
+        "source_exclusion_id": "0008927f-eb7a-5612-90e2-8d26ec941f3f"
+      },
+      {
+        "circumstance_text": "(b) Have significant impacts on such natural resources and unique geographic characteristics as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; wetlands; floodplains; national monuments; migratory birds; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-b",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "0008927f-eb7a-5612-90e2-8d26ec941f3f"
+      },
+      {
+        "circumstance_text": "(c) Have highly uncertain and potentially significant environmental effects or involve unique or unknown environmental risks.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-c",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(c)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "0008927f-eb7a-5612-90e2-8d26ec941f3f"
+      },
+      {
+        "circumstance_text": "(d) Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-d",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "0008927f-eb7a-5612-90e2-8d26ec941f3f"
+      },
+      {
+        "circumstance_text": "(e) Have a direct relationship to other actions that implicate potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-e",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(e)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "0008927f-eb7a-5612-90e2-8d26ec941f3f"
+      },
+      {
+        "circumstance_text": "(f) Have significant impacts on properties listed, or eligible for listing, on the National Register of Historic Places as determined by the bureau.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-f",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(f)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "0008927f-eb7a-5612-90e2-8d26ec941f3f"
+      },
+      {
+        "circumstance_text": "(g) Have significant impacts on species listed, or proposed to be listed, on the List of Endangered or Threatened Species or have significant impacts on designated Critical Habitat for these species.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-g",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(g)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "0008927f-eb7a-5612-90e2-8d26ec941f3f"
+      },
+      {
+        "circumstance_text": "(h) Significantly limit access to and ceremonial use of Indian sacred sites on Federal lands by Indian religious practitioners or significantly adversely affect the physical integrity of such sacred sites.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-h",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(h)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "0008927f-eb7a-5612-90e2-8d26ec941f3f"
+      },
+      {
+        "circumstance_text": "(i) Contribute to potentially significant effects resulting from the introduction, continued existence, or spread of noxious weeds or non-native invasive species known to occur in the area or from other actions that promote the introduction, growth, or expansion of the range of such species (Federal Noxious Weed Control Act).",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-i",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "0008927f-eb7a-5612-90e2-8d26ec941f3f"
+      },
+      {
+        "circumstance_text": "(a) Have significant impacts on public health or safety.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-a",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "857bdb28-bdac-5c38-b661-224cff769fc2"
+      },
+      {
+        "circumstance_text": "(b) Have significant impacts on such natural resources and unique geographic characteristics as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; wetlands; floodplains; national monuments; migratory birds; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-b",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "857bdb28-bdac-5c38-b661-224cff769fc2"
+      },
+      {
+        "circumstance_text": "(c) Have highly uncertain and potentially significant environmental effects or involve unique or unknown environmental risks.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-c",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(c)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "857bdb28-bdac-5c38-b661-224cff769fc2"
+      },
+      {
+        "circumstance_text": "(d) Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-d",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "857bdb28-bdac-5c38-b661-224cff769fc2"
+      },
+      {
+        "circumstance_text": "(e) Have a direct relationship to other actions that implicate potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-e",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(e)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "857bdb28-bdac-5c38-b661-224cff769fc2"
+      },
+      {
+        "circumstance_text": "(f) Have significant impacts on properties listed, or eligible for listing, on the National Register of Historic Places as determined by the bureau.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-f",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(f)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "857bdb28-bdac-5c38-b661-224cff769fc2"
+      },
+      {
+        "circumstance_text": "(g) Have significant impacts on species listed, or proposed to be listed, on the List of Endangered or Threatened Species or have significant impacts on designated Critical Habitat for these species.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-g",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(g)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "857bdb28-bdac-5c38-b661-224cff769fc2"
+      },
+      {
+        "circumstance_text": "(h) Significantly limit access to and ceremonial use of Indian sacred sites on Federal lands by Indian religious practitioners or significantly adversely affect the physical integrity of such sacred sites.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-h",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(h)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "857bdb28-bdac-5c38-b661-224cff769fc2"
+      },
+      {
+        "circumstance_text": "(i) Contribute to potentially significant effects resulting from the introduction, continued existence, or spread of noxious weeds or non-native invasive species known to occur in the area or from other actions that promote the introduction, growth, or expansion of the range of such species (Federal Noxious Weed Control Act).",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-i",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "857bdb28-bdac-5c38-b661-224cff769fc2"
+      },
+      {
+        "circumstance_text": "(a) Have significant impacts on public health or safety.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-a",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "f6b01abb-f4fb-5c5c-80ee-90b601551a24"
+      },
+      {
+        "circumstance_text": "(b) Have significant impacts on such natural resources and unique geographic characteristics as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; wetlands; floodplains; national monuments; migratory birds; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-b",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "f6b01abb-f4fb-5c5c-80ee-90b601551a24"
+      },
+      {
+        "circumstance_text": "(c) Have highly uncertain and potentially significant environmental effects or involve unique or unknown environmental risks.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-c",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(c)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "f6b01abb-f4fb-5c5c-80ee-90b601551a24"
+      },
+      {
+        "circumstance_text": "(d) Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-d",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "f6b01abb-f4fb-5c5c-80ee-90b601551a24"
+      },
+      {
+        "circumstance_text": "(e) Have a direct relationship to other actions that implicate potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-e",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(e)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "f6b01abb-f4fb-5c5c-80ee-90b601551a24"
+      },
+      {
+        "circumstance_text": "(f) Have significant impacts on properties listed, or eligible for listing, on the National Register of Historic Places as determined by the bureau.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-f",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(f)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "f6b01abb-f4fb-5c5c-80ee-90b601551a24"
+      },
+      {
+        "circumstance_text": "(g) Have significant impacts on species listed, or proposed to be listed, on the List of Endangered or Threatened Species or have significant impacts on designated Critical Habitat for these species.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-g",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(g)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "f6b01abb-f4fb-5c5c-80ee-90b601551a24"
+      },
+      {
+        "circumstance_text": "(h) Significantly limit access to and ceremonial use of Indian sacred sites on Federal lands by Indian religious practitioners or significantly adversely affect the physical integrity of such sacred sites.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-h",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(h)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "f6b01abb-f4fb-5c5c-80ee-90b601551a24"
+      },
+      {
+        "circumstance_text": "(i) Contribute to potentially significant effects resulting from the introduction, continued existence, or spread of noxious weeds or non-native invasive species known to occur in the area or from other actions that promote the introduction, growth, or expansion of the range of such species (Federal Noxious Weed Control Act).",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-i",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "f6b01abb-f4fb-5c5c-80ee-90b601551a24"
+      },
+      {
+        "circumstance_text": "(a) Have significant impacts on public health or safety.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-a",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "2042dc0f-dbfc-597c-8ac7-0c0afedc7a80"
+      },
+      {
+        "circumstance_text": "(b) Have significant impacts on such natural resources and unique geographic characteristics as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; wetlands; floodplains; national monuments; migratory birds; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-b",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "2042dc0f-dbfc-597c-8ac7-0c0afedc7a80"
+      },
+      {
+        "circumstance_text": "(c) Have highly uncertain and potentially significant environmental effects or involve unique or unknown environmental risks.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-c",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(c)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "2042dc0f-dbfc-597c-8ac7-0c0afedc7a80"
+      },
+      {
+        "circumstance_text": "(d) Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-d",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "2042dc0f-dbfc-597c-8ac7-0c0afedc7a80"
+      },
+      {
+        "circumstance_text": "(e) Have a direct relationship to other actions that implicate potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-e",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(e)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "2042dc0f-dbfc-597c-8ac7-0c0afedc7a80"
+      },
+      {
+        "circumstance_text": "(f) Have significant impacts on properties listed, or eligible for listing, on the National Register of Historic Places as determined by the bureau.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-f",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(f)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "2042dc0f-dbfc-597c-8ac7-0c0afedc7a80"
+      },
+      {
+        "circumstance_text": "(g) Have significant impacts on species listed, or proposed to be listed, on the List of Endangered or Threatened Species or have significant impacts on designated Critical Habitat for these species.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-g",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(g)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "2042dc0f-dbfc-597c-8ac7-0c0afedc7a80"
+      },
+      {
+        "circumstance_text": "(h) Significantly limit access to and ceremonial use of Indian sacred sites on Federal lands by Indian religious practitioners or significantly adversely affect the physical integrity of such sacred sites.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-h",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(h)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "2042dc0f-dbfc-597c-8ac7-0c0afedc7a80"
+      },
+      {
+        "circumstance_text": "(i) Contribute to potentially significant effects resulting from the introduction, continued existence, or spread of noxious weeds or non-native invasive species known to occur in the area or from other actions that promote the introduction, growth, or expansion of the range of such species (Federal Noxious Weed Control Act).",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-i",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "2042dc0f-dbfc-597c-8ac7-0c0afedc7a80"
+      },
+      {
+        "circumstance_text": "(a) Have significant impacts on public health or safety.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-a",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "2a9d268f-ff9c-5609-9f93-800db1daf19c"
+      },
+      {
+        "circumstance_text": "(b) Have significant impacts on such natural resources and unique geographic characteristics as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; wetlands; floodplains; national monuments; migratory birds; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-b",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "2a9d268f-ff9c-5609-9f93-800db1daf19c"
+      },
+      {
+        "circumstance_text": "(c) Have highly uncertain and potentially significant environmental effects or involve unique or unknown environmental risks.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-c",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(c)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "2a9d268f-ff9c-5609-9f93-800db1daf19c"
+      },
+      {
+        "circumstance_text": "(d) Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-d",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "2a9d268f-ff9c-5609-9f93-800db1daf19c"
+      },
+      {
+        "circumstance_text": "(e) Have a direct relationship to other actions that implicate potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-e",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(e)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "2a9d268f-ff9c-5609-9f93-800db1daf19c"
+      },
+      {
+        "circumstance_text": "(f) Have significant impacts on properties listed, or eligible for listing, on the National Register of Historic Places as determined by the bureau.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-f",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(f)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "2a9d268f-ff9c-5609-9f93-800db1daf19c"
+      },
+      {
+        "circumstance_text": "(g) Have significant impacts on species listed, or proposed to be listed, on the List of Endangered or Threatened Species or have significant impacts on designated Critical Habitat for these species.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-g",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(g)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "2a9d268f-ff9c-5609-9f93-800db1daf19c"
+      },
+      {
+        "circumstance_text": "(h) Significantly limit access to and ceremonial use of Indian sacred sites on Federal lands by Indian religious practitioners or significantly adversely affect the physical integrity of such sacred sites.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-h",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(h)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "2a9d268f-ff9c-5609-9f93-800db1daf19c"
+      },
+      {
+        "circumstance_text": "(i) Contribute to potentially significant effects resulting from the introduction, continued existence, or spread of noxious weeds or non-native invasive species known to occur in the area or from other actions that promote the introduction, growth, or expansion of the range of such species (Federal Noxious Weed Control Act).",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-i",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "2a9d268f-ff9c-5609-9f93-800db1daf19c"
+      },
+      {
+        "circumstance_text": "(a) Have significant impacts on public health or safety.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-a",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "5377740b-4059-573d-a02d-77419784c9f5"
+      },
+      {
+        "circumstance_text": "(b) Have significant impacts on such natural resources and unique geographic characteristics as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; wetlands; floodplains; national monuments; migratory birds; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-b",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "5377740b-4059-573d-a02d-77419784c9f5"
+      },
+      {
+        "circumstance_text": "(c) Have highly uncertain and potentially significant environmental effects or involve unique or unknown environmental risks.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-c",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(c)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "5377740b-4059-573d-a02d-77419784c9f5"
+      },
+      {
+        "circumstance_text": "(d) Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-d",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "5377740b-4059-573d-a02d-77419784c9f5"
+      },
+      {
+        "circumstance_text": "(e) Have a direct relationship to other actions that implicate potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-e",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(e)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "5377740b-4059-573d-a02d-77419784c9f5"
+      },
+      {
+        "circumstance_text": "(f) Have significant impacts on properties listed, or eligible for listing, on the National Register of Historic Places as determined by the bureau.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-f",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(f)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "5377740b-4059-573d-a02d-77419784c9f5"
+      },
+      {
+        "circumstance_text": "(g) Have significant impacts on species listed, or proposed to be listed, on the List of Endangered or Threatened Species or have significant impacts on designated Critical Habitat for these species.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-g",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(g)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "5377740b-4059-573d-a02d-77419784c9f5"
+      },
+      {
+        "circumstance_text": "(h) Significantly limit access to and ceremonial use of Indian sacred sites on Federal lands by Indian religious practitioners or significantly adversely affect the physical integrity of such sacred sites.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-h",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(h)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "5377740b-4059-573d-a02d-77419784c9f5"
+      },
+      {
+        "circumstance_text": "(i) Contribute to potentially significant effects resulting from the introduction, continued existence, or spread of noxious weeds or non-native invasive species known to occur in the area or from other actions that promote the introduction, growth, or expansion of the range of such species (Federal Noxious Weed Control Act).",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-i",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "5377740b-4059-573d-a02d-77419784c9f5"
+      },
+      {
+        "circumstance_text": "(a) Have significant impacts on public health or safety.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-a",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
         "source_exclusion_id": "21bc43b1-4278-5837-bcca-efc40a9c7e54"
       },
       {
@@ -65761,6 +67182,132 @@
           }
         ],
         "source_exclusion_id": "863e7917-5438-597d-8f15-9ddcf727d1f9"
+      },
+      {
+        "circumstance_text": "(a) Have significant impacts on public health or safety.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-a",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(a)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "43132d1e-28c6-58c5-aeab-578631f4346c"
+      },
+      {
+        "circumstance_text": "(b) Have significant impacts on such natural resources and unique geographic characteristics as historic or cultural resources; park, recreation or refuge lands; wilderness areas; wild or scenic rivers; national natural landmarks; sole or principal drinking water aquifers; prime farmlands; wetlands; floodplains; national monuments; migratory birds; and other ecologically significant or critical areas.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-b",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(b)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "43132d1e-28c6-58c5-aeab-578631f4346c"
+      },
+      {
+        "circumstance_text": "(c) Have highly uncertain and potentially significant environmental effects or involve unique or unknown environmental risks.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-c",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(c)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "43132d1e-28c6-58c5-aeab-578631f4346c"
+      },
+      {
+        "circumstance_text": "(d) Establish a precedent for future action or represent a decision in principle about future actions with potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-d",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(d)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "43132d1e-28c6-58c5-aeab-578631f4346c"
+      },
+      {
+        "circumstance_text": "(e) Have a direct relationship to other actions that implicate potentially significant environmental effects.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-e",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(e)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "43132d1e-28c6-58c5-aeab-578631f4346c"
+      },
+      {
+        "circumstance_text": "(f) Have significant impacts on properties listed, or eligible for listing, on the National Register of Historic Places as determined by the bureau.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-f",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(f)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "43132d1e-28c6-58c5-aeab-578631f4346c"
+      },
+      {
+        "circumstance_text": "(g) Have significant impacts on species listed, or proposed to be listed, on the List of Endangered or Threatened Species or have significant impacts on designated Critical Habitat for these species.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-g",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(g)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "43132d1e-28c6-58c5-aeab-578631f4346c"
+      },
+      {
+        "circumstance_text": "(h) Significantly limit access to and ceremonial use of Indian sacred sites on Federal lands by Indian religious practitioners or significantly adversely affect the physical integrity of such sacred sites.",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-h",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(h)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "43132d1e-28c6-58c5-aeab-578631f4346c"
+      },
+      {
+        "circumstance_text": "(i) Contribute to potentially significant effects resulting from the introduction, continued existence, or spread of noxious weeds or non-native invasive species known to occur in the area or from other actions that promote the introduction, growth, or expansion of the range of such species (Federal Noxious Weed Control Act).",
+        "extraordinary_circumstance_id": "ec-43cfr46.215-i",
+        "references": [
+          {
+            "citation": "43 CFR 46.215",
+            "locator": "46.215(i)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/current/title-43/subtitle-A/part-46/subpart-C/section-46.215"
+          }
+        ],
+        "source_exclusion_id": "43132d1e-28c6-58c5-aeab-578631f4346c"
       },
       {
         "circumstance_text": "(a) Have significant impacts on public health or safety.",
