@@ -231,6 +231,16 @@
     }
   },
   {
+    "code": "hhs-fda",
+    "abbreviation": "HHS-FDA",
+    "name": "Food and Drug Administration",
+    "heading": "Food and Drug Administration",
+    "workspace": "hhs-fda-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/HHS-FDA/source.json"
+    }
+  },
+  {
     "code": "hud",
     "abbreviation": "HUD",
     "name": "U.S. Department of Housing and Urban Development",
