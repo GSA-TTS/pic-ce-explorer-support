@@ -171,6 +171,16 @@
     }
   },
   {
+    "code": "dot-faa",
+    "abbreviation": "DOT-FAA",
+    "name": "Federal Aviation Administration",
+    "heading": "Federal Aviation Administration",
+    "workspace": "dot-faa-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/DOT-FAA/source.json"
+    }
+  },
+  {
     "code": "exim",
     "abbreviation": "EXIM",
     "name": "Export-Import Bank of the United States",
