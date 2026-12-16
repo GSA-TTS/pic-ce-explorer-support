@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Look up your sign-in · CE Content Review</title>
+  <link rel="stylesheet" href="/login.css">
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <header><span class="brand-mark" aria-hidden="true">↔</span><div>ENVIRONMENTAL REVIEW EXCHANGE<small>Agency content review</small></div></header>
+  <main>
+    <span class="eyebrow">STAKEHOLDER REVIEW PILOT</span>
+    <h1>Look up your sign-in</h1>
+    <p>Enter the work email address where you received your invitation. If it is on file, this page shows the username and password for your agency's review workspace.</p>
+    {{error}}
+    {{result}}
+    <form action="{{action}}" method="post">
+      <input type="hidden" name="csrf" value="{{csrf}}">
+      <label for="email">Work email address</label>
+      <input id="email" name="email" type="email" autocomplete="email" autocapitalize="none" spellcheck="false" required maxlength="254" autofocus>
+      <button type="submit">Show my sign-in</button>
+    </form>
+    <p class="help"><a href="{{login}}">Back to sign in</a></p>
+  </main>
+  <footer>Shared pilot access · Reviewer names are self-reported · Do not enter sensitive information</footer>
+</body>
+</html>

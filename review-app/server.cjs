@@ -5,6 +5,7 @@ const { execFileSync } = require('node:child_process');
 const { createProduction } = require('./production.cjs');
 const { configuration, databaseOptions } = require('./hosting.cjs');
 const { createAuthentication, createSignIn } = require('./auth.cjs');
+const { createAccess, PostgresAccessList } = require('./access.cjs');
 const { FileStore, PostgresStore } = require('./store.cjs');
 const { createWorkspace, json } = require('./workspace.cjs');
 const { createRouter } = require('./router.cjs');
@@ -32,10 +33,14 @@ for (const agency of hosting.agencies.filter(a => a.enabled)) {
   });
 }
 const signIn = createSignIn([...entries.values()], { origin: hosting.origin });
-const handle = createRouter({ hosting, entries, signIn, port: () => PORT });
+// Hosted only: reviewers look up their agency's sign-in by email address.
+const accessList = pool ? new PostgresAccessList(pool) : null;
+const access = accessList ? createAccess([...entries.values()], accessList, { origin: hosting.origin }) : null;
+const handle = createRouter({ hosting, entries, signIn, access, port: () => PORT });
 let queue = Promise.resolve();
 
 async function start() {
+  await accessList?.initialize();
   // Each agency's file is checked before the app listens. Four at a time keeps startup short.
   const waiting = [...entries.values()];
   await Promise.all(Array.from({ length: 4 }, async () => { for (let next; (next = waiting.shift());) await next.workspace.start(); }));

@@ -5,9 +5,9 @@ const { fail, json } = require('./workspace.cjs');
 const escape = value => String(value).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 
 // Routes /<code>/... to that agency's workspace and, when hosted, /login to the
-// shared sign-in. `entries` maps an agency code to { workspace, auth };
+// shared sign-in and /access to the sign-in look-up. `entries` maps an agency code to { workspace, auth };
 // `port()` gives the local listening port.
-function createRouter({ hosting, entries, signIn, port }) {
+function createRouter({ hosting, entries, signIn, access, port }) {
   function chooser(res) {
     const links = [...entries.values()].map(({ workspace: { agency } }) => `<li><a href="/${agency.code}/">${escape(agency.name)} (${escape(agency.abbreviation)})</a></li>`).join('');
     res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff', 'Content-Security-Policy': "default-src 'none'; style-src 'self'; base-uri 'none'; frame-ancestors 'none'" });
@@ -36,6 +36,7 @@ function createRouter({ hosting, entries, signIn, port }) {
       if (hosting.hosted) {
         if (req.method === 'GET' && url.pathname === '/') { res.writeHead(303, { Location: '/login', 'Cache-Control': 'no-store' }); return res.end(); }
         if (await signIn.handle(req, res, url)) return;
+        if (access && await access.handle(req, res, url)) return;
       } else {
         if (req.method === 'GET' && url.pathname === '/') return chooser(res);
         if (req.method === 'GET' && url.pathname === '/login.css') {

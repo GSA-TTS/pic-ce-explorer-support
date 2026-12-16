@@ -101,6 +101,35 @@ PostgreSQL service for saved reviews.
 The health check is `/healthz`. When hosted, the app refuses to start without
 an HTTPS origin and at least one agency password.
 
+### Letting reviewers look up their sign-in
+
+The sign-in page links to `/access`. A reviewer enters a work email address
+there; if it is on file, the page shows the username and password of that
+agency's workspace. An address on file for two agencies sees both.
+
+The addresses are kept in the app's database, not in this repository. Keep your
+list in a file with one agency per line (code or abbreviation), followed by its
+addresses:
+
+```
+DOI, first@agency.gov; second@agency.gov
+HHS-FDA, third@agency.gov
+```
+
+Send the file to the running app to add its lines. Lines already on file are
+skipped, so you can add to the same file and send it again. Nothing changes if
+any line cannot be read. No restart is needed.
+
+```sh
+cf ssh ce-content-review -c 'cd app && PATH=$HOME/deps/1/node/bin:$PATH node access-emails.cjs add' < emails.csv
+```
+
+Use `remove` in place of `add` to take addresses off, and `list` (with no
+file) to print what is on file.
+
+Anyone who enters an address on file sees that agency's sign-in, so use this
+only where the workspaces hold nothing sensitive.
+
 ## Settings
 
 | Variable | Default | Purpose |
