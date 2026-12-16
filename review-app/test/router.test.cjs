@@ -5,6 +5,7 @@ const { once } = require('node:events');
 const { configuration } = require('../hosting.cjs');
 const { createAuthentication, createSignIn } = require('../auth.cjs');
 const { createRouter } = require('../router.cjs');
+const { createAccess, MemoryAccessList } = require('../access.cjs');
 
 const agencies = [
   { code: 'doe', abbreviation: 'DOE', name: 'U.S. Department of Energy', source: { upstream: 'doe.json' }, workspace: 'doe-pilot-v1' },
@@ -24,7 +25,7 @@ async function fixture(t) {
       auth: createAuthentication({ ...agency, hosted: true, origin: hosting.origin }, { csrfToken: `${agency.code}-token`, basePath: `/${agency.code}`, sessionCookie: `__Host-review-${agency.code}` }),
     });
   }
-  const handle = createRouter({ hosting, entries, signIn: createSignIn([...entries.values()], { origin: hosting.origin }), port: () => 0 });
+  const handle = createRouter({ hosting, entries, signIn: createSignIn([...entries.values()], { origin: hosting.origin }), access: createAccess([...entries.values()], new MemoryAccessList(), { origin: hosting.origin }), port: () => 0 });
   const server = http.createServer(handle);
   server.listen(0, '127.0.0.1'); await once(server, 'listening');
   t.after(() => new Promise(resolve => { server.close(resolve); server.closeAllConnections(); }));
@@ -61,6 +62,10 @@ test('the front page leads to one sign-in that names no agency, and unknown agen
   assert.match(page, /action="\/login"/);
   assert.doesNotMatch(page, /\b(doe|epa|nasa)\b/i, 'the sign-in page does not list agencies');
   assert.equal((await f.request('/nasa/api/session')).status, 404, 'an agency without a password is not served');
+  assert.match(page, /href="\/access"/, 'the sign-in page links to the sign-in look-up');
+  const lookUp = await f.request('/access');
+  assert.equal(lookUp.status, 200);
+  assert.match(await lookUp.text(), /action="\/access"/);
 });
 
 test('old links lead to the shared sign-in page', async t => {

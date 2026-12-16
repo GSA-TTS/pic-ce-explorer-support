@@ -112,4 +112,4 @@ function createSignIn(accounts, { origin, now = Date.now, attemptLimit = 60, log
   return { handle };
 }
 
-module.exports = { createAuthentication, createSignIn, SESSION_COOKIE, FORM_COOKIE, SESSION_MS };
+module.exports = { createAuthentication, createSignIn, SESSION_COOKIE, FORM_COOKIE, SESSION_MS, body, cookie, cookies, escape, prune, sameToken };
