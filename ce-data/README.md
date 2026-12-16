@@ -2,8 +2,8 @@
 
 Machine-readable lists of the categorical exclusions (CEs) that federal agencies use under the National Environmental Policy Act, one file per agency, in the CE catalog format of the Permitting Innovation Center (PIC) data standard.
 
-- **87 agency files**, 2,630 CEs
-- **408 adopted CEs**: CEs an agency adopted from another agency under NEPA section 109 (42 U.S.C. 4336c). Each one links to the CE it was adopted from.
+- **87 agency files**, 2,637 CEs
+- **415 adopted CEs**: CEs an agency adopted from another agency under NEPA section 109 (42 U.S.C. 4336c). Each one links to the CE it was adopted from.
 - **29 CEs established by statute**: CEs that Congress wrote into law. Each has a `basis` reference whose `source_kind` is `statute`.
 
 ## Status of these files
@@ -82,7 +82,7 @@ The files follow the CE catalog standard in `standard/`. The source of truth for
 | Department of War | Defense Threat Reduction Agency | [`DOD-DTRA`](agencies/DOD-DTRA/source.json) | 22 |  |  | 2026-12-01 |
 | Department of War | Missile Defense Agency | [`DOD-MDA`](agencies/DOD-MDA/source.json) | 21 |  |  | 2026-12-01 |
 | Department of War | U.S. Army Corps of Engineers | [`DOD-USACE`](agencies/DOD-USACE/source.json) | 24 |  | 1 | 2026-12-01 |
-| Department of the Interior | U.S. Department of the Interior | [`DOI`](agencies/DOI/source.json) | 95 | 83 |  | 2026-11-04 |
+| Department of the Interior | U.S. Department of the Interior | [`DOI`](agencies/DOI/source.json) | 102 | 90 |  | 2026-11-04 |
 | Department of the Interior | Bureau of Indian Affairs | [`DOI-BIA`](agencies/DOI-BIA/source.json) | 49 |  |  | 2026-11-04 |
 | Department of the Interior | Bureau of Land Management | [`DOI-BLM`](agencies/DOI-BLM/source.json) | 87 |  |  | 2026-11-04 |
 | Department of the Interior | Bureau of Ocean Energy Management and Bureau of Safety and Environmental Enforcement | [`DOI-BOEM`](agencies/DOI-BOEM/source.json) | 25 |  |  | 2026-11-04 |
