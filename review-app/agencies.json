@@ -25,7 +25,7 @@
     "abbreviation": "DOI",
     "name": "U.S. Department of the Interior",
     "heading": "Department of the Interior",
-    "workspace": "doi-pilot-v1",
+    "workspace": "doi-pilot-v2",
     "source": {
       "file": "review-app/agencies/DOI/source.json"
     }
