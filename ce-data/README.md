@@ -2,8 +2,8 @@
 
 Machine-readable lists of the categorical exclusions (CEs) that federal agencies use under the National Environmental Policy Act, one file per agency, in the CE catalog format of the Permitting Innovation Center (PIC) data standard.
 
-- **87 agency files**, 2,637 CEs
-- **415 adopted CEs**: CEs an agency adopted from another agency under NEPA section 109 (42 U.S.C. 4336c). Each one links to the CE it was adopted from.
+- **87 agency files**, 2,642 CEs
+- **420 adopted CEs**: CEs an agency adopted from another agency under NEPA section 109 (42 U.S.C. 4336c). Each one links to the CE it was adopted from.
 - **29 CEs established by statute**: CEs that Congress wrote into law. Each has a `basis` reference whose `source_kind` is `statute`.
 
 ## Status of these files
@@ -35,7 +35,7 @@ The files follow the CE catalog standard in `standard/`. The source of truth for
 | AmeriCorps | Corporation for National and Community Service (AmeriCorps) | [`AMERICORPS`](agencies/AMERICORPS/source.json) | 1 |  |  | 2026-12-01 |
 | Armed Forces Retirement Home | Armed Forces Retirement Home | [`AFRH`](agencies/AFRH/source.json) | 19 |  |  | 2026-12-01 |
 | Consumer Product Safety Commission | U.S. Consumer Product Safety Commission | [`CPSC`](agencies/CPSC/source.json) | 7 |  |  | 2026-12-01 |
-| Denali Commission | Denali Commission | [`DC`](agencies/DC/source.json) | 15 |  |  | 2026-12-01 |
+| Denali Commission | Denali Commission | [`DC`](agencies/DC/source.json) | 20 | 5 |  | 2026-12-16 |
 | Department of Agriculture | U.S. Department of Agriculture | [`USDA`](agencies/USDA/source.json) | 182 | 85 | 10 | 2026-11-05 |
 | Department of Commerce | U.S. Department of Commerce | [`DOC`](agencies/DOC/source.json) | 11 |  |  | 2026-12-01 |
 | Department of Commerce | First Responder Network Authority | [`DOC-FIRSTNET`](agencies/DOC-FIRSTNET/source.json) | 19 |  |  | 2026-12-01 |
