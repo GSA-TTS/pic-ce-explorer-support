@@ -61,9 +61,10 @@ Most agencies point at their file in [`../ce-data/agencies/`](../ce-data).
 A department with several bureaus is reviewed as one combined file kept in
 `agencies/`, so the department sees its whole catalog in one place. A bureau
 that reviews on its own gets its own entry pointing at its file in
-`../ce-data/agencies/`, as the Food and Drug Administration (`/hhs-fda/`) and
-the National Institutes of Health (`/hhs-nih/`) do. It then signs in separately
-and sees only its own CEs. Its saved review is
+`../ce-data/agencies/`, as the Food and Drug Administration (`/hhs-fda/`), the
+National Institutes of Health (`/hhs-nih/`) and the Federal Aviation
+Administration (`/dot-faa/`) do. It then signs in separately and sees only its
+own CEs. Its saved review is
 separate from the department's, so an edit in one does not appear in the other.
 
 Check the files at any time:
