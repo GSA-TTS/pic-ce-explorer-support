@@ -95,7 +95,7 @@
     "abbreviation": "DC",
     "name": "Denali Commission",
     "heading": "Denali Commission",
-    "workspace": "dc-pilot-v1",
+    "workspace": "dc-pilot-v2",
     "source": {
       "file": "ce-data/agencies/DC/source.json"
     }

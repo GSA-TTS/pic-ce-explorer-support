@@ -66,10 +66,10 @@
       "group": "DC",
       "group_name": "Denali Commission",
       "file": "agencies/DC/source.json",
-      "categorical_exclusions": 15,
-      "adopted": 0,
+      "categorical_exclusions": 20,
+      "adopted": 5,
       "established_by_statute": 0,
-      "current_as_of": "2026-12-01",
+      "current_as_of": "2026-12-16",
       "status": "draft, not confirmed by the agency"
     },
     {
