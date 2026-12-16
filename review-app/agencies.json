@@ -241,6 +241,16 @@
     }
   },
   {
+    "code": "hhs-nih",
+    "abbreviation": "HHS-NIH",
+    "name": "National Institutes of Health",
+    "heading": "National Institutes of Health",
+    "workspace": "hhs-nih-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/HHS-NIH/source.json"
+    }
+  },
+  {
     "code": "hud",
     "abbreviation": "HUD",
     "name": "U.S. Department of Housing and Urban Development",
