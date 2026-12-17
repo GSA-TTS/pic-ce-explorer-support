@@ -324,7 +324,120 @@
         "status_note": "Not in Appendix 1 of Treasury Directive 75-02 as the Department of the Treasury provided it on December 17, 2026. It remains printed at 12 CFR 1815.110."
       }
     ],
-    "exclusion_conditions": [],
+    "exclusion_conditions": [
+      {
+        "condition_id": "treas-condition-a99f6b78f620",
+        "condition_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated CDFI Fund official determines it meets the criteria stated in TD 75-02 Section 2.b or involves extraordinary circumstances that may have a significant environmental effect.",
+        "references": [
+          {
+            "citation": "Treasury Directive 75-02, Department of the Treasury National Environmental Policy Act (NEPA) Program, Appendix 1: Categorical Exclusions (as provided by the Department of the Treasury on December 17, 2026)",
+            "document_date": "2026-12-16",
+            "locator": "Appendix 1, heading 'COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS FUND (CDFI Fund)'",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "78f82bf6-7743-597d-bc1c-ee14b4afd860"
+      },
+      {
+        "condition_id": "treas-condition-a99f6b78f620",
+        "condition_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated CDFI Fund official determines it meets the criteria stated in TD 75-02 Section 2.b or involves extraordinary circumstances that may have a significant environmental effect.",
+        "references": [
+          {
+            "citation": "Treasury Directive 75-02, Department of the Treasury National Environmental Policy Act (NEPA) Program, Appendix 1: Categorical Exclusions (as provided by the Department of the Treasury on December 17, 2026)",
+            "document_date": "2026-12-16",
+            "locator": "Appendix 1, heading 'COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS FUND (CDFI Fund)'",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "92751784-e974-54cc-b219-90e5ca2e8bf8"
+      },
+      {
+        "condition_id": "treas-condition-a99f6b78f620",
+        "condition_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated CDFI Fund official determines it meets the criteria stated in TD 75-02 Section 2.b or involves extraordinary circumstances that may have a significant environmental effect.",
+        "references": [
+          {
+            "citation": "Treasury Directive 75-02, Department of the Treasury National Environmental Policy Act (NEPA) Program, Appendix 1: Categorical Exclusions (as provided by the Department of the Treasury on December 17, 2026)",
+            "document_date": "2026-12-16",
+            "locator": "Appendix 1, heading 'COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS FUND (CDFI Fund)'",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "77e1a431-6acf-50ea-aae9-0c53f5da5695"
+      },
+      {
+        "condition_id": "treas-condition-a99f6b78f620",
+        "condition_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated CDFI Fund official determines it meets the criteria stated in TD 75-02 Section 2.b or involves extraordinary circumstances that may have a significant environmental effect.",
+        "references": [
+          {
+            "citation": "Treasury Directive 75-02, Department of the Treasury National Environmental Policy Act (NEPA) Program, Appendix 1: Categorical Exclusions (as provided by the Department of the Treasury on December 17, 2026)",
+            "document_date": "2026-12-16",
+            "locator": "Appendix 1, heading 'COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS FUND (CDFI Fund)'",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "d2694160-f464-5db5-a89f-68fb0766c391"
+      },
+      {
+        "condition_id": "treas-condition-a99f6b78f620",
+        "condition_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated CDFI Fund official determines it meets the criteria stated in TD 75-02 Section 2.b or involves extraordinary circumstances that may have a significant environmental effect.",
+        "references": [
+          {
+            "citation": "Treasury Directive 75-02, Department of the Treasury National Environmental Policy Act (NEPA) Program, Appendix 1: Categorical Exclusions (as provided by the Department of the Treasury on December 17, 2026)",
+            "document_date": "2026-12-16",
+            "locator": "Appendix 1, heading 'COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS FUND (CDFI Fund)'",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "a50223aa-d328-58e1-91f1-25016c611e85"
+      },
+      {
+        "condition_id": "treas-condition-a99f6b78f620",
+        "condition_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated CDFI Fund official determines it meets the criteria stated in TD 75-02 Section 2.b or involves extraordinary circumstances that may have a significant environmental effect.",
+        "references": [
+          {
+            "citation": "Treasury Directive 75-02, Department of the Treasury National Environmental Policy Act (NEPA) Program, Appendix 1: Categorical Exclusions (as provided by the Department of the Treasury on December 17, 2026)",
+            "document_date": "2026-12-16",
+            "locator": "Appendix 1, heading 'COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS FUND (CDFI Fund)'",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "cc78a285-c291-5b61-8c84-628750da02e0"
+      },
+      {
+        "condition_id": "treas-condition-a99f6b78f620",
+        "condition_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated CDFI Fund official determines it meets the criteria stated in TD 75-02 Section 2.b or involves extraordinary circumstances that may have a significant environmental effect.",
+        "references": [
+          {
+            "citation": "Treasury Directive 75-02, Department of the Treasury National Environmental Policy Act (NEPA) Program, Appendix 1: Categorical Exclusions (as provided by the Department of the Treasury on December 17, 2026)",
+            "document_date": "2026-12-16",
+            "locator": "Appendix 1, heading 'COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS FUND (CDFI Fund)'",
+            "role": "condition",
+            "source_kind": "implementing_procedures",
+            "url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
+          }
+        ],
+        "requirement_type": "application_condition",
+        "source_exclusion_id": "86310e74-eb73-53fc-bc4c-e2a8284da657"
+      }
+    ],
     "exclusion_details": [
       {
         "display_title": "H1",
@@ -432,111 +545,6 @@
       }
     ],
     "exclusion_extraordinary_circumstances": [
-      {
-        "circumstance_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated CDFI Fund official determines it meets the criteria stated in TD 75-02 Section 2.b or involves extraordinary circumstances that may have a significant environmental effect.",
-        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-cdfi",
-        "references": [
-          {
-            "citation": "Treasury Directive 75-02, Department of the Treasury National Environmental Policy Act (NEPA) Program, Appendix 1: Categorical Exclusions (as provided by the Department of the Treasury on December 17, 2026)",
-            "document_date": "2026-12-16",
-            "locator": "Appendix 1, heading 'COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS FUND (CDFI Fund)'",
-            "role": "extraordinary_circumstance",
-            "source_kind": "implementing_procedures",
-            "url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
-          }
-        ],
-        "source_exclusion_id": "78f82bf6-7743-597d-bc1c-ee14b4afd860"
-      },
-      {
-        "circumstance_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated CDFI Fund official determines it meets the criteria stated in TD 75-02 Section 2.b or involves extraordinary circumstances that may have a significant environmental effect.",
-        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-cdfi",
-        "references": [
-          {
-            "citation": "Treasury Directive 75-02, Department of the Treasury National Environmental Policy Act (NEPA) Program, Appendix 1: Categorical Exclusions (as provided by the Department of the Treasury on December 17, 2026)",
-            "document_date": "2026-12-16",
-            "locator": "Appendix 1, heading 'COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS FUND (CDFI Fund)'",
-            "role": "extraordinary_circumstance",
-            "source_kind": "implementing_procedures",
-            "url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
-          }
-        ],
-        "source_exclusion_id": "92751784-e974-54cc-b219-90e5ca2e8bf8"
-      },
-      {
-        "circumstance_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated CDFI Fund official determines it meets the criteria stated in TD 75-02 Section 2.b or involves extraordinary circumstances that may have a significant environmental effect.",
-        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-cdfi",
-        "references": [
-          {
-            "citation": "Treasury Directive 75-02, Department of the Treasury National Environmental Policy Act (NEPA) Program, Appendix 1: Categorical Exclusions (as provided by the Department of the Treasury on December 17, 2026)",
-            "document_date": "2026-12-16",
-            "locator": "Appendix 1, heading 'COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS FUND (CDFI Fund)'",
-            "role": "extraordinary_circumstance",
-            "source_kind": "implementing_procedures",
-            "url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
-          }
-        ],
-        "source_exclusion_id": "77e1a431-6acf-50ea-aae9-0c53f5da5695"
-      },
-      {
-        "circumstance_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated CDFI Fund official determines it meets the criteria stated in TD 75-02 Section 2.b or involves extraordinary circumstances that may have a significant environmental effect.",
-        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-cdfi",
-        "references": [
-          {
-            "citation": "Treasury Directive 75-02, Department of the Treasury National Environmental Policy Act (NEPA) Program, Appendix 1: Categorical Exclusions (as provided by the Department of the Treasury on December 17, 2026)",
-            "document_date": "2026-12-16",
-            "locator": "Appendix 1, heading 'COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS FUND (CDFI Fund)'",
-            "role": "extraordinary_circumstance",
-            "source_kind": "implementing_procedures",
-            "url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
-          }
-        ],
-        "source_exclusion_id": "d2694160-f464-5db5-a89f-68fb0766c391"
-      },
-      {
-        "circumstance_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated CDFI Fund official determines it meets the criteria stated in TD 75-02 Section 2.b or involves extraordinary circumstances that may have a significant environmental effect.",
-        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-cdfi",
-        "references": [
-          {
-            "citation": "Treasury Directive 75-02, Department of the Treasury National Environmental Policy Act (NEPA) Program, Appendix 1: Categorical Exclusions (as provided by the Department of the Treasury on December 17, 2026)",
-            "document_date": "2026-12-16",
-            "locator": "Appendix 1, heading 'COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS FUND (CDFI Fund)'",
-            "role": "extraordinary_circumstance",
-            "source_kind": "implementing_procedures",
-            "url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
-          }
-        ],
-        "source_exclusion_id": "a50223aa-d328-58e1-91f1-25016c611e85"
-      },
-      {
-        "circumstance_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated CDFI Fund official determines it meets the criteria stated in TD 75-02 Section 2.b or involves extraordinary circumstances that may have a significant environmental effect.",
-        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-cdfi",
-        "references": [
-          {
-            "citation": "Treasury Directive 75-02, Department of the Treasury National Environmental Policy Act (NEPA) Program, Appendix 1: Categorical Exclusions (as provided by the Department of the Treasury on December 17, 2026)",
-            "document_date": "2026-12-16",
-            "locator": "Appendix 1, heading 'COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS FUND (CDFI Fund)'",
-            "role": "extraordinary_circumstance",
-            "source_kind": "implementing_procedures",
-            "url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
-          }
-        ],
-        "source_exclusion_id": "cc78a285-c291-5b61-8c84-628750da02e0"
-      },
-      {
-        "circumstance_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated CDFI Fund official determines it meets the criteria stated in TD 75-02 Section 2.b or involves extraordinary circumstances that may have a significant environmental effect.",
-        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-cdfi",
-        "references": [
-          {
-            "citation": "Treasury Directive 75-02, Department of the Treasury National Environmental Policy Act (NEPA) Program, Appendix 1: Categorical Exclusions (as provided by the Department of the Treasury on December 17, 2026)",
-            "document_date": "2026-12-16",
-            "locator": "Appendix 1, heading 'COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS FUND (CDFI Fund)'",
-            "role": "extraordinary_circumstance",
-            "source_kind": "implementing_procedures",
-            "url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
-          }
-        ],
-        "source_exclusion_id": "86310e74-eb73-53fc-bc4c-e2a8284da657"
-      },
       {
         "circumstance_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated Fund official determines it meets the criteria stated in § 1815.109 or involves extraordinary circumstances that may have a significant environmental effect.",
         "extraordinary_circumstance_id": "ec-treas-treas-cdfi-1995-1815-110",

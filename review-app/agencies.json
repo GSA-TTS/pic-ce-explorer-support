@@ -415,7 +415,7 @@
     "abbreviation": "TREAS",
     "name": "U.S. Department of the Treasury",
     "heading": "Department of the Treasury",
-    "workspace": "treas-pilot-v2",
+    "workspace": "treas-pilot-v3",
     "source": {
       "file": "review-app/agencies/TREAS/source.json"
     }
