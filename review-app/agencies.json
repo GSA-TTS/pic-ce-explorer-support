@@ -251,6 +251,16 @@
     }
   },
   {
+    "code": "hhs-ihs",
+    "abbreviation": "HHS-IHS",
+    "name": "Indian Health Service",
+    "heading": "Indian Health Service",
+    "workspace": "hhs-ihs-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/HHS-IHS/source.json"
+    }
+  },
+  {
     "code": "hhs-nih",
     "abbreviation": "HHS-NIH",
     "name": "National Institutes of Health",
