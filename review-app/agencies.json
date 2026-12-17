@@ -275,7 +275,7 @@
     "abbreviation": "HUD",
     "name": "U.S. Department of Housing and Urban Development",
     "heading": "Department of Housing and Urban Development",
-    "workspace": "hud-pilot-v1",
+    "workspace": "hud-pilot-v2",
     "source": {
       "file": "review-app/agencies/HUD/source.json"
     }

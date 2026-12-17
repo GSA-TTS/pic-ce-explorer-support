@@ -2,8 +2,8 @@
 
 Machine-readable lists of the categorical exclusions (CEs) that federal agencies use under the National Environmental Policy Act, one file per agency, in the CE catalog format of the Permitting Innovation Center (PIC) data standard.
 
-- **87 agency files**, 2,643 CEs
-- **420 adopted CEs**: CEs an agency adopted from another agency under NEPA section 109 (42 U.S.C. 4336c). Each one links to the CE it was adopted from.
+- **87 agency files**, 2,644 CEs
+- **421 adopted CEs**: CEs an agency adopted from another agency under NEPA section 109 (42 U.S.C. 4336c). Each one links to the CE it was adopted from.
 - **29 CEs established by statute**: CEs that Congress wrote into law. Each has a `basis` reference whose `source_kind` is `statute`.
 
 ## Status of these files
@@ -55,7 +55,7 @@ The files follow the CE catalog standard in `standard/`. The source of truth for
 | Department of Homeland Security | Transportation Security Administration | [`DHS-TSA`](agencies/DHS-TSA/source.json) | 2 |  |  | 2026-12-01 |
 | Department of Homeland Security | U.S. Coast Guard | [`DHS-USCG`](agencies/DHS-USCG/source.json) | 70 |  |  | 2026-12-01 |
 | Department of Housing and Urban Development | U.S. Department of Housing and Urban Development | [`HUD`](agencies/HUD/source.json) | 36 |  |  | 2026-12-01 |
-| Department of Housing and Urban Development | Department of Housing and Urban Development, responsible entities assuming HUD environmental responsibilities (24 CFR part 58) | [`HUD-HUDRE`](agencies/HUD-HUDRE/source.json) | 24 | 10 |  | 2026-12-01 |
+| Department of Housing and Urban Development | Department of Housing and Urban Development, responsible entities assuming HUD environmental responsibilities (24 CFR part 58) | [`HUD-HUDRE`](agencies/HUD-HUDRE/source.json) | 25 | 11 |  | 2026-12-01 |
 | Department of Justice | U.S. Department of Justice | [`DOJ`](agencies/DOJ/source.json) | 1 | 1 |  | 2026-12-01 |
 | Department of Justice | Federal Bureau of Prisons | [`DOJ-BOP`](agencies/DOJ-BOP/source.json) | 3 |  |  | 2026-12-01 |
 | Department of Justice | Drug Enforcement Administration | [`DOJ-DEA`](agencies/DOJ-DEA/source.json) | 5 |  |  | 2026-12-01 |
