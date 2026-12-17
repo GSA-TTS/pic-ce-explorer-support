@@ -44,7 +44,12 @@ async function start() {
   // Each agency's file is checked before the app listens. Four at a time keeps startup short.
   const waiting = [...entries.values()];
   await Promise.all(Array.from({ length: 4 }, async () => { for (let next; (next = waiting.shift());) await next.workspace.start(); }));
-  const server = http.createServer((req, res) => { queue = queue.then(() => handle(req, res)).catch(() => { if (!res.headersSent) json(res, 500, { error: 'Review request failed' }); }); });
+  const server = http.createServer((req, res) => {
+    // Requests are handled one at a time, and checking an edit can take seconds.
+    // The platform restarts an app whose health check is slow, so answer it at once.
+    if (req.method === 'GET' && req.url === '/healthz') return json(res, 200, { ok: true });
+    queue = queue.then(() => handle(req, res)).catch(() => { if (!res.headersSent) json(res, 500, { error: 'Review request failed' }); });
+  });
   server.requestTimeout = 15000;
   server.headersTimeout = 10000;
   server.listen(PORT, hosting.bind, () => {
