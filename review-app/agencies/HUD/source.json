@@ -229,6 +229,29 @@
         }
       ],
       "source_exclusion_id": "314d22bf-ce60-5623-a714-771bf26d958f"
+    },
+    {
+      "adopted_from_agency": "U.S. Department of Agriculture",
+      "adopted_from_agency_abbreviation": "USDA",
+      "adopted_from_citation": "7 CFR 799.32(e)(2)(xxxviii) (as in effect December 3, 2024)",
+      "adopted_from_locator": "799.32(e)(2)(xxxviii)",
+      "adopted_from_source_exclusion_id": "7a01b1b2-608f-5ca5-b0f9-dc90d036032a",
+      "adopted_text": "Wells; and",
+      "adoption_authority_citation": "NEPA section 109, 42 U.S.C. 4336c",
+      "adoption_date": "2024-12-03",
+      "adoption_notice_url": "https://www.federalregister.gov/documents/2024/12/03/2024-28293/notice-of-adoption-of-us-department-of-agriculture-farm-service-agency-categorical-exclusions",
+      "adoption_scope": "partial",
+      "notes": "HUD level of review stated in the adoption notice: CEST. Potential application to HUD activities stated in the notice: Well installation and repairs for agricultural needs, with ground disturbance. The notice says it will not go into effect until 24 CFR 58.36 and 50.17 are amended or a waiver is issued; the only waiver found is a temporary waiver of 24 CFR 58.36 for the Puerto Rico Department of Housing's ReGrow Puerto Rico Program (90 FR 38484).",
+      "references": [
+        {
+          "citation": "89 FR 95810 (2024-12-03), Notice of Adoption of U.S. Department of Agriculture Farm Service Agency Categorical Exclusions Pursuant to Section 109 of the National Environmental Policy Act",
+          "document_date": "2024-12-03",
+          "role": "adoption",
+          "source_kind": "adoption_notice",
+          "url": "https://www.federalregister.gov/documents/2024/12/03/2024-28293/notice-of-adoption-of-us-department-of-agriculture-farm-service-agency-categorical-exclusions"
+        }
+      ],
+      "source_exclusion_id": "92c9ee8f-7169-5d83-9465-6297878e55e1"
     }
   ],
   "agency": {
@@ -1581,6 +1604,25 @@
           }
         ],
         "source_exclusion_id": "314d22bf-ce60-5623-a714-771bf26d958f",
+        "status": "active"
+      },
+      {
+        "adopted": true,
+        "ce_core": "Wells; and",
+        "citation": "HUD-HUDRE adoption of USDA-FSA CE 799.32(e)(2)(xxxviii)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "89 FR 95810 (2024-12-03), Notice of Adoption of U.S. Department of Agriculture Farm Service Agency Categorical Exclusions Pursuant to Section 109 of the National Environmental Policy Act",
+            "document_date": "2024-12-03",
+            "role": "adoption",
+            "source_kind": "adoption_notice",
+            "url": "https://www.federalregister.gov/documents/2024/12/03/2024-28293/notice-of-adoption-of-us-department-of-agriculture-farm-service-agency-categorical-exclusions"
+          }
+        ],
+        "source_exclusion_id": "92c9ee8f-7169-5d83-9465-6297878e55e1",
         "status": "active"
       }
     ],
@@ -3089,6 +3131,14 @@
         "section_header": "Department of Housing and Urban Development, responsible entities assuming HUD environmental responsibilities (24 CFR part 58): Adopted from other agencies: U.S. Department of Agriculture",
         "section_header_id": "header-department-of-housing-and-urban-development-responsible-entities-assuming-hud-environmental-responsibilities-24-cfr-part-58-adopted-from-other-agencies-u-s-department-of-agriculture",
         "source_exclusion_id": "314d22bf-ce60-5623-a714-771bf26d958f",
+        "source_url": "https://www.federalregister.gov/documents/2024/12/03/2024-28293/notice-of-adoption-of-us-department-of-agriculture-farm-service-agency-categorical-exclusions"
+      },
+      {
+        "header": "HUD-HUDRE adoption of USDA-FSA CE 799.32(e)(2)(xxxviii) — Adopted from U.S. Department of Agriculture",
+        "intro_text": "HUD level of review stated in the adoption notice: CEST. Potential application to HUD activities stated in the notice: Well installation and repairs for agricultural needs, with ground disturbance. The notice says it will not go into effect until 24 CFR 58.36 and 50.17 are amended or a waiver is issued; the only waiver found is a temporary waiver of 24 CFR 58.36 for the Puerto Rico Department of Housing's ReGrow Puerto Rico Program (90 FR 38484).",
+        "section_header": "Department of Housing and Urban Development, responsible entities assuming HUD environmental responsibilities (24 CFR part 58): Adopted from other agencies: U.S. Department of Agriculture",
+        "section_header_id": "header-department-of-housing-and-urban-development-responsible-entities-assuming-hud-environmental-responsibilities-24-cfr-part-58-adopted-from-other-agencies-u-s-department-of-agriculture",
+        "source_exclusion_id": "92c9ee8f-7169-5d83-9465-6297878e55e1",
         "source_url": "https://www.federalregister.gov/documents/2024/12/03/2024-28293/notice-of-adoption-of-us-department-of-agriculture-farm-service-agency-categorical-exclusions"
       }
     ],
@@ -6332,6 +6382,96 @@
           }
         ],
         "source_exclusion_id": "314d22bf-ce60-5623-a714-771bf26d958f"
+      },
+      {
+        "circumstance_text": "Scientific controversy about environmental effects of the proposed action;",
+        "extraordinary_circumstance_id": "ec-hud-usda-fsa-2024-1",
+        "references": [
+          {
+            "citation": "7 CFR part 799, Compliance with the National Environmental Policy Act (Farm Service Agency), as in effect December 3, 2024 (eCFR historical version)",
+            "document_date": "2024-12-03",
+            "locator": "7 CFR 799.33(a)(1) (2024)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/on/2024-12-03/title-7/subtitle-B/chapter-VII/subchapter-G/part-799"
+          }
+        ],
+        "source_exclusion_id": "92c9ee8f-7169-5d83-9465-6297878e55e1"
+      },
+      {
+        "circumstance_text": "Impacts that are potentially adverse, significant, uncertain, or involve unique or unknown risks, including, but not limited to, impacts to protected resources. Protected resources include, but are not limited to:\n(i) Property (for example, sites, buildings, structures, and objects) of historic, archeological, or architectural significance, as designated by Federal, Tribal, State, or local governments, or property eligible for listing on the National Register of Historic Places;\n(ii) Federally-listed threatened or endangered species or their habitat (including critical habitat), or Federally-proposed or candidate species or their habitat;\n(iii) Important or prime agricultural, forest, or range lands, as specified in part 657 of this chapter and in USDA Departmental Regulation 9500-3;\n(iv) Wetlands, waters of the United States, as regulated under the Clean Water Act (33 U.S.C. 1344), highly erodible land, or floodplains;\n(v) Areas having a special designation, such as Federally- and State-designated wilderness areas, national parks, national natural landmarks, wild and scenic rivers, State and Federal wildlife refuges, and marine sanctuaries; and\n(vi) Special sources of water, such as sole-source aquifers, wellhead protection areas, or other water sources that are vital in a region;",
+        "extraordinary_circumstance_id": "ec-hud-usda-fsa-2024-2",
+        "references": [
+          {
+            "citation": "7 CFR part 799, Compliance with the National Environmental Policy Act (Farm Service Agency), as in effect December 3, 2024 (eCFR historical version)",
+            "document_date": "2024-12-03",
+            "locator": "7 CFR 799.33(a)(2) (2024)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/on/2024-12-03/title-7/subtitle-B/chapter-VII/subchapter-G/part-799"
+          }
+        ],
+        "source_exclusion_id": "92c9ee8f-7169-5d83-9465-6297878e55e1"
+      },
+      {
+        "circumstance_text": "A proposed action that is also “connected” (as specified in 40 CFR 1508.25(a)(1)) to other actions with potential impacts;",
+        "extraordinary_circumstance_id": "ec-hud-usda-fsa-2024-3",
+        "references": [
+          {
+            "citation": "7 CFR part 799, Compliance with the National Environmental Policy Act (Farm Service Agency), as in effect December 3, 2024 (eCFR historical version)",
+            "document_date": "2024-12-03",
+            "locator": "7 CFR 799.33(a)(3) (2024)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/on/2024-12-03/title-7/subtitle-B/chapter-VII/subchapter-G/part-799"
+          }
+        ],
+        "source_exclusion_id": "92c9ee8f-7169-5d83-9465-6297878e55e1"
+      },
+      {
+        "circumstance_text": "A proposed action that is related to other proposed actions with cumulative impacts (40 CFR 1508.25(a)(2));",
+        "extraordinary_circumstance_id": "ec-hud-usda-fsa-2024-4",
+        "references": [
+          {
+            "citation": "7 CFR part 799, Compliance with the National Environmental Policy Act (Farm Service Agency), as in effect December 3, 2024 (eCFR historical version)",
+            "document_date": "2024-12-03",
+            "locator": "7 CFR 799.33(a)(4) (2024)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/on/2024-12-03/title-7/subtitle-B/chapter-VII/subchapter-G/part-799"
+          }
+        ],
+        "source_exclusion_id": "92c9ee8f-7169-5d83-9465-6297878e55e1"
+      },
+      {
+        "circumstance_text": "A proposed action that does not comply with 40 CFR 1506.1, “Limitations on actions during NEPA process;” and",
+        "extraordinary_circumstance_id": "ec-hud-usda-fsa-2024-5",
+        "references": [
+          {
+            "citation": "7 CFR part 799, Compliance with the National Environmental Policy Act (Farm Service Agency), as in effect December 3, 2024 (eCFR historical version)",
+            "document_date": "2024-12-03",
+            "locator": "7 CFR 799.33(a)(5) (2024)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/on/2024-12-03/title-7/subtitle-B/chapter-VII/subchapter-G/part-799"
+          }
+        ],
+        "source_exclusion_id": "92c9ee8f-7169-5d83-9465-6297878e55e1"
+      },
+      {
+        "circumstance_text": "A proposed action that violates any existing Federal, State, or local government law, policy, or requirements (for example, wetland laws, Clean Water Act-related requirements, water rights).",
+        "extraordinary_circumstance_id": "ec-hud-usda-fsa-2024-6",
+        "references": [
+          {
+            "citation": "7 CFR part 799, Compliance with the National Environmental Policy Act (Farm Service Agency), as in effect December 3, 2024 (eCFR historical version)",
+            "document_date": "2024-12-03",
+            "locator": "7 CFR 799.33(a)(6) (2024)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.ecfr.gov/on/2024-12-03/title-7/subtitle-B/chapter-VII/subchapter-G/part-799"
+          }
+        ],
+        "source_exclusion_id": "92c9ee8f-7169-5d83-9465-6297878e55e1"
       }
     ]
   },
