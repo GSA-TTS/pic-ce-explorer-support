@@ -2,7 +2,7 @@
 
 Machine-readable lists of the categorical exclusions (CEs) that federal agencies use under the National Environmental Policy Act, one file per agency, in the CE catalog format of the Permitting Innovation Center (PIC) data standard.
 
-- **87 agency files**, 2,642 CEs
+- **87 agency files**, 2,643 CEs
 - **420 adopted CEs**: CEs an agency adopted from another agency under NEPA section 109 (42 U.S.C. 4336c). Each one links to the CE it was adopted from.
 - **29 CEs established by statute**: CEs that Congress wrote into law. Each has a `basis` reference whose `source_kind` is `statute`.
 
@@ -92,8 +92,8 @@ The files follow the CE catalog standard in `standard/`. The source of truth for
 | Department of the Interior | Office of Surface Mining Reclamation and Enforcement | [`DOI-OSM`](agencies/DOI-OSM/source.json) | 37 |  |  | 2026-11-04 |
 | Department of the Interior | U.S. Fish and Wildlife Service | [`DOI-USFWS`](agencies/DOI-USFWS/source.json) | 27 |  |  | 2026-11-04 |
 | Department of the Interior | U.S. Geological Survey | [`DOI-USGS`](agencies/DOI-USGS/source.json) | 16 |  |  | 2026-11-04 |
-| Department of the Treasury | U.S. Department of the Treasury | [`TREAS`](agencies/TREAS/source.json) | 35 |  |  | 2026-12-01 |
-| Department of the Treasury | Community Development Financial Institutions Fund | [`TREAS-CDFI`](agencies/TREAS-CDFI/source.json) | 14 |  |  | 2026-12-01 |
+| Department of the Treasury | U.S. Department of the Treasury | [`TREAS`](agencies/TREAS/source.json) | 35 |  |  | 2026-12-17 |
+| Department of the Treasury | Community Development Financial Institutions Fund | [`TREAS-CDFI`](agencies/TREAS-CDFI/source.json) | 15 |  |  | 2026-12-17 |
 | Environmental Protection Agency | U.S. Environmental Protection Agency | [`EPA`](agencies/EPA/source.json) | 22 | 7 |  | 2026-10-29 |
 | Export-Import Bank of the United States | Export-Import Bank of the United States | [`EXIM`](agencies/EXIM/source.json) | 10 | 9 |  | 2026-12-01 |
 | Federal Communications Commission | Federal Communications Commission | [`FCC`](agencies/FCC/source.json) | 2 |  |  | 2026-12-01 |
