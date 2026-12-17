@@ -3,8 +3,8 @@
   "agency": {
     "abbreviation": "TREAS-CDFI",
     "legal_reference": {
-      "citation": "12 CFR part 1815, Environmental Quality (Community Development Financial Institutions Fund)",
-      "url": "https://www.ecfr.gov/current/title-12/chapter-XVIII/part-1815"
+      "citation": "Treasury Directive 75-02, Department of the Treasury National Environmental Policy Act (NEPA) Program, Appendix 1: Categorical Exclusions (as provided by the Department of the Treasury on December 17, 2026)",
+      "url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
     },
     "name": "Community Development Financial Institutions Fund"
   },
@@ -15,6 +15,146 @@
   },
   "categorical_exclusions": {
     "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "Projects for the acquisition, disposition, rehabilitation and/or modernization of 500 existing housing units or less when all the following conditions are met:\n(a) Unit density is not increased more than 20 percent;\n(b) The Project does not involve changes in land use from nonresidential to residential;\n(c) The estimated cost of rehabilitation is less than 75 percent of the total estimated cost of replacement after rehabilitation; and\n(d) The Project does not involve the demolition of one or more buildings containing the primary use served by the project that, together, have more than 20 percent of the square footage of the Project",
+        "citation": "Treasury Directive 75-02, Appendix 1, H1",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "Treasury Directive 75-02, Department of the Treasury National Environmental Policy Act (NEPA) Program, Appendix 1: Categorical Exclusions (as provided by the Department of the Treasury on December 17, 2026)",
+            "document_date": "2026-12-16",
+            "locator": "Appendix 1, H1",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
+          }
+        ],
+        "source_exclusion_id": "78f82bf6-7743-597d-bc1c-ee14b4afd860",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Projects for the construction of 200 housing units or less when all the following conditions are met:\n(a) The Project does not involve changes in existing land use from nonresidential to residential; and\n(b) The Project does not involve the demolition of one or more buildings containing the primary use served by the project that, together, have more than 20 percent of the square footage of the Project",
+        "citation": "Treasury Directive 75-02, Appendix 1, H2",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "Treasury Directive 75-02, Department of the Treasury National Environmental Policy Act (NEPA) Program, Appendix 1: Categorical Exclusions (as provided by the Department of the Treasury on December 17, 2026)",
+            "document_date": "2026-12-16",
+            "locator": "Appendix 1, H2",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
+          }
+        ],
+        "source_exclusion_id": "92751784-e974-54cc-b219-90e5ca2e8bf8",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Projects for the acquisition, disposition, rehabilitation and/or modernization of 200,000 square feet or less of existing commercial space when all the following conditions are met:\n(a) The Project does not involve changes in existing land use from residential to nonresidential;\n(b) The estimated cost of rehabilitation is less than 75 percent of the total estimated cost of replacement after rehabilitation; and\n(c) The Project does not involve the demolition of more than 10,000 square feet of commercial space containing the primary use served by the Project",
+        "citation": "Treasury Directive 75-02, Appendix 1, H3",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "Treasury Directive 75-02, Department of the Treasury National Environmental Policy Act (NEPA) Program, Appendix 1: Categorical Exclusions (as provided by the Department of the Treasury on December 17, 2026)",
+            "document_date": "2026-12-16",
+            "locator": "Appendix 1, H3",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
+          }
+        ],
+        "source_exclusion_id": "77e1a431-6acf-50ea-aae9-0c53f5da5695",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Projects for the construction of 100,000 square feet or less of commercial space when all the following conditions are met:\n(a) The Project does not involve changes in existing land use from residential to nonresidential: and;\n(b) The Project does not involve the demolition of more than 10,000 square feet of commercial space containing the primary use served by the Project",
+        "citation": "Treasury Directive 75-02, Appendix 1, H4",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "Treasury Directive 75-02, Department of the Treasury National Environmental Policy Act (NEPA) Program, Appendix 1: Categorical Exclusions (as provided by the Department of the Treasury on December 17, 2026)",
+            "document_date": "2026-12-16",
+            "locator": "Appendix 1, H4",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
+          }
+        ],
+        "source_exclusion_id": "d2694160-f464-5db5-a89f-68fb0766c391",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Projects involving CDFI Fund financial assistance of $3,000,000 or less",
+        "citation": "Treasury Directive 75-02, Appendix 1, H5",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "Treasury Directive 75-02, Department of the Treasury National Environmental Policy Act (NEPA) Program, Appendix 1: Categorical Exclusions (as provided by the Department of the Treasury on December 17, 2026)",
+            "document_date": "2026-12-16",
+            "locator": "Appendix 1, H5",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
+          }
+        ],
+        "source_exclusion_id": "a50223aa-d328-58e1-91f1-25016c611e85",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Actions involving CDFI Fund financial assistance that is used to increase the permanent capital and/or liquidity of an applicant",
+        "citation": "Treasury Directive 75-02, Appendix 1, H6",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "Treasury Directive 75-02, Department of the Treasury National Environmental Policy Act (NEPA) Program, Appendix 1: Categorical Exclusions (as provided by the Department of the Treasury on December 17, 2026)",
+            "document_date": "2026-12-16",
+            "locator": "Appendix 1, H6",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
+          }
+        ],
+        "source_exclusion_id": "cc78a285-c291-5b61-8c84-628750da02e0",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Projects in which CDFI Fund financial assistance exceeds $3,000,000, but this amount represents less than 10% of the Total Project Cost.",
+        "citation": "Treasury Directive 75-02, Appendix 1, H7",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "Treasury Directive 75-02, Department of the Treasury National Environmental Policy Act (NEPA) Program, Appendix 1: Categorical Exclusions (as provided by the Department of the Treasury on December 17, 2026)",
+            "document_date": "2026-12-16",
+            "locator": "Appendix 1, H7",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
+          }
+        ],
+        "source_exclusion_id": "86310e74-eb73-53fc-bc4c-e2a8284da657",
+        "status": "active"
+      },
       {
         "adopted": false,
         "ce_core": "Actions directly related to the administration or operation of the Fund (e.g. personnel actions, including, but not limited to, staff recruitment and training; purchase of goods and services for the Fund, including, but not limited to, furnishings, equipment, supplies and services; space acquisition; property management; and security)",
@@ -33,7 +173,8 @@
           }
         ],
         "source_exclusion_id": "acbea169-63f8-5c77-80d7-00f842817788",
-        "status": "active"
+        "status": "deprecated",
+        "status_note": "Not in Appendix 1 of Treasury Directive 75-02 as the Department of the Treasury provided it on December 17, 2026. It remains printed at 12 CFR 1815.110."
       },
       {
         "adopted": false,
@@ -53,7 +194,8 @@
           }
         ],
         "source_exclusion_id": "dc0737a7-5379-5502-a0d7-6b156d795d89",
-        "status": "active"
+        "status": "deprecated",
+        "status_note": "Not in Appendix 1 of Treasury Directive 75-02 as the Department of the Treasury provided it on December 17, 2026. It remains printed at 12 CFR 1815.110."
       },
       {
         "adopted": false,
@@ -73,7 +215,8 @@
           }
         ],
         "source_exclusion_id": "6ed6b04d-bec3-57be-9962-55665005ffd6",
-        "status": "active"
+        "status": "deprecated",
+        "status_note": "Not in Appendix 1 of Treasury Directive 75-02 as the Department of the Treasury provided it on December 17, 2026. It remains printed at 12 CFR 1815.110."
       },
       {
         "adopted": false,
@@ -93,87 +236,8 @@
           }
         ],
         "source_exclusion_id": "ca42a2b7-ab7b-52f5-8191-daa3aa056845",
-        "status": "active"
-      },
-      {
-        "adopted": false,
-        "ce_core": "Projects for the acquisition, disposition, rehabilitation and/or modernization of 500 existing housing units or less when all the following conditions are met:\n(1) Unit density is not increased more than 20 percent;\n(2) The Project does not involve changes in land use from nonresidential to residential;\n(3) The estimated cost of rehabilitation is less than 75 percent of the total estimated cost of replacement after rehabilitation; and\n(4) The Project does not involve the demolition of one or more buildings containing the primary use served by the project that, together, have more than 20 percent of the square footage of the Project",
-        "citation": "12 CFR 1815.110(e)",
-        "identity": {
-          "status": "provisional"
-        },
-        "references": [
-          {
-            "citation": "12 CFR part 1815, Environmental Quality (Community Development Financial Institutions Fund)",
-            "document_date": "2026-11-27",
-            "locator": "12 CFR 1815.110(e)",
-            "role": "basis",
-            "source_kind": "regulation",
-            "url": "https://www.ecfr.gov/current/title-12/chapter-XVIII/part-1815"
-          }
-        ],
-        "source_exclusion_id": "78f82bf6-7743-597d-bc1c-ee14b4afd860",
-        "status": "active"
-      },
-      {
-        "adopted": false,
-        "ce_core": "Projects for the construction of 200 housing units or less when all the following conditions are met:\n(1) The Project does not involve changes in existing land use from nonresidential to residential; and\n(2) The Project does not involve the demolition of one or more buildings containing the primary use served by the project that, together, have more than 20 percent of the square footage of the Project",
-        "citation": "12 CFR 1815.110(f)",
-        "identity": {
-          "status": "provisional"
-        },
-        "references": [
-          {
-            "citation": "12 CFR part 1815, Environmental Quality (Community Development Financial Institutions Fund)",
-            "document_date": "2026-11-27",
-            "locator": "12 CFR 1815.110(f)",
-            "role": "basis",
-            "source_kind": "regulation",
-            "url": "https://www.ecfr.gov/current/title-12/chapter-XVIII/part-1815"
-          }
-        ],
-        "source_exclusion_id": "92751784-e974-54cc-b219-90e5ca2e8bf8",
-        "status": "active"
-      },
-      {
-        "adopted": false,
-        "ce_core": "Projects for the acquisition, disposition, rehabilitation and/or modernization of 200,000 square feet or less of existing commercial space when all the following conditions are met:\n(1) The Project does not involve changes in existing land use from residential to nonresidential;\n(2) The estimated cost of rehabilitation is less than 75 percent of the total estimated cost of replacement after rehabilitation; and\n(3) The Project does not involve the demolition of more than 10,000 square feet of commercial space containing the primary use served by the Project",
-        "citation": "12 CFR 1815.110(g)",
-        "identity": {
-          "status": "provisional"
-        },
-        "references": [
-          {
-            "citation": "12 CFR part 1815, Environmental Quality (Community Development Financial Institutions Fund)",
-            "document_date": "2026-11-27",
-            "locator": "12 CFR 1815.110(g)",
-            "role": "basis",
-            "source_kind": "regulation",
-            "url": "https://www.ecfr.gov/current/title-12/chapter-XVIII/part-1815"
-          }
-        ],
-        "source_exclusion_id": "77e1a431-6acf-50ea-aae9-0c53f5da5695",
-        "status": "active"
-      },
-      {
-        "adopted": false,
-        "ce_core": "Projects for the construction of 100,000 square feet or less of commercial space when all the following conditions are met:\n(1) The Project does not involve changes in existing land use from residential to nonresidential: and\n(2) The Project does not involve the demolition of more than 10,000 square feet of commercial space containing the primary use served by the Project",
-        "citation": "12 CFR 1815.110(h)",
-        "identity": {
-          "status": "provisional"
-        },
-        "references": [
-          {
-            "citation": "12 CFR part 1815, Environmental Quality (Community Development Financial Institutions Fund)",
-            "document_date": "2026-11-27",
-            "locator": "12 CFR 1815.110(h)",
-            "role": "basis",
-            "source_kind": "regulation",
-            "url": "https://www.ecfr.gov/current/title-12/chapter-XVIII/part-1815"
-          }
-        ],
-        "source_exclusion_id": "d2694160-f464-5db5-a89f-68fb0766c391",
-        "status": "active"
+        "status": "deprecated",
+        "status_note": "Not in Appendix 1 of Treasury Directive 75-02 as the Department of the Treasury provided it on December 17, 2026. It remains printed at 12 CFR 1815.110."
       },
       {
         "adopted": false,
@@ -193,27 +257,8 @@
           }
         ],
         "source_exclusion_id": "8f16dc8c-daf9-529d-b86d-00ce9c7f7ad1",
-        "status": "active"
-      },
-      {
-        "adopted": false,
-        "ce_core": "Projects involving Fund financial assistance of $1,000,000 or less",
-        "citation": "12 CFR 1815.110(j)",
-        "identity": {
-          "status": "provisional"
-        },
-        "references": [
-          {
-            "citation": "12 CFR part 1815, Environmental Quality (Community Development Financial Institutions Fund)",
-            "document_date": "2026-11-27",
-            "locator": "12 CFR 1815.110(j)",
-            "role": "basis",
-            "source_kind": "regulation",
-            "url": "https://www.ecfr.gov/current/title-12/chapter-XVIII/part-1815"
-          }
-        ],
-        "source_exclusion_id": "a50223aa-d328-58e1-91f1-25016c611e85",
-        "status": "active"
+        "status": "deprecated",
+        "status_note": "Not in Appendix 1 of Treasury Directive 75-02 as the Department of the Treasury provided it on December 17, 2026. It remains printed at 12 CFR 1815.110."
       },
       {
         "adopted": false,
@@ -233,27 +278,8 @@
           }
         ],
         "source_exclusion_id": "ab699458-3bcd-5fbd-af8f-0c4be7321e63",
-        "status": "active"
-      },
-      {
-        "adopted": false,
-        "ce_core": "Actions involving Fund financial assistance that is used to increase the permanent capital and/or liquidity of an applicant",
-        "citation": "12 CFR 1815.110(l)",
-        "identity": {
-          "status": "provisional"
-        },
-        "references": [
-          {
-            "citation": "12 CFR part 1815, Environmental Quality (Community Development Financial Institutions Fund)",
-            "document_date": "2026-11-27",
-            "locator": "12 CFR 1815.110(l)",
-            "role": "basis",
-            "source_kind": "regulation",
-            "url": "https://www.ecfr.gov/current/title-12/chapter-XVIII/part-1815"
-          }
-        ],
-        "source_exclusion_id": "cc78a285-c291-5b61-8c84-628750da02e0",
-        "status": "active"
+        "status": "deprecated",
+        "status_note": "Not in Appendix 1 of Treasury Directive 75-02 as the Department of the Treasury provided it on December 17, 2026. It remains printed at 12 CFR 1815.110."
       },
       {
         "adopted": false,
@@ -273,7 +299,8 @@
           }
         ],
         "source_exclusion_id": "15fa6631-c97c-5814-a95b-55f9290f2bf6",
-        "status": "active"
+        "status": "deprecated",
+        "status_note": "Not in Appendix 1 of Treasury Directive 75-02 as the Department of the Treasury provided it on December 17, 2026. It remains printed at 12 CFR 1815.110."
       },
       {
         "adopted": false,
@@ -293,11 +320,68 @@
           }
         ],
         "source_exclusion_id": "b2bfbad2-3cd5-5e50-9407-8f30355a498f",
-        "status": "active"
+        "status": "deprecated",
+        "status_note": "Not in Appendix 1 of Treasury Directive 75-02 as the Department of the Treasury provided it on December 17, 2026. It remains printed at 12 CFR 1815.110."
       }
     ],
     "exclusion_conditions": [],
     "exclusion_details": [
+      {
+        "display_title": "H1",
+        "header": "Treasury Directive 75-02, Appendix 1, H1",
+        "section_header": "COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS FUND (CDFI Fund)",
+        "section_header_id": "header-community-development-financial-institutions-fund-cdfi-fund",
+        "source_exclusion_id": "78f82bf6-7743-597d-bc1c-ee14b4afd860",
+        "source_url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
+      },
+      {
+        "display_title": "H2",
+        "header": "Treasury Directive 75-02, Appendix 1, H2",
+        "section_header": "COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS FUND (CDFI Fund)",
+        "section_header_id": "header-community-development-financial-institutions-fund-cdfi-fund",
+        "source_exclusion_id": "92751784-e974-54cc-b219-90e5ca2e8bf8",
+        "source_url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
+      },
+      {
+        "display_title": "H3",
+        "header": "Treasury Directive 75-02, Appendix 1, H3",
+        "section_header": "COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS FUND (CDFI Fund)",
+        "section_header_id": "header-community-development-financial-institutions-fund-cdfi-fund",
+        "source_exclusion_id": "77e1a431-6acf-50ea-aae9-0c53f5da5695",
+        "source_url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
+      },
+      {
+        "display_title": "H4",
+        "header": "Treasury Directive 75-02, Appendix 1, H4",
+        "section_header": "COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS FUND (CDFI Fund)",
+        "section_header_id": "header-community-development-financial-institutions-fund-cdfi-fund",
+        "source_exclusion_id": "d2694160-f464-5db5-a89f-68fb0766c391",
+        "source_url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
+      },
+      {
+        "display_title": "H5",
+        "header": "Treasury Directive 75-02, Appendix 1, H5",
+        "section_header": "COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS FUND (CDFI Fund)",
+        "section_header_id": "header-community-development-financial-institutions-fund-cdfi-fund",
+        "source_exclusion_id": "a50223aa-d328-58e1-91f1-25016c611e85",
+        "source_url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
+      },
+      {
+        "display_title": "H6",
+        "header": "Treasury Directive 75-02, Appendix 1, H6",
+        "section_header": "COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS FUND (CDFI Fund)",
+        "section_header_id": "header-community-development-financial-institutions-fund-cdfi-fund",
+        "source_exclusion_id": "cc78a285-c291-5b61-8c84-628750da02e0",
+        "source_url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
+      },
+      {
+        "display_title": "H7",
+        "header": "Treasury Directive 75-02, Appendix 1, H7",
+        "section_header": "COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS FUND (CDFI Fund)",
+        "section_header_id": "header-community-development-financial-institutions-fund-cdfi-fund",
+        "source_exclusion_id": "86310e74-eb73-53fc-bc4c-e2a8284da657",
+        "source_url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
+      },
       {
         "display_title": "(a)",
         "header": "12 CFR 1815.110(a)",
@@ -323,51 +407,15 @@
         "source_url": "https://www.ecfr.gov/current/title-12/section-1815.110"
       },
       {
-        "display_title": "(e)",
-        "header": "12 CFR 1815.110(e)",
-        "source_exclusion_id": "78f82bf6-7743-597d-bc1c-ee14b4afd860",
-        "source_url": "https://www.ecfr.gov/current/title-12/section-1815.110"
-      },
-      {
-        "display_title": "(f)",
-        "header": "12 CFR 1815.110(f)",
-        "source_exclusion_id": "92751784-e974-54cc-b219-90e5ca2e8bf8",
-        "source_url": "https://www.ecfr.gov/current/title-12/section-1815.110"
-      },
-      {
-        "display_title": "(g)",
-        "header": "12 CFR 1815.110(g)",
-        "source_exclusion_id": "77e1a431-6acf-50ea-aae9-0c53f5da5695",
-        "source_url": "https://www.ecfr.gov/current/title-12/section-1815.110"
-      },
-      {
-        "display_title": "(h)",
-        "header": "12 CFR 1815.110(h)",
-        "source_exclusion_id": "d2694160-f464-5db5-a89f-68fb0766c391",
-        "source_url": "https://www.ecfr.gov/current/title-12/section-1815.110"
-      },
-      {
         "display_title": "(i)",
         "header": "12 CFR 1815.110(i)",
         "source_exclusion_id": "8f16dc8c-daf9-529d-b86d-00ce9c7f7ad1",
         "source_url": "https://www.ecfr.gov/current/title-12/section-1815.110"
       },
       {
-        "display_title": "(j)",
-        "header": "12 CFR 1815.110(j)",
-        "source_exclusion_id": "a50223aa-d328-58e1-91f1-25016c611e85",
-        "source_url": "https://www.ecfr.gov/current/title-12/section-1815.110"
-      },
-      {
         "display_title": "(k)",
         "header": "12 CFR 1815.110(k)",
         "source_exclusion_id": "ab699458-3bcd-5fbd-af8f-0c4be7321e63",
-        "source_url": "https://www.ecfr.gov/current/title-12/section-1815.110"
-      },
-      {
-        "display_title": "(l)",
-        "header": "12 CFR 1815.110(l)",
-        "source_exclusion_id": "cc78a285-c291-5b61-8c84-628750da02e0",
         "source_url": "https://www.ecfr.gov/current/title-12/section-1815.110"
       },
       {
@@ -385,8 +433,113 @@
     ],
     "exclusion_extraordinary_circumstances": [
       {
+        "circumstance_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated CDFI Fund official determines it meets the criteria stated in TD 75-02 Section 2.b or involves extraordinary circumstances that may have a significant environmental effect.",
+        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-cdfi",
+        "references": [
+          {
+            "citation": "Treasury Directive 75-02, Department of the Treasury National Environmental Policy Act (NEPA) Program, Appendix 1: Categorical Exclusions (as provided by the Department of the Treasury on December 17, 2026)",
+            "document_date": "2026-12-16",
+            "locator": "Appendix 1, heading 'COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS FUND (CDFI Fund)'",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
+          }
+        ],
+        "source_exclusion_id": "78f82bf6-7743-597d-bc1c-ee14b4afd860"
+      },
+      {
+        "circumstance_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated CDFI Fund official determines it meets the criteria stated in TD 75-02 Section 2.b or involves extraordinary circumstances that may have a significant environmental effect.",
+        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-cdfi",
+        "references": [
+          {
+            "citation": "Treasury Directive 75-02, Department of the Treasury National Environmental Policy Act (NEPA) Program, Appendix 1: Categorical Exclusions (as provided by the Department of the Treasury on December 17, 2026)",
+            "document_date": "2026-12-16",
+            "locator": "Appendix 1, heading 'COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS FUND (CDFI Fund)'",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
+          }
+        ],
+        "source_exclusion_id": "92751784-e974-54cc-b219-90e5ca2e8bf8"
+      },
+      {
+        "circumstance_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated CDFI Fund official determines it meets the criteria stated in TD 75-02 Section 2.b or involves extraordinary circumstances that may have a significant environmental effect.",
+        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-cdfi",
+        "references": [
+          {
+            "citation": "Treasury Directive 75-02, Department of the Treasury National Environmental Policy Act (NEPA) Program, Appendix 1: Categorical Exclusions (as provided by the Department of the Treasury on December 17, 2026)",
+            "document_date": "2026-12-16",
+            "locator": "Appendix 1, heading 'COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS FUND (CDFI Fund)'",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
+          }
+        ],
+        "source_exclusion_id": "77e1a431-6acf-50ea-aae9-0c53f5da5695"
+      },
+      {
+        "circumstance_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated CDFI Fund official determines it meets the criteria stated in TD 75-02 Section 2.b or involves extraordinary circumstances that may have a significant environmental effect.",
+        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-cdfi",
+        "references": [
+          {
+            "citation": "Treasury Directive 75-02, Department of the Treasury National Environmental Policy Act (NEPA) Program, Appendix 1: Categorical Exclusions (as provided by the Department of the Treasury on December 17, 2026)",
+            "document_date": "2026-12-16",
+            "locator": "Appendix 1, heading 'COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS FUND (CDFI Fund)'",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
+          }
+        ],
+        "source_exclusion_id": "d2694160-f464-5db5-a89f-68fb0766c391"
+      },
+      {
+        "circumstance_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated CDFI Fund official determines it meets the criteria stated in TD 75-02 Section 2.b or involves extraordinary circumstances that may have a significant environmental effect.",
+        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-cdfi",
+        "references": [
+          {
+            "citation": "Treasury Directive 75-02, Department of the Treasury National Environmental Policy Act (NEPA) Program, Appendix 1: Categorical Exclusions (as provided by the Department of the Treasury on December 17, 2026)",
+            "document_date": "2026-12-16",
+            "locator": "Appendix 1, heading 'COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS FUND (CDFI Fund)'",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
+          }
+        ],
+        "source_exclusion_id": "a50223aa-d328-58e1-91f1-25016c611e85"
+      },
+      {
+        "circumstance_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated CDFI Fund official determines it meets the criteria stated in TD 75-02 Section 2.b or involves extraordinary circumstances that may have a significant environmental effect.",
+        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-cdfi",
+        "references": [
+          {
+            "citation": "Treasury Directive 75-02, Department of the Treasury National Environmental Policy Act (NEPA) Program, Appendix 1: Categorical Exclusions (as provided by the Department of the Treasury on December 17, 2026)",
+            "document_date": "2026-12-16",
+            "locator": "Appendix 1, heading 'COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS FUND (CDFI Fund)'",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
+          }
+        ],
+        "source_exclusion_id": "cc78a285-c291-5b61-8c84-628750da02e0"
+      },
+      {
+        "circumstance_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated CDFI Fund official determines it meets the criteria stated in TD 75-02 Section 2.b or involves extraordinary circumstances that may have a significant environmental effect.",
+        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-cdfi",
+        "references": [
+          {
+            "citation": "Treasury Directive 75-02, Department of the Treasury National Environmental Policy Act (NEPA) Program, Appendix 1: Categorical Exclusions (as provided by the Department of the Treasury on December 17, 2026)",
+            "document_date": "2026-12-16",
+            "locator": "Appendix 1, heading 'COMMUNITY DEVELOPMENT FINANCIAL INSTITUTIONS FUND (CDFI Fund)'",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
+          }
+        ],
+        "source_exclusion_id": "86310e74-eb73-53fc-bc4c-e2a8284da657"
+      },
+      {
         "circumstance_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated Fund official determines it meets the criteria stated in § 1815.109 or involves extraordinary circumstances that may have a significant environmental effect.",
-        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-1815-110",
+        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-1995-1815-110",
         "references": [
           {
             "citation": "12 CFR part 1815, Environmental Quality (Community Development Financial Institutions Fund)",
@@ -401,7 +554,7 @@
       },
       {
         "circumstance_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated Fund official determines it meets the criteria stated in § 1815.109 or involves extraordinary circumstances that may have a significant environmental effect.",
-        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-1815-110",
+        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-1995-1815-110",
         "references": [
           {
             "citation": "12 CFR part 1815, Environmental Quality (Community Development Financial Institutions Fund)",
@@ -416,7 +569,7 @@
       },
       {
         "circumstance_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated Fund official determines it meets the criteria stated in § 1815.109 or involves extraordinary circumstances that may have a significant environmental effect.",
-        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-1815-110",
+        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-1995-1815-110",
         "references": [
           {
             "citation": "12 CFR part 1815, Environmental Quality (Community Development Financial Institutions Fund)",
@@ -431,7 +584,7 @@
       },
       {
         "circumstance_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated Fund official determines it meets the criteria stated in § 1815.109 or involves extraordinary circumstances that may have a significant environmental effect.",
-        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-1815-110",
+        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-1995-1815-110",
         "references": [
           {
             "citation": "12 CFR part 1815, Environmental Quality (Community Development Financial Institutions Fund)",
@@ -446,67 +599,7 @@
       },
       {
         "circumstance_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated Fund official determines it meets the criteria stated in § 1815.109 or involves extraordinary circumstances that may have a significant environmental effect.",
-        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-1815-110",
-        "references": [
-          {
-            "citation": "12 CFR part 1815, Environmental Quality (Community Development Financial Institutions Fund)",
-            "document_date": "2026-11-27",
-            "locator": "12 CFR 1815.110, introductory text",
-            "role": "extraordinary_circumstance",
-            "source_kind": "regulation",
-            "url": "https://www.ecfr.gov/current/title-12/chapter-XVIII/part-1815"
-          }
-        ],
-        "source_exclusion_id": "78f82bf6-7743-597d-bc1c-ee14b4afd860"
-      },
-      {
-        "circumstance_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated Fund official determines it meets the criteria stated in § 1815.109 or involves extraordinary circumstances that may have a significant environmental effect.",
-        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-1815-110",
-        "references": [
-          {
-            "citation": "12 CFR part 1815, Environmental Quality (Community Development Financial Institutions Fund)",
-            "document_date": "2026-11-27",
-            "locator": "12 CFR 1815.110, introductory text",
-            "role": "extraordinary_circumstance",
-            "source_kind": "regulation",
-            "url": "https://www.ecfr.gov/current/title-12/chapter-XVIII/part-1815"
-          }
-        ],
-        "source_exclusion_id": "92751784-e974-54cc-b219-90e5ca2e8bf8"
-      },
-      {
-        "circumstance_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated Fund official determines it meets the criteria stated in § 1815.109 or involves extraordinary circumstances that may have a significant environmental effect.",
-        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-1815-110",
-        "references": [
-          {
-            "citation": "12 CFR part 1815, Environmental Quality (Community Development Financial Institutions Fund)",
-            "document_date": "2026-11-27",
-            "locator": "12 CFR 1815.110, introductory text",
-            "role": "extraordinary_circumstance",
-            "source_kind": "regulation",
-            "url": "https://www.ecfr.gov/current/title-12/chapter-XVIII/part-1815"
-          }
-        ],
-        "source_exclusion_id": "77e1a431-6acf-50ea-aae9-0c53f5da5695"
-      },
-      {
-        "circumstance_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated Fund official determines it meets the criteria stated in § 1815.109 or involves extraordinary circumstances that may have a significant environmental effect.",
-        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-1815-110",
-        "references": [
-          {
-            "citation": "12 CFR part 1815, Environmental Quality (Community Development Financial Institutions Fund)",
-            "document_date": "2026-11-27",
-            "locator": "12 CFR 1815.110, introductory text",
-            "role": "extraordinary_circumstance",
-            "source_kind": "regulation",
-            "url": "https://www.ecfr.gov/current/title-12/chapter-XVIII/part-1815"
-          }
-        ],
-        "source_exclusion_id": "d2694160-f464-5db5-a89f-68fb0766c391"
-      },
-      {
-        "circumstance_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated Fund official determines it meets the criteria stated in § 1815.109 or involves extraordinary circumstances that may have a significant environmental effect.",
-        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-1815-110",
+        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-1995-1815-110",
         "references": [
           {
             "citation": "12 CFR part 1815, Environmental Quality (Community Development Financial Institutions Fund)",
@@ -521,22 +614,7 @@
       },
       {
         "circumstance_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated Fund official determines it meets the criteria stated in § 1815.109 or involves extraordinary circumstances that may have a significant environmental effect.",
-        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-1815-110",
-        "references": [
-          {
-            "citation": "12 CFR part 1815, Environmental Quality (Community Development Financial Institutions Fund)",
-            "document_date": "2026-11-27",
-            "locator": "12 CFR 1815.110, introductory text",
-            "role": "extraordinary_circumstance",
-            "source_kind": "regulation",
-            "url": "https://www.ecfr.gov/current/title-12/chapter-XVIII/part-1815"
-          }
-        ],
-        "source_exclusion_id": "a50223aa-d328-58e1-91f1-25016c611e85"
-      },
-      {
-        "circumstance_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated Fund official determines it meets the criteria stated in § 1815.109 or involves extraordinary circumstances that may have a significant environmental effect.",
-        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-1815-110",
+        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-1995-1815-110",
         "references": [
           {
             "citation": "12 CFR part 1815, Environmental Quality (Community Development Financial Institutions Fund)",
@@ -551,22 +629,7 @@
       },
       {
         "circumstance_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated Fund official determines it meets the criteria stated in § 1815.109 or involves extraordinary circumstances that may have a significant environmental effect.",
-        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-1815-110",
-        "references": [
-          {
-            "citation": "12 CFR part 1815, Environmental Quality (Community Development Financial Institutions Fund)",
-            "document_date": "2026-11-27",
-            "locator": "12 CFR 1815.110, introductory text",
-            "role": "extraordinary_circumstance",
-            "source_kind": "regulation",
-            "url": "https://www.ecfr.gov/current/title-12/chapter-XVIII/part-1815"
-          }
-        ],
-        "source_exclusion_id": "cc78a285-c291-5b61-8c84-628750da02e0"
-      },
-      {
-        "circumstance_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated Fund official determines it meets the criteria stated in § 1815.109 or involves extraordinary circumstances that may have a significant environmental effect.",
-        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-1815-110",
+        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-1995-1815-110",
         "references": [
           {
             "citation": "12 CFR part 1815, Environmental Quality (Community Development Financial Institutions Fund)",
@@ -581,7 +644,7 @@
       },
       {
         "circumstance_text": "An action which falls into one of the categories below may still require the preparation of an EIS or environmental assessment if the designated Fund official determines it meets the criteria stated in § 1815.109 or involves extraordinary circumstances that may have a significant environmental effect.",
-        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-1815-110",
+        "extraordinary_circumstance_id": "ec-treas-treas-cdfi-1995-1815-110",
         "references": [
           {
             "citation": "12 CFR part 1815, Environmental Quality (Community Development Financial Institutions Fund)",
@@ -597,9 +660,9 @@
     ]
   },
   "published": {
-    "current_as_of": "2026-12-01",
-    "last_updated": "1995-10-19",
-    "version": "as of 1995-10-19"
+    "current_as_of": "2026-12-17",
+    "last_updated": "2026-12-16",
+    "version": "as of 2026-12-16"
   },
   "references": [
     {
@@ -608,6 +671,13 @@
       "role": "basis",
       "source_kind": "regulation",
       "url": "https://www.ecfr.gov/current/title-12/chapter-XVIII/part-1815"
+    },
+    {
+      "citation": "Treasury Directive 75-02, Department of the Treasury National Environmental Policy Act (NEPA) Program, Appendix 1: Categorical Exclusions (as provided by the Department of the Treasury on December 17, 2026)",
+      "document_date": "2026-12-16",
+      "role": "basis",
+      "source_kind": "implementing_procedures",
+      "url": "https://home.treasury.gov/about/general-information/orders-and-directives/td75-02"
     }
   ],
   "schema_version": "1.2"
