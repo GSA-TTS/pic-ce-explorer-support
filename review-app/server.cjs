@@ -23,11 +23,12 @@ if (upstreamCommit === 'unknown') try { upstreamCommit = require('node:fs').read
 // Each enabled agency gets its own workspace, session cookie and saved review.
 // One sign-in page serves them all: the username decides which agency opens.
 const entries = new Map();
+const ownWorkspaces = new Set(hosting.agencies.filter(a => a.enabled).map(a => a.abbreviation));
 for (const agency of hosting.agencies.filter(a => a.enabled)) {
   const token = randomBytes(32).toString('hex');
   const store = pool ? new PostgresStore(pool, agency.workspace) : new FileStore(path.join(DATA, agency.localData ?? agency.code));
   entries.set(agency.code, {
-    workspace: createWorkspace({ agency, upstream: UPSTREAM, store, site, hosted: hosting.hosted, token, upstreamCommit }),
+    workspace: createWorkspace({ agency, upstream: UPSTREAM, store, site, hosted: hosting.hosted, token, upstreamCommit, ownWorkspaces }),
     config: agency,
     auth: createAuthentication({ ...agency, hosted: hosting.hosted, origin: hosting.origin }, { csrfToken: token, basePath: `/${agency.code}`, sessionCookie: `__Host-review-${agency.code}` }),
   });

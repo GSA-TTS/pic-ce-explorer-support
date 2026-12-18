@@ -16,7 +16,10 @@
   </header>
   <section class="workspace-bar">
     <div><span class="eyebrow"><span id="agency-heading"></span> · CONTENT REVIEW</span><h1>Does this text look right?</h1><p>Review the wording below. Add a comment or suggest a correction. Nothing publishes from this workspace.</p></div>
-    <div class="export-actions"><a href="api/export/review" class="button primary">Export feedback</a><details class="export-more"><summary>More options</summary><a href="api/export/source" class="button secondary">Export draft JSON ↓</a></details></div>
+    <div class="export-actions">
+      <div class="export-option"><a href="api/export/review" class="button primary" aria-describedby="export-feedback-note">Export comments and edits ↓</a><p id="export-feedback-note">A record of the comments and edits made here. This is not the CE JSON file.</p></div>
+      <div class="export-option"><label id="export-component-label" hidden>File to export<select id="export-component"></select></label><a id="export-file" href="api/export/source" class="button secondary" aria-describedby="export-file-note export-component-note">Export edited CE JSON file ↓</a><p id="export-file-note" class="export-warning"><strong>Warning:</strong> includes reviewers’ saved edits, but not their comments.</p><p id="export-component-note" hidden></p></div>
+    </div>
   </section>
   <div id="message" role="status" aria-live="polite"></div>
   <main class="workspace">

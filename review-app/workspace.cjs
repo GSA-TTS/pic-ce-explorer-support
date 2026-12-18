@@ -3,6 +3,7 @@ const path = require('node:path');
 const { randomUUID, createHash } = require('node:crypto');
 const model = require('./model.cjs');
 const additions = require('./additions.cjs');
+const components = require('./components.cjs');
 
 const ROOT = __dirname;
 const hash = value => createHash('sha256').update(value).digest('hex');
@@ -25,11 +26,13 @@ async function readBody(req) {
 
 // One agency's review: its source snapshot, saved draft, comments and API.
 // Everything is scoped to `agency`; routes arrive with the /<code> prefix removed.
-function createWorkspace({ agency, upstream, store, site, hosted, token, upstreamCommit }) {
-  const sourcePath = agency.source.upstream ? path.join(upstream, agency.source.upstream) : path.resolve(ROOT, process.env.REVIEW_SOURCE_ROOT || '..', agency.source.file);
+function createWorkspace({ agency, upstream, store, site, hosted, token, upstreamCommit, ownWorkspaces = new Set() }) {
+  const sourceRoot = path.resolve(ROOT, process.env.REVIEW_SOURCE_ROOT || '..');
+  const sourcePath = agency.source.upstream ? path.join(upstream, agency.source.upstream) : path.resolve(sourceRoot, agency.source.file);
+  const published = components.readPublished(agency, sourceRoot);
   const sourceBytes = fs.readFileSync(sourcePath);
   const base = `/${agency.code}`;
-  let state, projection;
+  let state, projection, parts = [];
 
   const project = doc => site.project(doc, agency.abbreviation);
   async function persist(next) {
@@ -48,9 +51,20 @@ function createWorkspace({ agency, upstream, store, site, hosted, token, upstrea
   function revision(body) { if (body.revision !== state.revision) throw fail('A newer review was saved. Refresh before trying again.', 409); }
   function author(body) { const name = String(body.author || '').trim(); if (!name || name.length > 120) throw fail('Enter a reviewer name (up to 120 characters)'); return name; }
 
+  // Components whose separate files can be exported, with how many of their CEs were edited.
+  function componentList(records) {
+    const edited = new Set(records.filter(r => r.changed).map(r => model.core(state.original)[r.index].source_exclusion_id));
+    return parts.map(({ code, doc }) => ({ code, name: doc.agency.name, records: model.core(doc).length, edited: model.core(doc).filter(r => edited.has(r.source_exclusion_id)).length, ownWorkspace: code !== agency.abbreviation && ownWorkspaces.has(code) }));
+  }
+  function download(res, name, type, body) {
+    res.writeHead(200, { 'Content-Type': type, 'Content-Disposition': `attachment; filename="${name}"`, 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff' });
+    res.end(body);
+  }
+
   function summary() {
+    const records = model.records(state);
     const templateSha256 = hash(fs.readFileSync(site.templatePath));
-    return { agency: { code: agency.code, abbreviation: agency.abbreviation, name: agency.name, heading: agency.heading }, hosted, revision: state.revision, updatedAt: state.updatedAt, records: model.records(state), comments: state.comments, history: state.history.map(({ changes, ...entry }) => ({ ...entry, changedFields: changes.length })), evidence: state.evidence, renderer: { upstreamCommit, templateSha256 }, token, upstreamChanged: state.evidence.sourceSha256 !== hash(sourceBytes), templateSha256, validation: { ok: true, warnings: projection.warnings || [] } };
+    return { agency: { code: agency.code, abbreviation: agency.abbreviation, name: agency.name, heading: agency.heading }, hosted, revision: state.revision, updatedAt: state.updatedAt, records, components: componentList(records), comments: state.comments, history: state.history.map(({ changes, ...entry }) => ({ ...entry, changedFields: changes.length })), evidence: state.evidence, renderer: { upstreamCommit, templateSha256 }, token, upstreamChanged: state.evidence.sourceSha256 !== hash(sourceBytes), templateSha256, validation: { ok: true, warnings: projection.warnings || [] } };
   }
 
   async function mutation(url, body) {
@@ -114,8 +128,15 @@ function createWorkspace({ agency, upstream, store, site, hosted, token, upstrea
       return res.end(await site.render(card, url.searchParams.get('review') === '1' ? { source: state.draft, index } : undefined, base));
     }
     if (url.pathname === '/api/export/source') {
-      res.setHeader('Content-Disposition', `attachment; filename="${agency.code}-reviewed-draft.json"`);
-      return json(res, 200, state.draft);
+      // The edited CE file. ?component=DOC-NOAA gives one component's file, ?component=all every one in a ZIP.
+      const wanted = url.searchParams.get('component');
+      const fileName = code => `${code.toLowerCase()}-reviewed-draft.json`;
+      if (!wanted) return download(res, fileName(agency.code), 'application/json; charset=utf-8', components.fileText(state.draft));
+      const chosen = wanted === 'all' ? parts : parts.filter(p => p.code === wanted);
+      if (!chosen.length) throw fail('No separate file for that component', 404);
+      const files = chosen.map(p => ({ name: fileName(p.code), text: components.fileText(components.splitOne(p, state, agency)) }));
+      if (wanted === 'all') return download(res, `${agency.code}-reviewed-drafts.zip`, 'application/zip', components.zip(files));
+      return download(res, files[0].name, 'application/json; charset=utf-8', files[0].text);
     }
     if (url.pathname === '/api/export/review') {
       res.setHeader('Content-Disposition', `attachment; filename="${agency.code}-review-feedback.json"`);
@@ -140,6 +161,8 @@ function createWorkspace({ agency, upstream, store, site, hosted, token, upstrea
     state = await store.initialize(model.makeState(JSON.parse(sourceBytes), { sourcePath, sourceSha256: hash(sourceBytes), upstreamCommit, templateSha256: hash(fs.readFileSync(site.templatePath)), createdAt: new Date().toISOString() }));
     projection = await project(state.draft);
     if (!projection.ok) throw new Error(`${agency.abbreviation}: saved draft failed validation: ` + JSON.stringify(projection.errors));
+    parts = components.forReview(published, state, agency);
+    if (published.length > 1 && !parts.length) console.warn(`${agency.abbreviation}: the review no longer matches the component files, so only the combined file can be exported`);
   }
 
   return { agency, base, sourcePath, start, handle, read: () => store.read(), close: () => store.close() };

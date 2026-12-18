@@ -15,4 +15,6 @@ for (const agency of JSON.parse(fs.readFileSync(path.join(app, 'agencies.json'),
   fs.mkdirSync(path.dirname(to), { recursive: true });
   fs.copyFileSync(path.join(repo, agency.source.file), to);
 }
+// Every agency's published file: a department's review exports back into these.
+fs.cpSync(path.join(repo, 'ce-data/agencies'), path.join(output, 'ce-data/agencies'), { recursive: true, filter: source => !source.endsWith('.DS_Store') });
 console.log(output);
