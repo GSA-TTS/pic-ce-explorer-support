@@ -39,8 +39,12 @@ REVIEW_AGENCIES=doe,epa npm start
   extraordinary circumstances.
 - Comment on any field, resolve comments and mark a CE as reviewed.
 - Undo the latest edit.
-- Export the edited file. Every edit is checked against the CE catalog schema
-  and CE Explorer's rules before it is saved, so the export is always valid.
+- Export the edited CE JSON file. Every edit is checked against the CE catalog
+  schema and CE Explorer's rules before it is saved, so the export is always
+  valid. This file does not include comments. In a department's workspace,
+  reviewers pick one component's file, every component's file in a ZIP, or the
+  combined department file.
+- Export the comments and edits: a record of the review, not a CE file.
 
 Text shared by several CEs, such as a department's extraordinary
 circumstances, is edited once for all of them after the reviewer confirms.

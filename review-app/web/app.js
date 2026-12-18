@@ -20,7 +20,7 @@ async function api(url, body) {
   return data;
 }
 function updateSession(data) {
-  session = data; renderCatalog(); renderActivity();
+  session = data; renderCatalog(); renderActivity(); renderExport();
   const { abbreviation, heading } = session.agency;
   document.title = `${abbreviation} Content Review · Environmental Review Exchange`;
   document.querySelectorAll('.agency-abbreviation').forEach(node => { node.textContent = abbreviation; });
@@ -36,6 +36,21 @@ function updateSession(data) {
   $('workspace-boundary').textContent = session.hosted ? 'Source JSON stays untouched · Shared pilot password · Reviewer names are self-reported' : 'Source JSON stays untouched · Local workspace, no authentication';
   $('template-note').textContent = `Actual detail template and styles · upstream ${(session.renderer?.upstreamCommit || session.evidence.upstreamCommit).slice(0, 8)}. Turn controls off for the clean page. Fetch timestamps and source status are review placeholders, not a live harvest or agency verification.`;
   if (session.upstreamChanged) notify('The source file has changed since this review began. This workspace keeps its original snapshot; export your review before starting a new one.', true);
+}
+// A department's review covers several agency files; let the reviewer pick which to export.
+function renderExport() {
+  const parts = session.components || [], select = $('export-component'), chosen = select.value || 'all';
+  $('export-component-label').hidden = !parts.length;
+  if (!parts.length) return;
+  const option = (value, text) => { const node = el('option', '', text); node.value = value; return node; };
+  const count = part => `${part.records} CE${part.records === 1 ? '' : 's'}${part.edited ? `, ${part.edited} edited` : ''}`;
+  select.replaceChildren(option('all', `All ${parts.length} agency files, separately (ZIP)`), ...parts.map(part => option(part.code, `${part.code} · ${part.name} (${count(part)})`)), option('combined', 'One combined file for the department'));
+  select.value = chosen;
+  const value = select.value, shared = parts.filter(part => part.ownWorkspace && (value === part.code || value === 'all' || value === 'combined'));
+  $('export-file').href = 'api/export/source' + (value === 'combined' ? '' : `?component=${encodeURIComponent(value)}`);
+  $('export-file').textContent = value === 'all' ? 'Export edited CE JSON files ↓' : 'Export edited CE JSON file ↓';
+  $('export-component-note').hidden = !shared.length;
+  $('export-component-note').textContent = shared.length ? `${shared.map(part => part.code).join(', ')} also ${shared.length === 1 ? 'has its own workspace' : 'have their own workspaces'}. Edits made there are not in this export.` : '';
 }
 function renderCatalog() {
   const query = $('ce-search').value.toLowerCase().trim(), filter = $('ce-filter').value;
@@ -359,6 +374,7 @@ for (const button of document.querySelectorAll('[data-view]')) button.addEventLi
 $('comment-mode').addEventListener('click', () => setEditorMode('comment', true));
 $('edit-mode').addEventListener('click', () => setEditorMode('edit', true));
 $('review-controls').addEventListener('change', highlightPreview);
+$('export-component').addEventListener('change', renderExport);
 $('add-text').addEventListener('click', () => setView('content'));
 $('addition-scope').addEventListener('change', () => {
   const field = activeField;
