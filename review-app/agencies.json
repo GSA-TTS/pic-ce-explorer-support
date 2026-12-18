@@ -121,6 +121,16 @@
     }
   },
   {
+    "code": "doc-eda",
+    "abbreviation": "DOC-EDA",
+    "name": "Economic Development Administration",
+    "heading": "Economic Development Administration",
+    "workspace": "doc-eda-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/DOC-EDA/source.json"
+    }
+  },
+  {
     "code": "dod",
     "abbreviation": "DOD",
     "name": "U.S. Department of War (Department of Defense)",
