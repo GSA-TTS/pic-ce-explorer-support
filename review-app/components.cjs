@@ -69,7 +69,10 @@ function splitOne(component, { draft, original }, agency) {
 
 // Offer separate files only if splitting the unedited review gives back exactly the
 // published files. Otherwise the two have drifted apart and a split could lose text.
-function forReview(published, state, agency) {
+// A component with no CEs in the department's review is reviewed only on its own (DOC-EDA).
+function forReview(all, state, agency) {
+  const reviewed = new Set(m.core(state.original).map(row => row.source_exclusion_id));
+  const published = all.filter(c => m.core(c.doc).some(row => reviewed.has(row.source_exclusion_id)));
   if (published.length < 2) return [];
   const total = published.reduce((n, c) => n + m.core(c.doc).length, 0);
   const untouched = { draft: state.original, original: state.original };

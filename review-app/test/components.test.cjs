@@ -63,6 +63,11 @@ test('source document and department details go to the files that use them', () 
   assert.equal(split(review, 'DOC').agency.name, 'Department of Commerce');
 });
 
+test('a component reviewed only on its own does not block the others', () => {
+  const { parts } = open('DOC');
+  assert.deepEqual(parts.map(p => p.code), ['DOC', 'DOC-FIRSTNET', 'DOC-NIST', 'DOC-NOAA', 'DOC-NTIA']);
+});
+
 test('separate files are withheld when the review and the component files no longer match', () => {
   const { agency, state } = open('HUD');
   const changed = c.readPublished(agency, root); m.core(changed[0].doc)[0].ce_core += ' Newer text.';
