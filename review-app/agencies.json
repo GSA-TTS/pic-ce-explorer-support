@@ -405,7 +405,7 @@
     "abbreviation": "STB",
     "name": "Surface Transportation Board",
     "heading": "Surface Transportation Board",
-    "workspace": "stb-pilot-v1",
+    "workspace": "stb-pilot-v2",
     "source": {
       "file": "ce-data/agencies/STB/source.json"
     }
