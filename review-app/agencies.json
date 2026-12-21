@@ -71,16 +71,6 @@
     }
   },
   {
-    "code": "americorps",
-    "abbreviation": "AMERICORPS",
-    "name": "Corporation for National and Community Service (AmeriCorps)",
-    "heading": "AmeriCorps",
-    "workspace": "americorps-pilot-v1",
-    "source": {
-      "file": "ce-data/agencies/AMERICORPS/source.json"
-    }
-  },
-  {
     "code": "cpsc",
     "abbreviation": "CPSC",
     "name": "U.S. Consumer Product Safety Commission",

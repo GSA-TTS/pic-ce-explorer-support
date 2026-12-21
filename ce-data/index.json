@@ -37,18 +37,6 @@
       "status": "draft, not confirmed by the agency"
     },
     {
-      "abbreviation": "AMERICORPS",
-      "name": "Corporation for National and Community Service (AmeriCorps)",
-      "group": "AMERICORPS",
-      "group_name": "AmeriCorps",
-      "file": "agencies/AMERICORPS/source.json",
-      "categorical_exclusions": 1,
-      "adopted": 0,
-      "established_by_statute": 0,
-      "current_as_of": "2026-12-01",
-      "status": "draft, not confirmed by the agency"
-    },
-    {
       "abbreviation": "CPSC",
       "name": "U.S. Consumer Product Safety Commission",
       "group": "CPSC",
