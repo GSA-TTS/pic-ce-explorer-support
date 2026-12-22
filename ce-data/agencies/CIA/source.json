@@ -1,0 +1,327 @@
+{
+  "adopted_categorical_exclusions": [],
+  "agency": {
+    "abbreviation": "CIA",
+    "legal_reference": {
+      "citation": "Central Intelligence Agency, Instruction LI 45-16, National Environmental Policy Act; Revised Implementation Procedures, 44 FR 45431 (Aug. 2, 1979), effective July 30, 1979",
+      "url": "https://www.govinfo.gov/content/pkg/FR-1979-08-02/pdf/FR-1979-08-02.pdf#page=81"
+    },
+    "name": "Central Intelligence Agency"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "Central Intelligence Agency categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "Repair and improvements to existing facilities that do not alter the functions of the space.",
+        "citation": "CIA Instruction LI 45-16, 44 FR 45432, paragraph 3.c(2)(a)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "Central Intelligence Agency, Instruction LI 45-16, National Environmental Policy Act; Revised Implementation Procedures, 44 FR 45431 (Aug. 2, 1979), effective July 30, 1979",
+            "document_date": "1979-08-02",
+            "locator": "Instruction LI 45-16, paragraph 3.c(2)(a), 44 FR 45432",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.govinfo.gov/content/pkg/FR-1979-08-02/pdf/FR-1979-08-02.pdf#page=81"
+          }
+        ],
+        "source_exclusion_id": "8daa564c-5dd7-5428-b18f-0f88ca04fa49",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Additions to existing facilities when the present function of the facility is not changed and the addition has no appreciable effect on existing utilities, transportation, or clean air.",
+        "citation": "CIA Instruction LI 45-16, 44 FR 45432, paragraph 3.c(2)(b)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "Central Intelligence Agency, Instruction LI 45-16, National Environmental Policy Act; Revised Implementation Procedures, 44 FR 45431 (Aug. 2, 1979), effective July 30, 1979",
+            "document_date": "1979-08-02",
+            "locator": "Instruction LI 45-16, paragraph 3.c(2)(b), 44 FR 45432",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.govinfo.gov/content/pkg/FR-1979-08-02/pdf/FR-1979-08-02.pdf#page=81"
+          }
+        ],
+        "source_exclusion_id": "7c468fb6-5ebb-545c-88b0-2b800451d658",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "New and replacement construction on existing installations or locations when new real estate is not required, existing transportation and utilities are not appreciably affected, no significant change in the skyline occurs when viewed from outside the installation property boundary, and no appreciable increase in noise or air pollution occurs.",
+        "citation": "CIA Instruction LI 45-16, 44 FR 45432, paragraph 3.c(2)(c)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "Central Intelligence Agency, Instruction LI 45-16, National Environmental Policy Act; Revised Implementation Procedures, 44 FR 45431 (Aug. 2, 1979), effective July 30, 1979",
+            "document_date": "1979-08-02",
+            "locator": "Instruction LI 45-16, paragraph 3.c(2)(c), 44 FR 45432",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.govinfo.gov/content/pkg/FR-1979-08-02/pdf/FR-1979-08-02.pdf#page=81"
+          }
+        ],
+        "source_exclusion_id": "15d795ac-55a6-5f72-8577-8f3d479d7f93",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Changes in function of existing facilities when no appreciable change or effect to existing utilities, transportation, clean air, or noise occurs.",
+        "citation": "CIA Instruction LI 45-16, 44 FR 45432, paragraph 3.c(2)(d)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "Central Intelligence Agency, Instruction LI 45-16, National Environmental Policy Act; Revised Implementation Procedures, 44 FR 45431 (Aug. 2, 1979), effective July 30, 1979",
+            "document_date": "1979-08-02",
+            "locator": "Instruction LI 45-16, paragraph 3.c(2)(d), 44 FR 45432",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.govinfo.gov/content/pkg/FR-1979-08-02/pdf/FR-1979-08-02.pdf#page=81"
+          }
+        ],
+        "source_exclusion_id": "4a893ff6-6d7d-5af0-9179-c6c8527f1c50",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Acquisition, use, or disposal of real property by lease assignment, purchase, or otherwise when no physical impact occurs to the environment.",
+        "citation": "CIA Instruction LI 45-16, 44 FR 45432, paragraph 3.c(2)(e)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "Central Intelligence Agency, Instruction LI 45-16, National Environmental Policy Act; Revised Implementation Procedures, 44 FR 45431 (Aug. 2, 1979), effective July 30, 1979",
+            "document_date": "1979-08-02",
+            "locator": "Instruction LI 45-16, paragraph 3.c(2)(e), 44 FR 45432",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.govinfo.gov/content/pkg/FR-1979-08-02/pdf/FR-1979-08-02.pdf#page=81"
+          }
+        ],
+        "source_exclusion_id": "ec5149cd-83e0-585a-99af-28c9a489665b",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "Actions that force displacement of personnel, affect the social or economic environment, but have no impact on the physical environment.",
+        "citation": "CIA Instruction LI 45-16, 44 FR 45432, paragraph 3.c(2)(f)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "Central Intelligence Agency, Instruction LI 45-16, National Environmental Policy Act; Revised Implementation Procedures, 44 FR 45431 (Aug. 2, 1979), effective July 30, 1979",
+            "document_date": "1979-08-02",
+            "locator": "Instruction LI 45-16, paragraph 3.c(2)(f), 44 FR 45432",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.govinfo.gov/content/pkg/FR-1979-08-02/pdf/FR-1979-08-02.pdf#page=81"
+          }
+        ],
+        "source_exclusion_id": "5ae49824-cf53-5e7d-b4ba-008ee9118dc6",
+        "status": "active"
+      },
+      {
+        "adopted": false,
+        "ce_core": "New construction covered by an existing and approved Master Plan when the impact was previously assessed during Master Plan preparation and approval.",
+        "citation": "CIA Instruction LI 45-16, 44 FR 45432, paragraph 3.c(2)(g)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "Central Intelligence Agency, Instruction LI 45-16, National Environmental Policy Act; Revised Implementation Procedures, 44 FR 45431 (Aug. 2, 1979), effective July 30, 1979",
+            "document_date": "1979-08-02",
+            "locator": "Instruction LI 45-16, paragraph 3.c(2)(g), 44 FR 45432",
+            "role": "basis",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.govinfo.gov/content/pkg/FR-1979-08-02/pdf/FR-1979-08-02.pdf#page=81"
+          }
+        ],
+        "source_exclusion_id": "586a6f4f-1aa9-58c5-93f1-06e8579b1865",
+        "status": "active"
+      }
+    ],
+    "exclusion_conditions": [],
+    "exclusion_details": [
+      {
+        "display_title": "3.c(2)(a)",
+        "header": "CIA Instruction LI 45-16, 44 FR 45432, paragraph 3.c(2)(a)",
+        "source_exclusion_id": "8daa564c-5dd7-5428-b18f-0f88ca04fa49",
+        "source_url": "https://www.govinfo.gov/content/pkg/FR-1979-08-02/pdf/FR-1979-08-02.pdf#page=81"
+      },
+      {
+        "display_title": "3.c(2)(b)",
+        "header": "CIA Instruction LI 45-16, 44 FR 45432, paragraph 3.c(2)(b)",
+        "source_exclusion_id": "7c468fb6-5ebb-545c-88b0-2b800451d658",
+        "source_url": "https://www.govinfo.gov/content/pkg/FR-1979-08-02/pdf/FR-1979-08-02.pdf#page=81"
+      },
+      {
+        "display_title": "3.c(2)(c)",
+        "header": "CIA Instruction LI 45-16, 44 FR 45432, paragraph 3.c(2)(c)",
+        "source_exclusion_id": "15d795ac-55a6-5f72-8577-8f3d479d7f93",
+        "source_url": "https://www.govinfo.gov/content/pkg/FR-1979-08-02/pdf/FR-1979-08-02.pdf#page=81"
+      },
+      {
+        "display_title": "3.c(2)(d)",
+        "header": "CIA Instruction LI 45-16, 44 FR 45432, paragraph 3.c(2)(d)",
+        "source_exclusion_id": "4a893ff6-6d7d-5af0-9179-c6c8527f1c50",
+        "source_url": "https://www.govinfo.gov/content/pkg/FR-1979-08-02/pdf/FR-1979-08-02.pdf#page=81"
+      },
+      {
+        "display_title": "3.c(2)(e)",
+        "header": "CIA Instruction LI 45-16, 44 FR 45432, paragraph 3.c(2)(e)",
+        "source_exclusion_id": "ec5149cd-83e0-585a-99af-28c9a489665b",
+        "source_url": "https://www.govinfo.gov/content/pkg/FR-1979-08-02/pdf/FR-1979-08-02.pdf#page=81"
+      },
+      {
+        "display_title": "3.c(2)(f)",
+        "header": "CIA Instruction LI 45-16, 44 FR 45432, paragraph 3.c(2)(f)",
+        "source_exclusion_id": "5ae49824-cf53-5e7d-b4ba-008ee9118dc6",
+        "source_url": "https://www.govinfo.gov/content/pkg/FR-1979-08-02/pdf/FR-1979-08-02.pdf#page=81"
+      },
+      {
+        "display_title": "3.c(2)(g)",
+        "header": "CIA Instruction LI 45-16, 44 FR 45432, paragraph 3.c(2)(g)",
+        "source_exclusion_id": "586a6f4f-1aa9-58c5-93f1-06e8579b1865",
+        "source_url": "https://www.govinfo.gov/content/pkg/FR-1979-08-02/pdf/FR-1979-08-02.pdf#page=81"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": [
+      {
+        "circumstance_text": "Projects or actions which are not covered by paragraphs (1) and (2) above or which may be controversial shall have an environmental assessment prepared. This assessment will be the basis for a finding of \"no significant impact\" or a decision to prepare an envrionmental impact statement.",
+        "extraordinary_circumstance_id": "ec-cia-cia-3",
+        "references": [
+          {
+            "citation": "Central Intelligence Agency, Instruction LI 45-16, National Environmental Policy Act; Revised Implementation Procedures, 44 FR 45431 (Aug. 2, 1979), effective July 30, 1979",
+            "document_date": "1979-08-02",
+            "locator": "Instruction LI 45-16, paragraph 3.c(3), 44 FR 45432",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.govinfo.gov/content/pkg/FR-1979-08-02/pdf/FR-1979-08-02.pdf#page=81"
+          }
+        ],
+        "source_exclusion_id": "8daa564c-5dd7-5428-b18f-0f88ca04fa49"
+      },
+      {
+        "circumstance_text": "Projects or actions which are not covered by paragraphs (1) and (2) above or which may be controversial shall have an environmental assessment prepared. This assessment will be the basis for a finding of \"no significant impact\" or a decision to prepare an envrionmental impact statement.",
+        "extraordinary_circumstance_id": "ec-cia-cia-3",
+        "references": [
+          {
+            "citation": "Central Intelligence Agency, Instruction LI 45-16, National Environmental Policy Act; Revised Implementation Procedures, 44 FR 45431 (Aug. 2, 1979), effective July 30, 1979",
+            "document_date": "1979-08-02",
+            "locator": "Instruction LI 45-16, paragraph 3.c(3), 44 FR 45432",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.govinfo.gov/content/pkg/FR-1979-08-02/pdf/FR-1979-08-02.pdf#page=81"
+          }
+        ],
+        "source_exclusion_id": "7c468fb6-5ebb-545c-88b0-2b800451d658"
+      },
+      {
+        "circumstance_text": "Projects or actions which are not covered by paragraphs (1) and (2) above or which may be controversial shall have an environmental assessment prepared. This assessment will be the basis for a finding of \"no significant impact\" or a decision to prepare an envrionmental impact statement.",
+        "extraordinary_circumstance_id": "ec-cia-cia-3",
+        "references": [
+          {
+            "citation": "Central Intelligence Agency, Instruction LI 45-16, National Environmental Policy Act; Revised Implementation Procedures, 44 FR 45431 (Aug. 2, 1979), effective July 30, 1979",
+            "document_date": "1979-08-02",
+            "locator": "Instruction LI 45-16, paragraph 3.c(3), 44 FR 45432",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.govinfo.gov/content/pkg/FR-1979-08-02/pdf/FR-1979-08-02.pdf#page=81"
+          }
+        ],
+        "source_exclusion_id": "15d795ac-55a6-5f72-8577-8f3d479d7f93"
+      },
+      {
+        "circumstance_text": "Projects or actions which are not covered by paragraphs (1) and (2) above or which may be controversial shall have an environmental assessment prepared. This assessment will be the basis for a finding of \"no significant impact\" or a decision to prepare an envrionmental impact statement.",
+        "extraordinary_circumstance_id": "ec-cia-cia-3",
+        "references": [
+          {
+            "citation": "Central Intelligence Agency, Instruction LI 45-16, National Environmental Policy Act; Revised Implementation Procedures, 44 FR 45431 (Aug. 2, 1979), effective July 30, 1979",
+            "document_date": "1979-08-02",
+            "locator": "Instruction LI 45-16, paragraph 3.c(3), 44 FR 45432",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.govinfo.gov/content/pkg/FR-1979-08-02/pdf/FR-1979-08-02.pdf#page=81"
+          }
+        ],
+        "source_exclusion_id": "4a893ff6-6d7d-5af0-9179-c6c8527f1c50"
+      },
+      {
+        "circumstance_text": "Projects or actions which are not covered by paragraphs (1) and (2) above or which may be controversial shall have an environmental assessment prepared. This assessment will be the basis for a finding of \"no significant impact\" or a decision to prepare an envrionmental impact statement.",
+        "extraordinary_circumstance_id": "ec-cia-cia-3",
+        "references": [
+          {
+            "citation": "Central Intelligence Agency, Instruction LI 45-16, National Environmental Policy Act; Revised Implementation Procedures, 44 FR 45431 (Aug. 2, 1979), effective July 30, 1979",
+            "document_date": "1979-08-02",
+            "locator": "Instruction LI 45-16, paragraph 3.c(3), 44 FR 45432",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.govinfo.gov/content/pkg/FR-1979-08-02/pdf/FR-1979-08-02.pdf#page=81"
+          }
+        ],
+        "source_exclusion_id": "ec5149cd-83e0-585a-99af-28c9a489665b"
+      },
+      {
+        "circumstance_text": "Projects or actions which are not covered by paragraphs (1) and (2) above or which may be controversial shall have an environmental assessment prepared. This assessment will be the basis for a finding of \"no significant impact\" or a decision to prepare an envrionmental impact statement.",
+        "extraordinary_circumstance_id": "ec-cia-cia-3",
+        "references": [
+          {
+            "citation": "Central Intelligence Agency, Instruction LI 45-16, National Environmental Policy Act; Revised Implementation Procedures, 44 FR 45431 (Aug. 2, 1979), effective July 30, 1979",
+            "document_date": "1979-08-02",
+            "locator": "Instruction LI 45-16, paragraph 3.c(3), 44 FR 45432",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.govinfo.gov/content/pkg/FR-1979-08-02/pdf/FR-1979-08-02.pdf#page=81"
+          }
+        ],
+        "source_exclusion_id": "5ae49824-cf53-5e7d-b4ba-008ee9118dc6"
+      },
+      {
+        "circumstance_text": "Projects or actions which are not covered by paragraphs (1) and (2) above or which may be controversial shall have an environmental assessment prepared. This assessment will be the basis for a finding of \"no significant impact\" or a decision to prepare an envrionmental impact statement.",
+        "extraordinary_circumstance_id": "ec-cia-cia-3",
+        "references": [
+          {
+            "citation": "Central Intelligence Agency, Instruction LI 45-16, National Environmental Policy Act; Revised Implementation Procedures, 44 FR 45431 (Aug. 2, 1979), effective July 30, 1979",
+            "document_date": "1979-08-02",
+            "locator": "Instruction LI 45-16, paragraph 3.c(3), 44 FR 45432",
+            "role": "extraordinary_circumstance",
+            "source_kind": "implementing_procedures",
+            "url": "https://www.govinfo.gov/content/pkg/FR-1979-08-02/pdf/FR-1979-08-02.pdf#page=81"
+          }
+        ],
+        "source_exclusion_id": "586a6f4f-1aa9-58c5-93f1-06e8579b1865"
+      }
+    ]
+  },
+  "published": {
+    "current_as_of": "2026-12-22",
+    "last_updated": "1979-07-30",
+    "version": "as of 1979-07-30"
+  },
+  "references": [
+    {
+      "citation": "Central Intelligence Agency, Instruction LI 45-16, National Environmental Policy Act; Revised Implementation Procedures, 44 FR 45431 (Aug. 2, 1979), effective July 30, 1979",
+      "document_date": "1979-08-02",
+      "role": "basis",
+      "source_kind": "implementing_procedures",
+      "url": "https://www.govinfo.gov/content/pkg/FR-1979-08-02/pdf/FR-1979-08-02.pdf#page=81"
+    }
+  ],
+  "schema_version": "1.2"
+}
