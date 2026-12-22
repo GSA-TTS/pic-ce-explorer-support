@@ -71,6 +71,16 @@
     }
   },
   {
+    "code": "cia",
+    "abbreviation": "CIA",
+    "name": "Central Intelligence Agency",
+    "heading": "Central Intelligence Agency",
+    "workspace": "cia-pilot-v1",
+    "source": {
+      "file": "ce-data/agencies/CIA/source.json"
+    }
+  },
+  {
     "code": "cpsc",
     "abbreviation": "CPSC",
     "name": "U.S. Consumer Product Safety Commission",

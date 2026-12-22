@@ -37,6 +37,18 @@
       "status": "draft, not confirmed by the agency"
     },
     {
+      "abbreviation": "CIA",
+      "name": "Central Intelligence Agency",
+      "group": "CIA",
+      "group_name": "Central Intelligence Agency",
+      "file": "agencies/CIA/source.json",
+      "categorical_exclusions": 7,
+      "adopted": 0,
+      "established_by_statute": 0,
+      "current_as_of": "2026-12-22",
+      "status": "draft, not confirmed by the agency"
+    },
+    {
       "abbreviation": "CPSC",
       "name": "U.S. Consumer Product Safety Commission",
       "group": "CPSC",
