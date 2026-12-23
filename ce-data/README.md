@@ -15,6 +15,7 @@ Only the Department of Energy file is published by the agency itself. Every othe
 | Path | What it is |
 |---|---|
 | `agencies/<ABBREVIATION>/source.json` | One agency's CE file |
+| `agencies/<ABBREVIATION>/draft-source.json` | A file for CEs an agency has adopted that are not in effect yet. `source.json` stays the agency's current file until they are. Only the FCC has one, for 47 CFR 1.1306 as revised at 91 FR 74024 (Nov. 17, 2026) |
 | `index.json` | Every file with its agency, group, counts, date and status |
 | `standard/` | The CE catalog standard, its JSON Schema, example files (one untagged, one with tags) and the guides for agencies |
 

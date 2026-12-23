@@ -1,0 +1,698 @@
+{
+  "adopted_categorical_exclusions": [],
+  "agency": {
+    "abbreviation": "FCC",
+    "legal_reference": {
+      "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+      "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+    },
+    "name": "Federal Communications Commission"
+  },
+  "catalog": {
+    "is_complete_catalog": true,
+    "name": "Federal Communications Commission categorical exclusions",
+    "scope": "agency"
+  },
+  "categorical_exclusions": {
+    "core_exclusions": [
+      {
+        "adopted": false,
+        "ce_core": "Except as provided in § 1.1307(c), the Commission has determined that a Commission major Federal action not covered by paragraphs (b) and (c) of this section normally does not significantly affect the quality of the human environment and is categorically excluded from further environmental processing.",
+        "citation": "47 CFR 1.1306(a)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "§ 1.1306(a)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "source_exclusion_id": "adb36dbe-ffec-5367-90b5-42a2ee2e37e9",
+        "status": "active",
+        "status_note": "Adopted September 30, 2026. Not yet in effect: the FCC will announce the effective date in the Federal Register."
+      },
+      {
+        "adopted": false,
+        "ce_core": "Specifically, any Commission major Federal action with respect to any new application, or minor or major modifications of existing or authorized facilities or equipment, will be categorically excluded, except where one of the following extraordinary circumstances apply, indicating that a normally-excluded major Federal action may have a reasonably foreseeable significant environmental effect:",
+        "citation": "47 CFR 1.1306(b)",
+        "identity": {
+          "legacy_ids": [
+            "FCC--1-1-1"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "§ 1.1306(b)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "source_exclusion_id": "4e5786dc-83c8-53ab-96cb-74eec94b1762",
+        "status": "active",
+        "status_note": "Adopted September 30, 2026. Not yet in effect: the FCC will announce the effective date in the Federal Register."
+      },
+      {
+        "adopted": false,
+        "ce_core": "The construction of wireless facilities, including deployments on new or replacement poles, is categorically excluded if:\n(1) The facilities will be located in a right-of-way that is designated by a Federal, State, local, or Tribal government for communications towers, above-ground utility transmission or distribution lines, or any associated structures and equipment;\n(2) The right-of-way is in active use for such designated purposes; and\n(3) The facilities would not:\n(i) Increase the height of the tower or non-tower structure by more than 10% or 20 feet, whichever is greater, over existing support structures that are located in the right-of-way within the vicinity of the proposed construction;\n(ii) Involve the installation of more than four new equipment cabinets or more than one new equipment shelter;\n(iii) Add an appurtenance to the body of the structure that would protrude from the edge of the structure more than 20 feet, or more than the width of the structure at the level of the appurtenance, whichever is greater (except that the deployment may exceed this size limit if necessary to shelter the antenna from inclement weather or to connect the antenna to the tower via cable); or\n(iv) Involve excavation outside the current site, defined as the area that is within the current boundaries of the leased or owned property surrounding the tower and any access or utility easements currently related to the site.\n(4) Such wireless facilities are subject to paragraph (b)(8) of this section and require EAs if their construction would result in human exposure to radiofrequency radiation in excess of the applicable health and safety guidelines cited in § 1.1307(b). The extraordinary circumstances in paragraphs (b)(1) through (7) of this section do not apply.",
+        "citation": "47 CFR 1.1306(c)",
+        "identity": {
+          "legacy_ids": [
+            "FCC--1-1-2"
+          ],
+          "status": "bootstrap"
+        },
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "§ 1.1306(c)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "source_exclusion_id": "50ec67d2-d321-55ac-9777-e83dd774c845",
+        "status": "active",
+        "status_note": "Adopted September 30, 2026. Not yet in effect: the FCC will announce the effective date in the Federal Register."
+      },
+      {
+        "adopted": false,
+        "ce_core": "The mounting of antenna(s) and associated equipment (such as wiring, cabling, cabinets, or backup-power), on or in an existing building, or on an antenna tower or other man-made structure is categorically excluded unless it would result in human exposure to radiofrequency radiation in excess of the applicable guidelines cited in § 1.1307(b). The extraordinary circumstances in paragraphs (b)(1) through (7) of this section do not apply.",
+        "citation": "47 CFR 1.1306(d)(1)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "§ 1.1306(d)(1)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "source_exclusion_id": "1fe0116d-a6fe-544d-8ecc-36af7c4cd4e6",
+        "status": "active",
+        "status_note": "Adopted September 30, 2026. Not yet in effect: the FCC will announce the effective date in the Federal Register."
+      },
+      {
+        "adopted": false,
+        "ce_core": "The installation of aerial wire or cable over existing aerial corridors of prior or permitted use or the underground installation of wire or cable along existing underground corridors of prior or permitted use, established by the applicant or others is categorically excluded and is not subject to the extraordinary circumstances in paragraphs (b)(1) through (8) of this section or to § 1.1307(b).",
+        "citation": "47 CFR 1.1306(d)(2)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "§ 1.1306(d)(2)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "source_exclusion_id": "07f6915c-5f40-529c-a7ae-d702b1288b30",
+        "status": "active",
+        "status_note": "Adopted September 30, 2026. Not yet in effect: the FCC will announce the effective date in the Federal Register."
+      },
+      {
+        "adopted": false,
+        "ce_core": "The construction of new submarine cable systems is categorically excluded and is not subject to the extraordinary circumstances in paragraphs (b)(1) through (8) of this section or to § 1.1307(b).",
+        "citation": "47 CFR 1.1306(d)(3)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "§ 1.1306(d)(3)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "source_exclusion_id": "2c65a587-6073-55ac-9844-7a6041a88d7e",
+        "status": "active",
+        "status_note": "Adopted September 30, 2026. Not yet in effect: the FCC will announce the effective date in the Federal Register."
+      },
+      {
+        "adopted": false,
+        "ce_core": "(1) The construction of an antenna tower or supporting structure in an established “antenna farm” (i.e., an area in which similar antenna towers are clustered, whether or not such area has been officially designated as an antenna farm) will be categorically excluded unless:\n(i) The tower will be over 450 feet tall; or\n(ii) One or more of the antennas to be mounted on the tower or structure are subject to § 1.1307(b) and the additional radiofrequency radiation from the antenna(s) on the new tower or structure would cause human exposure in excess of the applicable health and safety guidelines cited in § 1.1307(b).\n(2) The extraordinary circumstances in paragraphs (b)(1) through (6) of this section do not apply.",
+        "citation": "47 CFR 1.1306(e)",
+        "identity": {
+          "status": "provisional"
+        },
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "§ 1.1306(e)",
+            "role": "basis",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "source_exclusion_id": "7464dbcf-6e8e-5451-a4f2-6fe4976c2731",
+        "status": "active",
+        "status_note": "Adopted September 30, 2026. Not yet in effect: the FCC will announce the effective date in the Federal Register."
+      }
+    ],
+    "exclusion_conditions": [
+      {
+        "condition_id": "fcc-condition-3c8b91dc7cd3",
+        "condition_text": "The applicant will document the evaluation of the applicability of a categorical exclusion in a certification indicating that the major Federal action does not trigger any of the extraordinary circumstances in paragraphs (b)(1) through (8) of this section for any application of a categorical exclusion to any major Federal action requiring registration in the Antenna Structure Registration system under § 17.4 of this chapter.\n(1) The responsible Bureau will determine the format and method for the applicant to submit this certification.\n(2) The applicant must retain supporting documentation in its records showing that the major Federal action is categorically excluded pursuant to this section, for a period of 6 years from the date the ASR registration application is granted, except that documentation showing compliance with the Commission's radiofrequency safety standards must be retained throughout the duration of operation.\n(3) The applicant will provide the documentation to the Commission within five business days of receiving a request from the Commission for such documentation.",
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "47 CFR 1.1306(g)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "adb36dbe-ffec-5367-90b5-42a2ee2e37e9"
+      },
+      {
+        "condition_id": "fcc-condition-07c80cc97d31",
+        "condition_text": "Except where paragraph (b)(7) of this section applies, the specific height of an antenna tower or supporting structure, as well as the specific diameter of a satellite earth station, in and of itself, will not be deemed sufficient to warrant environmental processing, see paragraphs (a) through (c) of this section.",
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "47 CFR 1.1306, Note 1",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "adb36dbe-ffec-5367-90b5-42a2ee2e37e9"
+      },
+      {
+        "condition_id": "fcc-condition-0da2eaca0815",
+        "condition_text": "The lists of endangered and threatened species are contained in 50 CFR 17.11, 17.12, 223.102, 224.101. The lists of designated critical habitats are contained in 50 CFR 17.95, 17.96, 17.99, and 226.201 through 226.232. To ascertain the status of proposed species and habitats, consult the U.S. Fish and Wildlife Service's Information for Planning and Consultation (IPaC) website for terrestrial and freshwater species, and the National Oceanic and Atmospheric Administration Fisheries Species and Habitat app and/or the National Endangered Species Act Critical Habitat Mapper for marine and anadromous species. The Endangered Species Act of 1973, as amended, 16 U.S.C. 1531 et seq., requires consultation with the U.S. Fish and Wildlife Service, Department of the Interior, or with the National Marine Fisheries Service, Department of Commerce, as appropriate for actions that meet the definition of “action” in 50 CFR 402.02, regardless of whether they meet the definition of major Federal action in § 1.1302.",
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "47 CFR 1.1306, Note 1 to paragraph (b)(3)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "4e5786dc-83c8-53ab-96cb-74eec94b1762"
+      },
+      {
+        "condition_id": "fcc-condition-3c8b91dc7cd3",
+        "condition_text": "The applicant will document the evaluation of the applicability of a categorical exclusion in a certification indicating that the major Federal action does not trigger any of the extraordinary circumstances in paragraphs (b)(1) through (8) of this section for any application of a categorical exclusion to any major Federal action requiring registration in the Antenna Structure Registration system under § 17.4 of this chapter.\n(1) The responsible Bureau will determine the format and method for the applicant to submit this certification.\n(2) The applicant must retain supporting documentation in its records showing that the major Federal action is categorically excluded pursuant to this section, for a period of 6 years from the date the ASR registration application is granted, except that documentation showing compliance with the Commission's radiofrequency safety standards must be retained throughout the duration of operation.\n(3) The applicant will provide the documentation to the Commission within five business days of receiving a request from the Commission for such documentation.",
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "47 CFR 1.1306(g)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "4e5786dc-83c8-53ab-96cb-74eec94b1762"
+      },
+      {
+        "condition_id": "fcc-condition-07c80cc97d31",
+        "condition_text": "Except where paragraph (b)(7) of this section applies, the specific height of an antenna tower or supporting structure, as well as the specific diameter of a satellite earth station, in and of itself, will not be deemed sufficient to warrant environmental processing, see paragraphs (a) through (c) of this section.",
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "47 CFR 1.1306, Note 1",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "4e5786dc-83c8-53ab-96cb-74eec94b1762"
+      },
+      {
+        "condition_id": "fcc-condition-3c8b91dc7cd3",
+        "condition_text": "The applicant will document the evaluation of the applicability of a categorical exclusion in a certification indicating that the major Federal action does not trigger any of the extraordinary circumstances in paragraphs (b)(1) through (8) of this section for any application of a categorical exclusion to any major Federal action requiring registration in the Antenna Structure Registration system under § 17.4 of this chapter.\n(1) The responsible Bureau will determine the format and method for the applicant to submit this certification.\n(2) The applicant must retain supporting documentation in its records showing that the major Federal action is categorically excluded pursuant to this section, for a period of 6 years from the date the ASR registration application is granted, except that documentation showing compliance with the Commission's radiofrequency safety standards must be retained throughout the duration of operation.\n(3) The applicant will provide the documentation to the Commission within five business days of receiving a request from the Commission for such documentation.",
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "47 CFR 1.1306(g)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "50ec67d2-d321-55ac-9777-e83dd774c845"
+      },
+      {
+        "condition_id": "fcc-condition-07c80cc97d31",
+        "condition_text": "Except where paragraph (b)(7) of this section applies, the specific height of an antenna tower or supporting structure, as well as the specific diameter of a satellite earth station, in and of itself, will not be deemed sufficient to warrant environmental processing, see paragraphs (a) through (c) of this section.",
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "47 CFR 1.1306, Note 1",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "requirement_type": "interpretive_guidance",
+        "source_exclusion_id": "50ec67d2-d321-55ac-9777-e83dd774c845"
+      },
+      {
+        "condition_id": "fcc-condition-3c8b91dc7cd3",
+        "condition_text": "The applicant will document the evaluation of the applicability of a categorical exclusion in a certification indicating that the major Federal action does not trigger any of the extraordinary circumstances in paragraphs (b)(1) through (8) of this section for any application of a categorical exclusion to any major Federal action requiring registration in the Antenna Structure Registration system under § 17.4 of this chapter.\n(1) The responsible Bureau will determine the format and method for the applicant to submit this certification.\n(2) The applicant must retain supporting documentation in its records showing that the major Federal action is categorically excluded pursuant to this section, for a period of 6 years from the date the ASR registration application is granted, except that documentation showing compliance with the Commission's radiofrequency safety standards must be retained throughout the duration of operation.\n(3) The applicant will provide the documentation to the Commission within five business days of receiving a request from the Commission for such documentation.",
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "47 CFR 1.1306(g)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "1fe0116d-a6fe-544d-8ecc-36af7c4cd4e6"
+      },
+      {
+        "condition_id": "fcc-condition-3c8b91dc7cd3",
+        "condition_text": "The applicant will document the evaluation of the applicability of a categorical exclusion in a certification indicating that the major Federal action does not trigger any of the extraordinary circumstances in paragraphs (b)(1) through (8) of this section for any application of a categorical exclusion to any major Federal action requiring registration in the Antenna Structure Registration system under § 17.4 of this chapter.\n(1) The responsible Bureau will determine the format and method for the applicant to submit this certification.\n(2) The applicant must retain supporting documentation in its records showing that the major Federal action is categorically excluded pursuant to this section, for a period of 6 years from the date the ASR registration application is granted, except that documentation showing compliance with the Commission's radiofrequency safety standards must be retained throughout the duration of operation.\n(3) The applicant will provide the documentation to the Commission within five business days of receiving a request from the Commission for such documentation.",
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "47 CFR 1.1306(g)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "07f6915c-5f40-529c-a7ae-d702b1288b30"
+      },
+      {
+        "condition_id": "fcc-condition-3c8b91dc7cd3",
+        "condition_text": "The applicant will document the evaluation of the applicability of a categorical exclusion in a certification indicating that the major Federal action does not trigger any of the extraordinary circumstances in paragraphs (b)(1) through (8) of this section for any application of a categorical exclusion to any major Federal action requiring registration in the Antenna Structure Registration system under § 17.4 of this chapter.\n(1) The responsible Bureau will determine the format and method for the applicant to submit this certification.\n(2) The applicant must retain supporting documentation in its records showing that the major Federal action is categorically excluded pursuant to this section, for a period of 6 years from the date the ASR registration application is granted, except that documentation showing compliance with the Commission's radiofrequency safety standards must be retained throughout the duration of operation.\n(3) The applicant will provide the documentation to the Commission within five business days of receiving a request from the Commission for such documentation.",
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "47 CFR 1.1306(g)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "2c65a587-6073-55ac-9844-7a6041a88d7e"
+      },
+      {
+        "condition_id": "fcc-condition-3c8b91dc7cd3",
+        "condition_text": "The applicant will document the evaluation of the applicability of a categorical exclusion in a certification indicating that the major Federal action does not trigger any of the extraordinary circumstances in paragraphs (b)(1) through (8) of this section for any application of a categorical exclusion to any major Federal action requiring registration in the Antenna Structure Registration system under § 17.4 of this chapter.\n(1) The responsible Bureau will determine the format and method for the applicant to submit this certification.\n(2) The applicant must retain supporting documentation in its records showing that the major Federal action is categorically excluded pursuant to this section, for a period of 6 years from the date the ASR registration application is granted, except that documentation showing compliance with the Commission's radiofrequency safety standards must be retained throughout the duration of operation.\n(3) The applicant will provide the documentation to the Commission within five business days of receiving a request from the Commission for such documentation.",
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "47 CFR 1.1306(g)",
+            "role": "condition",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "requirement_type": "documentation_requirement",
+        "source_exclusion_id": "7464dbcf-6e8e-5451-a4f2-6fe4976c2731"
+      }
+    ],
+    "exclusion_details": [
+      {
+        "display_title": "General categorical exclusion",
+        "header": "47 CFR 1.1306(a)",
+        "source_exclusion_id": "adb36dbe-ffec-5367-90b5-42a2ee2e37e9",
+        "source_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+      },
+      {
+        "display_title": "New applications and modifications of facilities or equipment",
+        "header": "47 CFR 1.1306(b)",
+        "intro_text": "The eight extraordinary circumstances in 47 CFR 1.1306(b)(1)-(8) are listed separately in this record.",
+        "source_exclusion_id": "4e5786dc-83c8-53ab-96cb-74eec94b1762",
+        "source_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+      },
+      {
+        "display_title": "Wireless facilities to be located in a right-of-way",
+        "header": "47 CFR 1.1306(c)",
+        "source_exclusion_id": "50ec67d2-d321-55ac-9777-e83dd774c845",
+        "source_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+      },
+      {
+        "display_title": "Mounting of antennas and associated equipment",
+        "header": "47 CFR 1.1306(d)(1)",
+        "source_exclusion_id": "1fe0116d-a6fe-544d-8ecc-36af7c4cd4e6",
+        "source_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+      },
+      {
+        "display_title": "Aerial or underground wire or cable in existing corridors",
+        "header": "47 CFR 1.1306(d)(2)",
+        "source_exclusion_id": "07f6915c-5f40-529c-a7ae-d702b1288b30",
+        "source_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+      },
+      {
+        "display_title": "New submarine cable systems",
+        "header": "47 CFR 1.1306(d)(3)",
+        "source_exclusion_id": "2c65a587-6073-55ac-9844-7a6041a88d7e",
+        "source_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+      },
+      {
+        "display_title": "Construction in an antenna farm",
+        "header": "47 CFR 1.1306(e)",
+        "source_exclusion_id": "7464dbcf-6e8e-5451-a4f2-6fe4976c2731",
+        "source_url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+      }
+    ],
+    "exclusion_extraordinary_circumstances": [
+      {
+        "circumstance_text": "An interested person alleging that a particular major Federal action, otherwise categorically excluded, will have a significant environmental effect may petition the Bureau responsible for processing that action to require further environmental processing of the application. Except as provided for in § 1.1304, such petitions shall be submitted electronically and shall set forth in detail the reasons justifying or circumstances necessitating environmental consideration in the decision-making process. The Bureau shall review the petition and supporting materials and consider the environmental concerns that have been raised. In cases in which a pleading cycle has been established, the Bureau shall resolve the petition within 90 days of the close of the pleading cycle on such petition. In cases without a pleading cycle, the petition shall be resolved within 90 days of receipt of the petition. The 90-day period is paused when the Bureau requests additional information from the applicant and is resumed once the applicant provides the requested information to the Bureau. If the Bureau determines that the action is likely to have a reasonably foreseeable significant environmental effect, the Bureau will require the applicant to either prepare an EA, which will serve as the basis for the determination to proceed with or terminate environmental processing, or otherwise modify the proposal to avoid these effects.\n(1) All such petitions must provide specific, detailed evidence demonstrating that the proposed major Federal action is likely to have a reasonably foreseeable significant environmental effect.\n(2) All such petitions shall be supported by a written submission which can include photographic evidence supporting the facts alleged in the petition. The petition shall be limited to five pages in length with 15 pages of supporting evidentiary documents. The Bureau may in its discretion permit a supplement to the petition and may set page limits on the supplemental submissions.",
+        "extraordinary_circumstance_id": "ec-fcc-1-1307-c",
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "47 CFR 1.1307(c)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "source_exclusion_id": "adb36dbe-ffec-5367-90b5-42a2ee2e37e9"
+      },
+      {
+        "circumstance_text": "Facilities that are to be located in an officially designated wilderness area.",
+        "extraordinary_circumstance_id": "ec-fcc-1-1306-b-1",
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "47 CFR 1.1306(b)(1)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "source_exclusion_id": "4e5786dc-83c8-53ab-96cb-74eec94b1762"
+      },
+      {
+        "circumstance_text": "Facilities that are to be located in an officially designated wildlife preserve.",
+        "extraordinary_circumstance_id": "ec-fcc-1-1306-b-2",
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "47 CFR 1.1306(b)(2)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "source_exclusion_id": "4e5786dc-83c8-53ab-96cb-74eec94b1762"
+      },
+      {
+        "circumstance_text": "Facilities that:\n(i) May affect and are likely to adversely affect listed threatened or endangered species or designated critical habitats; or\n(ii) Are likely to jeopardize the continued existence of any proposed endangered or threatened species or likely to result in the destruction or adverse modification of proposed critical habitats, as determined by the Secretary of the Interior pursuant to the Endangered Species Act of 1973.",
+        "extraordinary_circumstance_id": "ec-fcc-1-1306-b-3",
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "47 CFR 1.1306(b)(3)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "source_exclusion_id": "4e5786dc-83c8-53ab-96cb-74eec94b1762"
+      },
+      {
+        "circumstance_text": "Facilities to be located in floodplains, if the antennas and associated equipment, including any electrical equipment, will not be placed at least one foot above the base flood elevation of the floodplain.",
+        "extraordinary_circumstance_id": "ec-fcc-1-1306-b-4",
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "47 CFR 1.1306(b)(4)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "source_exclusion_id": "4e5786dc-83c8-53ab-96cb-74eec94b1762"
+      },
+      {
+        "circumstance_text": "Facilities whose construction will involve significant change in surface features (e.g., wetland fill, deforestation, or water diversion). (In the case of wetlands on Federal property, see Executive Order 11990.)",
+        "extraordinary_circumstance_id": "ec-fcc-1-1306-b-5",
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "47 CFR 1.1306(b)(5)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "source_exclusion_id": "4e5786dc-83c8-53ab-96cb-74eec94b1762"
+      },
+      {
+        "circumstance_text": "Antenna towers and/or supporting structures that are to be equipped with high intensity white lights which are to be located in residential neighborhoods, as defined by the applicable zoning law.",
+        "extraordinary_circumstance_id": "ec-fcc-1-1306-b-6",
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "47 CFR 1.1306(b)(6)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "source_exclusion_id": "4e5786dc-83c8-53ab-96cb-74eec94b1762"
+      },
+      {
+        "circumstance_text": "Antenna structures that will be over 450 feet in height above ground level (AGL) and involve either:\n(i) Construction of a new antenna structure;\n(ii) Modification or replacement of an existing antenna structure involving a substantial increase in size as defined in paragraphs I.E.(1) through (3) of appendix B to this part; or\n(iii) The addition of red steady lighting.",
+        "extraordinary_circumstance_id": "ec-fcc-1-1306-b-7",
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "47 CFR 1.1306(b)(7)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "source_exclusion_id": "4e5786dc-83c8-53ab-96cb-74eec94b1762"
+      },
+      {
+        "circumstance_text": "Facilities that would result in human exposure to radiofrequency radiation in excess of the applicable safety standards specified in §§ 1.1307(b) and 1.1310.",
+        "extraordinary_circumstance_id": "ec-fcc-1-1306-b-8",
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "47 CFR 1.1306(b)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "source_exclusion_id": "4e5786dc-83c8-53ab-96cb-74eec94b1762"
+      },
+      {
+        "circumstance_text": "An interested person alleging that a particular major Federal action, otherwise categorically excluded, will have a significant environmental effect may petition the Bureau responsible for processing that action to require further environmental processing of the application. Except as provided for in § 1.1304, such petitions shall be submitted electronically and shall set forth in detail the reasons justifying or circumstances necessitating environmental consideration in the decision-making process. The Bureau shall review the petition and supporting materials and consider the environmental concerns that have been raised. In cases in which a pleading cycle has been established, the Bureau shall resolve the petition within 90 days of the close of the pleading cycle on such petition. In cases without a pleading cycle, the petition shall be resolved within 90 days of receipt of the petition. The 90-day period is paused when the Bureau requests additional information from the applicant and is resumed once the applicant provides the requested information to the Bureau. If the Bureau determines that the action is likely to have a reasonably foreseeable significant environmental effect, the Bureau will require the applicant to either prepare an EA, which will serve as the basis for the determination to proceed with or terminate environmental processing, or otherwise modify the proposal to avoid these effects.\n(1) All such petitions must provide specific, detailed evidence demonstrating that the proposed major Federal action is likely to have a reasonably foreseeable significant environmental effect.\n(2) All such petitions shall be supported by a written submission which can include photographic evidence supporting the facts alleged in the petition. The petition shall be limited to five pages in length with 15 pages of supporting evidentiary documents. The Bureau may in its discretion permit a supplement to the petition and may set page limits on the supplemental submissions.",
+        "extraordinary_circumstance_id": "ec-fcc-1-1307-c",
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "47 CFR 1.1307(c)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "source_exclusion_id": "4e5786dc-83c8-53ab-96cb-74eec94b1762"
+      },
+      {
+        "circumstance_text": "Facilities that would result in human exposure to radiofrequency radiation in excess of the applicable safety standards specified in §§ 1.1307(b) and 1.1310.",
+        "extraordinary_circumstance_id": "ec-fcc-1-1306-b-8",
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "47 CFR 1.1306(b)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "source_exclusion_id": "50ec67d2-d321-55ac-9777-e83dd774c845"
+      },
+      {
+        "circumstance_text": "An interested person alleging that a particular major Federal action, otherwise categorically excluded, will have a significant environmental effect may petition the Bureau responsible for processing that action to require further environmental processing of the application. Except as provided for in § 1.1304, such petitions shall be submitted electronically and shall set forth in detail the reasons justifying or circumstances necessitating environmental consideration in the decision-making process. The Bureau shall review the petition and supporting materials and consider the environmental concerns that have been raised. In cases in which a pleading cycle has been established, the Bureau shall resolve the petition within 90 days of the close of the pleading cycle on such petition. In cases without a pleading cycle, the petition shall be resolved within 90 days of receipt of the petition. The 90-day period is paused when the Bureau requests additional information from the applicant and is resumed once the applicant provides the requested information to the Bureau. If the Bureau determines that the action is likely to have a reasonably foreseeable significant environmental effect, the Bureau will require the applicant to either prepare an EA, which will serve as the basis for the determination to proceed with or terminate environmental processing, or otherwise modify the proposal to avoid these effects.\n(1) All such petitions must provide specific, detailed evidence demonstrating that the proposed major Federal action is likely to have a reasonably foreseeable significant environmental effect.\n(2) All such petitions shall be supported by a written submission which can include photographic evidence supporting the facts alleged in the petition. The petition shall be limited to five pages in length with 15 pages of supporting evidentiary documents. The Bureau may in its discretion permit a supplement to the petition and may set page limits on the supplemental submissions.",
+        "extraordinary_circumstance_id": "ec-fcc-1-1307-c",
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "47 CFR 1.1307(c)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "source_exclusion_id": "50ec67d2-d321-55ac-9777-e83dd774c845"
+      },
+      {
+        "circumstance_text": "Facilities that would result in human exposure to radiofrequency radiation in excess of the applicable safety standards specified in §§ 1.1307(b) and 1.1310.",
+        "extraordinary_circumstance_id": "ec-fcc-1-1306-b-8",
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "47 CFR 1.1306(b)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "source_exclusion_id": "1fe0116d-a6fe-544d-8ecc-36af7c4cd4e6"
+      },
+      {
+        "circumstance_text": "An interested person alleging that a particular major Federal action, otherwise categorically excluded, will have a significant environmental effect may petition the Bureau responsible for processing that action to require further environmental processing of the application. Except as provided for in § 1.1304, such petitions shall be submitted electronically and shall set forth in detail the reasons justifying or circumstances necessitating environmental consideration in the decision-making process. The Bureau shall review the petition and supporting materials and consider the environmental concerns that have been raised. In cases in which a pleading cycle has been established, the Bureau shall resolve the petition within 90 days of the close of the pleading cycle on such petition. In cases without a pleading cycle, the petition shall be resolved within 90 days of receipt of the petition. The 90-day period is paused when the Bureau requests additional information from the applicant and is resumed once the applicant provides the requested information to the Bureau. If the Bureau determines that the action is likely to have a reasonably foreseeable significant environmental effect, the Bureau will require the applicant to either prepare an EA, which will serve as the basis for the determination to proceed with or terminate environmental processing, or otherwise modify the proposal to avoid these effects.\n(1) All such petitions must provide specific, detailed evidence demonstrating that the proposed major Federal action is likely to have a reasonably foreseeable significant environmental effect.\n(2) All such petitions shall be supported by a written submission which can include photographic evidence supporting the facts alleged in the petition. The petition shall be limited to five pages in length with 15 pages of supporting evidentiary documents. The Bureau may in its discretion permit a supplement to the petition and may set page limits on the supplemental submissions.",
+        "extraordinary_circumstance_id": "ec-fcc-1-1307-c",
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "47 CFR 1.1307(c)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "source_exclusion_id": "1fe0116d-a6fe-544d-8ecc-36af7c4cd4e6"
+      },
+      {
+        "circumstance_text": "An interested person alleging that a particular major Federal action, otherwise categorically excluded, will have a significant environmental effect may petition the Bureau responsible for processing that action to require further environmental processing of the application. Except as provided for in § 1.1304, such petitions shall be submitted electronically and shall set forth in detail the reasons justifying or circumstances necessitating environmental consideration in the decision-making process. The Bureau shall review the petition and supporting materials and consider the environmental concerns that have been raised. In cases in which a pleading cycle has been established, the Bureau shall resolve the petition within 90 days of the close of the pleading cycle on such petition. In cases without a pleading cycle, the petition shall be resolved within 90 days of receipt of the petition. The 90-day period is paused when the Bureau requests additional information from the applicant and is resumed once the applicant provides the requested information to the Bureau. If the Bureau determines that the action is likely to have a reasonably foreseeable significant environmental effect, the Bureau will require the applicant to either prepare an EA, which will serve as the basis for the determination to proceed with or terminate environmental processing, or otherwise modify the proposal to avoid these effects.\n(1) All such petitions must provide specific, detailed evidence demonstrating that the proposed major Federal action is likely to have a reasonably foreseeable significant environmental effect.\n(2) All such petitions shall be supported by a written submission which can include photographic evidence supporting the facts alleged in the petition. The petition shall be limited to five pages in length with 15 pages of supporting evidentiary documents. The Bureau may in its discretion permit a supplement to the petition and may set page limits on the supplemental submissions.",
+        "extraordinary_circumstance_id": "ec-fcc-1-1307-c",
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "47 CFR 1.1307(c)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "source_exclusion_id": "07f6915c-5f40-529c-a7ae-d702b1288b30"
+      },
+      {
+        "circumstance_text": "An interested person alleging that a particular major Federal action, otherwise categorically excluded, will have a significant environmental effect may petition the Bureau responsible for processing that action to require further environmental processing of the application. Except as provided for in § 1.1304, such petitions shall be submitted electronically and shall set forth in detail the reasons justifying or circumstances necessitating environmental consideration in the decision-making process. The Bureau shall review the petition and supporting materials and consider the environmental concerns that have been raised. In cases in which a pleading cycle has been established, the Bureau shall resolve the petition within 90 days of the close of the pleading cycle on such petition. In cases without a pleading cycle, the petition shall be resolved within 90 days of receipt of the petition. The 90-day period is paused when the Bureau requests additional information from the applicant and is resumed once the applicant provides the requested information to the Bureau. If the Bureau determines that the action is likely to have a reasonably foreseeable significant environmental effect, the Bureau will require the applicant to either prepare an EA, which will serve as the basis for the determination to proceed with or terminate environmental processing, or otherwise modify the proposal to avoid these effects.\n(1) All such petitions must provide specific, detailed evidence demonstrating that the proposed major Federal action is likely to have a reasonably foreseeable significant environmental effect.\n(2) All such petitions shall be supported by a written submission which can include photographic evidence supporting the facts alleged in the petition. The petition shall be limited to five pages in length with 15 pages of supporting evidentiary documents. The Bureau may in its discretion permit a supplement to the petition and may set page limits on the supplemental submissions.",
+        "extraordinary_circumstance_id": "ec-fcc-1-1307-c",
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "47 CFR 1.1307(c)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "source_exclusion_id": "2c65a587-6073-55ac-9844-7a6041a88d7e"
+      },
+      {
+        "circumstance_text": "Antenna structures that will be over 450 feet in height above ground level (AGL) and involve either:\n(i) Construction of a new antenna structure;\n(ii) Modification or replacement of an existing antenna structure involving a substantial increase in size as defined in paragraphs I.E.(1) through (3) of appendix B to this part; or\n(iii) The addition of red steady lighting.",
+        "extraordinary_circumstance_id": "ec-fcc-1-1306-b-7",
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "47 CFR 1.1306(b)(7)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "source_exclusion_id": "7464dbcf-6e8e-5451-a4f2-6fe4976c2731"
+      },
+      {
+        "circumstance_text": "Facilities that would result in human exposure to radiofrequency radiation in excess of the applicable safety standards specified in §§ 1.1307(b) and 1.1310.",
+        "extraordinary_circumstance_id": "ec-fcc-1-1306-b-8",
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "47 CFR 1.1306(b)(8)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "source_exclusion_id": "7464dbcf-6e8e-5451-a4f2-6fe4976c2731"
+      },
+      {
+        "circumstance_text": "An interested person alleging that a particular major Federal action, otherwise categorically excluded, will have a significant environmental effect may petition the Bureau responsible for processing that action to require further environmental processing of the application. Except as provided for in § 1.1304, such petitions shall be submitted electronically and shall set forth in detail the reasons justifying or circumstances necessitating environmental consideration in the decision-making process. The Bureau shall review the petition and supporting materials and consider the environmental concerns that have been raised. In cases in which a pleading cycle has been established, the Bureau shall resolve the petition within 90 days of the close of the pleading cycle on such petition. In cases without a pleading cycle, the petition shall be resolved within 90 days of receipt of the petition. The 90-day period is paused when the Bureau requests additional information from the applicant and is resumed once the applicant provides the requested information to the Bureau. If the Bureau determines that the action is likely to have a reasonably foreseeable significant environmental effect, the Bureau will require the applicant to either prepare an EA, which will serve as the basis for the determination to proceed with or terminate environmental processing, or otherwise modify the proposal to avoid these effects.\n(1) All such petitions must provide specific, detailed evidence demonstrating that the proposed major Federal action is likely to have a reasonably foreseeable significant environmental effect.\n(2) All such petitions shall be supported by a written submission which can include photographic evidence supporting the facts alleged in the petition. The petition shall be limited to five pages in length with 15 pages of supporting evidentiary documents. The Bureau may in its discretion permit a supplement to the petition and may set page limits on the supplemental submissions.",
+        "extraordinary_circumstance_id": "ec-fcc-1-1307-c",
+        "references": [
+          {
+            "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+            "document_date": "2026-11-17",
+            "locator": "47 CFR 1.1307(c)",
+            "role": "extraordinary_circumstance",
+            "source_kind": "regulation",
+            "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+          }
+        ],
+        "source_exclusion_id": "7464dbcf-6e8e-5451-a4f2-6fe4976c2731"
+      }
+    ]
+  },
+  "published": {
+    "current_as_of": "2026-12-23",
+    "last_updated": "2026-11-17",
+    "version": "draft: September 2026 rule, not yet in effect"
+  },
+  "references": [
+    {
+      "citation": "Modernizing the Commission's National Environmental Policy Act Rules, final rule, 91 FR 74024 (Nov. 17, 2026) (FCC 26-64); 47 CFR 1.1306 as revised, not yet in effect",
+      "document_date": "2026-11-17",
+      "role": "basis",
+      "source_kind": "regulation",
+      "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23385/modernizing-the-commissions-national-environmental-policy-act-rules"
+    }
+  ],
+  "schema_version": "1.2"
+}
