@@ -2,7 +2,7 @@
 
 Machine-readable lists of the categorical exclusions (CEs) that federal agencies use under the National Environmental Policy Act, one file per agency, in the CE catalog format of the Permitting Innovation Center (PIC) data standard.
 
-- **88 agency files**, 2,662 CEs
+- **87 agency files**, 2,661 CEs
 - **421 adopted CEs**: CEs an agency adopted from another agency under NEPA section 109 (42 U.S.C. 4336c). Each one links to the CE it was adopted from.
 - **29 CEs established by statute**: CEs that Congress wrote into law. Each has a `basis` reference whose `source_kind` is `statute`.
 
@@ -116,7 +116,6 @@ The files follow the CE catalog standard in `standard/`. The source of truth for
 | Small Business Administration | U.S. Small Business Administration | [`SBA`](agencies/SBA/source.json) | 14 |  |  | 2026-12-01 |
 | Surface Transportation Board | Surface Transportation Board | [`STB`](agencies/STB/source.json) | 6 |  |  | 2026-12-01 |
 | Tennessee Valley Authority | Tennessee Valley Authority | [`TVA`](agencies/TVA/source.json) | 52 | 3 |  | 2026-12-01 |
-| U.S. AbilityOne Commission | Committee for Purchase From People Who Are Blind or Severely Disabled (U.S. AbilityOne Commission) | [`ABILITYONE`](agencies/ABILITYONE/source.json) | 1 |  |  | 2026-12-01 |
 | U.S. Agency for International Development | U.S. Agency for International Development | [`USAID`](agencies/USAID/source.json) | 15 |  |  | 2026-12-01 |
 | U.S. Postal Service | United States Postal Service | [`USPS`](agencies/USPS/source.json) | 31 |  |  | 2026-12-01 |
 | Utah Reclamation Mitigation and Conservation Commission | Utah Reclamation Mitigation and Conservation Commission | [`URMCC`](agencies/URMCC/source.json) | 30 |  |  | 2026-12-01 |

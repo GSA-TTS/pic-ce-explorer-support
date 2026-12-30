@@ -1,18 +1,6 @@
 {
   "agencies": [
     {
-      "abbreviation": "ABILITYONE",
-      "name": "Committee for Purchase From People Who Are Blind or Severely Disabled (U.S. AbilityOne Commission)",
-      "group": "ABILITYONE",
-      "group_name": "U.S. AbilityOne Commission",
-      "file": "agencies/ABILITYONE/source.json",
-      "categorical_exclusions": 1,
-      "adopted": 0,
-      "established_by_statute": 0,
-      "current_as_of": "2026-12-01",
-      "status": "draft, not confirmed by the agency"
-    },
-    {
       "abbreviation": "ACHP",
       "name": "Advisory Council on Historic Preservation",
       "group": "ACHP",

@@ -41,16 +41,6 @@
     }
   },
   {
-    "code": "abilityone",
-    "abbreviation": "ABILITYONE",
-    "name": "Committee for Purchase From People Who Are Blind or Severely Disabled (U.S. AbilityOne Commission)",
-    "heading": "U.S. AbilityOne Commission",
-    "workspace": "abilityone-pilot-v1",
-    "source": {
-      "file": "ce-data/agencies/ABILITYONE/source.json"
-    }
-  },
-  {
     "code": "achp",
     "abbreviation": "ACHP",
     "name": "Advisory Council on Historic Preservation",
